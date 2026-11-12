@@ -1,0 +1,23 @@
+chuyen trang thai: {('abstain', 'correct'): 120, ('abstain', 'wrong'): 1}
+  revenue                          {'correct': 29}
+  m6-list                          {'correct': 18}
+  m6-increasing                    {'correct': 18}
+  orders-count                     {'correct': 16}
+  m6-best-month                    {'correct': 15}
+  product-revenue                  {'correct': 5, 'wrong': 1}
+  average-order                    {'correct': 4}
+  top-customer                     {'correct': 4}
+  most-frequent-customer           {'correct': 4}
+  repeat-customer-count            {'correct': 2}
+  debt-repayment                   {'correct': 2}
+  customer-repeat-rate             {'correct': 1}
+  item-unit-price                  {'correct': 1}
+  growth-pct                       {'correct': 1}
+
+=== cau MOI tra loi SAI ===
+- [product-revenue] thang 5/2026 ban mi hao hao tom chua cay dc bn tien
+    canon: thang 5 2026 ban mi hao hao tom chua cay duoc bao nhieu tien
+    pred=2521900 number | gold=2896400 number
+    info=canon|SELECT COALESCE(SUM(l.amount),0) FROM order_lines l JOIN orders o ON l.order_id=o.id WHERE o.status='valid' AND o.order_date >= '2026-05-01' AND o.order_d
+
+=== cau cu dung/sai bi doi ===

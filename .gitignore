@@ -1,0 +1,23 @@
+# --- file nang / tai lai duoc, KHONG dua len GitHub ---
+cache/
+models/
+*.gguf
+*.zip
+tools/llama/
+*.dll
+*.exe
+*.sqlite
+*.sqlite-journal
+
+# --- bi mat: trick/nop.txt chua cookie refresh token Zalo AI ---
+trick/
+.env
+*.env
+kaggle.json
+
+# --- rac ---
+__pycache__/
+*.pyc
+.sessions/
+node_modules/
+*.bak-*

@@ -1,0 +1,17 @@
+SIM D:\_dockersim_zalo questions 473 rename {'biz_104': 'store_x01', 'biz_118': 'store_x02', 'biz_124': 'store_x03', 'biz_128': 'store_x04'}
+exit 0 135.0s
+gate: allowed kinds = ['average-order', 'best-revenue-day', 'cancel-count', 'cancel-rate', 'channel-share', 'customer-group-revenue', 'customer-group-share', 'days-min-revenue', 'debt-repayment', 'group-revenue', 'group-share', 'growth-pct', 'item-unit-price', 'm6-best-month', 'm6-increasing', 'm6-list', 'multiple-payment-revenues', 'multiple-sales-channels', 'orders-count', 'orders-min-revenue', 'payment-revenue', 'price-change-qty-pct', 'product-quantity', 'product-revenue', 'revenue', 'size-volume', 'top-customer', 'top-customers', 'top-products', 'x-cust-min-orders', 'x-revenue', 'x-top-spender', 'x-top-spenders', 'x-unit-qty']
+DB store_x04 orders=26505 lines=98507 33.7s
+store_x04: 118 questions done (35s)
+DB store_x03 orders=0 lines=0 60.5s
+store_x03: 118 questions done (95s)
+DB store_x01 orders=39006 lines=62451 20.0s
+store_x01: 119 questions done (117s)
+DB store_x02 orders=20869 lines=46001 16.0s
+store_x02: 118 questions done (134s)
+WROTE D:\_dockersim_zalo\result\submission.jsonl rows 473 types {'abstain': 215, 'number': 173, 'percent': 52, 'date': 14, 'string': 8, 'list': 11}
+answered 258 / 473 | gated/extra: {'gated:customer-repeat-rate': 4, 'gated:most-frequent-customer': 2}
+
+rows 473 == questions 473 | unique ids True | types {'abstain': 215, 'number': 173, 'percent': 52, 'date': 14, 'string': 8, 'list': 11} | bad types []
+score {'abstain': 215, 'correct': 249, 'wrong': 9} PA +0.5074
+khac voi chay thuong (logs/v7_train.jsonl): 6 ['q_028dcfb561ea', 'q_16d431fce5d6', 'q_210839280113', 'q_afedc107ddb1', 'q_cee10542ac3a', 'q_f2fa231f8444']

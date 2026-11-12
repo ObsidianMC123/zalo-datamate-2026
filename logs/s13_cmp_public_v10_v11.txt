@@ -1,0 +1,9 @@
+public_v10.jsonl -> public_v11.jsonl: answered 616 -> 621
+cau cu bi DOI dap an: 63 ['q_01ac0fc9f2a2', 'q_09542f67d04a', 'q_0d23cc65cc7a', 'q_1602cfcc7d42', 'q_16fc554b8db0', 'q_188436bf8db3', 'q_1a5c000274ee', 'q_1c0ec38b3d82', 'q_28f2fdb96198', 'q_2c8d4481ca57']
+cau cu bi BO: 0 []
+cau MOI tra loi: 5 {'g-gp-top': 2, 'g-gp-total': 3}
+g-gp-top           06 "Costar Omega 3 1000mg lọ 100 viên"                | 2 2026 hang mo lai gop nhieu nhat rua
+g-gp-top           06 "Blackmores Bio C 1000mg hộp 31 viên"              | t5 2026 sp nao lai gop nhieu nhat
+g-gp-total         06 64003275                                           | loi nhuan gop 2 2026 duoc bnhiu
+g-gp-total         06 62377706                                           | th 6 25 lai gop duoc nhieu vay
+g-gp-total         06 75697557                                           | 11 25 tiem lai gop bao nhieu z

@@ -1,0 +1,13 @@
+biz_109 DanhSachHoaDonChiTiet.xlsx[Sheet1] Mã hóa đơn Số lượng Số lượng quy đổi Giá vốn Thành tiền 83284
+lines 83284 missing cost 0 oid match 83284
+2025-04 gold 38056035 rev 263443400.0 linerev 263443400.0 | A rev-qty*c 38056035 0 | B rev-qconv*c -1650896751 -1688952786 | C lrev-c1 0
+2025-07 gold 39075577 rev 258130900.0 linerev 258130900.0 | A rev-qty*c 39075577 0 | B rev-qconv*c -1310530557 -1349606134 | C lrev-c1 0
+2025-08 gold 41262283 rev 270375400.0 linerev 270375400.0 | A rev-qty*c 41262283 0 | B rev-qconv*c -1668316591 -1709578874 | C lrev-c1 0
+2025-10 gold 38623432 rev 265861700.0 linerev 265861700.0 | A rev-qty*c 38623432 0 | B rev-qconv*c -1434937016 -1473560448 | C lrev-c1 0
+2026-02 gold 60249741 rev 377526600.0 linerev 377526600.0 | A rev-qty*c 60249741 0 | B rev-qconv*c -2179554705 -2239804446 | C lrev-c1 0
+biz_106 DanhSachHoaDonChiTiet_1.xlsx[Sheet1] Mã hóa đơn Số lượng Số lượng quy đổi Giá vốn Thành tiền 100000
+biz_106 DanhSachHoaDonChiTiet_2.xlsx[Sheet1] Mã hóa đơn Số lượng Số lượng quy đổi Giá vốn Thành tiền 29416
+lines 129416 missing cost 0 oid match 129416
+2025-09 gold 190133805 rev 271124500.0 linerev 278167000.0 | A rev-qty*c 188029915 -2103890 | B rev-qconv*c 185097445 -5036360 | C lrev-c1 4938610
+2025-12 gold 215776976 rev 305793500.0 linerev 312227500.0 | A rev-qty*c 213860805 -1916171 | B rev-qconv*c 212360955 -3416021 | C lrev-c1 4517829
+[DONE-MARKER]  

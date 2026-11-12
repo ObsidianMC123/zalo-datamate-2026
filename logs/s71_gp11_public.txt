@@ -1,0 +1,8 @@
+g-gp-top               {'new': 2}
+g-gp-total             {'new': 3}
+TOTAL {'new': 5}
+new     g-gp-top               006 q_1c2ff6b4820f 2026-08-08 pred="Costar Omega 3 1000mg lọ 100 viên" v10=null det=2026-02-01..2026-02-28 rev=234440500.0 | 2/2026 hàng mô lãi gộp nhiều nhất rứa?
+new     g-gp-top               006 q_94acd8f437f4 2026-08-08 pred="Blackmores Bio C 1000mg hộp 31 viên" v10=null det=2026-05-01..2026-05-31 rev=278868200.0 | T5/2026 sp nao lai gop nhieu nhat?
+new     g-gp-total             006 q_57028085023b 2026-08-08 pred=64003275 v10=null det=2026-02-01..2026-02-28 rev=234440500.0 | Lợi nhuận gộp 2/2026 được bnhiu?
+new     g-gp-total             006 q_b24515210e17 2026-08-08 pred=62377706 v10=null det=2025-06-01..2025-06-30 rev=237185200.0 | Th 6/25 lãi gộp được nhiêu vậy?
+new     g-gp-total             006 q_d76d6563e547 2026-08-08 pred=75697557 v10=null det=2025-11-01..2025-11-30 rev=275770400.0 | 11/25 tiem lai gop bao nhieu z?

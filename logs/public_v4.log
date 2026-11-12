@@ -1,0 +1,32 @@
+gate: allowed kinds = ['average-order', 'best-revenue-day', 'cancel-count', 'cancel-rate', 'channel-share', 'customer-group-revenue', 'customer-group-share', 'days-min-revenue', 'debt-repayment', 'group-revenue', 'group-share', 'growth-pct', 'item-unit-price', 'multiple-payment-revenues', 'multiple-sales-channels', 'orders-count', 'orders-min-revenue', 'payment-revenue', 'product-quantity', 'product-revenue', 'revenue', 'size-volume', 'top-customer', 'top-customers', 'top-products']
+DB dev_002 orders=53164 lines=84146 31.8s
+dev_002: 41 questions done (33s)
+DB dev_004 orders=14681 lines=32869 12.6s
+dev_004: 96 questions done (46s)
+DB dev_013 orders=11834 lines=31987 10.2s
+dev_013: 57 questions done (57s)
+DB dev_007 orders=32022 lines=119070 19.3s
+dev_007: 60 questions done (76s)
+DB dev_003 orders=62839 lines=100210 98.3s
+dev_003: 129 questions done (176s)
+DB dev_008 orders=40154 lines=151392 118.0s
+dev_008: 99 questions done (295s)
+DB dev_005 orders=40330 lines=75970 24.4s
+dev_005: 87 questions done (320s)
+DB dev_001 orders=35564 lines=90297 37.2s
+dev_001: 87 questions done (359s)
+DB dev_012 orders=6060 lines=0 1.1s
+dev_012: 50 questions done (360s)
+DB dev_009 orders=22490 lines=0 1.4s
+dev_009: 21 questions done (361s)
+DB dev_006 orders=37833 lines=71061 4.3s
+dev_006: 111 questions done (367s)
+DB dev_014 orders=6334 lines=10107 3.8s
+dev_014: 63 questions done (371s)
+DB dev_010 orders=25191 lines=43935 5.9s
+dev_010: 59 questions done (378s)
+DB dev_011 orders=3819 lines=6043 1.9s
+dev_011: 40 questions done (380s)
+WROTE submissions\public_v4.jsonl rows 1000 types {'abstain': 662, 'number': 224, 'percent': 77, 'date': 15, 'list': 19, 'string': 3}
+answered 338 / 1000 | gated/extra: {'gated:customer-repeat-rate': 15, 'gated:repeat-customer-count': 12, 'gated:most-frequent-customer': 6, 'gated:products-min-orders': 6, 'gated:payment-share': 1}
+[DONE-MARKER] 

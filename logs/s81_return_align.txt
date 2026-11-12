@@ -1,0 +1,21 @@
+ca co don Khach tra TM 122 | trung ca hoan tien 22 | khop dung so tien 1 | ca hoan tien 234
+(datetime.date(2025, 3, 2), 'sáng') 38000.0 -> [(datetime.date(2025, 3, 4), 'sáng', 7000.0), (datetime.date(2025, 3, 8), 'chiều', 39000.0), (datetime.date(2025, 3, 8), 'sáng', 49000.0)]
+(datetime.date(2025, 3, 6), 'chiều') 49000.0 -> [(datetime.date(2025, 3, 8), 'chiều', 39000.0), (datetime.date(2025, 3, 8), 'sáng', 49000.0), (datetime.date(2025, 3, 12), 'chiều', 37000.0)]
+(datetime.date(2025, 3, 13), 'sáng') 70000.0 -> [(datetime.date(2025, 3, 15), 'sáng', 51000.0), (datetime.date(2025, 3, 16), 'chiều', 41000.0), (datetime.date(2025, 3, 20), 'chiều', 51000.0)]
+(datetime.date(2025, 3, 22), 'sáng') 180000.0 -> [(datetime.date(2025, 3, 22), 'chiều', 51000.0), (datetime.date(2025, 3, 26), 'sáng', 45000.0), (datetime.date(2025, 3, 28), 'chiều', 41000.0)]
+(datetime.date(2025, 3, 24), 'chiều') 52000.0 -> [(datetime.date(2025, 3, 26), 'sáng', 45000.0), (datetime.date(2025, 3, 28), 'chiều', 41000.0), (datetime.date(2025, 3, 30), 'chiều', 45000.0)]
+(datetime.date(2025, 4, 17), 'sáng') 128000.0 -> [(datetime.date(2025, 4, 22), 'sáng', 31000.0), (datetime.date(2025, 4, 24), 'sáng', 35000.0)]
+(datetime.date(2025, 4, 27), 'sáng') 38000.0 -> [(datetime.date(2025, 5, 3), 'chiều', 89000.0)]
+(datetime.date(2025, 4, 30), 'chiều') 151000.0 -> [(datetime.date(2025, 5, 3), 'chiều', 89000.0), (datetime.date(2025, 5, 5), 'chiều', 82000.0), (datetime.date(2025, 5, 7), 'sáng', 138000.0)]
+(datetime.date(2025, 5, 5), 'sáng') 83000.0 -> [(datetime.date(2025, 5, 5), 'chiều', 82000.0), (datetime.date(2025, 5, 7), 'sáng', 138000.0), (datetime.date(2025, 5, 8), 'sáng', 35000.0)]
+(datetime.date(2025, 5, 9), 'chiều') 25000.0 -> [(datetime.date(2025, 5, 12), 'sáng', 45000.0), (datetime.date(2025, 5, 14), 'sáng', 7000.0), (datetime.date(2025, 5, 16), 'chiều', 25000.0)]
+(datetime.date(2025, 5, 14), 'sáng') 83000.0 -> [(datetime.date(2025, 5, 14), 'sáng', 7000.0), (datetime.date(2025, 5, 16), 'chiều', 25000.0), (datetime.date(2025, 5, 18), 'chiều', 10000.0)]
+(datetime.date(2025, 5, 20), 'sáng') 42000.0 -> [(datetime.date(2025, 5, 21), 'chiều', 35000.0), (datetime.date(2025, 5, 23), 'chiều', 7000.0), (datetime.date(2025, 5, 24), 'chiều', 42000.0)]
+(datetime.date(2025, 5, 24), 'chiều') 45000.0 -> [(datetime.date(2025, 5, 24), 'chiều', 42000.0), (datetime.date(2025, 5, 28), 'sáng', 45000.0), (datetime.date(2025, 5, 31), 'chiều', 90000.0)]
+(datetime.date(2025, 5, 24), 'sáng') 93000.0 -> [(datetime.date(2025, 5, 24), 'chiều', 42000.0), (datetime.date(2025, 5, 28), 'sáng', 45000.0), (datetime.date(2025, 5, 31), 'chiều', 90000.0)]
+(datetime.date(2025, 5, 26), 'chiều') 190000.0 -> [(datetime.date(2025, 5, 28), 'sáng', 45000.0), (datetime.date(2025, 5, 31), 'chiều', 90000.0), (datetime.date(2025, 5, 31), 'sáng', 58000.0)]
+PhieuThu Sheet1 62581 ('PTTT', 'Mã thanh toán', 'Ngày TT', 'Ma don', 'Tiền thu')
+   ('Ví điện tử', 'PAY000001', datetime.datetime(2025, 3, 1, 6, 2, 7), 'ORD000001', '84,000')
+   ('Tiền mặt', 'PAY000002', datetime.datetime(2025, 3, 1, 6, 5, 28), ' ORD000002', '90,000')
+   ('Tiền mặt', 'PAY000003', datetime.datetime(2025, 3, 1, 6, 8, 43), 'ORD000003', '100,000')
+[DONE-MARKER]

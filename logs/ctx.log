@@ -1,0 +1,13 @@
+== SoBanHang_1.xlsx Thang 02 2025 6490
+   6487 ('Cà phê đen (L)', 1, 'ly', '31.000đ', 'đã xong', '31.000đ', datetime.datetime(2025, 2, 28, 21, 41, 22), 'ORD003980', 45716, 'Khách lẻ')
+   6488 ('Đá xay cookie (M)', 2, 'ly', '110.000đ', 'đã lấy', '55.000đ', datetime.datetime(2025, 2, 28, 21, 57, 19), 'ORD003981', '28/02/2025', 'Hà Minh Hiếu')
+   6489 ('Trà sữa ô long (M)', 1, 'ly', '45.000đ', 'đã lấy', '45.000đ', datetime.datetime(2025, 2, 28, 21, 57, 19), 'ORD003981', '28/02/2025', 'Hà Minh Hiếu')
+   6490 ('Cộng', None, None, '280.183.667đ')
+   6491 ('Ghi chú: tiền tính bằng đồng',)
+== SoBanHang_1.xlsx Thang 03 2025 8139
+   8136 ('Bạc xỉu (M)', 1, 'ly', '32.000đ', 'đã lấy', '32.000đ', datetime.datetime(2025, 3, 31, 21, 4, 18), 'ORD008972', 45747, 'Vương Hồng An')
+   8137 ('Cà phê đen (M)', 1, 'ly', '25.000đ', 'đã lấy', '25.000đ', datetime.datetime(2025, 3, 31, 21, 5, 49), 'ORD008973', '31/03/2025', 'Khách lẻ')
+   8138 ('Sinh tố bơ (M)', 1, 'ly', '45.000đ', 'đã xong', '45.000đ', datetime.datetime(2025, 3, 31, 21, 36, 50), 'ORD008974', 45747, 'Khách lẻ')
+   8139 ('Cộng', None, None, '353.154.500đ')
+   8140 ('Ghi chú: tiền tính bằng đồng',)
+[DONE-MARKER] 

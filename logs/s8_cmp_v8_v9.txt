@@ -1,0 +1,18 @@
+chuyen trang thai: {('abstain', 'correct'): 223}
+  w-mtd-growth                     {'correct': 54}
+  w-drug-active                    {'correct': 40}
+  w-shift-rev                      {'correct': 37}
+  w-shift-pct-rev                  {'correct': 15}
+  w-drug-otc                       {'correct': 15}
+  w-shift-ord                      {'correct': 14}
+  w-drug-rx-pct                    {'correct': 14}
+  w-shift-pct-ord                  {'correct': 9}
+  w-drug-rx                        {'correct': 8}
+  w-emp-revenue                    {'correct': 7}
+  w-unanswerable                   {'correct': 6}
+  w-emp-top                        {'correct': 3}
+  w-avg-order                      {'correct': 1}
+
+=== cau MOI tra loi SAI ===
+
+=== cau cu dung/sai bi doi ===

@@ -1,0 +1,199 @@
+=== B2. THEO DOANH NGHIEP (public v4) ===
+biz         n tra loi  abst   %TL | orders  lines  products customers payments | ngay min..max | status
+dev_001    87      30    57   34% |  35564  90297     60      0      0 | 2025-01-01..2026-07-08 | cancel:1046,return:566,valid:33952
+           files: ['Danh sách hàng hóa.xlsx', 'README.md', 'So_chi_tiet_ban_hang.xlsx']
+dev_002    41      31    10   76% |  53164  84146      0      0      0 | 2025-01-01..2026-05-24 | cancel:1069,return:206,valid:51889
+           files: ['BanHang_T10_2025.xlsx', 'BanHang_T11_2025.xlsx', 'BanHang_T12_2025.xlsx', 'BanHang_T1_2025.xlsx', 'BanHang_T1_2026.xlsx', 'BanHang_T2_2025.xlsx', 'BanHang_T2_2026.xlsx', 'BanHang_T3_2025.xlsx', 'BanHang_T3_2026.xlsx', 'BanHang_T4_2025.xlsx', 'BanHang_T4_2026.xlsx', 'BanHang_T5_2025.xlsx', 'BanHang_T5_2026.xlsx', 'BanHang_T6_2025.xlsx', 'BanHang_T7_2025.xlsx', 'BanHang_T8_2025.xlsx', 'BanHang_T9_2025.xlsx', 'DanhSachQuyDoi.xlsx', 'README.md']
+dev_003   129      34    95   26% |  62839 100210      0      0      0 | 2025-03-01..2026-08-21 | cancel:1324,valid:61515
+           files: ['BanHang_PhieuThu.xlsx', 'BanHang_TongHop_2025.xlsx', 'BanHang_TongHop_2026.xlsx', 'BaoCaoCa.xlsx', 'README.md', 'SoTay_ChiPhi.xlsx', 'SoTay_NhapHang.xlsx', 'ton_kho.csv']
+dev_004    96      34    62   35% |  14681  32869     14      0      0 | 2025-01-01..2026-06-10 | cancel:299,return:95,valid:14287
+           files: ['BangGia.xlsx', 'DanhMuc.xlsx', 'README.md', 'SoBanHang.xlsx', 'SoGiaoHang.xlsx', 'SoHanNo.xlsx', 'SoNhapHang.xlsx', 'TonKho.xlsx']
+dev_005    87      28    59   32% |  40330  75970      0      0      0 | 2025-01-01..2026-05-10 | cancel:400,return:354,valid:39576
+           files: ['BanHang_Thang01_2025.xlsx', 'BanHang_Thang01_2026.xlsx', 'BanHang_Thang02_2025.xlsx', 'BanHang_Thang02_2026.xlsx', 'BanHang_Thang03_2025.xlsx', 'BanHang_Thang03_2026.xlsx', 'BanHang_Thang04_2025.xlsx', 'BanHang_Thang04_2026.xlsx', 'BanHang_Thang05_2025.xlsx', 'BanHang_Thang05_2026.xlsx', 'BanHang_Thang06_2025.xlsx', 'BanHang_Thang07_2025.xlsx', 'BanHang_Thang08_2025.xlsx', 'BanHang_Thang09_2025.xlsx', 'BanHang_Thang10_2025.xlsx', 'BanHang_Thang11_2025.xlsx', 'BanHang_Thang12_2025.xlsx', 'DanhSachQuyDoi.xlsx', 'DanhSachSanPham.xlsx', 'DanhSachThuoc.xlsx', 'DonHang_Lo.xlsx', 'DonNhapHang.xlsx', 'DonNhapHang_ChiTiet.xlsx', 'README.md']
+dev_006   111      34    77   31% |  37833  71061     80    320  37939 | 2025-04-01..2026-08-08 | cancel:395,return:352,valid:37086
+           files: ['README.md', 'pos.sqlite']
+dev_007    60      26    34   43% |  32022 119070      0      0      0 | 2025-02-01..2026-09-19 | cancel:630,return:68,valid:31324
+           files: ['README.md', 'chi_tiet_hoa_don.csv', 'chi_tiet_nhap_hang.csv', 'danh_muc_hang.csv']
+dev_008    99      25    74   25% |  40154 151392      0      0      0 | 2025-01-01..2026-07-22 | cancel:834,return:82,valid:39238
+           files: ['ChiTietHoaDon_1.xlsx', 'ChiTietHoaDon_2.xlsx', 'ChiTietNhapHang.xlsx', 'DanhMucHang.xlsx', 'README.md']
+dev_009    21      18     3   86% |  22490      0      0      0      0 | 2025-01-01..2026-06-24 | cancel:675,return:384,valid:21431
+           files: ['README.md', 'danh_sach_hoa_don.csv']
+dev_010    59      37    22   63% |  25191  43935     60    260  26246 | 2025-05-01..2026-09-06 | cancel:775,return:400,valid:24016
+           files: ['README.md', 'chi_tiet_don.csv', 'don_hang.csv', 'khach_hang.csv', 'san_pham.csv', 'thanh_toan.csv']
+dev_011    40      12    28   30% |   3819   6043      0      0      0 | 2025-06-01..2026-07-31 | return:18,valid:3801
+           files: ['README.md', 'SoBanHang.xlsx']
+dev_012    50      10    40   20% |   6060      0      0      0      0 | 2025-07-01..2026-08-31 | valid:6060
+           files: ['DanhSachTho.xlsx', 'README.md', 'SoSuaXe.xlsx']
+dev_013    57      15    42   26% |  11834  31987      0      0      0 | 2025-05-01..2026-06-30 | cancel:358,valid:11476
+           files: ['BanHang_2025.xlsx', 'BanHang_2026.xlsx', 'QuanLy.xlsx', 'README.md']
+dev_014    63       4    59    6% |   6334  10107      0      0      0 | 2025-07-01..2026-09-30 | return:46,valid:6288
+           files: ['README.md', 'SoBanHang.xlsx', 'SoNo.xlsx', 'ThuMayCu.xlsx']
+
+=== B3. 662 CAU ABSTAIN: LY DO x KIND ===
+-- theo ly do --
+  363  abstain-other
+   72  qualified-revenue
+   36  deny-unsupported-domain
+   19  uncorroborated-zero
+   16  deny-complex
+   15  gated:customer-repeat-rate
+   12  order-count-with-condition
+   12  gated:repeat-customer-count
+   11  partial-month-comparison
+   11  strict:multi-answer
+   10  unclear-revenue
+    9  strict:orders-qualified
+    9  deny-stock
+    7  strict:pct-cue-non-pct-kind
+    6  gated:most-frequent-customer
+    6  gated:products-min-orders
+    6  missing-payment-history
+    5  strict:fragile-time-expr
+    5  strict:product-inventory
+    4  strict:list-length-mismatch
+    4  strict:revenue-qualified
+    3  product-metric-qualified
+    3  strict:multi-period
+    3  strict:debt-two-part
+    2  strict:reason-question
+    2  strict:duplicate-items
+    2  strict:staff-question
+    1  strict:revenue-of-item
+    1  strict:customer-name-with-phone
+    1  zero-rows
+    1  strict:group-avg
+    1  strict:debt-snapshot-qualified
+    1  strict:rank-qualified
+    1  strict:avg-qualified
+    1  strict:best-day-by-orders
+    1  gated:payment-share
+-- top (ly do, kind) --
+  262  abstain-other                            unhandled
+   72  qualified-revenue                        revenue
+   63  abstain-other                            time-period-not-understood
+   22  deny-unsupported-domain                  revenue
+   21  abstain-other                            unsupported-accounting
+   16  deny-complex                             revenue
+   15  gated:customer-repeat-rate               customer-repeat-rate
+   12  order-count-with-condition               orders-count
+   12  gated:repeat-customer-count              repeat-customer-count
+   11  partial-month-comparison                 growth-pct
+   10  unclear-revenue                          revenue
+    9  strict:orders-qualified                  orders-count
+    8  abstain-other                            comparison-other-metric
+    8  deny-stock                               total-debt-snapshot
+    7  strict:pct-cue-non-pct-kind              revenue
+    7  strict:multi-answer                      revenue
+    6  gated:most-frequent-customer             most-frequent-customer
+    6  uncorroborated-zero                      sales-channel-revenue
+    6  gated:products-min-orders                products-min-orders
+    5  deny-unsupported-domain                  orders-count
+    5  abstain-other                            unsupported-debt-snapshot
+    4  deny-unsupported-domain                  growth-pct
+    4  strict:list-length-mismatch              top-products
+    4  missing-payment-history                  debt-repayment
+    4  strict:product-inventory                 product-quantity
+    4  strict:revenue-qualified                 revenue
+    4  uncorroborated-zero                      group-revenue
+    3  product-metric-qualified                 product-quantity
+    3  uncorroborated-zero                      base-unit-quantity
+    3  uncorroborated-zero                      size-volume
+    3  abstain-other                            cancel-ambiguous
+    3  strict:multi-period                      revenue
+    3  strict:fragile-time-expr                 revenue
+    3  strict:multi-answer                      payment-revenue
+    3  strict:debt-two-part                     debt-repayment
+    2  strict:reason-question                   cancel-count
+    2  deny-unsupported-domain                  product-revenue
+    2  deny-unsupported-domain                  product-quantity
+    2  strict:duplicate-items                   multiple-sales-channels
+    2  strict:fragile-time-expr                 orders-count
+-- ly do theo doanh nghiep --
+dev_001 {'abstain-other': 26, 'qualified-revenue': 7, 'uncorroborated-zero': 5, 'gated:products-min-orders': 3, 'deny-complex': 3, 'gated:most-frequent-customer': 2}
+dev_002 {'abstain-other': 8, 'qualified-revenue': 2}
+dev_003 {'abstain-other': 42, 'qualified-revenue': 9, 'deny-unsupported-domain': 8, 'missing-payment-history': 6, 'deny-stock': 5, 'gated:repeat-customer-count': 3}
+dev_004 {'abstain-other': 22, 'qualified-revenue': 7, 'strict:orders-qualified': 6, 'deny-unsupported-domain': 5, 'gated:customer-repeat-rate': 3, 'product-metric-qualified': 3}
+dev_005 {'abstain-other': 22, 'qualified-revenue': 15, 'deny-unsupported-domain': 5, 'gated:customer-repeat-rate': 3, 'gated:repeat-customer-count': 3, 'strict:revenue-qualified': 2}
+dev_006 {'abstain-other': 54, 'deny-unsupported-domain': 6, 'deny-complex': 2, 'strict:debt-two-part': 2, 'gated:customer-repeat-rate': 2, 'qualified-revenue': 2}
+dev_007 {'abstain-other': 18, 'deny-unsupported-domain': 5, 'qualified-revenue': 5, 'strict:duplicate-items': 2, 'strict:pct-cue-non-pct-kind': 1, 'unclear-revenue': 1}
+dev_008 {'abstain-other': 33, 'qualified-revenue': 12, 'deny-unsupported-domain': 4, 'partial-month-comparison': 3, 'deny-complex': 3, 'gated:customer-repeat-rate': 3}
+dev_009 {'abstain-other': 2, 'zero-rows': 1}
+dev_010 {'abstain-other': 12, 'unclear-revenue': 2, 'strict:multi-answer': 2, 'qualified-revenue': 1, 'strict:best-day-by-orders': 1, 'gated:payment-share': 1}
+dev_011 {'abstain-other': 21, 'uncorroborated-zero': 4, 'unclear-revenue': 2, 'strict:list-length-mismatch': 1}
+dev_012 {'abstain-other': 37, 'qualified-revenue': 3}
+dev_013 {'abstain-other': 19, 'qualified-revenue': 6, 'uncorroborated-zero': 6, 'partial-month-comparison': 3, 'deny-unsupported-domain': 3, 'strict:multi-answer': 2}
+dev_014 {'abstain-other': 47, 'qualified-revenue': 3, 'order-count-with-condition': 2, 'partial-month-comparison': 1, 'strict:fragile-time-expr': 1, 'unclear-revenue': 1}
+
+=== Vi du 8 cau moi nhom lon (de lam bo chan/luat moi) ===
+## abstain-other
+    q_008fdebb6ec9 [dev_002] kind=unhandled | Tháng 11 năm 2025, nhóm trà có mặt hàng nào bán được nhiều ly nhất?
+    q_1f1a1f45b377 [dev_002] kind=unhandled | Hôm qua quán bán được nhiêu tiền rứa?
+    q_363b113bf3bd [dev_002] kind=unhandled | T11/2025 trung binh 1 don gia tri bao nhieu?
+    q_4847f9b75280 [dev_002] kind=unhandled | Tháng 11/25 ngày mô quán bná nhiều tiền nhất?
+    q_735ea0888aab [dev_002] kind=unhandled | Tháng 3/2025, trong các khách hàng, ai trung thành nhất?
+    q_ae10c252dc7a [dev_002] kind=unhandled | Tháng 9/2025 nhóm trà sữa bán được bao nhiêu ly?
+    q_c64c6d29f583 [dev_002] kind=unhandled | Tháng này quán bán ra tổng cộng mấy ly size M, cộng tất cả các món?
+    q_cfcb5f8a241f [dev_002] kind=time-period-not-understood | Thang ni quan ban duoc may ly size L, tinh tat ca do uong?
+## qualified-revenue
+    q_04e55a8f8c0c [dev_002] kind=revenue | 6-2025 trung binh 1 don dem ve bao nhieu doanh thu?
+    q_459109bda652 [dev_002] kind=revenue | Tháng 10/2025 nhóm cà phê chiếm bao nhiêu % doanh thu?
+    q_52dfb164f8ad [dev_004] kind=revenue | Trong T5/2026, ngày mô dthu lên cao nhất?
+    q_ba1f08439ec8 [dev_004] kind=revenue | Giua th1/2026, th2/2026 va th3/2026 thi thang nao doanh thu cao nhat z?
+    q_d62edb3b5bc6 [dev_004] kind=revenue | Mình đang xem lại mùa hè, giựa tháng 6/2025, 7/2025 và 8/2025 thì tháng nào doanh thu cao nhất?
+    q_de45f4311dbe [dev_004] kind=revenue | ad oi th5/2026 shop mik bn don dthu dat tu 3tr7 tro len z ha
+    q_ed4d0362d039 [dev_004] kind=revenue | Mặt hàng có doanh thu cao nhất của nhóm sơn trong tháng 11/2025 là mặt hàng nào?
+    q_ef77106ccec0 [dev_004] kind=revenue | Tỉ trọng của nhóm điện trong doanh thu tháng 11/2025 là bao nhiêu %?
+## deny-unsupported-domain
+    q_1adddf599009 [dev_004] kind=orders-count | Tới hôm nay, có mấy đơn bán chịu ghi ngày phải trả muộn hơn hôm nay (hạn đúng hôm nay không tính)?
+    q_41922e7c51ec [dev_004] kind=growth-pct | Tháng 1 năm 2026 dthu ca chiều so với ca sáng chênh bao nhiêu %?
+    q_d3390eedd851 [dev_004] kind=revenue | Rieng ca sang th 5/25 ban duoc tong cong bao nhieu tien?
+    q_dcb25c39e1cc [dev_004] kind=orders-count | 02/2025 ca chieu len duoc bao nhieu don?
+    q_ec61b4f5b9ab [dev_004] kind=orders-count | tuần trước số đơn ca chiều cao hay thấp hơn ca sáng bao nhiêu phần trăm?
+    q_4497ce0830d8 [dev_013] kind=product-revenue | 5/26 tiem thu phi ship duoc bao nhieu tien?
+    q_5355ac6722f8 [dev_013] kind=product-quantity | Tháng 6/2026 tổng tiền phí ship là bao nhiêu?
+    q_77c3255f0d26 [dev_013] kind=product-revenue | Thang nay voucher giam cho khach het bao nhieu tien vay?
+## uncorroborated-zero
+    q_1fc8004b6900 [dev_013] kind=base-unit-quantity | Th này sốp bán ra bnhiu lon sữa bột số 4 z, gộp hết mọi hãng?
+    q_78f694893432 [dev_013] kind=size-volume | Thang nay bim size L, tinh tat ca cac hang, ban duoc bao nhieu bich?
+    q_aea7033d3c8c [dev_013] kind=sales-channel-revenue | alo, th5/2026 đơn bán trên sàn thương mại điện tử với đơn bán wa Zalo OA, tung ben dthu bnhiu
+    q_b362a46fa102 [dev_013] kind=size-volume | Thang 5/2026 bim size M ban duoc may bich nhi, gop tat ca cac hang?
+    q_ba2c318fc2be [dev_013] kind=channel-share | 11/2025 tien cac don ban tai quay chiem may % tong doanh thu ca thang vay?
+    q_ed68b2a7cb63 [dev_013] kind=size-volume | Trong tổng số bịch bỉm bán tháng này, bỉm size M chiếm bao nhiêu %?
+    q_520e8c3f5c02 [dev_007] kind=sales-channel-revenue | dthu cua don ban qua Zalo OA thang nay bnhiu?
+    q_c28a03d7a959 [dev_003] kind=base-unit-quantity | Tính luôn hôm nay thì 7 ngày gần nhất quán bán ra được bao nhiêu ly z?
+## deny-complex
+    q_32ee3f6d23b0 [dev_004] kind=revenue | Doanh thu tháng 11/2025, 12/2025 và 1/2026 từng tháng là bao nhiêu?
+    q_91a333e16eae [dev_004] kind=revenue | Dthu tháng 3/26 cao hơn tháng 2/26 và tháng 4/26 cũng cao hơn tháng 3/26, phải ko?
+    q_9f57a164d2b7 [dev_013] kind=revenue | Doanh thu từng tháng của 3 tháng 1/2026, 2/2026, 3/2026 lần lượt là bao nhiêu?
+    q_6396e1b202a6 [dev_003] kind=revenue | Dthu th7, th8, th9/2025 lan luot moi thang bao nhieu?
+    q_6eb11974483f [dev_003] kind=revenue | Dthu năm nay tính từ ngày 1/1 đến hết hnay là bao nhiêu?
+    q_3de82903c4c6 [dev_008] kind=revenue | Nam nay tu ngay 1/1 toi het hom nay dthu duoc bnhiu roi?
+    q_522627a83f38 [dev_008] kind=revenue | Doanh thu th 12/25, th 1/26, th 2/26 mỗi tháng bao nhiêu, ghi theo thứ tự đó nha?
+    q_c6940f281136 [dev_008] kind=revenue | Dthu T7/2025 cao hơn T6/2025, rồi T8/2025 lại cao hơn T7/2025, đúng vậy không?
+## gated:customer-repeat-rate
+    q_03622bae312b [dev_004] kind=customer-repeat-rate | Th6/2025 khách có từ 4 đơn trở lên chiếm mấy % tổng số khách mua?
+    q_169a123623e6 [dev_004] kind=customer-repeat-rate | Trong so khach mua th6/2025, may % co tu 3 don tro len?
+    q_9bcd14f14b1f [dev_004] kind=customer-repeat-rate | Tháng 4/2026 khách mua từ 3 đơn trở lên chiếm bao nhiêu % số khách đã mua?
+    q_6779a7bd2b29 [dev_003] kind=customer-repeat-rate | Trong nhửng khách có mua tháng 9/2025, khách mua ít nhất 12 đơn chiếm bao nhiêu phần trăm?
+    q_84edb29b003b [dev_003] kind=customer-repeat-rate | T3/2025 trong so khach da mua, khach mua tu 11 don tro len chiem bao nhieu %?
+    q_b40a1380b99c [dev_003] kind=customer-repeat-rate | Khách mua từ 12 đơn trở lên T4/2026, chiếm bnhiu % số khách có mua tháng đó?
+    q_5ab41aca6861 [dev_008] kind=customer-repeat-rate | Trong th3/2026, mấy % khách hàng mua từ 9 đơn trở lên vậy?
+    q_a904adc2606a [dev_008] kind=customer-repeat-rate | Th2/2026 trong số khách có mua, mấy % mua từ 5 đơn trở lên vậy?
+## order-count-with-condition
+    q_5c681795e6a0 [dev_004] kind=orders-count | Trong các đơn đặt tháng 11/2025, tính tới hôm nay có bao nhiêu đơn đã được giao từ 2 đợt trở lên?
+    q_7be6937cf882 [dev_004] kind=orders-count | Tới hôm nay, mấy đơn đặt tháng 6/2025 đã được chở thành 2 đợt trở lên?
+    q_936c6ef612b2 [dev_004] kind=orders-count | Tới hnay, đơn đặt th3/2026 có mấy đơn đã giao từ 2 đợt trở lên?
+    q_1af400957d96 [dev_013] kind=orders-count | Đếm giùm t5/2025 có mấy đơng tiền hàng từ 760.000đ trở lên nha
+    q_a897b21c864d [dev_003] kind=orders-count | T9/2025 có mấy đơn khách trả lại vì gọi nhầm món?
+    q_effb17cba303 [dev_003] kind=orders-count | Dem giup minh so don T9/2025 co tien hang tu 55.000d tro len nhe
+    q_8ef1f824e97e [dev_005] kind=orders-count | Trong tháng 1 năm 2026, bao nhiêu đơn có ít nhất một mặt hàng nhóm dùng ngoài?
+    q_a1deeb0f213d [dev_005] kind=orders-count | Dem so don th12/2025 co tien hang dat 130.000 dong tro len
+## gated:repeat-customer-count
+    q_621a456cc773 [dev_004] kind=repeat-customer-count | T1/2026 khách mua từ 2 đơn trở lên là mấy người z?
+    q_6fe399991adb [dev_004] kind=repeat-customer-count | Tháng 8/2025 có bao nhiêu khách mua từ 4 đơn trở lên?
+    q_f75e58af3bcb [dev_004] kind=repeat-customer-count | Bao nhiêu khách mua ít nhất 4 đơn trong tháng 10 năm 2025?
+    q_4c849b6df27d [dev_003] kind=repeat-customer-count | Có bao nhiêu khách mua từ 9 đơn trở lên trong th12/2025 z?
+    q_656e9a89ca5d [dev_003] kind=repeat-customer-count | Khach mua tu 12 don tro len trong thang 12 nam 2025, dem duoc bao nhieu nguoi?
+    q_780126890512 [dev_003] kind=repeat-customer-count | 7-2025 quán có mấy khách mua từ 11 đơn trở lên nhỉ?
+    q_de54a69c7dce [dev_008] kind=repeat-customer-count | 10/2025 có mấy khách mua từ 8 đơn trở lên vậy?
+    q_4812f4775924 [dev_005] kind=repeat-customer-count | Th3/2025 bao nhieu khach mua it nhat 6 don?

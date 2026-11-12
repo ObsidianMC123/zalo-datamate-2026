@@ -1,0 +1,18 @@
+# biz_106 51s
+# biz_109 74s
+# biz_111 75s
+# biz_123 76s
+# biz_127 77s
+# biz_129 77s
+v-debt-aging       {'correct': 4}
+v-debt-count       {'correct': 10}
+v-debt-older       {'correct': 6}
+v-debt-top         {'correct': 14, 'wrong': 2}
+v-debt-total       {'correct': 11}
+v-import-avgprice  {'correct': 7}
+v-import-top-ncc   {'correct': 2}
+v-import-total     {'correct': 7}
+TOTAL {'correct': 61, 'wrong': 2}
+wrong   v-debt-top         106 2026-06-30 pred={"columns": ["khach_hang", "so_tien_no"] gold={"columns": ["khach_hang", "so_tien_no"](table) det=X=2026-06-30 | cho bảng 3 khách còn nowj nhiều nhất tính ddeens hết ngày 30/06/2026, kèm số tiền còn nợ
+wrong   v-debt-top         106 2026-09-14 pred={"columns": ["khach_hang", "so_tien_no"] gold={"columns": ["khach_hang", "so_tien_no"](table) det=X=2026-09-14 | tinh den het ngay 14/09/2026, 5 khach nao dang no nhiu nhat, moi nguoi con no bnhiu ha
+[DONE-MARKER] 

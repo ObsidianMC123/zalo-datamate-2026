@@ -1,0 +1,55 @@
+r-avg-paid             {'new': 3}
+r-comm-table           {'new': 3}
+r-distinct-model       {'new': 3}
+r-job-dien             {'new': 1}
+r-job-lap              {'new': 1}
+r-job-va               {'new': 1}
+r-repeat-cars          {'new': 2}
+r-tickets              {'new': 2}
+r-top-model            {'new': 1}
+r-top-worker-comm      {'new': 1}
+r-top-worker-days      {'new': 1}
+r-top-worker-money     {'new': 2}
+r-top-worker-tickets   {'new': 2}
+r-warranty-pct         {'new': 1}
+r-warranty-tickets     {'new': 2}
+r-weekday-avg          {'new': 2}
+r-worker-comm          {'new': 1}
+r-worker-money         {'new': 3}
+r-worker-tickets       {'new': 3}
+TOTAL {'new': 35}
+new     r-avg-paid             012 q_05cde771f4c3 2026-08-31 pred=226846 v10=null det=2026-02-01..2026-02-28 | Th2/2026 không tính xe quay lại bảo hành, bình quân 1 phiếu sửa hết bnhiu tiền?
+new     r-avg-paid             012 q_34a5b4766a27 2026-08-31 pred=218604 v10=null det=2025-08-01..2025-08-31 | Phiếu có thu tiền tháng 8 năm 2025 trung bình 1 phiếu bao nhiêu tiền hè?
+new     r-avg-paid             012 q_ec8d9cfa0f6b 2026-08-31 pred=234644 v10=null det=2026-01-01..2026-01-31 | Tính bình quân 1 phiếu thu tiền th1/2026 được nhiêu rứa?
+new     r-comm-table           012 q_1c0046277ff9 2026-08-31 pred={"columns": ["tho", "hoa_hong"], "rows": [["Đàm Lan An", 9296595], ["Hà Loan Đạt", 7548960 v10=null det=2026-07-01..2026-07-31 | Bảng hoa hồng thợ th7/2026, ai nhiều tiền thì xếp lên trên nghe.
+new     r-comm-table           012 q_20b7bbf203c7 2026-08-31 pred={"columns": ["tho", "hoa_hong"], "rows": [["Đàm Lan An", 8001675], ["Hà Loan Đạt", 7363040 v10=null det=2026-03-01..2026-03-31 | Hoa hồng từng thợ th 3/26, cho bảng xếp tiền giảm dần nghe?
+new     r-comm-table           012 q_c69505022fd3 2026-08-31 pred={"columns": ["tho", "hoa_hong"], "rows": [["Hà Loan Đạt", 7194720], ["Đoàn Bảo Phúc", 7183 v10=null det=2025-11-01..2025-11-30 | e ơi cko a xin cái bảng tien hoa hồng kua mọi thợ th11/2025 nha, xep tu cao xuong thap
+new     r-distinct-model       012 q_07e2508ad671 2026-08-31 pred=27 v10=null det=2026-08-01..2026-08-31 | check jum, shop mik thang nay bn chiec SH Mode khac nhau zo sua hen
+new     r-distinct-model       012 q_5ec7806c7f29 2026-08-31 pred=61 v10=null det=2026-01-01..2026-01-31 | Trong tháng 1/2026, bao nhiêu xe Air Blade khác nhau vào tiệm?
+new     r-distinct-model       012 q_b6d750b9ba50 2026-08-31 pred=50 v10=null det=2025-12-01..2025-12-31 | Có bao nhiêu chiếc xe Wave Alpha được mang tới sửa tháng 12/2025, mỗi xe tính một lần?
+new     r-job-dien             012 q_4e280a1755de 2026-08-31 pred=25 v10=null det=2025-08-01..2025-08-31 | Lượt xe sửa điện tháng 8/25 bnhiu?
+new     r-job-lap              012 q_7de8d58e315c 2026-08-31 pred=20 v10=null det=2025-09-01..2025-09-30 | Tháng 9/2025 tiệm thay dầu láp cho bao nhiêu lượt xe?
+new     r-job-va               012 q_c38425d8aec8 2026-08-31 pred=98 v10=null det=2026-08-01..2026-08-31 | Tháng ni bnhiu phiếu sửa có vá ruột xe rứa?
+new     r-repeat-cars          012 q_7f91e434b0fc 2026-08-31 pred=33 v10=null det=2025-10-01..2025-10-31 | Tháng 10 năm 2025 có mấy chiếc xe vô sửa từ 2 lần trở lênn?
+new     r-repeat-cars          012 q_c3158f13ca1c 2026-08-31 pred=200 v10=null det=2025-09-01..2025-11-30 | Th9/2025 đến hết th11/2025 tiệm có bnhiu xe khách quen, tức xe vô sửa từ 2 lần trở lên z?
+new     r-tickets              012 q_2e00e336cad2 2026-08-31 pred=457 v10=null det=2026-08-01..2026-08-31 | Tháng ni đếm phiếu sửa xe được mấy phiếu?
+new     r-tickets              012 q_4067c5f50ef7 2026-08-31 pred=470 v10=null det=2026-02-01..2026-02-28 | Th2/2026 tiệm lên bnhiu phiếu sửa xe?
+new     r-top-model            012 q_32733a8ce625 2026-08-31 pred="wave alpha" v10=null det=2025-10-01..2025-10-31 | 10/2025 dòng xe mô đem lại nhiều tiền sửa nhất?
+new     r-top-worker-comm      012 q_3da612131082 2026-08-31 pred="Hà Loan Đạt" v10=null det=2026-02-01..2026-02-28 | Th2/2026 thợ mô hoa hồng cao nhất?
+new     r-top-worker-days      012 q_a225dc12182c 2026-08-31 pred="Hà Loan Đạt" v10=null det=2025-09-01..2025-09-30 | Trong tháng 9/2025, ai là thợ chăm chỉ nhất?
+new     r-top-worker-money     012 q_ad512cd0cb75 2026-08-31 pred="Đàm Lan An" v10=null det=2026-03-01..2026-03-31 | 3/26 thợ mô làm ra nhiều tiền nhất rứa?
+new     r-top-worker-money     012 q_b342fe1e1211 2026-08-31 pred="Hà Loan Đạt" v10=null det=2026-04-01..2026-04-30 | Th4/2026 thợ nào làm ra dthu cao nhất?
+new     r-top-worker-tickets   012 q_36edc7d2e347 2026-08-31 pred="Đàm Lan An" v10=null det=2026-03-01..2026-03-31 | Th3/2026 thợ mô làm nhiều lựơt xe nhất?
+new     r-top-worker-tickets   012 q_b3059f66db30 2026-08-31 pred="Đoàn Bảo Phúc" v10=null det=2026-08-01..2026-08-31 | Thợ nhận nhiều phiếu sửa nhất tháng ni là ai rứa?
+new     r-warranty-pct         012 q_6b5bd6d88cc7 2026-08-31 pred=2.91 v10=null det=2025-10-01..2025-12-31 | Quý 4/2025 phiếu bảo hành chiếm bnhiu % số phiếu thu tiền rứa?
+new     r-warranty-tickets     012 q_c803650fe803 2026-08-31 pred=39 v10=null det=2026-04-01..2026-06-30 | Quý 2/2026 bnhiu nượt xe quay lại bảo hành?
+new     r-warranty-tickets     012 q_eb606434a18e 2026-08-31 pred=15 v10=null det=2026-08-01..2026-08-31 | 08/2026 tiệm nhận mấy phiếu bảo hành rứa?
+new     r-weekday-avg          012 q_569dcd86abb4 2026-08-31 pred=13.5 v10=null det=2026-03-01..2026-03-31 n=4 c=54 | Th3/2026 trung bình mỗi thứ Tư tiệm xửa mấy nượt xe?
+new     r-weekday-avg          012 q_8ce765944937 2026-08-31 pred=14.0 v10=null det=2026-08-01..2026-08-31 n=4 c=56 | ê, kac ngay thứ 3 thang nay trung binh 1 ngay kó bnhiu luot xe zô shop mik z nè 📊
+new     r-worker-comm          012 q_027f5441831d 2026-08-31 pred=8421700 v10=null det=2025-08-01..2025-08-31 | Tháng 8/2025 thợ Đoàn Bảo Phúc lãnh bao nhiêu tiền huê hồng?
+new     r-worker-money         012 q_06b7f437fcc4 2026-08-31 pred=25180500 v10=null det=2026-08-01..2026-08-31 | Tho Dam Lan An thang nay lam duoc tong bao nhieu tien roi?
+new     r-worker-money         012 q_b127103da0d2 2026-08-31 pred=20339500 v10=null det=2026-04-01..2026-04-30 | Luong Chi Duc thang 4/26 ban tong cong bnhiu tien?
+new     r-worker-money         012 q_f3a93a869037 2026-08-31 pred=23590500 v10=null det=2026-07-01..2026-07-31 | 7-2026 tien hang cac phieu tho Ha Loan Dat lam cong lai bnhiu?
+new     r-worker-tickets       012 q_33cb3a334a80 2026-08-31 pred=88 v10=null det=2025-08-01..2025-08-31 | Tháng 8/2025 thợ Hà Loan Đạt mần được bao nhiêu lượt xe?
+new     r-worker-tickets       012 q_82711851c76a 2026-08-31 pred=115 v10=null det=2026-05-01..2026-05-31 | Tháng 5 năm 2026 thợ Đoàn Bảo Phúc sửa được nhiêu lượt xe hè?
+new     r-worker-tickets       012 q_9f2824253517 2026-08-31 pred=116 v10=null det=2026-08-01..2026-08-31 | xem júp mik nha, tháng này thợ Đàm Lan An làm đc mí phiếu sửa xe hen

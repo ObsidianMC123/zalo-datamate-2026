@@ -1,0 +1,42 @@
+questions considered 1110
+typo:average-order       {'correct': 3}
+typo:best-revenue-day    {'correct': 1}
+typo:cancel-count        {'correct': 1}
+typo:cancel-rate         {'correct': 2}
+typo:channel-share       {'correct': 1}
+typo:group-share         {'correct': 1}
+typo:growth-pct          {'correct': 3}
+typo:orders-count        {'correct': 12}
+typo:price-change-qty-pct {'correct': 1}
+typo:revenue             {'correct': 1}
+x-cust-min-orders        {'correct': 2, 'wrong': 5}
+x-prod-min-orders        {'wrong': 5, 'correct': 6}
+x-revenue                {'correct': 73}
+x-top-product            {'wrong': 4, 'correct': 1}
+x-top-products           {'wrong': 4}
+x-top-spender            {'correct': 11}
+x-top-spenders           {'correct': 5}
+x-unit-qty               {'correct': 21, 'wrong': 4}
+TOTAL {'correct': 145, 'wrong': 22}
+wrong   x-cust-min-orders    109 pred=76 gold=174(number) det=eq3 | giup dem so khach da mua 3 don trong thang 3 2026
+wrong   x-cust-min-orders    112 pred=0 gold=null(unanswerable) det=ge14 | bao nhieu khach mua it nhat 14 don trong thang 12 2025
+wrong   x-cust-min-orders    118 pred=43 gold=72(number) det=eq4 | dem so khach da mua 4 don trong thang 4 2025
+wrong   x-cust-min-orders    123 pred=32 gold=68(number) det=eq5 | dem so khach da mua 5 don trong thang 5 2026
+wrong   x-cust-min-orders    130 pred=0 gold=null(unanswerable) det=eq8 | dem so khach da mua 8 don trong thang 12 2025
+wrong   x-prod-min-orders    106 pred=9 gold=11(number) det=145 | trong thang 11 2025 bao nhieu san pham co mat trong it nhat 145 don
+wrong   x-prod-min-orders    109 pred=12 gold=14(number) det=84 | thang 3 2026 co may mat hang duoc mua o 84 don khac nhau tro len do
+wrong   x-prod-min-orders    109 pred=3 gold=5(number) det=112 | dem so mat hang co mat o 112 don khac nhau trong thang 10 2025
+wrong   x-prod-min-orders    130 pred=13 gold=12(number) det=202 | thang 7 2025 co bao nhieu mat hang xuat hien trong it nhat 202 don
+wrong   x-prod-min-orders    130 pred=6 gold=5(number) det=231 | thang 4 2025 co may mat hang duoc mua o 231 don khac nhau tro len
+wrong   x-top-product        101 pred="Mì Hảo Hảo tôm chua cay" gold="Snack Oishi tôm cay 40g"(string) det=qty | xem giup thang 9 2025 hang nao chay nhat
+wrong   x-top-product        114 pred="Cát xây tô" gold="Gạch ống 8x8x18 Tuynel"(string) det=qty | thang 6 2025 hang nao chay nhat
+wrong   x-top-product        114 pred="Cát xây tô" gold="Xi măng Hà Tiên PCB40 bao 50kg"(string) det=qty | check gium san pham ban duoc nhieu nhat trong thang 5 2026 la chi
+wrong   x-top-product        119 pred="Panadol 500mg hộp 10 vỉ x 12 viên" gold="Panadol Extra hộp 15 vỉ x 12 viên"(string) det=qty | san pham ban duoc nhieu nhat trong thang 6 2026 la gi
+wrong   x-top-products       102 pred=["Mì Hảo Hảo tôm chua cay", "Nước suối Aquafina 500ml", "Trứng gà so", gold=["Mì Hảo Hảo tôm chua cay", "Snack Oishi tôm cay 40g", "Sữa (list) det=qty | check gium cho toi 5 mon ban chay nhat trong thang 4 2025
+wrong   x-top-products       120 pred=["Panadol Extra hộp 15 vỉ x 12 viên", "Smecta hộp 30 gói", "Hapacol 25 gold=["Panadol 500mg hộp 10 vỉ x 12 viên", "Panadol Extra hộp 15 (list) det=qty | cho hoi 5 mat hang chay nhat thang 12 2025 la nhung mat hang nao
+wrong   x-top-products       127 pred=["Bia Tiger lon", "Rau muống xào tỏi", "Phí phục vụ"] gold=["Bia Tiger lon", "Bia Sài Gòn Special lon", "Nước suối"](list) det=qty | cho toi 3 mon hot nhat trong thang 3 2026
+wrong   x-top-products       128 pred=["Cánh gà chiên nước mắm", "Bia Tiger lon", "Rau muống xào tỏi", "Bia  gold=["Bia Tiger lon", "Bia Sài Gòn Special lon", "Rau muống xào (list) det=qty | 5 best seller thang 2 2026 la nhung mat hang nao
+wrong   x-unit-qty           116 pred=56 gold=55(number) det=cay | cong moi mat hang tinh theo cay hom qua ban ra duoc may cay
+wrong   x-unit-qty           118 pred=254 gold=248(number) det=cay | 7 ngay gan nhat cua hang ban ra tong cong may cay
+wrong   x-unit-qty           118 pred=456 gold=121(number) det=m3 | cho hoi 7 ngay gan nhat cua hang ban ra tong cong may m3
+wrong   x-unit-qty           127 pred=92 gold=140(number) det=lon | cong moi mat hang tinh theo lon hom qua ban ra duoc may lon

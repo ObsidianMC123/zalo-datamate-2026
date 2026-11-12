@@ -1,0 +1,5 @@
+biz_102 skipped 0 [] | text-only matches 0 not-skipped examples []
+biz_130 skipped 594 [('TỔNG NGÀY 01', 19), ('TỔNG NGÀY 02', 19), ('TỔNG NGÀY 03', 19), ('TỔNG NGÀY 04', 19), ('TỔNG NGÀY 05', 19)] | text-only matches 594 not-skipped examples []
+biz_107 skipped 526 [('Tổng ngày 01', 17), ('Tổng ngày 02', 17), ('Tổng ngày 03', 17), ('Tổng ngày 04', 17), ('Tổng ngày 05', 17)] | text-only matches 526 not-skipped examples []
+biz_105 skipped 17 [('Cộng', 17)] | text-only matches 17 not-skipped examples []
+[DONE-MARKER] 

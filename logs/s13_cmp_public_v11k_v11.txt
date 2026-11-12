@@ -1,0 +1,4 @@
+public_v11k.jsonl -> public_v11.jsonl: answered 621 -> 621
+cau cu bi DOI dap an: 63 ['q_01ac0fc9f2a2', 'q_09542f67d04a', 'q_0d23cc65cc7a', 'q_1602cfcc7d42', 'q_16fc554b8db0', 'q_188436bf8db3', 'q_1a5c000274ee', 'q_1c0ec38b3d82', 'q_28f2fdb96198', 'q_2c8d4481ca57']
+cau cu bi BO: 0 []
+cau MOI tra loi: 0 {}

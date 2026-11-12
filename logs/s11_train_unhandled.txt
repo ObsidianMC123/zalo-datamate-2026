@@ -1,0 +1,221 @@
+TOTAL 3000 abstain 1110
+[('revenue', 238), ('unhandled', 219), ('empty-business-data', 158), ('product-quantity', 119), ('growth-pct', 70), ('unsupported-accounting', 65), ('time-period-not-understood', 53), ('total-debt-snapshot', 34), ('group-share', 26), ('debt-repayment', 25), ('group-revenue', 20), ('orders-count', 17), ('comparison-other-metric', 11), ('product-revenue', 10), ('top-customers', 8), ('top-customer-debt-snapshot', 5), ('unsupported-debt-snapshot', 5), ('top-customer', 4), ('best-revenue-day', 3), ('top-products', 2), ('multiple-payment-revenues', 2), ('payment-revenue', 2), ('item-unit-price', 2), ('base-unit-quantity', 2), ('revenue-difference', 1), ('multiple-sales-channels', 1), ('cancel-ambiguous', 1), ('customer-group-revenue', 1), ('most-frequent-customer', 1), ('cancel-count', 1), ('cancel-rate', 1), ('channel-share', 1), ('unsupported-debt', 1), ('customer-repeat-rate', 1)]
+101|string|"Snack Oishi tôm cay 40g"|xem giup thang 9 2025 hang nao chay nhat
+101|number|35|so bill hom qua la bao nhieu
+102|number|11111900|revenue hnay la bao nhiu
+102|number|46|check gium bua qua cuwar hang co bao nhieeu bill
+102|string|"Thân Giang Giang"|khach nao chi nhieu tien nhat cho cua hang trong thang 1 2026 a
+102|list|["Giang Hải Linh", "Quách An Ngân", "Trịnh Khoa An"]|3 khach co tong tien mua cao nhat thang 4 2025 la ai ha
+103|number|176720800|thang 1 2026 cua hang ban duoc total bao nhiu tien do
+103|list|["Thái Sơn Sơn", "Đỗ Bảo Long", "Đỗ Duy Khánh", "Tống Hùng Minh", "Phan Hải Phúc|5 khach co tong tien mua cao nhat tuan roi la ai
+103|unanswerable|null|thang 3 2025 cua hang ban duoc tong cong bnhiu tien
+103|number|73|e thang 10 2025 co nhieu khach mua tu 4 don tro len
+103|percent|2.67|xem giups ti le huyr don thang nay la nhieu
+103|number|3|check gium trong 7 ngay gan nhat co bao nhieu mat hang ko ban duoc cai nao ta
+103|number|162682100|thang 7 2025 cua hang ban duoc tong cong bnhiu tien
+103|number|1|dem giup toi so mon ban cham den muc trong 7 ngay gan nhat khong ban dc lan nao
+103|unanswerable|null|den het ngay 09 07 2026 so tien khach con thieu la bao nhieu
+104|number|93|bua qua co tong cong bao nhiu ddown
+104|list|["Thân Anh An", "Tăng Đức Hải", "Lý Khánh Đức", "Bùi Thanh Duy", "Đào Ngọc Lan"]|5 khach hang co tong tien mua cao nhat thang 9 2025 la ai
+104|number|3046|thang 6 2025 quan ban ra tong cong may ly size m cong tat ca cac mon
+104|number|2811|thang 4 2026 quan ban ra tong cong may ly size m cong tat ca cac mon ha
+104|number|2934|thang 11 2025 quan ban ra tong cong may ly size m cong tat ca cac mon nhi
+105|number|555|tuan roi ca chieu co bnhiu don hang
+105|string|"Cty Thân Ngọc"|coi gium thang 5 2026 cuwar hang nhap nhieu tien hang nhat tu nhaf cung cap nao
+105|number|116822200|tong tien hang nhap vao thang 3 2026 la bnhiu
+105|list|["Thái Ngọc Hoàng", "Phan Chi Anh", "Đặng Loan Phong"]|3 khach co tong tien mua cao nhat tuan nay la ai
+105|number|541|tuan roi ca chieu co bao nhiu bill
+105|unanswerable|null|so tien mua hang thang 11 2025 cua khach o duong nguyen tat thanh voi khach o duong bach dang ben nao nhieu hon
+105|number|2943|thang 12 2025 quan ban ra tong cong may ly size l cong tat ca cac mon
+105|string|"La Hương Quang"|ai la khach hang chi tieu nhiu nhat tuan roi
+105|number|384850400|thang 4 2026 cua hang ban dduwowcj tong cong bao nhieeu tien
+106|number|69|thang 8 2025 co nhieu khach mua tuwf 12 don tro leen
+106|number|4665|thang 5 2026 quan ban ra total may ly size m cong tat ca cac mon
+106|number|2015|thang 4 2025 quan ban ra tong cong may ly size l cong tat ca cac mon
+106|number|1426171|den het ngay 11 04 2025 so tien khach con thieu la bao nhieu
+106|number|4158|thang 8 2025 quan ban ra tong cong may ly size m cong tat ca cac mon
+106|number|190133805|xem giup cho toi biet loi gop thang 9 nawm 2025
+106|number|361668|den het ngay 25 04 2026 cac khoan no co tuoi qua 15 ngay con bao nhiu tien
+106|number|88056900|thang 4 2026 nhaapj hang het bnhiu tieenf
+106|number|1594|check gium cong moi mon tinh theo ly tuan trc ban ra dc may ly ha
+106|list|[30000, 10000]|khach vu cuong quan thang 9 2025 no them bao nhieu tra duoc bao nhieu nhi
+106|number|393|tuan trc ca chieu co bnhiu bill
+106|number|11|trong thang 11 2025 bao nhieu sp co mat trong it nhat 145 bill
+106|number|28|co bao nhieu khach dang con thieu tien cua hang tinh toi het ngay 12 04 2025 nhi
+106|number|1176170|toi het ngay 17 10 2025 cua hang con bn tien khach no chua thu
+106|number|57377500|tong tien hang nhap vao thang 3 2025 la bao nhieu ta
+106|number|12211000|revenue cac don tra bang cod thang 3 2026 la bn
+106|unanswerable|null|3 mat hangf chay nhat thang 1 2025 la nhung mat hang nao
+107|number|246051500|thang 2 2026 cua hang ban duoc total bao nhiu tien
+108|number|101404200|nhan vien ma nv003 thang 12 2025 ban dc tong cong bao nhiu tien nhi
+108|string|"NV001"|nhan vien ban gioi nhat thang 12 2025 la ai
+108|number|214340400|tong tien hang nhap vao thang 4 2025 la bn
+108|number|104965300|ca sang thang 3 2025 revenue duoc bao nhieu
+108|string|"Cao Bình Dương"|thang 3 2026 khach nao mua nhiu tien nhat
+108|string|"NV003"|coi gium nhan vien ban gioi nhat thang 7 2025 la ai
+108|number|260091600|revenue thang 10 2025 bn
+109|number|569091|thang 2 2025 cua hang nhap hat nem knorr 400g binh quan bn tien mot thung
+109|number|38623432|thang 10 2025 loi gop cua cua hang la bao nhieu
+109|number|14|thang 3 2026 co may mat hang dc mua o 84 don khac nhau tro len do
+109|number|5|dem so mat hang co mat o 112 don khac nhau trong thang 10 2025
+109|number|10518|tinh tu dau nam den het hom nay cua hang da co total bao nhieu order
+109|list|[302000, 178000]|cho hoi khach doan thao son thang 1 2026 no them bn tra duoc bao nhieu vaayj
+109|list|[174800, 7000]|xem giup khach thai nhung hai thang nay no them bao nhieu tra duoc bao nhieu
+109|number|120|co bao nhieu khach dang con thieu tien cua hang tinh toi het ngay 30 08 2025
+109|list|["Lê Dương Ngân", "Hồ Dũng Thảo", "Triệu Cường Huy", "Lưu Anh Trung", "Lưu Châu |5 khach hang co tong tien mua cao nhat thang 1 2025 la ai
+109|string|"NV002"|nhan vien ban gioi nhat thang 1 2025 la ai
+109|number|174|giup minh dem so khach da mua 3 don trong thang 3 2026
+109|string|"Giấy vệ sinh Pulppy 10 cuộn"|cho hoi thangs 10 2025 hang nao loi nhat
+109|list|[345000, 102000]|cho hoi khach ha anh tam thang 8 2025 no them bao nhiu tra dc bao nhieu do
+109|number|265861700|thang 10 2025 cua hang ban dc tong cong bnhiu tien
+110|number|50|hnay cua hangf co nhieu ddown
+110|number|50|soos bill hqua la nhieu do
+110|number|6236|quy 4 2025 cuwar hang co bn order ddos
+111|number|3756|check gium thang 11 2025 quan ban ra total may ly size m cong tat ca cac mon
+111|number|173|cong moi mat hang tinh theo ly hom qua ban ra dc may ly
+111|number|2013|coi gium thang 6 2026 quan ban ra tong cong may ly size l cong tat ca cac mon z
+111|number|98|soos bill hqua la bn
+111|number|3584|thang 7 2025 quan ban ra tong cong may ly size m cong tat ca cac mon a
+112|number|64297000|tuan roi cua hang ban dc bnhiu tieenf
+112|unanswerable|null|bn khach mua it nhat 14 don trong thang 12 nam 2025
+112|number|4379|thang 4 2025 quan ban ra tong cong may ly size m cong tat ca cac mon vay
+112|number|5|e thang 1 2026 co may mat hang duoc mua o 246 don khac nhau tro len
+112|number|2435|thangs 10 2025 quan ban ra total maays ly size l cong tat ca cac mon nhi
+112|number|1751|tuan truoc cua hang ban ra tong cong may ly
+112|number|771|tuan nay ban duoc bn ly ha
+112|number|23|thang 10 2025 co may mat hang dc mua o 124 don khac nhau tro len ta
+112|number|4844|cho hoi thang 8 2025 quan ban ra tong cong may ly size m cong tat ca cac mon
+113|number|30226400|tong revenue trong ngay hom nay la bao nhiu
+113|number|912810600|cho toi biet revenue thang 3 2025
+113|string|"Xi măng Hà Tiên PCB40 bao 50kg"|e thang 7 2025 hang nao chay nhat
+114|string|"Gạch ống 8x8x18 Tuynel"|thang 6 2025 hang nao chay nhat
+114|string|"Xi măng Hà Tiên PCB40 bao 50kg"|check gium sp ban dc nhieeuf nhat trong thang 5 nam 2026 la chi
+114|number|26|hqua cos tong cong nhieu ddown
+115|number|2849091700|quy 1 nam 2026 cua hang ban duoc tong cong bnhiu tien
+115|number|23|hqua tong cong ban duoc bao nhieu cai
+115|number|6340000|thang 4 2025 bans ong pvc binh minh d50 cay 4m duoc nhieu tieenf
+115|number|1179496000|thang 9 2025 cuwar hang ban duoc tong coongj nhieu tien
+116|number|112575000|thang 7 2025 cac mat hang nhom xi mang thu duoc tong cong bao nhieu tien
+116|list|["Tăng Lan Hạnh", "Đoàn Cường Thắng", "Hứa Bảo Hùng"]|3 khach hang co tong tien mua cao nhat thang 3 2026 la ai
+116|number|13|cong moi mat hang tinh theo binh hom qua ban ra dc may binh
+116|number|131458000|thang 11 2025 nhom sat thep ban dc bnhiu tien vay
+116|number|55|cong moi mat hang tinh theo cay hom qua ban ra duoc may cay a
+116|number|3450|soos bill quy 2 2026 la bnhiu
+117|number|872|giup minh dem so dot giao hang trong thang 1 2026
+117|number|812|thang 4 2026 cua hang da cho giao bnhiu dot hang cho khach
+117|list|["Kiều Bảo Khoa", "Huỳnh Phúc Huy", "Phan Hạnh Khoa"]|3 khach hang co tong tien mua cao nhat tuan roi la ai nhi
+117|number|781|ddeems soos dot giao hang trong thang 3 2025
+117|number|602|thang nay xe da giao tong cong may dot hang
+117|number|0|7 ngay gan nhat cua hang co may mat hang e han ko ai mua cai nao
+117|number|699|xem giup trong thang 9 2025 xe cho dc bao nhiu dot hang
+117|number|5|co bao nhieu mat hang van dang ban ma trong 7 ngay gan nhat ko ban ra duoc cai nao
+117|number|549|thang 2 2025 xe da giao tong cong may dot hang
+117|number|814|trong thang 3 2026 xe cho duoc bn dot hang
+117|number|4|co bao nhieu mat hang van dang ban ma trong 7 ngay gan nhat khong ban ra duoc cai nao
+117|number|729|check gium thang 8 2025 xe da giao tong cong may dot hang
+117|number|735|trong thang 7 2025 xe cho duoc bn dot hang
+117|number|988475|gia nhap binh quan mot xe 4m3 cat xay to trong thang 1 nam 2026 la bn
+117|number|78713200|check gium tuan roi ca chieu ban dc nhieu tien
+117|number|60953|xem giup trong thang 4 2026 nuoc kiem ion life 19l nhap vao gia binh quan mot binh la bn ha
+117|number|1|co bao nhieu mat hang van dang ban ma trong 7 ngay gan nhat khong ban ra duoc cai nao
+118|number|290|thang nay cua hang da cho giao bao nhieu dot hang cho khach nhi
+118|string|"Xi măng Hà Tiên PCB40 bao 50kg"|sp ban dc nhieu nhat tuan roi la gi
+118|number|946|thang 4 2026 xe da giao tong cong may dot hang
+118|number|121|cho minh hoi 7 ngay gan nhat cua hang ban ra tong cong may m3
+118|number|983|cho hoi thang 7 2025 co tong cong bao nhiu dot giao hang z
+118|number|5|thang 2 2025 co may mat hang dc mua o 61 don khac nhau tro len nhi
+118|number|6|thang 5 2025 co may mat hang dc mua o 78 don khac nhau tro len z
+118|number|3|7 ngay gan nhat co tong cong may mat hang e ban khong duoc cai nao
+118|string|"La Nam Khánh"|khach nao chi nhieu tien nhat cho cua hang tuan roi
+118|number|2|xem giup co bao nhiu mat hang van dang ban ma trong 7 ngay gan nhat khong ban ra dc cai nao
+118|number|985|dem so dot giao hang trong thang 4 2025
+118|number|6|trong thang 8 nam 2025 so sp xuat hien o tu 64 don khac nhau tro len la bao nhieu
+118|number|72|dem so khach da mua 4 don trong thang 4 2025
+118|number|148|cong moi mat hang tinh theo binh 7 ngay gan nhat ban ra dc may binh
+118|number|986|thang 8 2025 xe ddax giao total may dot hang
+118|number|1015|trong thang 3 2025 xe cho duoc bao nhiu dot hang
+118|string|"Mai Bích Dũng"|cho minh hoi thang 4 2025 khach hang nao mua nhieu don nhat
+118|number|28|thang 2 2025 co may mat hang duoc mua o 35 don khac nhau tro len
+118|number|737|thang 2 2025 co total bao nhiu dot giao hangf
+118|number|1|trong 14 ngay gan nhat co bao nhieu mat hang khong ban duoc cai nao
+118|number|248|7 ngay gan nhat cua hang ban ra tong cong may cay
+119|number|203|hnay kho con ton bnhiu mieng bang ca nhan urgo transparent hop 100 mieng luc cuoi ngay
+119|string|"Panadol Extra hộp 15 vỉ x 12 viên"|san pham ban dc nhieu nhat trong thang 6 nam 2026 la gi
+119|number|3013600|thang 4 2025 cac thuoc co hoat chat paracetamol phenylephrin clorpheniramin ban duoc bnhiu tien
+119|number|1462400|thang nay nha thuoc thu duoc bao nhieu tien tu cac thuoc co hoat chat paracetamol
+119|number|4278000|thang 4 2025 nha thuoc ban thuoc ke don duoc bnhiu tien nhi
+119|number|82|coi gium hom nay kho con ton bn tuyp kudos vitamin c 1000mg vien sui tuyp 20 vien luc cuoi ngayf
+119|number|6430800|coi gium revenue thuoc hoat chat ibuprofen thang 3 2025 la bnhiu nhi
+119|number|72603400|thang 11 2025 ca chieu ban dc bnhiu tien
+119|number|4670900|thuoc co hoat chat ibuprofen thang nay ban duoc tong cong bao nhiu tien
+119|number|1929900|thang 4 2026 nha thuoc thu duoc bao nhieu tien tu cac thuoc co hoat chat loratadin
+119|number|104880600|tong tieenf hangf nhap vao thang 1 2026 la bao nhiu
+119|number|1131400|thang 9 2025 nha thuoc thu duoc bao nhieu tien tu cac thuoc co hoat chat vitamin c
+119|number|21522|cho hoi thang 11 2025 gia nhap binh quan mot loc efticol 0 9 loc 10 lo x 10ml la bn
+119|string|"Tăng Mai Quân"|thang 1 2025 ai mua hang nhiu tien nhat
+119|number|220|hqua cua hang ban ra tong cong may goi
+120|number|124433900|tru thuoc ke don ra thang nay cac mat hang con lai ban dc bnhiu tien
+120|number|248216500|tong tien hang nhap vaof thang 12 2025 la bao nhiu do
+120|number|63478|trong thang 2 2025 berocca performance vien sui tuyp 10 vien nhap vao gia binh quan mot tuyp la bnhiu
+120|number|3852000|thang nay nha thuoc thu dc bn tien tu cac thuoc co hoat chat povidon iod
+120|number|186720900|thang 8 2025 ca chieu ban dc bao nhiu tien
+120|number|30436|thang 2 2025 cua hang nhap hapacol 150 hop 24 goi binh quan bn tien mot hop
+120|number|327|so goi ban duoc hqua la bao nhieu cong moi mat hang tinh theo goi
+120|list|["Panadol 500mg hộp 10 vỉ x 12 viên", "Panadol Extra hộp 15 vỉ x 12 viên", "Khẩu|cho hoi 5 mawtj hangf chay nhat thang 12 2025 la nhung mat hang nao
+120|number|84444|coi gium gia nhap binh quan mot hop amoxicillin 500mg domesco hop 10 vi x 10 vien trong thang 2 nam 2026 la nhieu
+120|number|1|den cuoi ngay 12 06 2026 shop co may mat hang dang het hang
+120|number|868700|thang nay nha thuoc thu dc bao nhieu tien tu cac thuoc co hoat chat natri clorid
+120|string|"Hứa Nhung Dương"|thang 3 2025 ai mua hang nhiu tien nhat
+120|number|1059100|thang nay cac thuoc co hoat chat cetirizin ban duoc bao nhieeu tien
+120|number|232149000|tong tien hang nhap vao thang 7 2025 la bao nhieu
+120|string|"Vũ Châu Mai"|khach nao chi nhieu tien nhat cho cua hang trong thang 5 2026 nhi
+120|percent|1.34|tir le huyr don thang 5 2026 la bn
+121|string|"Decolgen Forte hộp 30 vỉ x 4 viên"|tuan roi hang nao chay nhat
+121|unanswerable|null|khach nao chi nhieu tien nhat cho cua hang trong thang 2 2025
+121|number|11971200|coi gium thang 6 2025 cac mat hang nhom dung cu y te thu duoc tong cong bn tien
+121|number|2434200|thang nay nha thuoc thu duoc bao nhieu tien tu cac thuoc co hoat chat paracetamol phenylephrin clorpheniramin
+121|number|72942600|revenue tuan roi cua cuwar hang laf bnhiu
+121|number|2623800|cho hoi thang 6 2025 nha thuoc thu duoc bn tien tu cac thuoc co hoat chat cetirizin
+121|number|6758400|cho hoi thang 9 2025 thu duoc bao nhieu tien tu cac thuoc phai ke don
+121|unanswerable|null|thang 3 2026 tra hang vi loi va tra vi mua nham ben nao nhieu don hon
+121|unanswerable|null|xem giup thang 4 2026 khach o duong nguyen van linh mua tong cong bao nhieu tien
+122|number|36243000|check gium thang 12 2025 nhom dung ngoai ban duoc bn tieenf
+122|number|239008800|e thang 11 2025 cua hang ban duoc tong cong nhieu tien
+122|number|29033500|thang 1 2025 cac mat hang nhom dung ngoai thu duoc tong cong bao nhieu tien
+122|number|8954800|thang 5 2025 thu duoc bao nhieu tien tu cac thuoc phai ke don
+122|number|2974800|thang 10 2025 nha thuoc thu duoc bao nhieu tien tu cac thuoc co hoat chat natri clorid a
+122|number|246039400|thang 5 2025 cua hang ban duoc total bao nhiu tien nhi
+122|number|4050200|thang 11 2025 nha thuoc thu duoc bnhiu tien tu cac thuoc co hoat chat cetirizin
+122|number|2057400|thang nay nha thuoc thu duoc bao nhieu tien tu cac thuoc co hoat chat cetirizin
+122|unanswerable|null|thang 11 2025 khach nam mua tong cong bao nhieu tien
+123|number|54|so bill hnay la bnhiu
+123|number|10|lay so nhap tru so ban cua salonpas cao dan hop 24 goi x 10 mieng trong thang 1 2026 thi dc bnhiu goi
+123|string|"Cty Chung Khoa"|thang 1 2025 cua hang nhap nhieu tien hang nhat tu nha cung cap nao
+123|list|["Vương Khoa Quang", "Tô Đức Mai", "Diệp Hiếu Khánh"]|xem giup 3 khach hang co tong tien mua cao nhat tuan roi la ai
+123|number|103443|thang 9 2025 cua hang nhap phosphalugel hop 26 goi binh quan bn tien mot hop
+123|number|222778900|thang 6 2025 cua hang ban duoc tong cong bnhiu tien
+123|number|5756000|thang 8 2025 thu duoc bao nhieu tien tu cac thuoc phai ke don
+123|string|"Costar Glucosamine HCl 1500mg lọ 30 viên"|thang 7 2025 hang nao loi nhat ha
+123|number|1899|cho toi biet so ddown 30 ngay gan nhat
+123|number|68|dem so khach da mua 5 don trong thang 5 2026
+123|number|5|tinh den het ngay 28 06 2026 co may mat hang con lo ton sap het han trong 90 ngay toi tuc han dung tu 28 06 2026 den het 26 09 2026
+125|number|1993253000|quy 2 nam 2025 cua hang ban dc tong cong bnhiu tien
+125|number|725786500|cho hoi thang 10 2025 cua hang ban duoc tong cong bnhiu tieenf
+125|number|560559000|thang 1 2025 cua hangf ban dc total bn tieenf
+127|list|["Bia Tiger lon", "Bia Sài Gòn Special lon", "Nước suối"]|cho toi 3 mon hot nhat trong thang 3 2026
+127|number|140|cong moi mat hang tinh theo lon bua qua ban ra duoc may lon
+127|number|25|hom qua tong cong ban duoc bao nhieu noi
+128|string|"Tạ Quang Khánh"|khach mua nhiu tien nhat thang 1 2026 la ai
+128|list|["Bia Tiger lon", "Bia Sài Gòn Special lon", "Rau muống xào tỏi", "Bia Tiger Bạc|5 best seller thang 2 2026 la nhung mat hang nao
+128|number|804404000|thang 12 2025 cua hang ban dc tong cong bao nhiu tien do
+128|number|307548300|tong tien hang nhap vao thang 12 2025 la bao nhieu
+128|number|395368|trong thang 5 2025 bia tiger lon nhap vao gia binh quan mot thung la bn z
+128|number|371368|trong thang 4 2025 bia tiger lon nhap vao gia binh quan mot thung la bn
+128|number|46|so bill hom nay la bao nhieu
+128|string|"Đặng Thảo Dương"|xem giup khach nao chi nhieu tien nhat cho cua hang trong thang 2 2026
+128|number|163|tinh den cuoi ngay hom nay trong kho conf maays lon bia heineken lon
+128|percent|19.57|thang 4 2026 nhom chien xao chiem bao nhiu revenue
+130|number|12|thang 7 2025 co bao nhieu mat hang xuaats hien trong its nhat 202 don
+130|list|["Bia Tiger lon", "Bia Heineken lon", "Cánh gà chiên nước mắm", "Rau muống xào t|top 5 sp ban nhiu nhat tuan roi la nhung gi ha
+130|unanswerable|null|dem so khach da mua 8 don trong thang 12 2025
+130|number|5|thang 4 2025 co may mat hang duoc mua o 231 don khac nhau tro len

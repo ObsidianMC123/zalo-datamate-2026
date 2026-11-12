@@ -1,0 +1,80 @@
+public_v11.jsonl -> public_v11b.jsonl: answered 621 -> 697
+cau cu bi DOI dap an: 0 []
+cau cu bi BO: 0 []
+cau MOI tra loi: 76 {'r-worker-comm': 1, 'p-inst-rem': 2, 'r-avg-paid': 3, 'r-worker-money': 3, 'r-distinct-model': 3, 'p-trade-sum': 6, 'p-inst-cust-due-n': 2, 'p-inst-overdue-cust': 3, 'r-comm-table': 3, 'p-warr-pct': 1, 'r-tickets': 2, 'r-top-model': 1, 'p-used-count': 2, 'r-worker-tickets': 3, 'r-top-worker-tickets': 2, 'p-trade-pct': 2, 'r-top-worker-comm': 1, 'p-phone-count': 2, 'p-inst-cust-rem': 3, 'p-pay-total': 6, 'r-job-dien': 1, 'r-weekday-avg': 2, 'p-warr-count': 2, 'r-warranty-pct': 1, 'p-inst-overdue-amt': 3, 'p-warr-sold-month': 2, 'r-job-lap': 1, 'r-repeat-cars': 2, 'p-warr-top-model': 1, 'p-pay-avg': 3, 'r-top-worker-days': 1, 'r-top-worker-money': 2, 'r-job-va': 1, 'r-warranty-tickets': 2, 'p-phone-avgprice': 1}
+p-inst-cust-due-n  14 4                                                  | het hnay khach ta dung long gop toi han may ky roi tinh luon ky han hom nay nha
+p-inst-cust-due-n  14 3                                                  | toi bua ni khach trieu thu trang toi han may ky gop roi tinh ca ky han dung bua ni
+p-inst-cust-rem    14 900000                                             | den het hom nay khach ong hieu anh con thieu bao nhieu tien gop tinh ca ky chua toi han
+p-inst-cust-rem    14 24000000                                           | den het hom nay khach ngo nam ngan con thieu bao nhieu tien gop tinh ca ky chua toi han
+p-inst-cust-rem    14 900000                                             | toi hom nay khoan tra gop cua khach luong khoa hoang con lai bao nhieu tien chua gop ke ca ky chua toi han
+p-inst-overdue-amt 14 40200000                                           | den het ngay 01 06 2026 khach con chua dong bao nhieu tien thuoc cac ky gop da qua han
+p-inst-overdue-amt 14 28600000                                           | het ngay 26 11 2025 tien cham gop cua khach tra gop tong cong bnhiu
+p-inst-overdue-amt 14 20000000                                           | tinh toi hom nay tien gop qua han khach chua tra la bao nhieu
+p-inst-overdue-cust 14 16                                                 | den ngay 13 03 2026 co may khach tra gop con no ky gop qua han
+p-inst-overdue-cust 14 6                                                  | ne het ngay 8 2 2026 shop mik ko mi ngui tra gop kon ky qua han chua dong
+p-inst-overdue-cust 14 17                                                 | tai ngay 02 09 2026 co bnhiu khach qua han gop z
+p-inst-rem         14 400700000                                          | den het hom nay cac hop dong tra gop con lai bao nhieu tien chua gop tinh ca ky chua toi han
+p-inst-rem         14 314300000                                          | het ngay hom nay tong so tien gop khach chua tra ke ca cac ky chua toi han la bao nhieu
+p-pay-avg          14 4325306                                            | 08 2025 tinh tien khach phai tra sau khi tru bot va tien may cu thu lai binh quan mot don la may dong
+p-pay-avg          14 4259801                                            | cho toi hoi 6 2026 trung binh moi don khach phai tra bao nhieu
+p-pay-avg          14 3702376                                            | 8 2026 moi don khach phai tra trung binh bnhiu da tru bot va may cu thu lai
+p-pay-total        11 871448000                                          | 6 2025 tong tien khach phai tra la bnhiu nhi
+p-pay-total        11 926729000                                          | thang ni khach phai tra tong bao nhieu
+p-pay-total        11 1260328000                                         | khach phai tra het bao nhieu tien trong 12 2025 vay
+p-pay-total        14 1706335000                                         | don ban 02 2026 tru tien bot voi tien may cu thu lai roi khach phai tra tong cong bao nhieu vay
+p-pay-total        14 1546763000                                         | thang 12 25 cac don ban ra tru tien bot va tien may cu thu lai thi khach phai tra tong cong bao nhieu
+p-pay-total        14 1564120000                                         | th nay khach phai tra tiem tong cong bnhiu xau khi tru tien bot va tien thu may cu
+p-phone-avgprice   14 11025908                                           | 12 2025 tiem ban dien thoai tinh ca may moi lan may cu trung binh moi may gia bao nhieu vay
+p-phone-count      11 82                                                 | th7 2025 ban ra tat ca bao nhieu chiec dien thoai ca may moi lan may cu
+p-phone-count      14 167                                                | th8 2025 ban duoc bao nhieu may khong tinh phu kien
+p-trade-pct        14 4.6                                                | don co thu lai may cu 4 2026 chiem may tong don
+p-trade-pct        14 3.81                                               | th nay bnhiu dh co thu may cu cua khach z
+p-trade-sum        11 55500000                                           | thang nay tien thu may cu tru vao don cong lai la bao nhieu
+p-trade-sum        11 31100000                                           | tong tien thu mua may cu cua khach 6 2025 la bao nhieu
+p-trade-sum        11 49300000                                           | thang 11 nam 2025 tien thu may cu da tru vao cac don cong lai duoc bnhiu
+p-trade-sum        14 36300000                                           | 9 2025 cong cac khoan tien thu may cu tru vao don het nhieu tien z
+p-trade-sum        14 54100000                                           | tong tien thu may cu cua khach 02 2026
+p-trade-sum        14 117000000                                          | 8 2025 cong tien thu may cu cua khach duoc bnhiu
+p-used-count       11 19                                                 | th4 2026 ban ra may chiec dien thoai cu
+p-used-count       14 59                                                 | may cu 8 25 ban dc may chiec vay
+p-warr-count       14 47                                                 | quy 1 2026 tiem nhan bao hanh bnhiu luot may ha
+p-warr-count       14 31                                                 | quy 4 2025 co may luot khach dem may toi bao hanh z
+p-warr-pct         14 13.08                                              | quy 3 2026 luot bao hanh so voi so may ban dc chiem bnhiu
+p-warr-sold-month  14 5                                                  | may ban ra thang 8 2025 toi hnay co bao nhieu may da mang lai bao hanh roi
+p-warr-sold-month  14 5                                                  | tinh den hom nay bao nhieu may ban thang 7 2026 da duoc mang toi bao hanh it nhat mot lan
+p-warr-top-model   14 "Xiaomi Redmi Note 14"                             | e oi check jum quy 2 2026 ben mik dong may nao ko nhiu luot bao hanh nhut a
+r-avg-paid         12 226846                                             | th2 2026 khong tinh xe quay lai bao hanh binh quan 1 phieu sua het bnhiu tien
+r-avg-paid         12 218604                                             | phieu co thu tien thang 8 nam 2025 trung binh 1 phieu bao nhieu tien he
+r-avg-paid         12 234644                                             | tinh binh quan 1 phieu thu tien th1 2026 duoc nhieu rua
+r-comm-table       12 {"columns": ["tho", "hoa_hong"], "rows": [["Đàm La | bang hoa hong tho th7 2026 ai nhieu tien thi xep len tren nghe
+r-comm-table       12 {"columns": ["tho", "hoa_hong"], "rows": [["Đàm La | hoa hong tung tho th 3 26 cho bang xep tien giam dan nghe
+r-comm-table       12 {"columns": ["tho", "hoa_hong"], "rows": [["Hà Loa | e oi cko a xin cai bang tien hoa hong kua moi tho th11 2025 nha xep tu cao xuong thap
+r-distinct-model   12 27                                                 | check jum shop mik thang nay bn chiec sh mode khac nhau zo sua hen
+r-distinct-model   12 61                                                 | trong thang 1 2026 bao nhieu xe air blade khac nhau vao tiem
+r-distinct-model   12 50                                                 | co bao nhieu chiec xe wave alpha duoc mang toi sua thang 12 2025 moi xe tinh mot lan
+r-job-dien         12 25                                                 | luot xe sua dien thang 8 25 bnhiu
+r-job-lap          12 20                                                 | thang 9 2025 tiem thay dau lap cho bao nhieu luot xe
+r-job-va           12 98                                                 | thang ni bnhiu phieu sua co va ruot xe rua
+r-repeat-cars      12 33                                                 | thang 10 nam 2025 co may chiec xe vo sua tu 2 lan tro lenn
+r-repeat-cars      12 200                                                | th9 2025 den het th11 2025 tiem co bnhiu xe khach quen tuc xe vo sua tu 2 lan tro len z
+r-tickets          12 457                                                | thang ni dem phieu sua xe duoc may phieu
+r-tickets          12 470                                                | th2 2026 tiem len bnhiu phieu sua xe
+r-top-model        12 "wave alpha"                                       | 10 2025 dong xe mo dem lai nhieu tien sua nhat
+r-top-worker-comm  12 "Hà Loan Đạt"                                      | th2 2026 tho mo hoa hong cao nhat
+r-top-worker-days  12 "Hà Loan Đạt"                                      | trong thang 9 2025 ai la tho cham chi nhat
+r-top-worker-money 12 "Đàm Lan An"                                       | 3 26 tho mo lam ra nhieu tien nhat rua
+r-top-worker-money 12 "Hà Loan Đạt"                                      | th4 2026 tho nao lam ra dthu cao nhat
+r-top-worker-tickets 12 "Đàm Lan An"                                       | th3 2026 tho mo lam nhieu luot xe nhat
+r-top-worker-tickets 12 "Đoàn Bảo Phúc"                                    | tho nhan nhieu phieu sua nhat thang ni la ai rua
+r-warranty-pct     12 2.91                                               | quy 4 2025 phieu bao hanh chiem bnhiu so phieu thu tien rua
+r-warranty-tickets 12 39                                                 | quy 2 2026 bnhiu nuot xe quay lai bao hanh
+r-warranty-tickets 12 15                                                 | 08 2026 tiem nhan may phieu bao hanh rua
+r-weekday-avg      12 13.5                                               | th3 2026 trung binh moi thu tu tiem xua may nuot xe
+r-weekday-avg      12 14.0                                               | e kac ngay thu 3 thang nay trung binh 1 ngay ko bnhiu luot xe zo shop mik z ne
+r-worker-comm      12 8421700                                            | thang 8 2025 tho doan bao phuc lanh bao nhieu tien hue hong
+r-worker-money     12 25180500                                           | tho dam lan an thang nay lam duoc tong bao nhieu tien roi
+r-worker-money     12 20339500                                           | luong chi duc thang 4 26 ban tong cong bnhiu tien
+r-worker-money     12 23590500                                           | 7 2026 tien hang cac phieu tho ha loan dat lam cong lai bnhiu
+r-worker-tickets   12 88                                                 | thang 8 2025 tho ha loan dat man duoc bao nhieu luot xe
+r-worker-tickets   12 115                                                | thang 5 nam 2026 tho doan bao phuc sua duoc nhieu luot xe he
+r-worker-tickets   12 116                                                | xem jup mik nha thang nay tho dam lan an lam dc mi phieu sua xe hen

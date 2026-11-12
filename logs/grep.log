@@ -1,0 +1,7 @@
+BanHang_Thang01_2025.xlsx DonHang_ChiTiet 217 ('Mã đơn hàng', 'Ngày đặt hàng', 'Trạng thái đơn hàng', 'Tên khách hàng', 'Tên sản phẩm', 'Số lượng sản phẩm', 'Giá sản phẩm', 'Tổng tiền', 'Đơn vị tính')
+     ('ORD000111', '02/01/2025', 'trả lại', 'Tạ Khánh Thắng', 'Siro ho cảm Ích Nhi chai 90ml', '1 chai', '65000', '65000', 'chai')
+DonHang_Lo.xlsx Sheet1 213 ('Mã đơn hàng', 'Mã lô', 'Số lượng', 'Số lượng trả')
+     ('ORD000111', 'M2501504', 1, 1)
+DonHang_Lo.xlsx Sheet1 214 ('Mã đơn hàng', 'Mã lô', 'Số lượng', 'Số lượng trả')
+     ('ORD000111', 'A2501213', 2, 0)
+[DONE-MARKER] 

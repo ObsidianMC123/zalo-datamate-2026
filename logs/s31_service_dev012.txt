@@ -1,0 +1,42 @@
+tickets 6060 staff {'Hà Loan Đạt': 32.0, 'Lương Chi Đức': 25.0, 'Đoàn Bảo Phúc': 28.0, 'Đàm Lan An': 33.0}
+orders (6060, 1301809500.0) sum tien 1301809500.0
+worker map {'A.Đức': 'Lương Chi Đức', 'Đức': 'Lương Chi Đức', 'a Đức': 'Lương Chi Đức', 'a Phúc': 'Đoàn Bảo Phúc', 'A.Phúc': 'Đoàn Bảo Phúc', 'Phúc': 'Đoàn Bảo Phúc', 'A.An': 'Đàm Lan An', 'An': 'Đàm Lan An', 'a An': 'Đàm Lan An', 'a Đạt': 'Hà Loan Đạt', 'Đạt': 'Hà Loan Đạt', 'A.Đạt': 'Hà Loan Đạt'}
+["number", 8421700, "z-worker-commission", "Đoàn Bảo Phúc"] | thang 8 2025 tho doan bao phuc lanh bao nhieu tien hue hong
+["number", 226846, "z-avg-paid-ticket", ""] | thang 2 2026 khong tinh xe quay lai bao hanh binh quan 1 phieu sua het bao nhieu tien
+["number", 25180500, "z-worker-money", "Đàm Lan An"] | tho dam lan an thang nay lam duoc tong bao nhieu tien
+null | check jum cua hang thang nay bao nhieu chiec sh mode khac nhau zo sua
+null | doanh thu thang 8 2025 so thang lien truoc cao hay thap hon bao nhieu phan tram
+null | bang hoa hong tho thang 7 2026 ai nhieu tien thi xep len tren nghe
+null | hoa hong tung tho thang 3 2026 cho bang xep tien giam dan nghe
+["number", 457, "z-tickets", ""] | thang nay dem phieu sua xe duoc may phieu
+null | thang 10 2025 dong xe mo dem lai nhieu tien sua nhat
+null | thang 8 2025 tho loan dat man duoc bao nhieu luot xe
+["number", 218604, "z-avg-paid-ticket", ""] | phieu co thu tien thang 8 2025 trung binh 1 phieu bao nhieu tien he
+null | trong thang 3 2026 ai la tho nhiet tinh nhat
+["string", "Đàm Lan An", "z-top-worker-tickets", ""] | thang 3 2026 tho mo lam nhieu luot xe nhat
+["string", "Hà Loan Đạt", "z-top-worker-commission", ""] | thang 2 2026 tho mo hoa hong cao nhat
+["number", 470, "z-tickets", ""] | thang 2 2026 cua hang len bao nhieu phieu sua xe
+null | luot xe sua dien thang 8 2025 bao nhieu
+null | thang 3 2026 trung binh moi thu tu cua hang xua may nuot xe
+null | trong thang 1 2026 bao nhieu xe ai blade khac nhau vao cua hang
+null | quy 4 2025 phieu bao hanh chiem bao nhieu so phieu thu tien phan tram
+null | doanh thu hom nay cua cua hang duoc bao nhieu
+null | thang 9 2025 cua hang thay dau lap cho bao nhieu luot xe
+null | thang 10 2025 co may chiec xe vo sua tu 2 lan tro len
+null | thang 5 2026 tho doan bao phuc sua duoc nhieu luot xe he
+null | kac ngay thu 3 thang nay trung binh 1 ngay ko bao nhieu luot xe zo cua hang
+["number", 116, "z-worker-tickets", "Đàm Lan An"] | xem jup thang nay tho dam lan an lam duoc mi phieu sua xe
+null | trong thang 9 2025 ai la tho cham chi nhat
+["string", "Đàm Lan An", "z-top-worker-money", ""] | thang 3 2026 tho mo lam ra nhieu tien nhat
+null | luong chi duc thang 4 2026 ban tong cong bao nhieu tien
+["string", "Đoàn Bảo Phúc", "z-top-worker-tickets", ""] | tho nhan nhieu phieu sua nhat thang nay la ai
+["string", "Hà Loan Đạt", "z-top-worker-money", ""] | thang 4 2026 tho nao lam ra doanh thu cao nhat
+null | co bao nhieu chiec xe wave alpha duoc mang toi sua thang 12 2025 moi xe tinh mot lan
+null | thang 9 2025 den het thang 11 2025 cua hang co bao nhieu xe khach quen tuc xe vo sua tu 2 lan tro len
+null | thang nay bao nhieu phieu sua co va ruot xe
+null | oi xin cai bang tien hoa hong kua moi tho thang 11 2025 xep tu cao xuong thap
+null | quy 2 2026 bao nhieu nuot xe quay lai bao hanh
+null | doanh thu thang 4 2026 tang dam bao nhieu xo voi thang lien truoc phan tram
+["number", 15, "z-warranty-tickets", ""] | thang 08 2026 cua hang nhan may phieu bao hanh
+["number", 234644, "z-avg-paid-ticket", ""] | tinh binh quan 1 phieu thu tien thang 1 2026 duoc nhieu
+null | thang 7 2026 tien hang cac phieu tho loan dat lam cong lai bao nhieu

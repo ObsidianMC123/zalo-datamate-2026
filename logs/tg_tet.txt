@@ -1,0 +1,11 @@
+q_0fbd522a4f2f biz_106 2026-09-14 | Dịp Tết âm lịch 2026 có doanh thu hơn hay kém 17 ngày trước Tết bao nhiêu %?
+    GOLD percent -41.86 | v4 abstain time-period-not-understood
+q_4cca5b4efafc biz_123 2026-06-28 | Dịp Tết 2026, mặt hàng nào bán chạy nhất ạ?
+    GOLD string "Berberin 100mg Mekophar chai 100 viên" | v4 abstain time-period-not-understood
+q_5f5c3b11314d biz_123 2026-06-28 | Cho hỏi doanh thu dịp Tết năm nay thay đổi bao nhiêu % so với dịp Tết năm ngoái?
+    GOLD percent -14.45 | v4 abstain time-period-not-understood
+q_eef55227353d biz_124 2026-05-25 | doanh thu tet nam nay so vs tet nam truoc thay doi may phan tram ha
+    GOLD percent 23.02 | v4 abstain empty-business-data
+q_f519b57113e1 biz_109 2026-08-05 | check giumf dthu tết năm nay so vs tết năm trc thay đổi mấy phần trăm
+    GOLD percent -26.22 | v4 abstain time-period-not-understood
+TOTAL 5 {'abstain': 5}

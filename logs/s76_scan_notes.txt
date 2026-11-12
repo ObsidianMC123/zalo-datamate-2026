@@ -1,0 +1,21 @@
+dev_001 {'Hoàn thành': 50135}
+dev_002 {'Đã hoàn thành': 82072}
+dev_003 {'Khách trả': 426}
+dev_004 {'Hoàn thành': 4994, 'Đã hoàn thành': 4990, 'Máy bơm nước Panasonic GP-129JXK 125W': 3, 'Bếp gas đôi Rinnai RV-375SW': 2, 'Ổ cắm đôi 3 chấu Panasonic Wide WEV1582S': 1}
+dev_008 {'ghi sổ, khách trả hết rồi': 76, 'nợ, đã trả đủ': 64, 'ghi nợ 364 nghìn, đã trả đủ': 6, 'ghi nợ 1.170.500đ, đã trả đủ': 5, 'ghi nợ 328.200đ, đã trả đủ': 5, 'ghi nợ 614 nghìn, đã trả đủ': 5, 'ghi nợ 695k, đã trả đủ': 5, 'trả 259k, nợ 449.500đ': 5, 'ghi nợ 168k, đã trả đủ': 4, 'ghi nợ 318 nghìn, đã trả đủ': 4}
+dev_011 {'khách mang trả': 11}
+dev_014 {'khách mang trả': 32}
+biz_102 {'Đã hoàn thành': 82137}
+biz_104 {'Đã hoàn thành': 60853}
+biz_106 {'Hoàn thành': 33695}
+biz_107 {'Đã hoàn thành': 41248}
+biz_108 {'Hoàn thành': 29997}
+biz_109 {'Hoàn thành': 14298}
+biz_112 {'Đã hoàn thành': 48427}
+biz_115 {'Đã hoàn thành': 27944}
+biz_117 {'Đã hoàn thành': 10812}
+biz_119 {'Hoàn thành': 33418}
+biz_121 {'Đã hoàn thành': 43209}
+biz_122 {'Đã hoàn thành': 54020}
+biz_130 {'Đã hoàn thành': 168261}
+[DONE-MARKER]  

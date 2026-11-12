@@ -1,0 +1,89 @@
+== biz_119
+  BaoCaoTonKho.xlsx [Sheet1] rows~None | Mã hàng ; Tên hàng ; ĐVT ; Tồn cuối kỳ
+  DanhSachChiTietNhapHang.xlsx [Sheet1] rows~None | Mã nhập hàng ; STT ; Mã hàng ; ĐVT ; Số lượng ; Đơn giá ; Lô ; Hạn sử dụng
+  DanhSachHoaDon.xlsx [T01-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T02-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T03-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T04-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T05-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T06-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T07-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T08-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T09-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T10-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T11-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T12-2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T01-2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T02-2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T03-2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T04-2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T05-2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T06-2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDon.xlsx [T07-2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Tổng sau giảm giá ; Còn nợ
+  DanhSachHoaDonChiTiet.xlsx [Sheet1] rows~None | Mã hóa đơn ; Mã hàng ; Tên hàng ; Số lượng ; Đơn giá ; Giảm giá ; Thành tiền ; Số lượng quy đổi ; STT
+  DanhSachHoaDonChiTietLo.xlsx [Sheet1] rows~None | Mã hóa đơn ; STT ; Lô ; Số lượng (ĐVT cơ bản) ; Số lượng trả (ĐVT cơ bản)
+  DanhSachKhachHang.xlsx [Sheet1] rows~None | Công ty ; Tổng điểm ; Mã khách hàng ; Ghi chú KH ; Ngày sinh ; Tên khách hàng ; Người tạo ; Đối tượng KH ; Điểm tích lũy ; Điện thoại ; MST ; Địa chỉ
+  DanhSachLoHang.xlsx [Sheet1] rows~None | Mã nhập hàng ; Mã hàng ; Lô ; Hạn sử dụng ; Số lượng (ĐVT cơ bản)
+  DanhSachNhapHang.xlsx [Sheet1] rows~None | Mã nhập hàng ; Thời gian ; Mã NCC ; Cần trả NCC ; Trạng thái ; Ghi chú
+  DanhSachSanPham.xlsx [Sheet1] rows~None | Trọng lượng ; Mã hàng ; Loại hàng hóa ; Tên hàng ; Tồn nhỏ nhất ; Bảo hành ; Ghi chú ; Được bán trực tiếp ; Mẫu ghi chú ; Nhóm hàng(3 Cấp) ; Vị trí kệ ; Mô tả chi tiết ; Thuộc tính ; Hình ảnh (url1,url2...) ; Giá bán ; ĐVT ; Mã HH Liên quan ; Thương hiệu ; Mã vạch EAN ; Tồn lớn nhất
+  DanhSachThuoc.xlsx [Sheet1] rows~None | Mã hàng ; Hoạt chất ; Thuốc kê đơn
+== biz_120
+  BaoCaoTonKho.xlsx [Sheet1] rows~None | Mã hàng ; Tên hàng ; ĐVT ; Tồn cuối kỳ
+  DanhSachChiTietNhapHang.xlsx [Sheet1] rows~None | Mã nhập hàng ; STT ; Mã hàng ; ĐVT ; Số lượng ; Đơn giá ; Lô ; Hạn sử dụng
+  DanhSachHoaDon.xlsx [01.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [02.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [03.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [04.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [05.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [06.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [07.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [08.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [09.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [10.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [11.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [12.2025] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [01.2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [02.2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [03.2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [04.2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [05.2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDon.xlsx [06.2026] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Khách đã trả ; Trạng thái ; Thời gian tạo ; Còn nợ ; Kênh bán ; Ghi chú
+  DanhSachHoaDonChiTiet.xlsx [Sheet1] rows~None | Mã hóa đơn ; Mã hàng ; Tên hàng ; Số lượng ; Đơn giá ; Giảm giá ; Thành tiền ; Số lượng quy đổi
+  DanhSachHoaDonChiTietLo.xlsx [Sheet1] rows~None | Mã hóa đơn ; STT ; Lô ; Số lượng (ĐVT cơ bản) ; Số lượng trả (ĐVT cơ bản)
+  DanhSachKhachHang.xlsx [Sheet1] rows~None | Mã khách hàng ; Ghi chú ; Mã số thuế ; Tên khách hàng ; Người tạo ; CCCD ; Ngày sinh ; E-mail ; Đối tượng KH ; Tên công ty ; Điện thoại ; Địa chỉ
+  DanhSachLoHang.xlsx [Sheet1] rows~None | Mã nhập hàng ; Mã hàng ; Lô ; Hạn sử dụng ; Số lượng (ĐVT cơ bản)
+  DanhSachNhapHang.xlsx [Sheet1] rows~None | Mã nhập hàng ; Thời gian ; Mã NCC ; Cần trả NCC ; Trạng thái ; Ghi chú
+  DanhSachSanPham.xlsx [Sheet1] rows~None | Trọng lượng ; Mã hàng ; Định mức tồn tối thiểu ; Tên hàng ; Mô tả chi tiết ; Nhóm hàng(3 Cấp) ; Mẫu ghi chú ; Định mức tồn tối đa ; Được bán trực tiếp ; Bảo hành ; Mã HH Liên quan ; Giá bán ; Loại hàng hóa ; ĐVT ; Giá vốn ; Hình ảnh ; Thời gian tạo
+  DanhSachThuoc.xlsx [Sheet1] rows~None | Mã hàng ; Hoạt chất ; Thuốc kê đơn
+== biz_121
+  DonHang_ChiTiet.xlsx [Sheet1] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  DuLieuXuat.xlsx [DanhSachQuyDoi] rows~None | Tên sản phẩm ; Đơn vị quy đổi ; Tỉ lệ quy đổi ; Đơn vị cơ bản
+  DuLieuXuat.xlsx [DanhSachSanPham] rows~None | Vị trí ; Ghi chú ; Mã SKU ; Bảo hành ; Thương hiệu ; Mẫu ghi chú ; Tên sản phẩm ; Trọng lượng ; Mã barcode ; Đơn vị ; Mã HH Liên quan ; Tồn lớn nhất ; Hình ảnh (url1,url2...) ; Thuộc tính ; Mô tả chi tiết ; Loại sản phẩm ; Loại hàng hóa
+  DuLieuXuat.xlsx [DonNhapHang] rows~None | Mã đơn nhập ; Ngày nhập ; Mã nhà cung cấp
+  DuLieuXuat.xlsx [DonNhapHang_ChiTiet] rows~None | Mã đơn nhập ; Mã SKU ; Mã lô ; Hạn sử dụng ; Số lượng nhập
+  DuLieuXuat.xlsx [DonHang_Lo] rows~None | Mã đơn hàng ; Mã lô ; Số lượng ; Số lượng trả
+  DuLieuXuat.xlsx [DanhSachThuoc] rows~None | Mã SKU ; Hoạt chất ; Thuốc kê đơn
+== dev_005
+  BanHang_Thang01_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang01_2026.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang02_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang02_2026.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang03_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang03_2026.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang04_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang04_2026.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang05_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang05_2026.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang06_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang07_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang08_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang09_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang10_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang11_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  BanHang_Thang12_2025.xlsx [DonHang_ChiTiet] rows~None | Mã đơn hàng ; Ngày đặt hàng ; Trạng thái đơn hàng ; Tên khách hàng ; Tên sản phẩm ; Số lượng sản phẩm ; Giá sản phẩm ; Tổng tiền ; Đơn vị tính
+  DanhSachQuyDoi.xlsx [Sheet1] rows~None | Tên sản phẩm ; Đơn vị quy đổi ; Tỉ lệ quy đổi ; Đơn vị cơ bản
+  DanhSachSanPham.xlsx [Sheet1] rows~None | Định mức tồn tối thiểu ; Mã SKU ; Được bán trực tiếp ; Ghi chú ; Mẫu ghi chú ; Bảo hành ; Tên sản phẩm ; Mã HH Liên quan ; Mô tả chi tiết ; Thương hiệu ; Tồn lớn nhất ; Đơn vị ; Thuộc tính ; Mã vạch EAN ; Loại sản phẩm ; Trọng lượng ; Vị trí ; Loại hàng hóa
+  DanhSachThuoc.xlsx [Sheet1] rows~None | Mã SKU ; Hoạt chất ; Thuốc kê đơn
+  DonHang_Lo.xlsx [Sheet1] rows~None | Mã đơn hàng ; Mã lô ; Số lượng ; Số lượng trả
+  DonNhapHang.xlsx [Sheet1] rows~None | Mã đơn nhập ; Ngày nhập ; Mã nhà cung cấp
+  DonNhapHang_ChiTiet.xlsx [Sheet1] rows~None | Mã đơn nhập ; Mã SKU ; Mã lô ; Hạn sử dụng ; Số lượng nhập

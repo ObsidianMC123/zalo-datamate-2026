@@ -1,0 +1,121 @@
+(s, asof, db, data_dates)
+def _period(s, asof, db, data_dates):
+    from datamate_rule_planner import parse_period
+    a, b, k = parse_period(s, asof)
+    if a is None or k in ("unknown",):
+        return None
+    if len(re.findall(r"\bthang \d{1,2}\b|\bthang (?:nay|truoc)\b|\bquy [1-4]\b|\btuan\b|\bhom (?:nay|qua)\b"
+                      r"|\bngay gan nhat\b|\btu dau nam\b|\bnam \d{4}\b", s)) not in (1, 2):
+        return None
+    b = min(b, asof)
+    if not data_dates or a < min(data_dates) or b > max(data_dates) + dt.timedelta(days=40) or b < a:
+        return None
+    return a, b
+
+q_027f5441831d 2026-08-31 | thang 8 2025 tho doan bao phuc lanh bao nhieu tien hue hong | (datetime.date(2025, 8, 1), datetime.date(2025, 8, 31))
+q_0594583b3d46 2025-10-18 | den het hom nay cac hop dong tra gop con lai bao nhieu tien chua gop tinh ca ky chua toi han | (datetime.date(2025, 10, 18), datetime.date(2025, 10, 18))
+q_05cde771f4c3 2026-08-31 | thang 2 2026 khong tinh xe quay lai bao hanh binh quan 1 phieu sua het bao nhieu tien | (datetime.date(2026, 2, 1), datetime.date(2026, 2, 28))
+q_06b7f437fcc4 2026-08-31 | tho dam lan an thang nay lam duoc tong bao nhieu tien | (datetime.date(2026, 8, 1), datetime.date(2026, 8, 31))
+q_07e2508ad671 2026-08-31 | check jum cua hang thang nay bao nhieu chiec sh mode khac nhau zo sua | (datetime.date(2026, 8, 1), datetime.date(2026, 8, 31))
+q_0b854610073b 2026-09-30 | thang 9 2025 cong cac khoan tien thu may cu tru vao don het nhieu tien | (datetime.date(2025, 9, 1), datetime.date(2025, 9, 30))
+q_1019063a351e 2026-09-30 | tong tien thu may cu cua khach 02 2026 | None
+q_101a2b744e56 2026-09-19 | het hom nay khach dung long gop toi han may ky tinh luon ky han hom nay | (datetime.date(2026, 9, 19), datetime.date(2026, 9, 19))
+q_1040545087b6 2026-07-31 | thang nay tien thu may cu tru vao don cong lai la bao nhieu | (datetime.date(2026, 7, 1), datetime.date(2026, 7, 31))
+q_1205eaa6091a 2026-08-31 | doanh thu thang 8 2025 so thang lien truoc cao hay thap hon bao nhieu phan tram | (datetime.date(2025, 8, 1), datetime.date(2025, 8, 31))
+q_12712b3cc328 2026-07-31 | xiaomi redmi note 14 thang nay ban duoc bao nhieu chiec | (datetime.date(2026, 7, 1), datetime.date(2026, 7, 31))
+q_16852a1ac5f7 2026-03-13 | den ngay 13 03 2026 co may khach tra gop con no ky gop qua han | None
+q_1c0046277ff9 2026-08-31 | bang hoa hong tho thang 7 2026 ai nhieu tien thi xep len tren nghe | (datetime.date(2026, 7, 1), datetime.date(2026, 7, 31))
+q_20b7bbf203c7 2026-08-31 | hoa hong tung tho thang 3 2026 cho bang xep tien giam dan nghe | (datetime.date(2026, 3, 1), datetime.date(2026, 3, 31))
+q_220b5f8bc174 2026-09-30 | thang 3 2026 tien ban cua hang cao hay thap hon thang truoc do bao nhieu phan tram | (datetime.date(2026, 3, 1), datetime.date(2026, 3, 31))
+q_25af2ef67065 2026-09-30 | quy 3 2026 luot bao hanh so voi so may ban duoc chiem bao nhieu phan tram | (datetime.date(2026, 7, 1), datetime.date(2026, 9, 30))
+q_2710e38fa0d6 2026-09-30 | thang 2 2026 mat hang coc sac nhanh 25w samsung thu ve bao nhieu tien | (datetime.date(2026, 2, 1), datetime.date(2026, 2, 28))
+q_2e00e336cad2 2026-08-31 | thang nay dem phieu sua xe duoc may phieu | (datetime.date(2026, 8, 1), datetime.date(2026, 8, 31))
+q_32733a8ce625 2026-08-31 | thang 10 2025 dong xe mo dem lai nhieu tien sua nhat | (datetime.date(2025, 10, 1), datetime.date(2025, 10, 31))
+q_32b653051a42 2026-09-30 | may cu 8 25 ban duoc may chiec | None
+q_338d0179f66d 2026-02-08 | het ngay 8 2 2026 cua hang ko mi ngui tra gop kon ky qua han chua dong | None
+q_33cb3a334a80 2026-08-31 | thang 8 2025 tho loan dat man duoc bao nhieu luot xe | (datetime.date(2025, 8, 1), datetime.date(2025, 8, 31))
+q_34a5b4766a27 2026-08-31 | phieu co thu tien thang 8 2025 trung binh 1 phieu bao nhieu tien he | (datetime.date(2025, 8, 1), datetime.date(2025, 8, 31))
+q_35b891c4eebe 2026-08-31 | trong thang 3 2026 ai la tho nhiet tinh nhat | (datetime.date(2026, 3, 1), datetime.date(2026, 3, 31))
+q_36edc7d2e347 2026-08-31 | thang 3 2026 tho mo lam nhieu luot xe nhat | (datetime.date(2026, 3, 1), datetime.date(2026, 3, 31))
+q_3a9665052018 2026-09-30 | don co thu lai may cu 4 2026 chiem may tong don phan tram | None
+q_3ac94b30991c 2026-09-30 | thang 4 2026 may moi chiem may tien ban may phan tram | (datetime.date(2026, 4, 1), datetime.date(2026, 4, 30))
+q_3da612131082 2026-08-31 | thang 2 2026 tho mo hoa hong cao nhat | (datetime.date(2026, 2, 1), datetime.date(2026, 2, 28))
+q_3fb7bbc8ec8a 2026-09-30 | thang 8 2025 ban duoc bao nhieu may khong tinh phu kien | (datetime.date(2025, 8, 1), datetime.date(2025, 8, 31))
+q_4067c5f50ef7 2026-08-31 | thang 2 2026 cua hang len bao nhieu phieu sua xe | (datetime.date(2026, 2, 1), datetime.date(2026, 2, 28))
+q_408c2137f088 2026-09-30 | thang 02 2026 mat hang nao loi nhieu nhat | (datetime.date(2026, 2, 1), datetime.date(2026, 2, 28))
+q_4162fa76a222 2026-09-30 | iphone 13 thang nay ban duoc may chiec | (datetime.date(2026, 9, 1), datetime.date(2026, 9, 30))
+q_435a38fb843b 2026-03-13 | den het hom nay khach ong hieu anh con thieu bao nhieu tien gop tinh ca ky chua toi han | (datetime.date(2026, 3, 13), datetime.date(2026, 3, 13))
+q_473593cb045c 2026-09-30 | quy 1 2026 3 dong may nao ban duoc nhieu may nhat xep tu nhieu den it | (datetime.date(2026, 1, 1), datetime.date(2026, 3, 31))
+q_4b82c6814a0d 2026-09-30 | bo phu kien ra thi doanh thu may moi thang nay chiem bao nhieu tong doanh thu may phan tram | (datetime.date(2026, 9, 1), datetime.date(2026, 9, 30))
+q_4c24acd737a8 2026-09-30 | don ban 02 2026 tru tien bot voi tien may cu thu lai khach phai tra tong cong bao nhieu | None
+q_4e280a1755de 2026-08-31 | luot xe sua dien thang 8 2025 bao nhieu | (datetime.date(2025, 8, 1), datetime.date(2025, 8, 31))
+q_51b4d4e4e063 2025-09-30 | het ngay hom nay tong so tien gop khach chua tra ke ca cac ky chua toi han la bao nhieu | (datetime.date(2025, 9, 30), datetime.date(2025, 9, 30))
+q_527c4e439966 2026-09-02 | tai ngay 02 09 2026 co bao nhieu khach qua han gop | None
+q_569dcd86abb4 2026-08-31 | thang 3 2026 trung binh moi thu tu cua hang xua may nuot xe | (datetime.date(2026, 3, 1), datetime.date(2026, 3, 31))
+q_5a9e0b8dce13 2026-09-30 | quy 1 2026 cua hang nhan bao hanh bao nhieu luot may | (datetime.date(2026, 1, 1), datetime.date(2026, 3, 31))
+q_5bfa542cd172 2026-07-31 | thang 6 2025 tong tien khach phai tra la bao nhieu | None
+q_5c0acaa8786b 2026-08-01 | den het hom nay khach ngo nam ngan con thieu bao nhieu tien gop tinh ca ky chua toi han | (datetime.date(2026, 8, 1), datetime.date(2026, 8, 1))
+q_5ec7806c7f29 2026-08-31 | trong thang 1 2026 bao nhieu xe ai blade khac nhau vao cua hang | (datetime.date(2026, 1, 1), datetime.date(2026, 1, 31))
+q_603c21ebef86 2026-09-30 | thang nay bao nhieu don hang co thu may cu cua khach phan tram | (datetime.date(2026, 9, 1), datetime.date(2026, 9, 30))
+q_650a53225054 2026-07-31 | tong tien thu mua may cu cua khach 6 2025 la bao nhieu | None
+q_6b5bd6d88cc7 2026-08-31 | quy 4 2025 phieu bao hanh chiem bao nhieu so phieu thu tien phan tram | (datetime.date(2025, 10, 1), datetime.date(2025, 12, 31))
+q_6d42e3d7b79b 2026-06-01 | den het ngay 01 06 2026 khach con chua dong bao nhieu tien thuoc cac ky gop da qua han | None
+q_701bf339bd9e 2026-07-31 | thang 11 2025 tien thu may cu da tru vao cac don cong lai duoc bao nhieu | (datetime.date(2025, 11, 1), datetime.date(2025, 11, 30))
+q_763243ad81fd 2026-09-30 | thang 12 2025 cac don ban ra tru tien bot va tien may cu thu lai thi khach phai tra tong cong bao nhieu | (datetime.date(2025, 12, 1), datetime.date(2025, 12, 31))
+q_7826ef06d11c 2026-09-30 | top 3 dong may ban nhieu may nhat thang 1 2026 xep tu cao xuong thap giup | (datetime.date(2026, 1, 1), datetime.date(2026, 1, 31))
+q_78b9ca050ca1 2026-09-30 | thang nay khach phai tra cua hang tong cong bao nhieu xau khi tru tien bot va tien thu may cu | (datetime.date(2026, 9, 1), datetime.date(2026, 9, 30))
+q_792e1070baaf 2026-09-30 | thang 10 2025 may samsung chiem bao nhieu tong so may ban ra phan tram | (datetime.date(2025, 10, 1), datetime.date(2025, 10, 31))
+q_7c6452fd1c4b 2026-09-30 | cua hang co bao nhieu khach o duong nguyen van linh | None
+q_7c8c12f20aa2 2025-10-01 | may ban ra thang 8 2025 toi hom nay co bao nhieu may da mang lai bao hanh | (datetime.date(2025, 10, 1), datetime.date(2025, 10, 1))
+q_7de8d58e315c 2026-08-31 | thang 9 2025 cua hang thay dau lap cho bao nhieu luot xe | (datetime.date(2025, 9, 1), datetime.date(2025, 9, 30))
+q_7f91e434b0fc 2026-08-31 | thang 10 2025 co may chiec xe vo sua tu 2 lan tro len | (datetime.date(2025, 10, 1), datetime.date(2025, 10, 31))
+q_82711851c76a 2026-08-31 | thang 5 2026 tho doan bao phuc sua duoc nhieu luot xe he | (datetime.date(2026, 5, 1), datetime.date(2026, 5, 31))
+q_83e204622a9f 2026-07-31 | thang 7 2026 ban coc sac nhanh 20w type c duoc bao nhieu tien | (datetime.date(2026, 7, 1), datetime.date(2026, 7, 31))
+q_86a32a09633a 2026-09-30 | thang 8 2025 cong tien thu may cu cua khach duoc bao nhieu | (datetime.date(2025, 8, 1), datetime.date(2025, 8, 31))
+q_8a1878ffe6e6 2026-07-31 | thang 06 2026 ban duoc bao nhieu may samsung galaxy a56 5g | (datetime.date(2026, 6, 1), datetime.date(2026, 6, 30))
+q_8cb214a6bdcd 2026-07-31 | thang 5 2026 bang duot may may khong ke phu kien | (datetime.date(2026, 5, 1), datetime.date(2026, 5, 31))
+q_8ce765944937 2026-08-31 | kac ngay thu 3 thang nay trung binh 1 ngay ko bao nhieu luot xe zo cua hang | (datetime.date(2026, 8, 1), datetime.date(2026, 8, 31))
+q_8db0ee0aa5d1 2026-07-31 | thang nay khach phai tra tong bao nhieu | (datetime.date(2026, 7, 1), datetime.date(2026, 7, 31))
+q_8e44f654589f 2026-08-03 | toi bua ni khach trieu thu trang toi han may ky gop tinh ca ky han dung bua ni | None
+q_8e50e264d157 2026-09-30 | thang nay ko tinh phu kien trung binh 1 may doanh thu ban duoc bao nhieu tien | (datetime.date(2026, 9, 1), datetime.date(2026, 9, 30))
+q_917d6af4418e 2026-09-30 | oi check jum quy 2 2026 ben dong may nao ko nhieu luot bao hanh nhat | (datetime.date(2026, 4, 1), datetime.date(2026, 6, 30))
+q_94f634ace6b1 2026-09-30 | thang 08 2025 tinh tien khach phai tra sau khi tru bot va tien may cu thu lai trung binh moi don la may dong | (datetime.date(2025, 8, 1), datetime.date(2025, 8, 31))
+q_97a88c5a5568 2026-07-31 | dang tinh nhap them may cu thang nay ban ra duoc bao nhieu dien thoai cu goi | (datetime.date(2026, 7, 1), datetime.date(2026, 7, 31))
+q_9ee4a6de0ca1 2026-07-31 | thang 1 2026 cua hang ban ke dien thoai de ban duoc bao nhieu tien | (datetime.date(2026, 1, 1), datetime.date(2026, 1, 31))
+q_9f2824253517 2026-08-31 | xem jup thang nay tho dam lan an lam duoc mi phieu sua xe | (datetime.date(2026, 8, 1), datetime.date(2026, 8, 31))
+q_a225dc12182c 2026-08-31 | trong thang 9 2025 ai la tho cham chi nhat | (datetime.date(2025, 9, 1), datetime.date(2025, 9, 30))
+q_a29355405c06 2026-07-31 | thang 6 2025 cua hang ban duoc may chiec dien thoai gop ca may moi voi may cu | None
+q_a652f5fcb0fe 2026-07-31 | dien thoai cu thang 6 2026 ban ra may may the | (datetime.date(2026, 6, 1), datetime.date(2026, 6, 30))
+q_a883b37bc197 2026-09-30 | quy 4 2025 co may luot khach dem may toi bao hanh | (datetime.date(2025, 10, 1), datetime.date(2025, 12, 31))
+q_a8d7ce013c6d 2025-11-26 | het ngay 26 11 2025 tien cham gop cua khach tra gop tong cong bao nhieu | None
+q_ad512cd0cb75 2026-08-31 | 3 26 tho mo lam ra nhieu tien nhat | None
+q_b127103da0d2 2026-08-31 | luong chi duc thang 4 2026 ban tong cong bao nhieu tien | (datetime.date(2026, 4, 1), datetime.date(2026, 4, 30))
+q_b2eb16844a32 2026-09-09 | tinh den hom nay bao nhieu may ban thang 7 2026 da duoc mang toi bao hanh it nhat mot lan | (datetime.date(2026, 9, 9), datetime.date(2026, 9, 9))
+q_b3059f66db30 2026-08-31 | tho nhan nhieu phieu sua nhat thang nay la ai | (datetime.date(2026, 8, 1), datetime.date(2026, 8, 31))
+q_b33016c0dd71 2025-12-15 | tinh toi hom nay tien gop qua han khach chua tra la bao nhieu | (datetime.date(2025, 12, 15), datetime.date(2025, 12, 15))
+q_b342fe1e1211 2026-08-31 | thang 4 2026 tho nao lam ra doanh thu cao nhat | (datetime.date(2026, 4, 1), datetime.date(2026, 4, 30))
+q_b6abccb6b3cb 2026-09-30 | thang 1 2026 op lung silicon iphone ban roa tong cong bao nhieu cai | (datetime.date(2026, 1, 1), datetime.date(2026, 1, 31))
+q_b6d750b9ba50 2026-08-31 | co bao nhieu chiec xe wave alpha duoc mang toi sua thang 12 2025 moi xe tinh mot lan | (datetime.date(2025, 12, 1), datetime.date(2025, 12, 31))
+q_c3158f13ca1c 2026-08-31 | thang 9 2025 den het thang 11 2025 cua hang co bao nhieu xe khach quen tuc xe vo sua tu 2 lan tro len | (datetime.date(2025, 9, 1), datetime.date(2025, 9, 30))
+q_c38425d8aec8 2026-08-31 | thang nay bao nhieu phieu sua co va ruot xe | (datetime.date(2026, 8, 1), datetime.date(2026, 8, 31))
+q_c4da058cd902 2026-09-30 | thang 2 2026 trong nhom may moi mat hang nao ban duoc nhieu may nhat | (datetime.date(2026, 2, 1), datetime.date(2026, 2, 28))
+q_c69505022fd3 2026-08-31 | oi xin cai bang tien hoa hong kua moi tho thang 11 2025 xep tu cao xuong thap | (datetime.date(2025, 11, 1), datetime.date(2025, 11, 30))
+q_c803650fe803 2026-08-31 | quy 2 2026 bao nhieu nuot xe quay lai bao hanh | (datetime.date(2026, 4, 1), datetime.date(2026, 6, 30))
+q_c9afaa1f4f9e 2026-07-31 | thang 10 2025 the nho microsd 64gb ban ra may cai | (datetime.date(2025, 10, 1), datetime.date(2025, 10, 31))
+q_d08785ea5577 2026-09-30 | thang 12 2025 cua hang ban dien thoai tinh ca may moi lan may cu trung binh moi may gia bao nhieu | (datetime.date(2025, 12, 1), datetime.date(2025, 12, 31))
+q_d3b768308def 2026-08-31 | doanh thu thang 4 2026 tang dam bao nhieu xo voi thang lien truoc phan tram | (datetime.date(2026, 4, 1), datetime.date(2026, 4, 30))
+q_d622b78573c8 2026-07-31 | thang nay ban duoc bao nhieu chiec iphone 16 pro ma | (datetime.date(2026, 7, 1), datetime.date(2026, 7, 31))
+q_d99e832f3190 2026-07-31 | thang 7 2025 ban ra tat ca bao nhieu chiec dien thoai ca may moi lan may cu | (datetime.date(2025, 7, 1), datetime.date(2025, 7, 31))
+q_df258c67efec 2026-07-31 | thang 4 2026 ban ra may chiec dien thoai cu | (datetime.date(2026, 4, 1), datetime.date(2026, 4, 30))
+q_e0ac213834f6 2026-09-30 | cho toi hoi 6 2026 trung binh moi don khach phai tra bao nhieu | None
+q_e2ad9e83d06a 2026-09-27 | tih toi het ngay 27 9 2026 tong tien khach kon no cua hang bao nhieu do chi | None
+q_e4fc0d18d409 2026-09-30 | thang 1 2026 ban duoc bao nhieu chiec xiaomi redmi note 14 | (datetime.date(2026, 1, 1), datetime.date(2026, 1, 31))
+q_e734e6e62c7c 2026-04-23 | toi hom nay khoan tra gop cua khach luong khoa hoang con lai bao nhieu tien chua gop ke ca ky chua toi han | (datetime.date(2026, 4, 23), datetime.date(2026, 4, 23))
+q_eb606434a18e 2026-08-31 | thang 08 2026 cua hang nhan may phieu bao hanh | (datetime.date(2026, 8, 1), datetime.date(2026, 8, 31))
+q_ec8d9cfa0f6b 2026-08-31 | tinh binh quan 1 phieu thu tien thang 1 2026 duoc nhieu | (datetime.date(2026, 1, 1), datetime.date(2026, 1, 31))
+q_edce3c50d4f7 2026-07-31 | khach phai tra het bao nhieu tien trong 12 2025 | None
+q_f1772e835811 2026-07-31 | nhom phu kien 9 2025 ban duoc bao nhieu tien | None
+q_f30748b72898 2026-09-30 | thang 8 2026 moi don khach phai tra trung binh bao nhieu da tru bot va may cu thu lai | (datetime.date(2026, 8, 1), datetime.date(2026, 8, 31))
+q_f37ffc2cfd0c 2026-09-23 | den ngay 23 09 2026 tien khach con no chia theo tuoi no 0 7 8 15 va tren 15 ngay moi nhom bao nhieu | None
+q_f3a93a869037 2026-08-31 | thang 7 2026 tien hang cac phieu tho loan dat lam cong lai bao nhieu | (datetime.date(2026, 7, 1), datetime.date(2026, 7, 31))
+q_ff9f21f3aa6c 2026-06-02 | chec gium tai ngay 02 06 2026 cua hang con may khach co cong no | None

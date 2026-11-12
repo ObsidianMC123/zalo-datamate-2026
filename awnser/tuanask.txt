@@ -1,0 +1,96 @@
+TRA LOI ANH TUAN - 02/11/2026 (gio VN ~20h ngay 01/11)
+Cau hoi: "Lo nhu 16/11 di thi ho vut de khac thi tool minh con chay dc k hay bo tay chiu chet?"
+
+==================================================================
+TOM TAT 1 DONG
+Tool VAN CHAY va KHONG SAP, vi khong co cho nao code cung theo id cau hoi
+hay id cua hang. Nhung DIEM thi khong chac giu duoc muc public. Gap file
+Excel kieu la hoac cau hoi kieu moi thi tool tu bo qua (0 diem, khong bi
+tru). Rui ro that la doc SAI file kieu la roi tra loi sai, vi moi cau sai
+bi tru 1 diem.
+==================================================================
+
+1) Vi sao khong "bo tay chiu chet" (da kiem tren may)
+- Em tim chuoi "dev_0", "biz_" trong datamate\*.py, pipeline\predict.py,
+  common.py, strict_guard.py: KHONG co ket qua nao (findstr tra exit 1).
+  Tuc la khong co cho nao code cung theo id, dung luat BTC.
+- predict.py chi doc <split>\questions.jsonl va <split>\data\<biz>\. Docker
+  chay: predict.py --split /data. De khac thi van doc vao nhu thuong.
+- Neu gap file khong doc duoc, db_for() bat loi va ghi
+  "NORMALIZE_FAILED". DB cua cua hang do de rong, toan bo cau cua cua hang
+  do bo qua. Moi cua hang xu ly rieng nen KHONG lam chet ca bai.
+- Cau ma luat khong hieu (kind "unhandled", "time-period-not-understood")
+  thi bo qua, khong tra bua.
+- Thoi gian chay: public 1000 cau mat ~380s tren laptop (log
+  public_v4.log, phan lon la luc dung DB lan dau), con xa moc 6 tieng.
+
+2) Vi sao DIEM co the tut (noi thang)
+a) Doc file la khau yeu nhat. Lan len diem 0,046 -> 0,192 chu yeu nho sua
+   cach doc Excel/CSV theo dung kieu file cua dev_001..014 va train. Vi
+   du truoc khi sua, dev_007 doc ra 0 dong. Cua hang private ma dung kieu
+   file chua gap thi co 2 kha nang:
+   - doc ra 0 dong: mat diem co hoi, khong bi tru;
+   - doc ra SAI (lech cot, sai don vi, sai trang thai don): tra loi sai,
+     bi tru diem. Cai nay moi nguy.
+   Ket qua soat public hom nay (logs\audit_public_v4.txt):
+   - 12/14 cua hang doc ra customers = 0;
+   - 9/14 cua hang products = 0;
+   - dev_009 va dev_012 khong co dong chi tiet hang (lines = 0);
+   - dev_014 chi tra loi duoc 4/63 cau (6%).
+   => Bo doc file con kha "may do" theo nhung kieu file da gap.
+b) Cau hoi: luat moi phu khoang 30 loai cau. Public v5 tra loi
+   350/1000 cau. Trong 650 cau bo qua, 262 cau la "unhandled" (khong luat
+   nao khop) va 63 cau "time-period-not-understood". Cau kieu moi tren
+   private gan nhu chac chan bi bo qua.
+c) Khoang cach "hoc tu": tren train PA = +0,5423 (em tu cham), con tren
+   public BTC cham chi +0,192. Private la cua hang moi nen thuc te nen
+   ky vong o quanh muc public, co the thap hon. Diem train KHONG phai diem
+   that.
+d) CHUA KIEM CHUNG: Docker. May anh khong co Docker nen chua build va chua
+   chay thu image lan nao. docker\Dockerfile van la ban nhap, base image
+   python:3.11-slim. Can build thu o mot may khac truoc 16/11.
+
+3) Em de xuat lam them truoc 16/11 de do rui ro "de khac"
+- Tu kiem sau khi doc file: tong tien theo dong hang phai khop tong tien
+  don, ngay nam trong khoang hop ly so voi as_of_date, so dong > 0. Cua
+  hang nao lech thi bo qua ca cua hang, de chuyen "doc sai -> tru diem"
+  thanh "khong doc duoc -> 0 diem".
+- Do do ben: chay pipeline voi ban adapter cu (backup_20261101_adapter)
+  tren cac cua hang ma ban moi da sua, xem ban cu tra loi sai bao nhieu
+  cau. Con so do cho biet gap file la thi bi tru den muc nao.
+- Build + chay thu Docker o may co Docker (hoac GitHub Actions) voi /data
+  la ban sao public_test, so file ket qua voi file nop public de chac chenh
+  PA <= 0,03.
+
+==================================================================
+DA BUILD HOM NAY (theo plan "ok chot, build")
+==================================================================
+B1. Backup ban tot nhat v4: D:\workspacezalo\backup_20261101_v4_best\
+    (datamate, pipeline, config, public_v4.jsonl, checkpoint; 39 file).
+    Ban truoc khi sua: common.py.bak_v4, strict_guard.py.bak_v4,
+    gate.json.bak_v4.
+B2+B3. Soat public theo tung cua hang va chia 662 cau bo qua theo ly do:
+    tools\audit_public_v4.py -> logs\audit_public_v4.txt
+    Nhom lon nhat: unhandled 262, qualified-revenue 72,
+    time-period-not-understood 63, deny-unsupported-domain 36.
+    Trong nhom time-period co 1 mau cau lap lai rat nhieu: "X len gia ...
+    ngay D, so luong N ngay ke tu D so voi N ngay lien truoc thay doi bao
+    nhieu %". Train co 90 cau mau nay, ban v4 bo qua 84 cau.
+B4. Luat moi datamate\price_change.py, gan vao pipeline\common.py
+    (kind "price-change-qty-pct", tat duoc bang DATAMATE_PC=0):
+    - Tinh: so luong theo don vi goc, chi tinh don status valid, so
+      [D, D+N) voi [D-N, D).
+    - Gop cac ten hang chi khac nhau o hoa/thuong va khoang trang.
+    - File khong co he so quy doi thi suy tu so trong ten hang (vd
+      "hop 25 vi x 4 vien") va ti le don gia. Khong chac thi bo qua.
+    Ket qua cham lai TOAN BO 3000 cau train (logs\v5_train.log):
+      v4: dung 1626 / sai 70 / bo qua 1304, PA +0,5187
+      v5: dung 1698 / sai 71 / bo qua 1231, PA +0,5423
+      Rieng luat moi: 72 dung, 1 sai. Khong cau cu nao doi dap an.
+    File nop moi: D:\workspacezalo\submissions\public_v5.jsonl
+      1000 dong, 1000 id, trung khop id voi v4. 350 cau tra loi, 650 bo
+      qua. So voi v4 chi khac dung 12 cau, deu la cau v4 bo qua nay tra
+      loi them; 338 cau cu giu nguyen.
+      Uoc tinh: neu do chinh xac giong train thi tang khoang +0,01 PA
+      (0,192 -> ~0,20). CHUA co diem that, anh nop thu thi moi biet.
+    Lenh chay lai: tools\run_v5_all.bat

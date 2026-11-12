@@ -1,0 +1,4 @@
+public_v5_minus_A_revenue.jsonl: bo 90 cau, con tra loi 260
+public_v5_minus_B_growth.jsonl: bo 50 cau, con tra loi 300
+public_v5_minus_C_orders.jsonl: bo 91 cau, con tra loi 259
+D_con_lai (tinh suy ra, khong can nop): 119 cau {'days-min-revenue': 15, 'best-revenue-day': 15, 'top-products': 15, 'product-quantity': 13, 'price-change-qty-pct': 12, 'orders-min-revenue': 11, 'product-revenue': 8, 'top-customers': 5, 'customer-group-revenue': 4, 'payment-revenue': 3, 'debt-repayment': 3, 'group-share': 3, 'customer-group-share': 3, 'group-revenue': 3, 'size-volume': 2, 'multiple-sales-channels': 2, 'channel-share': 2}

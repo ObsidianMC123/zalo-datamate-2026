@@ -1,0 +1,58 @@
+p-inst-cust-due-n      {'new': 2}
+p-inst-cust-rem        {'new': 3}
+p-inst-overdue-amt     {'new': 3}
+p-inst-overdue-cust    {'new': 3}
+p-inst-rem             {'new': 2}
+p-pay-avg              {'new': 3}
+p-pay-total            {'new': 6}
+p-phone-avgprice       {'new': 1}
+p-phone-count          {'new': 2}
+p-trade-pct            {'new': 2}
+p-trade-sum            {'new': 6}
+p-used-count           {'new': 2}
+p-warr-count           {'new': 2}
+p-warr-pct             {'new': 1}
+p-warr-sold-month      {'new': 2}
+p-warr-top-model       {'new': 1}
+TOTAL {'new': 41}
+new     p-inst-cust-due-n      014 q_101a2b744e56 2026-09-19 pred=4 v10=null det=D=2026-09-19 n=228 | Hết hnay, khách Tạ Dũng Long góp tới hạn mấy kỳ rồi, tính luôn kỳ hạn hôm nay nha?
+new     p-inst-cust-due-n      014 q_8e44f654589f 2026-08-03 pred=3 v10=null det=D=2026-08-03 n=207 | Tới bữa ni khách Triệu Thu Trang tới hạn mấy kỳ góp rồi, tính cả kỳ hạn đúng bữa ni?
+new     p-inst-cust-rem        014 q_435a38fb843b 2026-03-13 pred=900000 v10=null det=D=2026-03-13 n=126 | Đến hết hôm nay, khách Ông Hiếu Anh còn thiếu bao nhiêu tiền góp, tính cả kỳ chưa tới hạn?
+new     p-inst-cust-rem        014 q_5c0acaa8786b 2026-08-01 pred=24000000 v10=null det=D=2026-08-01 n=207 | Đến hết hôm nay, khách Ngô Nam Ngân còn thiếu bao nhiêu tiền góp, tính cả kỳ chưa tới hạn?
+new     p-inst-cust-rem        014 q_e734e6e62c7c 2026-04-23 pred=900000 v10=null det=D=2026-04-23 n=151 | Tới hôm nay, khoản trả góp của khách Lương Khoa Hoàng còn lại bao nhiêu tiền chưa góp, kể cả kỳ chưa tới hạn?
+new     p-inst-overdue-amt     014 q_6d42e3d7b79b 2026-06-01 pred=40200000 v10=null det=D=2026-06-01 n=170 | Den het ngay 01/06/2026, khach con chua dong bao nhieu tien thuoc cac ky gop da qua han?
+new     p-inst-overdue-amt     014 q_a8d7ce013c6d 2025-11-26 pred=28600000 v10=null det=D=2025-11-26 n=70 | Hết ngày 26/11/2025 tiền chậm góp của khách trả góp tổng cộng bnhiu?
+new     p-inst-overdue-amt     014 q_b33016c0dd71 2025-12-15 pred=20000000 v10=null det=D=2025-12-15 n=76 | Tính tới hôm nay, tiền góp quá hạn khách chưa trả là bao nhiêu?
+new     p-inst-overdue-cust    014 q_16852a1ac5f7 2026-03-13 pred=16 v10=null det=D=2026-03-13 n=126 | Den ngay 13/03/2026 co may khach tra gop con no ky gop qua han?
+new     p-inst-overdue-cust    014 q_338d0179f66d 2026-02-08 pred=6 v10=null det=D=2026-02-08 n=103 | nè, hết ngày 8/2/2026 shop mik kó mí ngừi trả góp kòn kỳ quá hạn chưa đóng
+new     p-inst-overdue-cust    014 q_527c4e439966 2026-09-02 pred=17 v10=null det=D=2026-09-02 n=220 | Tại ngày 02/09/2026 có bnhiu khách quá hạn góp z?
+new     p-inst-rem             014 q_0594583b3d46 2025-10-18 pred=400700000 v10=null det=D=2025-10-18 n=51 | Đến hết hôm nay, các hợp đồng trả góp còn lại bao nhiêu tiền chưa góp, tính cả kỳ chưa tới hạn?
+new     p-inst-rem             014 q_51b4d4e4e063 2025-09-30 pred=314300000 v10=null det=D=2025-09-30 n=42 | Hết ngày hôm nay, tổng số tiền góp khách chưa trả, kể cả các kỳ chưa tới hạn, là bao nhiêu?
+new     p-pay-avg              014 q_94f634ace6b1 2026-09-30 pred=4325306 v10=null det=2025-08-01..2025-08-31 | 08/2025 tinh tien khach phai tra sau khi tru bot va tien may cu thu lai, binh quan mot don la may dong?
+new     p-pay-avg              014 q_e0ac213834f6 2026-09-30 pred=4259801 v10=null det=2026-06-01..2026-06-30 | Cho tôi hỏi 6-2026 trung bình mỗi đơn khách phải trả bao nhiêu?
+new     p-pay-avg              014 q_f30748b72898 2026-09-30 pred=3702376 v10=null det=2026-08-01..2026-08-31 | 8-2026 mỗi đơn khách phải trả trung bình bnhiu, đã trừ bớt và máy cũ thu lại?
+new     p-pay-total            011 q_5bfa542cd172 2026-07-31 pred=871448000 v10=null det=2025-06-01..2025-06-30 | 6-2025 tổng tiền khách phải trả là bnhiu nhỉ?
+new     p-pay-total            011 q_8db0ee0aa5d1 2026-07-31 pred=926729000 v10=null det=2026-07-01..2026-07-31 | Tháng ni khách phãi trả tổng bao nhiêu?
+new     p-pay-total            011 q_edce3c50d4f7 2026-07-31 pred=1260328000 v10=null det=2025-12-01..2025-12-31 | Khách phải trả hết bao nhiêu tiền trong 12-2025 vậy?
+new     p-pay-total            014 q_4c24acd737a8 2026-09-30 pred=1706335000 v10=null det=2026-02-01..2026-02-28 | Đơn bán 02/2026, trừ tiền bớt với tiền máy cũ thu lại rồi, khách phải trả tổng cộng bao nhiêu vậy?
+new     p-pay-total            014 q_763243ad81fd 2026-09-30 pred=1546763000 v10=null det=2025-12-01..2025-12-31 | thang 12/25 cac don ban ra tru tien bot va tien may cu thu lai thi khach phai tra tong cong bao nhieu
+new     p-pay-total            014 q_78b9ca050ca1 2026-09-30 pred=1564120000 v10=null det=2026-09-01..2026-09-30 | Th này khách phải trả tiệm tổng cộng bnhiu, xau khi trừ tiền bớt và tiền thu máy cũ?
+new     p-phone-avgprice       014 q_d08785ea5577 2026-09-30 pred=11025908 v10=null det=2025-12-01..2025-12-31 | 12-2025 tiem ban dien thoai, tinh ca may moi lan may cu, trung binh moi may gia bao nhieu vay?
+new     p-phone-count          011 q_d99e832f3190 2026-07-31 pred=82 v10=null det=2025-07-01..2025-07-31 | Th7/2025 ban ra tat ca bao nhieu chiec dien thoai, ca may moi lan may cu?
+new     p-phone-count          014 q_3fb7bbc8ec8a 2026-09-30 pred=167 v10=null det=2025-08-01..2025-08-31 | Th8/2025 bán được bao nhiêu máy không tính phụ kiện?
+new     p-trade-pct            014 q_3a9665052018 2026-09-30 pred=4.6 v10=null det=2026-04-01..2026-04-30 | Đơn có thu lại máy cũ 4-2026 chiếm mấy % tổng đơn?
+new     p-trade-pct            014 q_603c21ebef86 2026-09-30 pred=3.81 v10=null det=2026-09-01..2026-09-30 | Th này bnhiu % đh có thu máy cũ của khách z?
+new     p-trade-sum            011 q_1040545087b6 2026-07-31 pred=55500000 v10=null det=2026-07-01..2026-07-31 | Thang nay tien thu may cu tru vao don cong lai la bao nhieu?
+new     p-trade-sum            011 q_650a53225054 2026-07-31 pred=31100000 v10=null det=2025-06-01..2025-06-30 | Tổng tiền thu mua máy cũ của khách 6-2025 là bao nhiêu?
+new     p-trade-sum            011 q_701bf339bd9e 2026-07-31 pred=49300000 v10=null det=2025-11-01..2025-11-30 | Tháng 11 năm 2025 tiền thu máy cũ đã trừ vào các đơn cộng lại được bnhiu?
+new     p-trade-sum            014 q_0b854610073b 2026-09-30 pred=36300000 v10=null det=2025-09-01..2025-09-30 | 9/2025 cộng các khoản tiền thu máy cũ trừ vào đơn, hết nhiêu tiền z?
+new     p-trade-sum            014 q_1019063a351e 2026-09-30 pred=54100000 v10=null det=2026-02-01..2026-02-28 | Tổng tiền thu máy cũ của khách 02/2026?
+new     p-trade-sum            014 q_86a32a09633a 2026-09-30 pred=117000000 v10=null det=2025-08-01..2025-08-31 | 8-2025 cộng tiền thu máy cũ của khách được bnhiu?
+new     p-used-count           011 q_df258c67efec 2026-07-31 pred=19 v10=null det=2026-04-01..2026-04-30 | Th4/2026 ban ra may chiec dien thoai cu?
+new     p-used-count           014 q_32b653051a42 2026-09-30 pred=59 v10=null det=2025-08-01..2025-08-31 | Máy cũ 8/25 bán đc mấy chiếc vậy?
+new     p-warr-count           014 q_5a9e0b8dce13 2026-09-30 pred=47 v10=null det=2026-01-01..2026-03-31 | Quý 1/2026 tiệm nhận bảo hành bnhiu lượt máy hả?
+new     p-warr-count           014 q_a883b37bc197 2026-09-30 pred=31 v10=null det=2025-10-01..2025-12-31 | Quý 4/2025 có mấy lượt khách đem máy tới bảo hành z?
+new     p-warr-pct             014 q_25af2ef67065 2026-09-30 pred=13.08 v10=null det=2026-07-01..2026-09-30 | Quý 3/2026 lượt bảo hành so với số máy bán đc chiếm bnhiu %?
+new     p-warr-sold-month      014 q_7c8c12f20aa2 2025-10-01 pred=5 v10=null det=2025-08-01..2025-08-31 | Máy bán ra tháng 8/2025, tới hnay có bao nhiêu máy đã mang lại bảo hành rồi?
+new     p-warr-sold-month      014 q_b2eb16844a32 2026-09-09 pred=5 v10=null det=2026-07-01..2026-07-31 | Tính đến hôm nay, bao nhiêu máy bán tháng 7/2026 đã được mang tới bảo hành ít nhất một lần?
+new     p-warr-top-model       014 q_917d6af4418e 2026-09-30 pred="Xiaomi Redmi Note 14" v10=null det=2026-04-01..2026-06-30 | e ơi check jùm, quý 2/2026 bên mik dòng máy nào kó nhìu lượt bảo hành nhứt á 🤔

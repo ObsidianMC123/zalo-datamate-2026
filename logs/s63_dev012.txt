@@ -1,0 +1,227 @@
+# Dữ liệu dev_012
+
+Sổ sửa xe chủ tiệm tự ghi trên Excel, mỗi tháng một sheet: mỗi dòng một lượt xe vào sửa (một phiếu), không ghi mã phiếu, không ghi tên khách. Ô Làm gì ghi mọi việc của phiếu. Tiền là tổng cả phiếu, không ghi tiền từng việc. File DanhSachTho.xlsx ghi họ tên, phần trăm hoa hồng các thợ; sổ ghi thợ theo tên gọi. Phiếu ghi chú bảo hành, Tiền 0: xe quay lại bảo hành việc của một phiếu trước, tiệm không thu tiền.
+
+## File
+- `SoSuaXe.xlsx` (xlsx)
+- `DanhSachTho.xlsx` (xlsx)
+
+## Cột trong `SoSuaXe.xlsx`
+- **Ngày**: ngày sửa
+- **Xe**: dòng xe và biển số ghi chung một ô
+- **Làm gì**: các việc đã làm cho xe, nhiều việc ghi chung một ô
+- **Thợ**: thợ làm phiếu, ghi tên gọi
+- **Tiền**: tổng tiền cả phiếu
+- **Ghi chú**: ghi chú
+
+## Cột trong `DanhSachTho.xlsx`
+- **Họ tên**: họ tên thợ
+- **Ngày vào làm**: ngày vào làm
+- **Hoa hồng (%)**: phần trăm hoa hồng của thợ, tính trên tổng Tiền các phiếu thợ làm trong tháng
+
+## Quy ước
+- Dữ liệu có đến hết 31/08/2026.
+##### DanhSachTho.xlsx
+== sheet Sheet1 rows 5
+   ['Họ tên', 'Ngày vào làm', 'Hoa hồng (%)']
+   ['Hà Loan Đạt', datetime.datetime(2023, 5, 29, 0, 0), 32]
+   ['Lương Chi Đức', datetime.datetime(2024, 9, 19, 0, 0), 25]
+   ['Đoàn Bảo Phúc', datetime.datetime(2024, 8, 4, 0, 0), 28]
+   ['Đàm Lan An', datetime.datetime(2023, 10, 3, 0, 0), 33]
+##### SoSuaXe.xlsx
+== sheet T7-2025 rows 405
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['01/07/2025', 'future 59B6-219.16', 'vệ sinh nồi', 'A.Đức', 120000]
+   ['1 thg 7 2025', 'wave alpha 50K2-994.07', 'bdtq + vs nồi', 'Đức', '270.000đ']
+   ['01/07/2025', 'Vario 50F1-334.29', 'bộ nhông xích + thay nước mát', 'a Đức', 440000]
+   ['1 thg 7 2025', 'Ex 59E1-603.87', 'bugi', 'a Đức', '65.000đ']
+   ['1 thg 7 2025', 'future 59F3-176.76', 'làm điện', 'Đức', 80000, 'hẹn chiều lấy']
+   ['1 thg 7 2025', 'Vario 72B2-643.38', 'bảo dưỡng xe', 'a Phúc', '150.000đ']
+   ['01/07/2025', 'shmode 61K5-628.79', 'thay nhớt Shell, vá xe', 'a Phúc', 165000]
+   ['01/07/2025', 'sirius 59U4-405.62', 'bdtq + bình GS', 'A.Phúc', '600.000đ']
+   ['1 thg 7 2025', 'Wave RSX 51D4-252.44', 'ruột, thay bóng đèn, vệ sinh nồi', 'Phúc', '255.000đ']
+   ['01/07/2025', 'Wave Alpha 59N9-950.06', 'rửa', 'Phúc', 30000]
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T8-2025 rows 453
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   [45870, 'grande 51L3-168.55', 'thay bugi + bdtq + nhớt hãng', 'a Đạt', '310.000đ', 'xe để lại qua đêm']
+   [45870, 'airblade 50F5-227.38', 'dây cu roa + nhớt láp + nhớt Honda', 'A.Đạt', '405.000đ']
+   ['1 thg 8 2025', 'Future 61N3-574.63', 'Shell 1L + thay nhớt Motul', 'Đạt', 415000]
+   ['01/08/2025', 'LEAD 61X4-678.10', 'bố trước, Shell 1L', 'Đạt', '220.000đ']
+   [45870, 'Vario 51T1-852.95', 'bu gi + bảo dưỡng + nhớt hãng + làm điện', 'a Đạt', '390.000đ']
+   [45870, 'Janus 59P6-607.66', 'làm nồi, nhớt Shell', 'Đạt', '260.000đ']
+   ['01/08/2025', 'airblade 59X6-277.75', 'ắc quy, bố thắng sau', 'A.Đạt', 520000]
+   ['1 thg 8 2025', 'Vision 110 59C7-128.96', 'ruột, nhớt Castrol Power1, cân sên, vệ sinh kim phun, vá ruột', 'a Đức', 395000]
+   ['1 thg 8 2025', 'vario 54X2-678.02', 'thay nhớt Shell, chỉnh sên', 'A.Đức', 160000]
+   [45870, 'vision 50B5-861.04', 'vs nồi, nước mát, rửa xe', 'A.Đức', 210000]
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T9-2025 rows 389
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['01/09/2025', 'sirius 51M2-125.32', 'thay nhớt + vá xe', 'a An', '120.000đ']
+   ['1 thg 9 2025', 'vision 72L7-223.37', 'vá ruột + bố trước + bố sau', 'A.An', '175.000đ']
+   ['1 thg 9 2025', 'Exciter 60T2-479.52', 'vs nồi + thay vỏ', 'a An', 456000]
+   ['1 thg 9 2025', 'Grande 61H2-326.44', 'bdtq', 'a An', '150.000đ']
+   [45901, 'Vision 72L6-336.83', 'Castrol, bdtq, thay nhớt láp', 'a An', 300000]
+   ['1 thg 9 2025', 'RSX 72B4-634.89', 'thay nhớt Shell, vá', 'An', '165.000đ', 'kiểm tra lại tuần sau']
+   ['01/09/2025', 'lead 72F8-607.86', 'nhớt hãng', 'A.An', 95000]
+   [45901, 'AB 72V7-708.41', 'ruột xe', 'Đạt', '80.000đ']
+   [45901, 'Lead 54S5-662.03', 'nhớt hãng, bdtq', 'Đạt', '245.000đ']
+   [45901, 'sirius 60L1-954.70', 'vs nồi + bố trước + nhớt hãng + má phanh sau', 'Đạt', 365000]
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T10-2025 rows 447
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['01/10/2025', 'LEAD 61H7-440.84', 'nhớt Honda, thay nhớt Castrol', 'Đức', '215.000đ']
+   [45931, 'Alpha 54T8-428.71', 'thay vỏ + bdtq', 'Đức', '486.000đ']
+   ['01/10/2025', 'AB 54P3-820.93', 'thay bugi, bố sau', 'Đức', '135.000đ']
+   ['01/10/2025', 'Alpha 59N7-354.93', 'bình GS + nhớt Motul ga', 'A.Đức', '585.000đ']
+   [45931, 'airblade 59C5-926.98', 'láp + thay nhớt Motul', 'a Đức', 165000]
+   ['1 thg 10 2025', 'Vision 110 60C3-510.79', 'vá xe', 'A.Đức', 25000]
+   ['1 thg 10 2025', 'wave rsx 59T7-222.73', 'vỏ Casumina + cân sên + vá xe', 'a Đức', '381.000đ']
+   [45931, 'lead 54E3-787.53', 'BD', 'Đức', '150.000đ']
+   [45931, 'Future 125 72T6-597.40', 'Castrol + rửa kim phun', 'a Phúc', 270000]
+   ['01/10/2025', 'Alpha 54M8-996.62', 'vệ sinh nồi + thay bình', 'A.Phúc', 690000]
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T11-2025 rows 438
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['1 thg 11 2025', 'AB 51U2-574.02', 'bố thắng trước, vá xe', 'Đạt', '105.000đ']
+   [45962, 'Alpha 61N1-806.33', 'đèn pha, vá ruột', 'a Đạt', 80000, 'xe để lại qua đêm']
+   [45962, 'Vision 110 59N7-633.33', 'bình + vá xe', 'Đạt', 475000]
+   ['1 thg 11 2025', 'AB 59M2-699.49', 'BD, nhớt hộp số', 'a Đạt', '180.000đ']
+   ['1 thg 11 2025', 'exciter 59V9-667.79', 'bảo dưỡng xe', 'A.Đạt', 150000]
+   ['1 thg 11 2025', 'Alpha 50D7-131.37', 'thay nhớt + ruột xe + rửa kim phun', 'Đạt', '325.000đ', 'kiểm tra lại tuần sau']
+   ['1 thg 11 2025', 'AB 50L4-844.38', 'nhớt Honda + thay lọc gió', 'Đạt', 189500]
+   ['01/11/2025', 'airblade 72M5-556.96', 'Castrol', 'a Đạt', 120000]
+   ['1 thg 11 2025', 'Ex 72K3-114.32', 'thay nhớt', 'A.Đạt', '95.000đ']
+   ['01/11/2025', 'Sirius FI 59V9-197.19', 'thay nhớt, NSD', 'A.Đạt', '475.000đ']
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T12-2025 rows 400
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['01/12/2025', 'Wave RSX 59N7-534.01', 'bố thắng trước', 'a Phúc', '80.000đ', 'xe để lại qua đêm']
+   ['1 thg 12 2025', 'exciter 51X2-652.38', 'bdtq', 'Phúc', 150000]
+   ['01/12/2025', 'Alpha 50S2-338.65', 'nhớt, Motul', 'A.Phúc', '230.000đ']
+   ['01/12/2025', 'SH mode 61N1-751.73', 'rửa xe, nhớt hãng, bdtq, vá xe', 'Phúc', '300.000đ']
+   ['01/12/2025', 'Future 50U4-509.15', 'nhớt Castrol Power1 + làm nồi', 'a Phúc', 240000]
+   [45992, 'vision 50F5-846.03', 'ruột', 'Phúc', '160.000đ']
+   ['1 thg 12 2025', 'AB 50T7-696.74', 'nhớt Shell, thay nhớt Motul', 'Phúc', '275.000đ']
+   ['1 thg 12 2025', 'LEAD 59G9-578.76', 'thay nhớt Castrol + bố sau', 'An', '190.000đ']
+   ['1 thg 12 2025', 'AB 61V1-102.07', 'cân sên', 'An', '20.000đ']
+   ['01/12/2025', 'vario 59G1-252.26', 'bố trước, lọc gió', 'A.An', '174.500đ']
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T1-2026 rows 424
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   [46023, 'Wave α 51S3-559.01', 'thay vỏ', 'A.Đức', '336.000đ']
+   [46023, 'LEAD 54G6-426.07', 'rửa kim phun, vá', 'A.Đức', '176.000đ']
+   ['01/01/2026', 'RSX 72C8-233.86', 'BD + sửa điện + nhớt', 'Đức', '490.000đ']
+   [46023, 'AB 50G1-417.07', 'thay nhớt Castrol, lọc gió', 'a Đức', 214500]
+   ['1 thg 1 2026', 'Air Blade 72F8-886.70', 'Motul, nhớt', 'A.Đức', 230000]
+   [46023, 'Vario 125 51P9-100.62', 'BD', 'a Đức', 149500]
+   [46023, 'Alpha 59E3-987.10', 'vs kim phun, vá', 'a Đức', '176.000đ', 'đã gọi khách']
+   ['01/01/2026', 'Alpha 60E4-777.14', 'BD + thay nhớt Castrol', 'Đức', '277.500đ']
+   ['1 thg 1 2026', 'Air Blade 51B2-410.28', 'bdtq + nhớt', 'a Phúc', 252500]
+   ['1 thg 1 2026', 'Sirius 50D2-155.28', 'thay nhớt Castrol + bảo dưỡng xe + nhớt + láp', 'a Phúc', 402500]
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T2-2026 rows 473
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['1 thg 2 2026', 'sirius 61B2-515.41', 'nhớt', 'A.Đạt', 95000]
+   ['1 thg 2 2026', 'Sirius 59N3-928.90', 'làm điện', 'A.Đạt', 80000]
+   ['1 thg 2 2026', 'Wave RSX 51L1-358.05', 'nhớt hãng', 'Đạt', '95.000đ']
+   ['1 thg 2 2026', 'Winner 50D6-883.65', 'Motul + bdtq', 'A.Đạt', 292500]
+   [46054, 'Air Blade 72S3-377.32', 'bố thắng trước', 'Đạt', '80.000đ']
+   ['01/02/2026', 'LEAD 51D8-873.47', 'ruột, bố thắng sau', 'A.Đạt', 154000]
+   [46054, 'vision 51B4-374.27', 'bdtq', 'Đạt', 157500]
+   ['1 thg 2 2026', 'Vision 110 50T7-262.77', 'rửa, Castrol, làm điện', 'a Đạt', '230.000đ']
+   ['1 thg 2 2026', 'Sirius 59U3-151.25', 'bugi', 'A.Đạt', 65000]
+   [46054, 'Exciter 59H4-415.22', 'nhớt láp', 'Đạt', '30.000đ', 'thay thêm nếu cần']
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T3-2026 rows 461
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['1 thg 3 2026', 'Sirius FI 60S4-802.46', 'bảo dưỡng, bu gi', 'Đạt', '295.500đ']
+   ['01/03/2026', 'wave alpha 59C9-434.79', 'nhớt', 'Đạt', '95.000đ']
+   ['01/03/2026', 'sirius 72X6-109.34', 'vỏ xe + bảo dưỡng + bố trước + thay lọc gió', 'A.Đạt', '676.000đ']
+   [46082, 'AB 59P8-676.80', 'Motul + thay ruột', 'A.Đạt', '219.000đ']
+   ['01/03/2026', 'AB 59P6-200.88', 'thay nhớt Castrol, ắc quy, ruột xe', 'A.Đạt', 760500]
+   ['01/03/2026', 'Vario 125 59C8-981.08', 'nhớt, nhớt Castrol', 'A.Đạt', '215.000đ']
+   ['01/03/2026', 'airblade 59V2-133.21', 'nhớt hộp số + vá xe', 'A.Đạt', 56000]
+   ['01/03/2026', 'AB 61F8-226.83', 'ắc quy, Castrol, thay nhớt', 'A.Đạt', 687500]
+   [46082, 'Sirius 59F2-131.89', 'vs kim phun', 'a Đức', 157500]
+   ['1 thg 3 2026', 'future 59S3-970.08', 'chỉnh sên + vệ sinh nồi', 'A.Đức', 146000]
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T4-2026 rows 406
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['01/04/2026', 'LEAD 59G4-721.13', 'curoa', 'a An', '280.000đ']
+   ['1 thg 4 2026', 'Wave α 50G1-441.69', 'nhớt Castrol Power1, thay nhớt, nhớt Motul ga', 'An', '350.000đ']
+   ['01/04/2026', 'vision 54V8-379.04', 'BD + nước làm mát + nhớt Castrol Power1 + bu gi', 'An', '410.500đ']
+   [46113, 'Alpha 59N7-650.66', 'vỏ Casumina + bố trước', 'An', '416.000đ']
+   ['1 thg 4 2026', 'Air Blade 72B7-889.06', 'thay nhớt + curoa', 'a An', '375.000đ']
+   [46113, 'Wave α 59C8-944.29', 'bình GS + tăng sên', 'An', 492500]
+   ['1 thg 4 2026', 'Lead 51X3-416.88', 'nhớt Shell', 'a An', '147.000đ']
+   ['01/04/2026', 'Future 125 59L9-714.43', 'nhớt Castrol Power1, cân sên, đèn pha, Shell 1L', 'A.An', 345000]
+   ['1 thg 4 2026', 'Wave RSX 59F7-409.11', 'má phanh sau', 'a Đạt', '70.000đ']
+   [46113, 'vision 59E8-393.29', 'nhớt Honda + vá', 'Đạt', 121000]
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T5-2026 rows 457
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['01/05/2026', 'Air Blade 50C5-913.97', 'đèn pha', 'A.Đức', 58000]
+   ['01/05/2026', 'Wave Alpha 50F5-847.70', 'láp, vệ sinh nồi', 'A.Đức', '156.000đ']
+   ['1 thg 5 2026', 'wave alpha 54B3-967.91', 'ruột xe', 'Đức', '84.000đ']
+   ['1 thg 5 2026', 'Future 60F5-624.79', 'nhớt hộp số', 'Phúc', '30.000đ']
+   ['1 thg 5 2026', 'Wave Alpha 50L2-605.05', 'bảo dưỡng, nhớt Shell', 'Phúc', '312.500đ']
+   ['01/05/2026', 'Wave RSX 59K1-128.84', 'vs nồi, tăng sên', 'a Phúc', '146.000đ']
+   [46143, 'Future 51E5-695.12', 'bố thắng trước + thay nhớt láp + bdtq', 'Phúc', 275500]
+   ['1 thg 5 2026', 'AB 59H7-749.63', 'lọc gió, thay bóng đèn, Shell 1L, rửa', 'Phúc', 329500]
+   ['1 thg 5 2026', 'Alpha 72B3-693.14', 'bảo dưỡng, Castrol, bố thắng sau', 'a Phúc', '355.500đ']
+   ['01/05/2026', 'Wave RSX 61T6-550.41', 'ắc quy + thay bóng đèn', 'a Phúc', '530.500đ']
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T6-2026 rows 450
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   [46174, 'janus 59C2-382.22', 'làm nồi', 'a Đạt', 126000]
+   ['01/06/2026', 'lead 50V8-550.07', 'vá, má phanh trước, rửa', 'Đạt', 136000]
+   [46174, 'Future 125 59L9-714.43', 'vs nồi', 'a Đạt', 126000]
+   ['1 thg 6 2026', 'Air Blade 72F8-886.70', 'rửa + má phanh trước + Shell 1L + vá', 'Đạt', '283.000đ']
+   ['01/06/2026', 'Wave RSX 59C9-448.52', 'bugi, Motul', 'A.Đạt', '200.000đ']
+   [46174, 'Janus 51S7-310.11', 'lọc gió + BD', 'A.Đạt', '260.000đ']
+   [46174, 'vision 51P1-525.77', 'thay ruột', 'Đạt', '84.000đ']
+   ['01/06/2026', 'winner 59V8-628.75', 'Castrol + bdtq', 'Đạt', 285500]
+   ['01/06/2026', 'Exciter 54V7-688.67', 'vs kim phun, nhớt Motul, láp', 'a Đức', 330500]
+   ['1 thg 6 2026', 'sirius 54T8-250.55', 'Castrol', 'a Đức', 120000]
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T7-2026 rows 443
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['01/07/2026', 'Vision 59X5-435.74', 'láp', 'a Phúc', '30.000đ']
+   ['01/07/2026', 'grande 61H2-326.44', 'bảo dưỡng + nhớt Castrol', 'A.Phúc', '285.500đ']
+   [46204, 'Ex 59X6-248.83', 'thay bóng đèn, BD, vá xe', 'A.Phúc', 249500, 'kiểm tra lại tuần sau']
+   ['1 thg 7 2026', 'Ex 51M8-504.38', 'láp + Castrol', 'a Phúc', '180.000đ']
+   ['01/07/2026', 'Vision 51B6-895.75', 'rửa, nước mát', 'Phúc', '90.000đ']
+   [46204, 'RSX 61P9-440.00', 'bảo dưỡng xe', 'Phúc', '165.500đ']
+   ['1 thg 7 2026', 'Winner X 72G5-325.45', 'BD + vá xe', 'a Phúc', '191.500đ', 'xe để lại qua đêm']
+   [46204, 'Alpha 59M4-915.28', 'BD + má phanh trước', 'a An', 245500]
+   ['01/07/2026', 'Vision 72L3-846.16', 'bố thắng sau, vá', 'An', '166.000đ']
+   [46204, 'Air Blade 60F9-563.85', 'bdtq', 'A.An', '165.500đ']
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T8-2026 rows 460
+   [None]
+   ['Ngày', 'Xe', 'Làm gì', 'Thợ', 'Tiền', 'Ghi chú']
+   ['1 thg 8 2026', 'Vision 110 72B9-225.05', 'làm nồi, rửa, má phanh sau', 'Đức', '226.000đ']
+   ['01/08/2026', 'Lead 61F2-542.23', 'bu gi', 'Đức', 65000]
+   [46235, 'future 59P6-377.22', 'bdtq', 'Đức', '165.500đ']
+   [46235, 'Ex 50K3-228.80', 'má phanh trước', 'a Đức', '80.000đ']
+   ['1 thg 8 2026', 'lead 72T6-963.19', 'Motul', 'A.Đức', '135.000đ']
+   ['01/08/2026', 'vario 54T2-307.50', 'thay ruột', 'A.Đức', 84000]
+   [46235, 'AB 51G3-837.26', 'vá', 'Đức', '26.000đ']
+   [46235, 'Vision 54B1-462.77', 'rửa', 'A.Đức', '30.000đ']
+   [46235, 'lead 59N1-159.41', 'rửa', 'Đức', '30.000đ']
+   [46235, 'Wave Alpha 59E3-987.10', 'má phanh sau + nước làm mát', 'a Phúc', '130.000đ']
+   ...last ('Ghi chú: tiền tính bằng đồng',)

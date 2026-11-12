@@ -1,0 +1,38 @@
+questions considered 550
+typo:most-frequent-customer {'public': 1}
+typo:products-min-orders {'public': 1}
+typo:revenue             {'public': 1}
+x-cust-min-orders        {'public': 11}
+x-revenue                {'public': 8}
+x-top-spender            {'public': 1}
+x-unit-qty               {'public': 6}
+TOTAL {'public': 29}
+public  typo:most-frequent-customer 001 pred="Đoàn Bảo Thu" gold=null(None) det=SELECT COALESCE(c.name,o.custo | thang 9 2025 ai la khach mua nhieu lan nhat dem theo so don
+public  typo:products-min-orders 008 pred=11 gold=null(None) det=SELECT COUNT(*) FROM (SELECT l | thang 4 2025 co may mat hang duoc mua o tu 157 don khac nhau tro len
+public  typo:revenue         008 pred=949477000 gold=null(None) det=SELECT (SELECT COALESCE(SUM(o. | thang nay nv001 ban duoc bao nhieu tien
+public  x-cust-min-orders    001 pred=171 gold=null(None) det=ge3 | thang 4 2025 bao nhieu khach mua tu 3 don hang tro len
+public  x-cust-min-orders    001 pred=85 gold=null(None) det=ge5 | thang 10 2025 co may khach mua tu 5 don tro len
+public  x-cust-min-orders    003 pred=103 gold=null(None) det=ge9 | co bao nhieu khach mua tu 9 don tro len trong thang 12 2025
+public  x-cust-min-orders    003 pred=52 gold=null(None) det=ge11 | thang 7 2025 cua hang co may khach mua tu 11 don tro len
+public  x-cust-min-orders    004 pred=48 gold=null(None) det=ge4 | bao nhieu khach mua it nhat 4 don trong thang 10 2025
+public  x-cust-min-orders    004 pred=52 gold=null(None) det=ge4 | thang 8 2025 co bao nhieu khach mua tu 4 don tro len
+public  x-cust-min-orders    005 pred=87 gold=null(None) det=ge6 | thang 3 2025 bao nhieu khach mua it nhat 6 don
+public  x-cust-min-orders    005 pred=92 gold=null(None) det=ge6 | thang 12 2025 co may khach mua tu 6 don tro len
+public  x-cust-min-orders    006 pred=197 gold=null(None) det=ge4 | thang 02 2026 co may khach mua tu 4 don tro len
+public  x-cust-min-orders    008 pred=4 gold=null(None) det=ge8 | thang 10 2025 co may khach mua tu 8 don tro len
+public  x-cust-min-orders    008 pred=4 gold=null(None) det=ge8 | thang 11 2025 bao nhieu khach mua tu 8 don tro len
+public  x-revenue            001 pred=282622500 gold=null(None) det=2025-12-01..2025-12-31 | thang 12 2025 cua hang ban duoc tong cong bao nhieu tien
+public  x-revenue            007 pred=2568866500 gold=null(None) det=2025-07-01..2025-09-30 | quy 3 nam 2025 cua hang ban duoc tong cong bao nhieu tien
+public  x-revenue            008 pred=1186091500 gold=null(None) det=2025-08-01..2025-08-31 | ca thang 8 2025 cua hang ban duoc tong cong bao nhieu tien
+public  x-revenue            010 pred=20023000 gold=null(None) det=2025-05-19..2025-05-19 | hom nay cua hang ban duoc tong nhieu tien
+public  x-revenue            011 pred=897850000 gold=null(None) det=2025-07-01..2025-07-31 | cua hang ban thang 7 2025 duoc tong cong bao nhieu tien
+public  x-revenue            012 pred=91808000 gold=null(None) det=2025-11-01..2025-11-30 | thang 11 2025 cua hang ban tong cong duoc bao nhieu tien
+public  x-revenue            013 pred=429012000 gold=null(None) det=2026-06-01..2026-06-30 | thang 6 2026 cua hang ban duoc tong cong bao nhieu tien
+public  x-revenue            014 pred=3148004000 gold=null(None) det=2026-01-01..2026-02-20 | tu dau nam ban duoc tong cong bao nhieu tien
+public  x-top-spender        010 pred="Trịnh Quang Nhung" gold=null(None) det=2026-05-01..2026-05-31 | khach nao chi nhieu tien nhat cho cua hang trong thang 5 2026
+public  x-unit-qty           003 pred=1288 gold=null(None) det=ly | 7 ngay gan nhat cua hang ban ra duoc bao nhieu ly
+public  x-unit-qty           003 pred=5880 gold=null(None) det=ly | 30 ngay gan nhat cua hang ban duoc tat ca bao nhieu ly
+public  x-unit-qty           008 pred=1581 gold=null(None) det=dia | tuan nay cua hang ban duoc bao nhieu dia
+public  x-unit-qty           008 pred=1708 gold=null(None) det=dia | tuan truoc cua hang ban duoc may dia
+public  x-unit-qty           010 pred=20 gold=null(None) det=goi | hom qua ban duoc bao nhieu goi tinh tat ca mat hang ban theo goi
+public  x-unit-qty           010 pred=38 gold=null(None) det=goi | hom qua ban duoc may goi

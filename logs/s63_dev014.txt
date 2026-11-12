@@ -1,0 +1,222 @@
+# Dữ liệu dev_014
+
+Cửa hàng điện thoại gửi các sổ tự ghi trên Excel (mục File): sổ bán hàng (sheet `Ghi tắt` và mỗi tháng một sheet) và các sổ phụ: sổ thu máy cũ một file; sổ nợ, sổ góp, sổ bảo hành chung một file, mỗi sổ một sheet. Các sổ nối với nhau qua số thứ tự đơn trong sổ bán, IMEI và tên, số điện thoại của khách.
+
+## File
+- `SoBanHang.xlsx` (xlsx)
+- `ThuMayCu.xlsx` (xlsx)
+- `SoNo.xlsx` (xlsx)
+
+## Quy ước
+- Dữ liệu có đến hết 30/09/2026.
+- **Đơn**: các dòng cùng **STT** là một đơn; khách, bớt, khách trả, ghi chú của đơn lặp lại ở mọi dòng của đơn.
+- **Đơn khách trả lại**: **Ghi chú** của đơn ghi khách trả lại.
+- **Tiền khách trả**: **Khách trả** là số tiền khách trả cho cả đơn (không phải của dòng), đã bớt và đã trừ tiền thu máy cũ; ô bớt, thu máy cũ để trống là không có khoản đó.
+- **Ghi tắt, loại hàng**: sheet `Ghi tắt` cho tên đầy đủ và loại hàng (máy mới, máy cũ, phụ kiện) của từng cách ghi tắt. Máy có IMEI (**IMEI**), phụ kiện không.
+- **Thu máy cũ**: sổ thu máy cũ ghi máy khách đưa, giá thu (**Giá thu**) trừ vào tiền đơn có số thứ tự **Trừ vào (STT sổ bán)** ở sổ bán; **Khách trả** ở sổ bán đã trừ khoản này.
+- **Sổ nợ**: chỉ đơn khách còn nợ sau lúc mua, trừ đơn trả góp (ở sổ góp). Dòng đầu mỗi đơn ghi ngày mua, khách, **Nợ** là số còn nợ sau khi trả lúc mua. Các lần khách trả sau đó ghi ở **Đã trả**, **Ngày trả**: lần đầu ngay ở dòng đầu đơn, mỗi lần sau một dòng riêng. **Ghi chú** ghi số thứ tự đơn ở sổ bán. Đơn ghi nợ vẫn ghi đủ ở sổ bán, **Khách trả** là tiền cả đơn.
+- **Sổ góp**: mỗi đơn trả góp có dòng đầu ghi ngày mua, số thứ tự đơn ở sổ bán, khách, máy, **Giá** là tiền cả đơn, **Trả trước** là tiền trả lúc mua, còn lại chia đều **Số kỳ** kỳ, mỗi kỳ **Góp/tháng**. Kỳ thứ nhất có hạn vào ngày **Hạn góp (ngày)** của tháng ngay sau tháng mua, hạn kỳ sau là cùng ngày tháng kế tiếp. Mỗi lần khách góp ghi **Ngày góp**, **Đã góp**: lần đầu ở dòng đầu đơn, mỗi lần sau một dòng có **STT**. Đơn trả góp vẫn ghi đủ giá ở sổ bán.
+- **Sổ bảo hành**: mỗi lần khách mang máy tới bảo hành một dòng (**Ngày nhận**), máy nhận theo **IMEI**; một máy có thể tới nhiều lần. **Máy** ghi dòng máy (không ghi dung lượng, màu; máy mới và máy cũ cùng dòng ghi như nhau). Bảo hành không thu tiền, không phải đơn bán.
+##### SoBanHang.xlsx
+== sheet Ghi tắt rows 60
+   ['Ghi tắt', 'Tên hàng', 'Loại']
+   ['Cáp C', 'Cáp Type-C 1m', 'phụ kiện']
+   ['Cáp C-L', 'Cáp Type-C sang Lightning 1m', 'phụ kiện']
+   ['Sạc 20W', 'Củ sạc nhanh 20W Type-C', 'phụ kiện']
+   ['Sạc 25W SS', 'Củ sạc nhanh 25W Samsung', 'phụ kiện']
+   ['Dây đeo', 'Dây đeo điện thoại', 'phụ kiện']
+   ['Giá đỡ', 'Giá đỡ điện thoại để bàn', 'phụ kiện']
+   ['CL 9D', 'Kính cường lực 9D', 'phụ kiện']
+   ...last ('Ốp trong', 'Ốp lưng trong suốt', 'phụ kiện')
+== sheet T7-2025 rows 638
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   [45839, 1, 'Triệu Linh An 0327988481', 'IP16 128 đen', '358841973775088', 1, '19tr990', '19.990.000đ', 10000, '20.100.000đ']
+   [45839, 1, 'Triệu Linh An - 0327 988 481', 'Ốp lưng silicon iPhone', None, 1, '120k', 120000, 10000, '20,1tr']
+   [45839, 2, 'Bùi Khoa Hoàng 0701076413', 'Ốp trong', None, 1, '80.000đ', 80000, None, '80.000đ']
+   ['01/07/2025', 3, 'lẻ', 'CL 9D', None, 1, '100k', '100.000đ', '10.000đ', '540.000đ']
+   ['01/07/2025', 3, 'lẻ', 'Tai nghe BT', None, 1, '450k', '450.000đ', '10.000đ', '540k']
+   ['01/07/2025', 4, 'Châu Hằng Hùng - 0932 225 622', 'Ốp trong', None, 1, '80.000đ', 80000, 70000, '19300k']
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T8-2025 rows 719
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   [45870, 378, 'Trần Hương Mai (0908995064)', 'Miếng dán lưng PPF', None, 1, 70000, 70000, '10.000đ', 560000]
+   ['01/08/2025', 378, 'Trần Hương Mai 0908995064', 'Sạc 20W', None, 2, '250k', 500000, 10000, 560000]
+   ['01/08/2025', 379, 'Kiều Hoa Hồng (0919703447)', 'Ốp lưng silicon iPhone', None, 1, 120000, 120000, 110000, '16,5tr']
+   ['01/08/2025', 379, 'Kiều Hoa Hồng - 0919 703 447', 'IP15 128 xanh', '352628764420750', 1, '16490k', 16490000, '110.000đ', 16500000]
+   [45870, 380, 'Ngô Anh Dũng - 0902 205 789', 'Pin DP 20k', None, 1, 590000, '590.000đ', 10000, 580000]
+   ['01/08/2025', 381, 'khách lẻ', 'Ốp trong', None, 1, '80k', 80000, None, 80000]
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T9-2025 rows 627
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   ['01/09/2025', 814, 'lẻ', 'Thẻ nhớ microSD 64GB', None, 1, 160000, 160000, None, 160000]
+   ['01/09/2025', 815, 'Tống Bích Hoa (0906849000)', 'IP13 128 trắng', '357704596492997', 1, '11.990.000đ', 11990000, 10000, 12160000]
+   ['01/09/2025', 815, 'Tống Bích Hoa - 0906 849 000', 'Kính cường lực chống nhìn trộm', None, 1, '180k', '180.000đ', '10.000đ', '12160k']
+   [45901, 816, 'Quách Hoa Hải (0986031932)', 'Pin DP 10k', None, 1, 390000, '390k', '10.000đ', '380k']
+   ['01/09/2025', 817, 'lẻ', 'Pin DP 10k', None, 1, '390.000đ', 390000, '10.000đ', 630000]
+   [45901, 817, 'lẻ', 'Củ sạc nhanh 20W Type-C', None, 1, 250000, '250.000đ', '10.000đ', '630.000đ']
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T10-2025 rows 631
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   ['01/10/2025', 1208, 'Phùng Lan Trung (0989358811)', 'CL 9D', None, 1, 100000, 100000, None, '220.000đ']
+   ['01/10/2025', 1208, 'Phùng Lan Trung - 0989 358 811', 'ỐP SILICON IP', None, 1, '120.000đ', '120.000đ', None, '220.000đ']
+   [45931, 1209, 'Đàm Minh Ngân 0328612829', 'Sạc 20W', None, 1, 250000, '250.000đ', None, '250.000đ']
+   ['01/10/2025', 1210, 'Tô Lan Trang 0916250622', 'Tai nghe dây', None, 1, 90000, '90.000đ', None, 90000]
+   ['01/10/2025', 1211, 'kl', 'Củ sạc nhanh 25W Samsung', None, 1, 290000, '290.000đ', 10000, 430000]
+   ['01/10/2025', 1211, 'kl', 'Ốp chống sốc SS', None, 1, '150.000đ', '150.000đ', 10000, 430000]
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T11-2025 rows 694
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   [45962, 1606, 'kl', 'Kính cường lực 9D', None, 2, '100.000đ', 200000, None, '200.000đ']
+   [45962, 1607, 'kl', 'Cáp C', None, 1, '90k', '90.000đ', None, '90.000đ']
+   ['01/11/2025', 1608, 'Khách lẻ', 'Dây đeo điện thoại', None, 1, 40000, 40000, None, '40.000đ']
+   [45962, 1609, 'Nghiêm Hạnh Hằng - 0796 308 488', 'Ốp silicon IP', None, 1, '120k', 120000, 20000, 2800000]
+   ['01/11/2025', 1609, 'Nghiêm Hạnh Hằng (0796308488)', 'RN12 128 cũ', '356926131791150', 1, 2700000, 2700000, '20.000đ', '2.800.000đ']
+   [45962, 1610, 'lẻ', 'Cap C-L', None, 2, 150000, 300000, '10.000đ', '290.000đ']
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T12-2025 rows 685
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   ['01/12/2025', 2043, 'Dương Sơn Anh (0325258544)', 'IP16PM 256 đen', '352269387291755 / 352276232122457', 2, '30tr990', '61tr980', '80.000đ', '61900k']
+   [45992, 2044, 'Huỳnh Ngọc Quang (0796035871)', 'IPXSM 64 cũ', '357831936960100', 1, '3tr900', '3tr900', 10000, '4tr180']
+   ['01/12/2025', 2044, 'Huỳnh Ngọc Quang (0796035871)', 'Sạc 25W SS', None, 1, '290.000đ', '290.000đ', 10000, '4tr180']
+   ['01/12/2025', 2045, 'kl', 'Đế sạc không dây MagSafe', None, 1, '550.000đ', 550000, 10000, '660.000đ']
+   [45992, 2045, 'kl', 'Ốp silicon IP', None, 1, 120000, '120k', '10.000đ', '660k']
+   ['01/12/2025', 2046, 'Đàm Quang Hà - 0797 816 713', 'Pin DP 10k', None, 1, '390.000đ', 390000, '10.000đ', 790000]
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T1-2026 rows 718
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   ['01/01/2026', 2462, 'lẻ', 'Dán PPF', None, 1, '70k', '70.000đ', None, '70.000đ']
+   [46023, 2463, 'khách lẻ', 'Pin DP 20k', None, 1, 590000, '590.000đ', '10k', '680k']
+   [46023, 2463, 'khách lẻ', 'CL 9D', None, 1, '100.000đ', '100.000đ', '10.000đ', '680.000đ']
+   [46023, 2464, 'khách lẻ', 'Sạc 20W', None, 1, '250.000đ', '250.000đ', None, '250.000đ']
+   ['01/01/2026', 2465, 'Huỳnh Ngọc Thu (0916169216)', 'Cáp C', None, 2, 90000, '180.000đ', None, '180.000đ']
+   ['01/01/2026', 2466, 'Trịnh Hương Thảo 0700993812', 'CL 9D', None, 1, '100k', '100.000đ', '10.000đ', '10tr650']
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T2-2026 rows 847
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   ['01/02/2026', 2899, 'kl', 'Dây đeo', None, 1, '40.000đ', 40000, None, '40.000đ']
+   ['01/02/2026', 2900, 'lẻ', 'Dán PPF', None, 1, 70000, '70.000đ', None, 70000]
+   ['01/02/2026', 2901, 'Trần Hương Mai 0908995064', 'CL 9D', None, 1, '100.000đ', '100.000đ', None, 100000]
+   ['01/02/2026', 2902, 'Huỳnh Nam Cường - 0796 571 544', 'Tai nghe dây', None, 1, 90000, '90.000đ', '13k', '257.000đ']
+   [46054, 2902, 'Huỳnh Nam Cường - 0796 571 544', 'CL chống nhìn trộm', None, 1, '180k', '180.000đ', 13000, '257.000đ']
+   ['01/02/2026', 2903, 'NGÔ LAN CHÂU - 0327 177 955', 'Ốp chống sốc SS', None, 1, 150000, 150000, '10k', '9.597.500đ']
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T3-2026 rows 638
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   [46082, 3415, 'Khách lẻ', 'Cáp Type-C sang Lightning 1m', None, 2, '157.500đ', 315000, 10000, '305.000đ']
+   ['01/03/2026', 3416, 'Tạ An Đức (0989713791)', 'IP15 128 xanh', '357194060663630', 1, '16.490.000đ', 16490000, '10k', 16720000]
+   ['01/03/2026', 3416, 'Tạ An Đức (0989713791)', 'ỐP SILICON IP', None, 2, '120k', 240000, 10000, 16720000]
+   ['01/03/2026', 3417, 'khách lẻ', 'CL chống nhìn trộm', None, 1, '180.000đ', '180.000đ', None, '250k']
+   [46082, 3417, 'khách lẻ', 'Dán PPF', None, 1, '70k', '70.000đ', None, '250.000đ']
+   ['01/03/2026', 3418, 'Hà Ngân Phong (0904415683)', 'Reno13F 256 tím', '357068159852264', 1, '9,29tr', 9290000, '10.000đ', 9437500]
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T4-2026 rows 642
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   [46113, 3816, 'Trịnh Thắng Hoa - 0323 725 649', 'Sạc MagSafe', None, 1, '550.000đ', '550.000đ', '10k', '540k']
+   ['01/04/2026', 3817, 'Khách lẻ', 'Tai nghe dây', None, 1, '90.000đ', '90.000đ', None, 90000]
+   [46113, 3818, 'Đoàn Phúc Hiếu 0917760104', 'Sạc 20W', None, 1, 250000, 250000, 10000, 690000]
+   ['01/04/2026', 3818, 'Đoàn Phúc Hiếu - 0917 760 104', 'Tai nghe BT', None, 1, '450.000đ', '450.000đ', '10.000đ', '690.000đ']
+   [46113, 3819, 'Đinh Hồng Quân 0329428269', 'Sạc 25W SS', None, 1, '290k', 290000, '10k', '360.000đ']
+   [46113, 3819, 'Đinh Hồng Quân (0329428269)', 'Ốp trong', None, 1, 80000, 80000, '10.000đ', 360000]
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T5-2026 rows 738
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   [46143, 4209, 'Nguyễn Thắng Châu - 0938 835 539', 'IP12 64 CŨ', '358117143254530', 1, 6300000, '6.300.000đ', '10.000đ', '3090k']
+   ['01/05/2026', 4210, 'Diệp Hải Phương - 0322 942 195', 'Ốp chống sốc SS', None, 1, '150.000đ', '150k', '60.000đ', '13.200.000đ']
+   [46143, 4210, 'Diệp Hải Phương (0322942195)', 'Mi14T 256 xám', '359946479709587', 1, '12.990.000đ', '12,99tr', '60k', '13,2tr']
+   ['01/05/2026', 4210, 'Diệp Hải Phương - 0322 942 195', 'Ốp silicon IP', None, 1, '120.000đ', '120.000đ', '60k', '13,2tr']
+   [46143, 4211, 'khách lẻ', 'Kính cường lực 9D', None, 1, '100k', '100k', None, 100000]
+   [46143, 4212, 'Dao Giang Mai - 0792 945 822', 'Tai nghe dây', None, 1, 90000, '90.000đ', None, '90.000đ']
+   ...last ('Ghi chú: tiền tính bằng đồng',)
+== sheet T6-2026 rows 653
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   ['01/06/2026', 4653, 'kl', 'CL chống nhìn trộm', None, 1, '180k', 180000, None, '180.000đ']
+   [46174, 4654, 'Lương Khánh Nam (0791683655)', 'Ốp lưng silicon iPhone', None, 1, '120.000đ', 120000, None, '120k']
+   [46174, 4655, 'La Sơn Hoa - 0359 697 991', 'Pin DP 10k', None, 1, '390k', '390.000đ', '10.000đ', 380000]
+   [46174, 4656, 'lẻ', 'Sạc 25W SS', None, 1, '290.000đ', '290k', '10.000đ', '530k']
+   [46174, 4656, 'lẻ', 'Sạc 20W', None, 1, 250000, '250k', 10000, '530.000đ']
+   ['01/06/2026', 4657, 'Từ Anh Giang 0354889365', 'Dây đeo', None, 1, '42.000đ', '42.000đ', None, 42000]
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T7-2026 rows 738
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   ['01/07/2026', 5053, 'Hà Linh Nhung 0797032377', 'CL 9D', None, 1, '105.000đ', 105000, 5000, '100k']
+   ['01/07/2026', 5054, 'Khách lẻ', 'Sạc MagSafe', None, 2, '550.000đ', '1,1tr', '10.000đ', '1tr090']
+   ['01/07/2026', 5055, 'Khách lẻ', 'Cáp C', None, 1, '90.000đ', '90.000đ', None, '195.000đ']
+   [46204, 5055, 'Khách lẻ', 'CL 9D', None, 1, '105.000đ', 105000, None, '195.000đ']
+   [46204, 5056, 'Lý An Dũng (0320831773)', 'Samsung Galaxy S24 FE 128GB Xanh Dương', '355215139778620', 1, 12490000, '12490k', '90.000đ', 10300000]
+   ['01/07/2026', 5056, 'Lý An Dũng - 0320 831 773', 'Op silicon IP', None, 1, '120k', 120000, '90k', '10tr300']
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T8-2026 rows 685
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   ['01/08/2026', 5505, 'Cao Đạt Hải - 0352 309 029', 'Cáp C', None, 1, '90.000đ', 90000, 10000, '335k']
+   [46235, 5505, 'Cao Đạt Hải - 0352 309 029', 'CL 9D', None, 1, 105000, 105000, 10000, '335k']
+   ['01/08/2026', 5505, 'Cao Đạt Hải 0352309029', 'Ốp  lưng chống sốc Samsung', None, 1, '150.000đ', '150.000đ', '10.000đ', '335k']
+   [46235, 5506, 'Đinh Duy Hoàng 0709742617', 'Dán PPF', None, 1, '70.000đ', '70.000đ', None, '70k']
+   ['01/08/2026', 5507, 'lẻ', 'Pin sạc dự phòng 10000mAh', None, 1, '390.000đ', 390000, 10000, 380000]
+   ['01/08/2026', 5508, 'Đinh Duy Hoàng - 0709 742 617', 'OP A18 64 xanh', '352421452951876', 1, '3.139.500đ', '3.139.500đ', 39500, '3,1tr']
+   ...last ('Ghi chú: số liệu ghi tay',)
+== sheet T9-2026 rows 698
+   [None]
+   ['Ngày', 'STT', 'Khách', 'Hàng', 'IMEI', 'SL', 'Giá', 'Thành tiền', 'Bớt', 'Khách trả', 'Ghi chú']
+   [46266, 5914, 'Trịnh Hải Ngọc (0354728959)', 'CL 9D', None, 1, 105000, 105000, None, 105000]
+   ['01/09/2026', 5915, 'Bùi Đạt Tâm - 0905 123 498', 'Cáp C', None, 1, '90.000đ', 90000, None, '90k']
+   [46266, 5916, 'Doãn Đạt Hằng - 0911 803 238', 'CL 9D', None, 1, '105.000đ', 105000, None, 225000]
+   [46266, 5916, 'Doãn Đạt Hằng (0911803238)', 'Ốp silicon IP', None, 1, '120k', '120k', None, '225.000đ']
+   ['01/09/2026', 5917, 'Vương Trung Duy 0937283227', 'Cáp C', None, 1, '90.000đ', 90000, '26k', '419k']
+   ['01/09/2026', 5917, 'VƯƠNG TRUNG DUY - 0937 283 227', 'Sạc 20W', None, 1, 250000, '250.000đ', '26.000đ', 419000]
+   ...last ('Ghi chú: số liệu ghi tay',)
+##### SoNo.xlsx
+== sheet Sổ nợ rows 338
+   ['Ngày', 'Khách', 'SĐT', 'Nợ', 'Đã trả', 'Ngày trả', 'Ghi chú']
+   ['02/07/2025', 'Quách Cường Lan', '0909377857', '270k', '270k', '30/07/2025', 'STT 26']
+   [45841, 'Giang Quân An', '0359938682', '240.000đ', '80k', '17/07/2025', 'STT 34']
+   [None, None, None, None, '80k', 45863, 'STT 34']
+   [None, None, None, None, '80.000đ', '02/08/2025', 'STT 34']
+   [45844, 'Đoàn Châu Quân', '0795956685', '28.970.000đ', '9.656.666đ', '12/07/2025', 'STT 70']
+   [None, None, None, None, '9.656.666đ', 45859, 'STT 70']
+   [None, None, None, None, '9.656.668đ', 45867, 'STT 70']
+   ...last (46295, 'Chung Bình Loan', '0324441460', '4.730.000đ', None, None, 'STT 6324')
+== sheet Trả góp rows 1156
+   ['Ngày', 'STT', 'Khách', 'SĐT', 'Máy', 'Giá', 'Trả trước', 'Số kỳ', 'Góp/tháng', 'Hạn góp (ngày)', 'Ngày góp', 'Đã góp']
+   [45841, 33, 'Đinh Mai Hoa', '0988028309', 'iPhone 16 128GB Đen', '19.980.000đ', '4,38tr', 6, '2.600.000đ', 3, '05/08/2025', '2,6tr']
+   [None, 33, None, None, None, None, None, None, None, None, '03/09/2025', '2,6tr']
+   [None, 33, None, None, None, None, None, None, None, None, 45937, '2.600.000đ']
+   [None, 33, None, None, None, None, None, None, None, None, '05/11/2025', '2.600.000đ']
+   [None, 33, None, None, None, None, None, None, None, None, 45996, '2,6tr']
+   [None, 33, None, None, None, None, None, None, None, None, 46022, '2.600.000đ']
+   ['04/07/2025', 54, 'Hồ Hạnh Hồng', '0986043312', 'Xiaomi Redmi 14C 128GB Xanh', '3,9tr', '1200k', 3, '900k', 4, 45870, '900.000đ']
+   ...last ('30/09/2026', 6323, 'Thân Minh Phúc', '0982477206', 'iPhone 12 Pro 128GB cũ 97%', '8100k', '3300k', 12, '400.000đ', 28)
+== sheet Bảo hành rows 193
+   ['Ngày nhận', 'Khách', 'SĐT', 'Máy', 'IMEI', 'Ngày mua', 'Lỗi', 'Xử lý']
+   [45860, 'Phan Trung Hoàng', '0703695348', 'Xiaomi Redmi Note 14', '353862268796170', '03/07/2025', 'màn hình sọc', 'thay linh kiện']
+   ['11/08/2025', 'Thân Bình Hiếu', '0324923706', 'iPhone 15', '356354004843729', '03/08/2025', 'màn hình sọc', 'đổi máy khác']
+   [45882, 'Hoàng Hùng Hoàng', '0327519549', 'iPhone 15', '358208076832937', '06/08/2025', 'pin tụt nhanh', 'sửa tại tiệm']
+   ['26/08/2025', 'Phạm Hằng Huy', '0702584679', 'iPhone 13 Pro Max', '353504251861674', '04/08/2025', 'không nhận sạc', 'sửa tại tiệm']
+   [45900, 'Tạ Nhung Hạnh', '0705529589', 'iPhone 16 Pro', '352464310300340', 45864, 'treo logo', 'sửa tại tiệm']
+   [45903, 'Hồ Hoàng Khánh', '0795628846', 'Samsung Galaxy S25 Ultra', '355905236706801', 45883, 'nóng máy', 'thay linh kiện']
+   [45905, 'Kiều Nam Dương', '0936528991', 'iPhone 16 Pro Max', '356711708579794', 45840, 'không nhận sạc', 'sửa tại tiệm']
+   ...last ('29/09/2026', 'Võ Loan Lan', '0799688856', 'iPhone 13', '357029046800346', '25/09/2026', 'màn hình sọc', 'thay linh kiện')
+##### ThuMayCu.xlsx
+== sheet Sheet1 rows 301
+   ['Ngày', 'Khách', 'SĐT', 'Máy thu', 'Tình trạng', 'IMEI', 'Giá thu', 'Trừ vào (STT sổ bán)']
+   [45841, 'Trần Phương Hồng', '0973495724', 'Samsung Galaxy A32', 'trầy nhẹ', '354987866187974', '1.200.000đ', 30]
+   ['04/07/2025', 'Triệu Linh An', '0327988481', 'Samsung Galaxy S21', 'bể kính lưng', '357656628792010', '3000k', 53]
+   ['05/07/2025', 'Bùi Châu Ngọc', '0791558407', 'iPhone 11 64GB', 'đẹp 99%', '359403787348310', '3.000.000đ', 63]
+   [45844, 'Kiều Hằng Khoa', '0983609358', 'Samsung Galaxy S22 Ultra', 'màn ám', '353813372359843', '9200k', 77]
+   [45845, 'Lưu Huy Trang', '0709624293', 'Xiaomi Redmi Note 11', 'móp cạnh', '356625486278017', '1,7tr', 102]
+   ['08/07/2025', 'Dương Minh Hà', '0905768007', 'Samsung Galaxy S21', 'bể kính lưng', '354988711680668', '3100k', 107]
+   ['08/07/2025', 'Đàm Minh Ngân', '0328612829', 'OPPO A57', 'trầy nhẹ', '356051970701895', '1,5tr', 110]
+   ...last ('30/09/2026', 'Trần Linh Nam', '0322054349', 'iPhone X 64GB', 'móp cạnh', '354053726528764', '2,3tr', 6327)

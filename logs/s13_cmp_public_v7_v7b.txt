@@ -1,0 +1,30 @@
+public_v7.jsonl -> public_v7b.jsonl: answered 477 -> 503
+cau cu bi DOI dap an: 0 []
+cau cu bi BO: 0 []
+cau MOI tra loi: 26 {'customer-repeat-rate': 17, 'most-frequent-customer': 7, 'payment-share': 1, 'sales-channel-revenue': 1}
+customer-repeat-rate 01 69.31                                              | trong khach mua th7 2025 may mua tu 3 dh tro len
+customer-repeat-rate 01 25.26                                              | khach mua tu 5 dh tro len th6 2025 chiem bnhiu tat ca khach da mua thang do
+customer-repeat-rate 01 66.67                                              | 10 2025 trong so khach co mua bao nhieu khach mua tu 3 don tro len
+customer-repeat-rate 03 13.86                                              | trong nhung khach co mua thang 9 2025 khach mua it nhat 12 don chiem bao nhieu phan tram
+customer-repeat-rate 03 18.06                                              | t3 2025 trong so khach da mua khach mua tu 11 don tro len chiem bao nhieu
+customer-repeat-rate 03 15.86                                              | khach mua tu 12 don tro len t4 2026 chiem bnhiu so khach co mua thang do
+customer-repeat-rate 04 25.71                                              | th6 2025 khach co tu 4 don tro len chiem may tong so khach mua
+customer-repeat-rate 04 49.71                                              | trong so khach mua th6 2025 may co tu 3 don tro len
+customer-repeat-rate 04 60.66                                              | thang 4 2026 khach mua tu 3 don tro len chiem bao nhieu so khach da mua
+customer-repeat-rate 05 62.8                                               | khach co mua hoi th6 2025 bao nhieu mua it nhat 4 don z
+customer-repeat-rate 05 26.52                                              | 06 2025 khach mua tu 6 don tro len chiem may so khach co mua
+customer-repeat-rate 05 33.84                                              | t5 2025 bao nhieu khach mua tu 6 don tro len tinh tren so khach co mua
+customer-repeat-rate 06 28.25                                              | trong tat ca khach co mua 12 2025 khach mua it nhat 6 don chiem may phan tram
+customer-repeat-rate 06 56.01                                              | khach co mua th5 2025 may mua tu 4 don tro len
+customer-repeat-rate 08 0.14                                               | trong th3 2026 may khach hang mua tu 9 don tro len vay
+customer-repeat-rate 08 1.69                                               | th2 2026 trong so khach co mua may mua tu 5 don tro len vay
+customer-repeat-rate 08 2.19                                               | trong so khach co mua t7 2025 bao nhieu phan tram mua tu 6 don tro len
+most-frequent-customer 01 "La Minh Dương"                                    | ai la khach co so don mua nhieu nhat trong thang 4 nam 2025
+most-frequent-customer 01 "Tô Giang Hồng"                                    | th1 2025 khach nao mua nhieu don nhat z
+most-frequent-customer 04 "Mai Hoa Anh"                                      | 5 2026 khach nao mua nhieu don nhat ha
+most-frequent-customer 04 "Tô Dũng Quang"                                    | 10 2025 khach nao co nhieu don nhat
+most-frequent-customer 05 "Đoàn Bình Huy"                                    | th3 2025 khach nao mua nhieu don nhat ha
+most-frequent-customer 05 "Tạ Nhung Loan"                                    | th9 2025 khach nao mua nhiu don nhut a
+most-frequent-customer 08 "Bùi Ngân Cường"                                   | thang 1 2026 khach nao mua nhieu lan nhat nhi dem theo xo don ay
+payment-share      10 39.36                                              | don chuyen khoan 7 25 dthu chiem bnhiu tong dthu 7 25
+sales-channel-revenue 03 177018900                                          | don ban tai quay thang ni doanh thu may dong

@@ -1,0 +1,4 @@
+logs\v9_train.jsonl {'correct': 2222, 'abstain': 709, 'wrong': 69} PA(gated) +0.7177
+bi gate chan: {('most-frequent-customer', 'correct'): 10, ('customer-repeat-rate', 'correct'): 14, ('products-min-orders', 'wrong'): 3, ('payment-share', 'correct'): 5, ('sales-channel-revenue', 'correct'): 4, ('base-unit-quantity', 'correct'): 2, ('products-min-orders', 'correct'): 1, ('repeat-customer-count', 'wrong'): 1}
+logs\v8_train.jsonl {'correct': 1999, 'abstain': 932, 'wrong': 69} PA(gated) +0.6433
+bi gate chan: {('most-frequent-customer', 'correct'): 10, ('customer-repeat-rate', 'correct'): 14, ('products-min-orders', 'wrong'): 3, ('payment-share', 'correct'): 5, ('sales-channel-revenue', 'correct'): 4, ('base-unit-quantity', 'correct'): 2, ('products-min-orders', 'correct'): 1, ('repeat-customer-count', 'wrong'): 1}

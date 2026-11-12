@@ -1,0 +1,14 @@
+g-gp-top               {'correct': 5}
+g-gp-total             {'correct': 6}
+TOTAL {'correct': 11}
+correct g-gp-top               109 q_e5c46eaa4fe6 2026-08-05 pred="Giấy vệ sinh Pulppy 10 cuộn" gold="Giấy vệ sinh Pulppy 10 cuộn"(string) det=2025-10-01..2025-10-31 rev=265861700.0 | cho hỏi thangs 10/2025 hàng nào lời nhất
+correct g-gp-top               123 q_6f8eccba94c3 2026-06-28 pred="Costar Omega 3 1000mg lọ 100 viên" gold="Costar Omega 3 1000mg lọ 100 viên"(string) det=2026-01-01..2026-01-31 rev=206997300.0 | Xem giúp hàng nào có tổng lãi gộp cao nhất tháng 1/2026?
+correct g-gp-top               123 q_8217870b6fa8 2026-06-28 pred="Costar Glucosamine HCl 1500mg lọ 30 viên" gold="Costar Glucosamine HCl 1500mg lọ 30 viên"(string) det=2025-07-01..2025-07-31 rev=205146100.0 | tháng 7/2025 hàng nào lời nhất hả
+correct g-gp-top               123 q_a566c9b4142c 2026-06-28 pred="Blackmores Bio C 1000mg hộp 31 viên" gold="Blackmores Bio C 1000mg hộp 31 viên"(string) det=2026-04-01..2026-04-30 rev=181141700.0 | thang 4/2026, hang nao co lai gop ca thang cao nhat z
+correct g-gp-top               123 q_ab573a9432d1 2026-06-28 pred="Costar Omega 3 1000mg lọ 100 viên" gold="Costar Omega 3 1000mg lọ 100 viên"(string) det=2025-03-01..2025-03-31 rev=207089500.0 | Sản phẩm mang lại lợi nhuận gộp lớn nhất trong tháng 3 năm 2025 là gì vậy?
+correct g-gp-total             106 q_501e4b45bd00 2026-09-14 pred=215776976 gold=215776976(number) det=2025-12-01..2025-12-31 rev=305793500.0 | tinh lai gop thang 12/2025
+correct g-gp-total             109 q_158b3b55e722 2026-08-05 pred=38623432 gold=38623432(number) det=2025-10-01..2025-10-31 rev=265861700.0 | tháng 10/2025 lời gộp của cửa hàng là bao nhiêu
+correct g-gp-total             109 q_325abab88a13 2026-08-05 pred=41262283 gold=41262283(number) det=2025-08-01..2025-08-31 rev=270375400.0 | thang 8/2025 lai gop cua cua hang la bao nhiu
+correct g-gp-total             109 q_4a47fe6b7ab9 2026-08-05 pred=60249741 gold=60249741(number) det=2026-02-01..2026-02-28 rev=377526600.0 | cho toi biet lai gop thang 2 nam 2026
+correct g-gp-total             109 q_71abc37384fd 2026-08-05 pred=39075577 gold=39075577(number) det=2025-07-01..2025-07-31 rev=258130900.0 | Xem giúp tháng 7/2025 lãi gộp của cửa hàng là bao nhiêu?
+correct g-gp-total             109 q_b0e965a3cb48 2026-08-05 pred=38056035 gold=38056035(number) det=2025-04-01..2025-04-30 rev=263443400.0 | Tháng 4/2025 lãi gộp của cửa hàng là bao nhiêu?

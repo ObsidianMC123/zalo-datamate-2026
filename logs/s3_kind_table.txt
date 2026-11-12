@@ -1,0 +1,27 @@
+kind                              pub trainD trainS   prec
+revenue                            90    362      7  0.981
+growth-pct                         50    108      0  1.000
+orders-count                       34    132      4  0.971
+average-order                      21    156      0  1.000
+cancel-rate                        19    133      1  0.993
+cancel-count                       17     99      0  1.000
+days-min-revenue                   15      6      0  1.000
+best-revenue-day                   15    113      0  1.000
+top-products                       15     43     23  0.652
+product-quantity                   13     89     13  0.873
+price-change-qty-pct               12     72      1  0.986
+orders-min-revenue                 11     12      0  1.000
+product-revenue                     8     78     13  0.857
+top-customers                       5     29      0  1.000
+customer-group-revenue              4     11      1  0.917
+payment-revenue                     3      6      0  1.000
+debt-repayment                      3     17      0  1.000
+group-share                         3     37      2  0.949
+customer-group-share                3      9      0  1.000
+group-revenue                       3     15      0  1.000
+size-volume                         2     31      2  0.939
+multiple-sales-channels             2     12      0  1.000
+channel-share                       2      8      0  1.000
+
+public answered per biz: {'dev_001': 30, 'dev_002': 31, 'dev_003': 36, 'dev_004': 36, 'dev_005': 31, 'dev_006': 37, 'dev_007': 26, 'dev_008': 26, 'dev_009': 18, 'dev_010': 37, 'dev_011': 12, 'dev_012': 10, 'dev_013': 15, 'dev_014': 5}
+v5 answered 350 | giong v4 338

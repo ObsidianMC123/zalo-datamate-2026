@@ -1,0 +1,114 @@
+N 3000
+gold type all: [('number', 1884), ('percent', 578), ('list', 193), ('date', 145), ('string', 88), ('unanswerable', 70), ('boolean', 23), ('table', 19)]
+abstain 1231 gold type: [('number', 752), ('percent', 190), ('list', 91), ('unanswerable', 67), ('string', 58), ('date', 31), ('boolean', 23), ('table', 19)]
+wrong 71 gold type: [('number', 40), ('list', 19), ('string', 5), ('unanswerable', 3), ('percent', 3), ('date', 1)]
+
+=== unanswerable: kind cua v5 ===
+[('time-period-not-understood', 12), ('unhandled', 10), ('product-quantity', 9), ('unsupported-accounting', 6), ('revenue', 5), ('group-share', 3), ('product-revenue', 3), ('growth-pct', 2), ('best-revenue-day', 2), ('total-debt-snapshot', 2), ('debt-repayment', 2), ('empty-business-data', 2), ('top-products', 1), ('multiple-payment-revenues', 1), ('multiple-sales-channels', 1), ('customer-group-revenue', 1), ('repeat-customer-count', 1), ('most-frequent-customer', 1), ('cancel-count', 1), ('cancel-rate', 1), ('channel-share', 1), ('customer-repeat-rate', 1), ('orders-count', 1), ('payment-revenue', 1)]
+
+=== unanswerable: reason ===
+[('', 70)]
+
+=== 60 vi du unanswerable ===
+biz_106 | Tháng 2/2025 doanh thu thay đổi bao nhiêu % so với tháng liền trước? | 
+biz_103 | coi gium so vs thang lien trc, doanh thu thang 4 nam 2025 thay doi bao nhieu % do | 
+biz_112 | check gium dthu nhom hang sinh to chiem bnhiu % tong doanh thu thang 3 nam 2025 | 
+biz_105 | tháng này, dthu các đơn bán tại quầy là nhiêu, doanh thu các đơn bán qua zalo oa là bao nhiêu z | 
+biz_130 | check giùm tháng 2/2025 ai là khách mua nhìu lần nhất, tính theo số đơn ta | 
+biz_122 | có bnhiu khách hàng ở đường hậu giang | 
+biz_124 | lê phúc đạt có lễ phép, chu đáo với khách hông | 
+biz_118 | cửa hàng có mấy khách nhà ở đường Hai Bà Trưng | 
+biz_109 | cho hỏi trong tháng 12/2025, khách nữ chiếm bao nhiu % doanh thu | 
+biz_121 | Tháng này, doanh thu các đơn bán qua điện thoại chiếm bao nhiêu phần trăm tổng doanh thu? | 
+biz_105 | So dthu các đơn trả bằng COD với doanh thu các đơn trả bằng ví điện tử tháng 10/2025: mỗi bên bao nhiêu? | 
+biz_103 | trong thang 5/2026, khach nu chiem bnhiu % doanh thu | 
+biz_112 | tháng này, bạch hùng ngân ghi nợ thêm bn tiền và đã trả nợ được bao nhiêu | 
+biz_103 | Cuối ngày 09/07/2026, tổng giá trị hàng còn trong kho tính theo giá vốn là bao nhiêu tiền? | 
+biz_121 | Xem giúp tháng 4/2026 khách ở đường Nguyễn Văn Linh mua tổng cộng bao nhiêu tiền? | 
+biz_124 | e thang 1/2026 khach nu mua tong cong bao nhieu tien | 
+biz_112 | bn khach mua it nhat 14 don trong thang 12 nam 2025 | 
+biz_117 | cho bảng 3 khách còn nợ nhìu nhất tính đến hết ngày 20/05/2026, kèm số tiền còn nợ | 
+biz_121 | Khách nào chi nhiều tiền nhất cho cửa hàng trong tháng 2/2025? | 
+biz_121 | tháng 2/2025 ngày nào cửa hàng bán đươc nhiều tiền nhất vaayj | 
+biz_103 | Cho hỏi tổng tiền nhập hàng tháng này là bao nhiêu? | 
+biz_118 | Cuối ngày hôm nay CB Panasonic MCB 2P 20A còn bao nhiêu cái? | 
+biz_112 | Bao nhiêu khách mua ít nhất 11 đơn trong tháng 10 năm 2025? | 
+biz_130 | dthu các đơn trả bằng COD và doanh thu các đơn trả bằng tiền mặt tháng này lần lượt là bao nhiêu | 
+biz_105 | So tiền mua hàng tháng 11/2025 của khách ở đường Nguyễn Tất Thành với khách ở đường Bạch Đằng: bên nào nhiều hơn? | 
+biz_112 | nhân viên nào có tay nghề cao nhất tiệm | 
+biz_123 | Nhân viên Phùng Thu Trang làm việc có tận tâm với khách không? | 
+biz_106 | Tháng này, doanh thu từ khách nhóm thân thiết chiếm bao nhiêu phần trăm tổng doanh thu của cửa hàng vậy? | 
+biz_122 | Tháng 11/2025 khách nam mua tổng cộng bao nhiêu tiền? | 
+biz_130 | trong so khach da mua hang thang 7/2026, bnhiu % mua tu 8 don tro len | 
+biz_117 | Có bao nhiêu khách hàng ở đường Trần Não? | 
+biz_112 | Tháng 4/2026 cửa hàng nhập Bánh tiramisu bình quân bao nhiêu tiền một hộp vậy? | 
+biz_130 | hôm nay kho còn tồn bao nhiêu lon coca-cola lon lúc cuối ngày | 
+biz_122 | Cho hỏi tháng 2/2025 cửa hàng nhập Hapacol 150 hộp 24 gói bình quân bao nhiêu tiền một hộp? | 
+biz_123 | thuốc có hoạt chất nhôm phosphat người lớn nên uống mỗi lần mấy viên | 
+biz_122 | Cho hỏi tháng 3/2025 cửa hàng lãi gộp bao nhiêu tiền? | 
+biz_117 | những sp nào đang còn hàng có hạn dùng từ 20/05/2026 đến heets 18/08/2026 | 
+biz_118 | heets hoom nay trong kho còn bnhiu cây băng keo điện nano 20 yard nguyên và bao nhiêu cuộn lẻ đó | 
+biz_121 | trong thang 2/2025, ti le don huy la bao nhieu % | 
+biz_112 | Tháng này thu hồi được bao nhiêu tiền công nợ từ khách mua chịu? | 
+biz_130 | nhung sp nao dang con hang co han dung tu 29/08/2026 den het 27/12/2026 | 
+biz_118 | thang 3/2026 co bnhiu don bi huy vi giao tre | 
+biz_103 | tồn kho red bull 250ml cuối ngày hôm nay là bao nhiêu lon | 
+biz_103 | Xem giúp tháng 3/2025 ngày nào cửa hàng bán được nhiều tiền nhất? | 
+biz_121 | thang 3/2026, tra hang vi loi va tra vi mua nham, ben nao nhieu don hon | 
+biz_106 | dthu của cà phê muối (l) trong tháng 1 năm 2025 là bnhiu | 
+biz_109 | Tháng 2/2025, khách đường Lê Trọng Tấn và khách đường Trần Não, bên nào mua nhiều tiền hơn nhỉ? | 
+biz_130 | Ai trong cửa hàng đc khách quý mến nhất? | 
+biz_103 | Giúp mình liệt kê 5 mặt hàng bán chạy nhất tháng 3/2025. | 
+biz_121 | trong thang 2/2026, acemuc kids 200mg hop 30 goi nhap vao gia binh quan mot hop la bao nhiu | 
+biz_112 | coi giumf tieenf bán Trà vải (L) tháng 3/2025 là bao nhiêu | 
+biz_130 | dem so khach da mua ≥ 8 don trong thang 12/2025 | 
+biz_103 | thang 3/2025 cua hang ban duoc tong cong bnhiu tien | 
+biz_103 | ton kho Sua TH true MILK 180ml cuoi ngay hom nay duoc may loc chan va may hop le ta | 
+biz_112 | ti trong cua nhom ca phe trong dthu thang 2/2025 la bao nhieu % | 
+biz_112 | khach nao mua nhieu don hang nhat thang 3/2026 ha | 
+biz_112 | Hết hôm nay trong kho còn bao nhiêu hộp Bánh croissant nguyên và bao nhiêu cái lẻ? | 
+biz_105 | liệt kê 3 khách nợ nhiều nhất tính đến hết ngày 24/06/2026, kèm số tiền còn nợ | 
+biz_106 | Hàng nào hết hạn trong 120 ngày tới, từ 14/09/2026 đến hết 12/01/2027, mà hiện vẫn còn tồn kho vậy? | 
+biz_130 | Cho hỏi tồn kho Bia Tiger lon cuối ngày hôm nay là bao nhiêu lon? | 
+
+=== abstain theo kind x gold type (top 40) ===
+  200 unhandled                           number
+  199 revenue                             number
+   99 product-quantity                    number
+   89 empty-business-data                 number
+   68 growth-pct                          percent
+   48 revenue                             percent
+   47 unsupported-accounting              number
+   31 unhandled                           string
+   28 time-period-not-understood          number
+   25 empty-business-data                 percent
+   24 group-share                         percent
+   21 revenue                             list
+   20 revenue                             boolean
+   20 group-revenue                       number
+   19 orders-count                        number
+   19 total-debt-snapshot                 number
+   16 unhandled                           list
+   14 debt-repayment                      number
+   13 revenue                             date
+   13 empty-business-data                 string
+   12 time-period-not-understood          unanswerable
+   12 product-quantity                    list
+   12 empty-business-data                 date
+   11 comparison-other-metric             percent
+   11 debt-repayment                      list
+   11 empty-business-data                 list
+   10 unhandled                           unanswerable
+    9 time-period-not-understood          percent
+    9 product-quantity                    unanswerable
+    9 total-debt-snapshot                 table
+    8 top-customers                       list
+    7 unsupported-accounting              string
+    7 product-revenue                     number
+    6 unsupported-accounting              unanswerable
+    5 revenue                             unanswerable
+    5 top-customer-debt-snapshot          table
+    5 unsupported-accounting              list
+    4 unhandled                           percent
+    4 total-debt-snapshot                 list
+    4 top-customer                        string

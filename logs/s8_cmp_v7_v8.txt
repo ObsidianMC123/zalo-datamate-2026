@@ -1,0 +1,16 @@
+chuyen trang thai: {('abstain', 'correct'): 77, ('abstain', 'wrong'): 1}
+  y-group-share                    {'correct': 41}
+  y-group-revenue                  {'correct': 21}
+  y-orders-min-rev                 {'correct': 7, 'wrong': 1}
+  y-days-min-rev                   {'correct': 4}
+  y-tet-yoy-pct                    {'correct': 2}
+  y-tet-vs-before-pct              {'correct': 1}
+  y-tet-top-product                {'correct': 1}
+
+=== cau MOI tra loi SAI ===
+- [y-orders-min-rev] thang 7/2026 co bao nhiu don co dthu tu 55.000 dong tro len
+    canon: thang 7 2026 co bao nhieu don co doanh thu tu 55 000 dong tro len
+    pred=2325 number | gold=2345 number
+    info=y|2026-07-01..2026-07-31>=55000
+
+=== cau cu dung/sai bi doi ===

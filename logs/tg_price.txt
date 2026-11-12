@@ -1,0 +1,25 @@
+q_02b5f208ee57 biz_124 2026-05-25 | Từ ngày 16/03/2025, Fugacar 500mg hộp 1 viên tăng giá lên 23.000đ. So 7 ngày kể từ ngày 16/03/2025 với 7 ngày ngay trước đó, số viên bán ra thay đổi bao nhiêu phần trăm nhỉ?
+    GOLD percent 69.57 | v4 abstain empty-business-data
+q_05b478fbe670 biz_122 2026-07-17 | cho hỏi so số viên magne-B6 corbière hộp 5 vỉ x 10 viên bán ra trong 7 ngày kể từ ngày 29/11/2025, ngày tăng giá lên 2.200đ, vs 7 ngày ngay trước ngày đó: tăng hay giảm bao nhiu %
+    GOLD percent 123.46 | v4 abstain time-period-not-understood
+q_0a8ec3050fe7 biz_109 2026-08-05 | pin panasonic aa đổi giá từ 22.000đ lên 23.000đ vào ngày 02/06/2026. 30 ngày kể từ ngày đó bán được nhìu hay ít hơn 30 ngày liền trước bao nhiêu %, tính theo vỉ hả
+    GOLD percent -53.52 | v4 abstain time-period-not-understood
+q_0bf10b77c2ba biz_106 2026-09-14 | So số ly Latte (L) bán ra trong 30 ngày kể từ ngày 05/02/2026, ngày tăng giá lên 53.500đ, với 30 ngày ngay trước ngày đó: tăng hay giảm bao nhiêu %?
+    GOLD percent 5.33 | v4 abstain time-period-not-understood
+q_0d3c74a07021 biz_124 2026-05-25 | Acemuc Kids 200mg hộp 30 gói tăng giá lên 3.200đ: so 7 ngày kể từ ngày tăng với 7 ngày ngay trước thì số gói bán ra tăng hay giảm bao nhiêu % nhỉ?
+    GOLD percent 391.3 | v4 abstain empty-business-data
+q_10ac1a7a5efc biz_122 2026-07-17 | Xem giúp từ ngày 03/07/2026, Fugacar 500mg hộp 1 viên tăng giá lên 23.000đ. So 7 ngày kể từ ngày 03/07/2026 với 7 ngày ngay trước đó, số viên bán ra thay đổi bao nhiêu phần trăm?
+    GOLD percent -30.56 | v4 abstain time-period-not-understood
+q_19ea6f41a869 biz_130 2026-08-29 | so so dia Dau hu chien gion ban ra trong 30 ngay ke tu ngay 01/12/2025, ngay tang gia len 51.500đ, vs 30 ngay ngay truoc ngay do: tang hay giam bao nhiu % nhi
+    GOLD percent -12.74 | v4 abstain time-period-not-understood
+q_1ae34ce74d14 biz_103 2026-07-09 | nhang quảng trí bó đổi giá từ 26.000đ lên 27.500đ vào ngày 24/01/2026. 7 ngày kể từ ngày đó bán được nhiều hay ít hơn 7 ngày liền trước bao nhiu %, tính theo bó
+    GOLD percent 57.14 | v4 abstain time-period-not-understood
+q_1dbb4164545b biz_117 2026-05-20 | So số bình Gas Petrolimex 12kg bán ra trong 14 ngày kể từ ngày 18/04/2026, ngày tăng giá lên 573.500đ, với 14 ngày ngay trước ngày đó: tăng hay giảm bao nhiêu % nhỉ?
+    GOLD percent 87.5 | v4 abstain time-period-not-understood
+q_26bd17df26e7 biz_112 2026-07-31 | Topping Pudding trứng đổi giá từ 10.000đ lên 10.500đ vào ngày 20/07/2026. 7 ngày kể từ ngày đó bán được nhiều hay ít hơn 7 ngày liền trước bao nhiêu %, tính theo phần?
+    GOLD percent 12.5 | v4 abstain time-period-not-understood
+q_28850fd1adbd biz_122 2026-07-17 | So số chai Betadine Gargle súc họng chai 125ml bán ra trong 14 ngày kể từ ngày 22/01/2026, ngày tăng giá lên 79.000đ, với 14 ngày ngay trước ngày đó: tăng hay giảm bao nhiêu %?
+    GOLD percent -50.0 | v4 abstain time-period-not-understood
+q_28beeec0f60a biz_130 2026-08-29 | Xem giúp so số đĩa Má heo nướng nước mắm bán ra trong 7 ngày kể từ ngày 04/06/2026, ngày tăng giá lên 109.000đ, với 7 ngày ngay trước ngày đó: tăng hay giảm bao nhiêu %?
+    GOLD percent 0.0 | v4 abstain time-period-not-understood
+TOTAL 90 {'abstain': 84, 'correct': 6}

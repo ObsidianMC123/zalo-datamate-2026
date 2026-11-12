@@ -1,0 +1,32 @@
+biz_101 orders=22428 minute=0 (0.000) shifts={} emp=0 empvals=[] 0.4s
+biz_102 orders=34165 minute=0 (0.000) shifts={} emp=0 empvals=[] 16.0s
+biz_103 orders=18133 minute=0 (0.000) shifts={} emp=0 empvals=[] 5.9s
+biz_104 orders=39006 minute=0 (0.000) shifts={} emp=0 empvals=[] 10.3s
+biz_105 orders=86142 minute=86142 (1.000) shifts={'S': 47520, 'C': 38622} emp=0 empvals=[] 26.0s
+biz_106 orders=78847 minute=78847 (1.000) shifts={'S': 44673, 'C': 34174} emp=0 empvals=[] 48.8s
+biz_107 orders=43079 minute=0 (0.000) shifts={} emp=0 empvals=[] 6.0s
+biz_108 orders=31501 minute=31501 (1.000) shifts={'S': 13719, 'C': 17782} emp=31501 empvals=[('NV003', 10605), ('NV002', 10566), ('NV001', 10330)] 22.9s
+biz_109 orders=33065 minute=33065 (1.000) shifts={'S': 16332, 'C': 16733} emp=33065 empvals=[('NV003', 11199), ('NV002', 11024), ('NV001', 10842)] 28.0s
+biz_110 orders=28888 minute=0 (0.000) shifts={} emp=0 empvals=[] 0.2s
+biz_111 orders=66469 minute=0 (0.000) shifts={} emp=0 empvals=[] 1.1s
+biz_112 orders=70778 minute=0 (0.000) shifts={} emp=0 empvals=[] 19.1s
+biz_113 orders=32994 minute=0 (0.000) shifts={} emp=0 empvals=[] 4.8s
+biz_114 orders=11875 minute=0 (0.000) shifts={} emp=0 empvals=[] 0.1s
+biz_115 orders=13009 minute=0 (0.000) shifts={} emp=0 empvals=[] 9.4s
+biz_116 orders=18099 minute=0 (0.000) shifts={} emp=0 empvals=[] 12.7s
+biz_117 orders=14992 minute=14992 (1.000) shifts={'S': 10527, 'C': 4465} emp=0 empvals=[] 13.5s
+biz_118 orders=20869 minute=0 (0.000) shifts={} emp=0 empvals=[] 17.8s
+biz_119 orders=34047 minute=34047 (1.000) shifts={'S': 14076, 'C': 19971} emp=0 empvals=[] 24.9s
+biz_120 orders=48389 minute=48389 (1.000) shifts={'S': 20300, 'C': 28089} emp=0 empvals=[] 36.5s
+biz_121 orders=44042 minute=0 (0.000) shifts={} emp=0 empvals=[] 18.1s
+biz_122 orders=55079 minute=0 (0.000) shifts={} emp=0 empvals=[] 22.4s
+biz_123 orders=33630 minute=33630 (1.000) shifts={'S': 13937, 'C': 19693} emp=33630 empvals=[('NV001', 11276), ('NV003', 11221), ('NV002', 11133)] 1.4s
+biz_124 orders=0 minute=0 (0.000) shifts={} emp=0 empvals=[] 47.8s
+biz_125 orders=20977 minute=0 (0.000) shifts={} emp=0 empvals=[] 0.5s
+biz_126 orders=0 minute=0 (0.000) shifts={} emp=0 empvals=[] 9.6s
+biz_127 orders=33874 minute=0 (0.000) shifts={} emp=0 empvals=[] 0.9s
+biz_128 orders=26505 minute=26505 (1.000) shifts={'S': 10795, 'C': 15710} emp=0 empvals=[] 0.0s
+biz_129 orders=38499 minute=37748 (0.980) shifts={'S': 15596, 'C': 22152} emp=0 empvals=[] 1.3s
+biz_130 orders=45878 minute=0 (0.000) shifts={} emp=0 empvals=[] 29.7s
+dev_001 orders=35564 minute=0 (0.000) shifts={} emp=0 empvals=[] 17.6s
+dev_002 orders=53164 minute=0 (0.000) shifts={} emp=0 empvals=[] 19.3s

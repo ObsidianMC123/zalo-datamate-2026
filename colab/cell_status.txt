@@ -1,0 +1,1 @@
+import subprocess;from google.colab import files;open('/content/status.txt','w').write(subprocess.run('ls /content/ws /content/ws/pipeline; ls /content/drive/MyDrive/zalo; nvidia-smi --query-gpu=memory.used,memory.total --format=csv; pip list 2>/dev/null | grep -iE "^(vllm|torch|transformers) "',shell=True,capture_output=True,text=True).stdout);files.view('/content/status.txt')

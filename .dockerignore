@@ -1,0 +1,16 @@
+# v7 (01/11/2026): build context chi can datamate/ pipeline/ config/ docker/ -> bo cac thu muc nang
+cache/
+colab/
+kaggle/
+models/
+logs/
+submissions/
+backup_*/
+trick/
+awnser/
+docs/
+tools/
+**/__pycache__/
+**/*.bak*
+*.zip
+llama/

@@ -1,0 +1,18 @@
+public_v8.jsonl -> public_v8b.jsonl: answered 514 -> 528
+cau cu bi DOI dap an: 0 []
+cau cu bi BO: 0 []
+cau MOI tra loi: 14 {'z-worker-commission': 1, 'z-avg-paid-ticket': 3, 'z-worker-money': 1, 'z-tickets': 2, 'z-top-worker-tickets': 2, 'z-top-worker-commission': 1, 'z-worker-tickets': 1, 'z-top-worker-money': 2, 'z-warranty-tickets': 1}
+z-avg-paid-ticket  12 226846                                             | th2 2026 khong tinh xe quay lai bao hanh binh quan 1 phieu sua het bnhiu tien
+z-avg-paid-ticket  12 218604                                             | phieu co thu tien thang 8 nam 2025 trung binh 1 phieu bao nhieu tien he
+z-avg-paid-ticket  12 234644                                             | tinh binh quan 1 phieu thu tien th1 2026 duoc nhieu rua
+z-tickets          12 457                                                | thang ni dem phieu sua xe duoc may phieu
+z-tickets          12 470                                                | th2 2026 tiem len bnhiu phieu sua xe
+z-top-worker-commission 12 "Hà Loan Đạt"                                      | th2 2026 tho mo hoa hong cao nhat
+z-top-worker-money 12 "Đàm Lan An"                                       | 3 26 tho mo lam ra nhieu tien nhat rua
+z-top-worker-money 12 "Hà Loan Đạt"                                      | th4 2026 tho nao lam ra dthu cao nhat
+z-top-worker-tickets 12 "Đàm Lan An"                                       | th3 2026 tho mo lam nhieu luot xe nhat
+z-top-worker-tickets 12 "Đoàn Bảo Phúc"                                    | tho nhan nhieu phieu sua nhat thang ni la ai rua
+z-warranty-tickets 12 15                                                 | 08 2026 tiem nhan may phieu bao hanh rua
+z-worker-commission 12 8421700                                            | thang 8 2025 tho doan bao phuc lanh bao nhieu tien hue hong
+z-worker-money     12 25180500                                           | tho dam lan an thang nay lam duoc tong bao nhieu tien roi
+z-worker-tickets   12 116                                                | xem jup mik nha thang nay tho dam lan an lam dc mi phieu sua xe hen

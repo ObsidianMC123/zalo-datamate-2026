@@ -1,0 +1,202 @@
+v5 tra loi 350 | v6 tra loi 450 | moi 100 | cau v5 bi doi 0
+moi theo kind: {'average-order': 24, 'orders-count': 20, 'm6-list': 14, 'revenue': 13, 'm6-best-month': 11, 'best-revenue-day': 5, 'm6-increasing': 5, 'cancel-count': 3, 'top-products': 1, 'orders-min-revenue': 1, 'debt-repayment': 1, 'customer-group-share': 1, 'size-volume': 1}
+- [average-order] dev_002 | 6-2025 trung binh 1 don dem ve bao nhieu doanh thu?
+    => 69630 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_008 | Tuần trước bình quân một đơn có doanh thu bao nhiêu ha?
+    => 496767 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_005 | Tuần trước bình quân 1 đơn được bnhiu dthu?
+    => 106712 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_002 | T11/2025 trung binh 1 don gia tri bao nhieu?
+    => 72304 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_010 | Dthu bình quân một đh T2/2026 được bnhiu?
+    => 476528 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_005 | Bìn quân 1 đơn th3/2026 bao nhiêu tiền?
+    => 120115 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_003 | Trong T5/2025, trung bình một đơn có doanh thu bao nhiêu?
+    => 70853 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_005 | Th2/2026 trung bình 1 đơn mang về bnhiu dthu?
+    => 105907 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_005 | Tuan truoc trung binh 1 don hang co doanh thu bao nhieu?
+    => 125072 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_008 | Th3 trung bình mỗi đơn được bao nhiêu doanh thu?
+    => 538187 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_008 | Dthu binh quan mot dh tuan truoc bao nhieu tien?
+    => 517704 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_001 | Tuần trước bình quân mỗi o đờ mang về bao nhiêu doanh thu?
+    => 157125 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_001 | 9/2025 binh quan 1 don dc bao nhieu doanh thu?
+    => 173361 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_007 | Th2/2026 trung binh mot don duoc bao nhieu doanh thu?
+    => 533470 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_004 | Tuan truoc tinh trung binh 1 don duoc bao nhieu tien?
+    => 1631631 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_006 | Tuần trước trung bìh 1 đơn giá trị bao nhiêu?
+    => 101589 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_005 | Tháng 11 năm 2025 mỗi đơn bình quân được bao nhiêu doanh thu ha?
+    => 117613 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_008 | 5/2025 tinh trung binh 1 don doanh thu bao nhieu z?
+    => 520182 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_004 | Binh quan don hang tuan truoc gia tri bnhiu z?
+    => 1164278 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_008 | Tuan truoc dthu binh quan tren 1 dh la bnhiu z?
+    => 505281 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_007 | Th8/2026 trung bình một đơn được bnhiu tiền?
+    => 523525 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_013 | Tuần trước mỗi đơn bình quân được bao nhiêu doanh thu nhỉ?
+    => 551225 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_001 | Tháng 6/25 mỗi đơn trung bình đem về bao nhiêu doanh thu vậy?
+    => 161771 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [average-order] dev_013 | Gia tri binh quan 1 don tuan truoc duoc bao nhieu the?
+    => 540040 (number) | canon|SELECT CAST(COALESCE(SUM(o.revenue),0)*1.0/NULLIF(COUNT(*),0)+0.5 AS INTEGER) FROM o
+- [best-revenue-day] dev_008 | Trong thang 4/25 hom nao quan ban dc nhieu tien nhat z?
+    => "2025-04-12" (date) | canon|SELECT o.order_date FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-0
+- [best-revenue-day] dev_004 | Trong T5/2026, ngày mô dthu lên cao nhất?
+    => "2026-05-04" (date) | canon|SELECT o.order_date FROM orders o WHERE o.status='valid' AND o.order_date >= '2026-0
+- [best-revenue-day] dev_005 | T9/2025 ngàynào dthu cao nhất?
+    => "2025-09-02" (date) | canon|SELECT o.order_date FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-0
+- [best-revenue-day] dev_011 | Tháng 4/2026 bữa nào tiệm bán được nhiều tiền nhứt?
+    => "2026-04-02" (date) | canon|SELECT o.order_date FROM orders o WHERE o.status='valid' AND o.order_date >= '2026-0
+- [best-revenue-day] dev_008 | Trong th10/2025 hôm nào bán được nhiều tiền nhứt vậy?
+    => "2025-10-05" (date) | canon|SELECT o.order_date FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-1
+- [cancel-count] dev_007 | alo th3/2025 wan mik huy bnhiu don z ta
+    => 33 (number) | canon|SELECT COUNT(*) FROM orders o WHERE o.status='cancel' AND o.order_date >= '2025-03-0
+- [cancel-count] dev_010 | Th11/2025 đếm đh huỷ được bnhiu?
+    => 43 (number) | canon|SELECT COUNT(*) FROM orders o WHERE o.status='cancel' AND o.order_date >= '2025-11-0
+- [cancel-count] dev_001 | 4/2026 có mấy đh bị huỷ hả?
+    => 56 (number) | canon|SELECT COUNT(*) FROM orders o WHERE o.status='cancel' AND o.order_date >= '2026-04-0
+- [customer-group-share] dev_006 | Th4 dthu khách nhóm thân thiết chiếm mấy phần trăm dthu cả tiệm z?
+    => 16.57 (percent) | canon|SELECT ROUND(100.0*(SELECT COALESCE(SUM(o.revenue),0) FROM orders o JOIN customers c
+- [debt-repayment] dev_010 | nhờ xíu, th11/2025 wan mik thu hoi dc bnhiu tien công nợ tu khach mua chiu
+    => 33328416 (number) | canon|SELECT COALESCE(SUM(p.amount),0) FROM payments p JOIN orders o ON p.order_id=o.id WH
+- [m6-best-month] dev_005 | Trong 3 tháng 4/2025, 5/2025, 6/2025 tháng nào bán được nhiều tiền nhất ha?
+    => "2025-05" (date) | m6|2025-04,2025-05,2025-06
+- [m6-best-month] dev_001 | Th2, th3, th4/2026 tháng nào tiệm bán được nhiều tiền nhất z?
+    => "2026-02" (date) | m6|2026-02,2026-03,2026-04
+- [m6-best-month] dev_004 | Giua th1/2026, th2/2026 va th3/2026 thi thang nao doanh thu cao nhat z?
+    => "2026-03" (date) | m6|2026-01,2026-02,2026-03
+- [m6-best-month] dev_003 | Giửa tháng 3/2025, tháng 4/2025 và tháng 5/2025, tháng nào quán có doanh thu cao nhất ạ?
+    => "2025-03" (date) | m6|2025-03,2025-04,2025-05
+- [m6-best-month] dev_008 | Trong 3 tháng từ th4/2026 đến th6/2026, tháng nào bán được nhiều tiền nhất nhỉ?
+    => "2026-05" (date) | m6|2026-04,2026-05,2026-06
+- [m6-best-month] dev_003 | T1/2026 tới T3/2026, tháng nào quán bán đc nhiều tiền nhất?
+    => "2026-03" (date) | m6|2026-01,2026-02,2026-03
+- [m6-best-month] dev_006 | Tháng 6/25, tháng 7/25 hay tháng 8/25, tháng nào dthu cao nhất?
+    => "2025-07" (date) | m6|2025-06,2025-07,2025-08
+- [m6-best-month] dev_005 | Doanh thu 3 thang tu th3/2025 den th5/2025, thang nao cao nhat?
+    => "2025-05" (date) | m6|2025-03,2025-04,2025-05
+- [m6-best-month] dev_003 | Doanh thu cao nhất rơi vào tháng nào trong 3 tháng từ th12/2025 đến th2/2026?
+    => "2026-01" (date) | m6|2025-12,2026-01,2026-02
+- [m6-best-month] dev_001 | T3/2026 tới T5/2026, tháng nào dthu caonhất trong 3 tháng đó?
+    => "2026-03" (date) | m6|2026-03,2026-04,2026-05
+- [m6-best-month] dev_004 | Tính 3 tháng 12/2025, 1/2026, 2/2026, tháng nào doanh thu cao nhất vậy?
+    => "2025-12" (date) | m6|2025-12,2026-01,2026-02
+- [m6-increasing] dev_003 | Dthu th8, th9, th10/2025 có tăng liên tục hông?
+    => true (boolean) | m6|2025-08,2025-09,2025-10
+- [m6-increasing] dev_005 | Tháng 2/25 qua tháng 3/25 rồi tháng 4/25, dthu có tăng liên tục ko ta?
+    => false (boolean) | m6|2025-02,2025-03,2025-04
+- [m6-increasing] dev_003 | Dthu 3 thang 11/2025, 12/2025, 1/2026 co tang lien tuc ko?
+    => true (boolean) | m6|2025-11,2025-12,2026-01
+- [m6-increasing] dev_001 | Trong 3 tháng 6/2025 qua 7/2025 rồi 8/2025, doanh thu có tăng liên tục không?
+    => false (boolean) | m6|2025-06,2025-07,2025-08
+- [m6-increasing] dev_001 | Dthu th1/2026, th2/2026, th3/2026 có tăng liên tục ko ha?
+    => false (boolean) | m6|2026-01,2026-02,2026-03
+- [m6-list] dev_006 | Kể giúp dthu 3 tháng liền từ T4/2025 tới T6/2025, theo thứ tự thời gian.
+    => [233818700, 248568700, 237185200] (list) | m6|2025-04,2025-05,2025-06
+- [m6-list] dev_004 | Doanh thu tháng 11/2025, 12/2025 và 1/2026 từng tháng là bao nhiêu?
+    => [1082991000, 1220545900, 1066528100] (list) | m6|2025-11,2025-12,2026-01
+- [m6-list] dev_008 | Doanh thu th 12/25, th 1/26, th 2/26 mỗi tháng bao nhiêu, ghi theo thứ tự đó nha?
+    => [1180433100, 1188573200, 728039400] (list) | m6|2025-12,2026-01,2026-02
+- [m6-list] dev_003 | Dthu th7, th8, th9/2025 lan luot moi thang bao nhieu?
+    => [233274500, 240009500, 244424500] (list) | m6|2025-07,2025-08,2025-09
+- [m6-list] dev_006 | Dthu th5/2026, th6/2026, th7/2026 lần lượt bnhiu?
+    => [278868200, 264574100, 279109500] (list) | m6|2026-05,2026-06,2026-07
+- [m6-list] dev_005 | Dthu 3 tháng 7/2025, 8/2025, 9/2025 lần lượt từng tháng là bnhiu?
+    => [288932500, 294011600, 267298900] (list) | m6|2025-07,2025-08,2025-09
+- [m6-list] dev_008 | Dthu tháng 3, tháng 4, tháng 5 năm 2025 lần lượt bnhiu?
+    => [1072511600, 1034685300, 1078858000] (list) | m6|2025-03,2025-04,2025-05
+- [m6-list] dev_004 | dthu shop mik th5/2025, th6/2025, th7/2025 lần lượt bnhiu zậy nè
+    => [1373960500, 1060372900, 1252698200] (list) | m6|2025-05,2025-06,2025-07
+- [m6-list] dev_014 | Dthu th7, th8, th9/2026 lần lượt mỗi tháng bao nhiêu z?
+    => [1991699500, 1551893500, 1628303500] (list) | m6|2026-07,2026-08,2026-09
+- [m6-list] dev_005 | Cho xin doanh thu lần lượt từng T2/2026, T3/2026, T4/2026 nha
+    => [241785400, 298124200, 277089300] (list) | m6|2026-02,2026-03,2026-04
+- [m6-list] dev_004 | doanh thu lần lượt các tháng 10, 11, 12 năm 2025 là bao nhiêu
+    => [1063063100, 1082991000, 1220545900] (list) | m6|2025-10,2025-11,2025-12
+- [m6-list] dev_001 | 3 thang 4/2026, 5/2026, 6/2026 tung thang doanh thu bao nhieu, ke lan luot?
+    => [313077600, 300911000, 305639200] (list) | m6|2026-04,2026-05,2026-06
+- [m6-list] dev_013 | Dthu tháng 5, 6, 7/2025 lần lượt bnhiu?
+    => [443578000, 449209500, 465540000] (list) | m6|2025-05,2025-06,2025-07
+- [m6-list] dev_013 | Dthu th9, th10, th11/2025 lan luot bnhiu?
+    => [425735500, 483720500, 454815000] (list) | m6|2025-09,2025-10,2025-11
+- [orders-count] dev_005 | Từ đầu năm tới hnay tiệm có bnhiu đơn hàng rồi?
+    => 6134 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_001 | Từ đầu năm tới hết hnay tiệm có tổng cộng bnhiu đh rồi?
+    => 14783 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_007 | Quý 3/2025 quán bán được bnhiu đh?
+    => 4917 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_001 | Tuần này tiệm có bnhiu đh rồi?
+    => 312 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_004 | 30 ngày gần nhất được bnhiu đh nhỉ?
+    => 832 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_011 | Số đh hqua?
+    => 5 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_004 | Tu dau nam toi nay duoc bnhiu don?
+    => 7707 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_009 | Hqua có bnhiu đh z?
+    => 55 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_004 | Từ đầu năm đến hết hnay tổng cộng mấy đh rồi?
+    => 3631 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_003 | Tính luôn hnay thì 7 ngày gần nhất quán có bnhiu đơn z?
+    => 619 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_008 | Dau nam den hnay tong so dh bnhiu?
+    => 9641 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_011 | Hqua được bnhiu đơn hàng thế?
+    => 7 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_010 | Hqua có bnhiu đh?
+    => 33 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_006 | Hnay tổng bnhiu đh z?
+    => 55 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_001 | 7 ngay gan nhat tiem co bnhiu don?
+    => 359 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_005 | Tuần trước tổng bnhiu đh z?
+    => 520 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_008 | Tong so dh trong 30 ngay gan nhat la bnhiu?
+    => 2002 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_005 | 7 ngày gần nhất được bnhiu đơn gồi?
+    => 575 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_010 | Hnay được mấy đh rồi nhỉ?
+    => 37 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-count] dev_005 | Tu 1/1 nam nay toi het hom nay ban ra duoc may don roi?
+    => 22448 (number) | canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '20
+- [orders-min-revenue] dev_001 | mk tinh set nguog tang qa ne, th2/2025 bn don tien hang tu 190k tro len gium mik nha
+    => 501 (number) | canon|SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-02-01
+- [revenue] dev_002 | Hôm qua quán bán được nhiêu tiền rứa?
+    => 6601500 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_014 | Từ 1/1 đến hết hnay dthu năm nay đc bnhiu?
+    => 4991361000 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_003 | Tu dau nam den hom nay quan ban duco bao nhieu tien roi z?
+    => 384274000 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_008 | Nam nay tu ngay 1/1 toi het hom nay dthu duoc bnhiu roi?
+    => 1562769700 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_010 | Hôm qua bán được nhiêu tiền vậy?
+    => 19910500 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_006 | 11-2025 tiệm bán đc bnhiu tiền?
+    => 275770400 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_001 | Hnay tiệm bán đc bnhiu tiền rồi?
+    => 10056100 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_003 | Dthu năm nay tính từ ngày 1/1 đến hết hnay là bao nhiêu?
+    => 822323400 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_005 | Từ đầu năm tới hnay tiệm bán được bnhiu tiền rồi?
+    => 2454954900 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_008 | Tính từ 1/1 tới hết hôm nay, năm nay quán bán được bao nhiêu tiền ha?
+    => 3103952000 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_004 | Tu dau nam den hom nay bna duoc bnhiu tien roi?
+    => 8794578200 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_006 | Hqua bán được nhiêu tiền z?
+    => 11584500 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [revenue] dev_011 | Th11/2025 tổng cộng bán đc bnhiu tiền?
+    => 1025500500 (number) | canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o
+- [size-volume] dev_002 | Thang ni quan ban duoc may ly size L, tinh tat ca do uong?
+    => 1327 (number) | canon|SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l JOIN orders o ON l.order_
+- [top-products] dev_011 | Tháng 1/26 sp nào bán chạy nhất?
+    => "Ốp silicon IP" (string) | canon|SELECT l.product FROM order_lines l JOIN orders o ON o.id=l.order_id WHERE o.status=

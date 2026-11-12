@@ -1,0 +1,12 @@
+dialect:revenue              {'wrong': 1}
+y-days-min-rev               {'correct': 4}
+y-group-revenue              {'correct': 21}
+y-group-share                {'correct': 41}
+y-orders-min-rev             {'correct': 7, 'wrong': 1}
+y-tet-top-product            {'correct': 1}
+y-tet-vs-before-pct          {'correct': 1}
+y-tet-yoy-pct                {'correct': 2}
+TOTAL new {'correct': 77, 'wrong': 2}
+HEALTH veto (kind, why, v7 status): {}
+wrong   dialect:revenue          130 pred=33835000 gold=-0.8(percent) det=dialect|SELECT (SELECT COALESCE(SUM(o.re | tu dau thang nay den het bua nay dthu hown hay kem cungf ky th truoc may
+wrong   y-orders-min-rev         112 pred=2325 gold=2345(number) det=y|2026-07-01..2026-07-31>=55000 | thang 7 2026 co bao nhiu don co dthu tu 55 000 dong tro len

@@ -1,0 +1,317 @@
+1|q_009187cd2960|dev_004|2026-06-10|product-quantity|Tháng 5/2026 bán ra bao nhiêu cây Ống PVC Bình Minh D50 cây 4m?|number:36
+2|q_00bf8df3ea0b|dev_002|2025-03-04|revenue|Rieng ngay hom nay doanh thu quan la bao nhieu?|number:4533000
+3|q_013b4ff35811|dev_004|2025-11-16|revenue|Cho tôi biết doanh thu tuần này.|number:172280800
+4|q_01ac0fc9f2a2|dev_003|2026-08-18|average-order|Tuần rồi trung bình mổi đơn quán bán được nhiêu tiền vậy?|number:71897
+5|q_01d1fc600b26|dev_001|2026-07-08|product-revenue|Doanh thu của Bia Heineken 330ml trong tháng 7 năm 2025 là bao nhiêu?|number:2344000
+6|q_02feb595d6b7|dev_004|2026-06-10|product-quantity|Tháng 3/2026 bán ra bao nhiêu cây Ống PVC Bình Minh D32 cây 4m?|number:60
+7|q_0329c9711c55|dev_009|2026-02-25|orders-count|Bữa nay tiệm có bao nhiêu đơn rồi nè?|number:108
+8|q_03bbdfa6e0d5|dev_002|2025-09-09|orders-count|Hom ni quan duoc may don roi?|number:68
+9|q_03bee605bf7f|dev_005|2026-05-10|revenue|Tổng tiền bán tháng 10/25?|number:281842700
+10|q_040d437fdf09|dev_002|2026-05-24|average-order|trung binh moi don shop mik th1/2025 gia tri dc bnhiu z nhi|number:70324
+11|q_08c521dda3d9|dev_010|2026-09-06|revenue|Cả quý 4/2025 cửa hàng bán được bao nhiêu tiền?|number:1974947000
+12|q_09542f67d04a|dev_003|2026-03-31|average-order|Dthu bình quân mỗi đơn tuần trước là bnhiu z?|number:71453
+13|q_099a18d1ed60|dev_013|2026-06-30|revenue|Nho xem 8/2025 doanh thu tiem minh duoc bao nhieu?|number:392216500
+14|q_09e3efc66c68|dev_001|2026-07-08|average-order|T5/2025 trung bình mỗi đơn giá trị bnhiu?|number:169866
+15|q_0a3308eb76bb|dev_011|2026-06-10|orders-count|Hom qua tiem ban dc may don?|number:10
+16|q_0ac818a0f5f2|dev_002|2026-05-24|cancel-rate|T2/2026 don huy chiem bao nhieu phan tram?|percent:2.15
+17|q_0ae9b7cf7003|dev_010|2026-09-06|customer-group-revenue|Cho tôi biết doanh thu các đơn của khách nhóm sỉ tháng 4/2026.|number:41959500
+18|q_0b0081426a17|dev_009|2025-02-25|revenue|Riêng hôm nay cửa hàng có doanh thu bao nhiêu?|number:12823000
+19|q_0bac8c88238d|dev_009|2026-04-20|revenue|Ngày hôm qua tiệm đạt doanh thu bao nhiêu?|number:15535000
+20|q_0c0a1a780164|dev_008|2026-07-22|payment-revenue|Thang nay don tra bang vi dien tu duoc bao nhieu dthu?|number:101066500
+21|q_0c62d2078959|dev_002|2026-05-24|cancel-count|Thang 6 nam 2025 quan co may don bi huy?|number:76
+22|q_0e1eff36bbc5|dev_010|2026-09-06|growth-pct|Dthu tháng 2/26 so tháng liền trước, tăng giảm bnhiu %?|percent:61.54
+23|q_0e72ff8aa98e|dev_008|2026-07-22|orders-min-revenue|05/2026 có bao nhiêu đơn doanh thu từ 1.100.000 đồng trở lên vậy?|number:216
+24|q_0ef28ee17f12|dev_002|2026-05-24|product-quantity|Số ly Nước ép cam (M) bán được trong tháng 3/2025 là bao nhiêu?|number:127
+25|q_0f59f61affd1|dev_001|2025-03-12|orders-count|Tu dau nam toi nay co bao nhieu don roi?|number:4947
+26|q_102720daf6a9|dev_013|2026-02-15|revenue|Năm nay, tính từ đầu năm đến hết hôm nay, doanh thu của cửa hàng là bao nhiêu?|number:568669000
+27|q_113d86c3eb6a|dev_006|2026-08-08|growth-pct|Dthu th8/2025 hơn hay kém tháng trước mấy %?|percent:-1.59
+28|q_121c6959016d|dev_008|2026-07-22|days-min-revenue|thang 4/2026 bn ngay wan mik ban dc tu 40tr tro len z nha e|number:15
+29|q_128fd07d838e|dev_009|2025-08-18|orders-count|Tổng cộng hôm qua được mấy đơn?|number:44
+30|q_1473ee8c46fd|dev_005|2025-04-17|growth-pct|So với cùng số ngày đầu tháng trước, dthu tháng này hơn hay kém bao nhiêu phần trăm ha?|percent:-14.91
+31|q_1602cfcc7d42|dev_003|2026-08-21|size-volume|3/2026 quán bán được mấy ly size M nè?|number:4266
+32|q_162c076a350d|dev_013|2026-04-10|revenue|Doanh thu từ đầu năm tới hết hôm nay của tiệm là bao nhiêu nhỉ?|number:1269915500
+33|q_16e72d67a5f4|dev_010|2026-09-06|debt-repayment|Tổng tiền khách trả nợ 12-2025?|number:28915589
+34|q_16ec75d6c8a4|dev_008|2026-06-01|orders-count|Từ đầu năm ni đến hết hôm nay, quán có tổng cộng bao nhiêu đơn?|number:10864
+35|q_17743de8e260|dev_010|2026-09-06|cancel-count|6-2026 bị huỷ mấy đơn nhỉ?|number:36
+36|q_188436bf8db3|dev_003|2026-08-21|orders-count|Quý 2/2025 quán có tổng cộng bao nhiêu đơn hàng?|number:9615
+37|q_18b0cb2e9c4c|dev_001|2026-07-08|orders-min-revenue|8/2025 đếm giùm mấy đh dthu từ 180.000đ trở lên|number:428
+38|q_1a5c000274ee|dev_003|2025-11-09|orders-count|Tuan nay quan ban duoc may don roi?|number:809
+39|q_1e1b499d3c87|dev_008|2026-07-22|revenue|T7/2025 tong dthu cua quan duoc bnhiu?|number:1132207500
+40|q_2199b91fe707|dev_005|2026-05-10|best-revenue-day|T3/2025 ngay nao doanh thu cao nhta?|date:"2025-03-14"
+41|q_219f01962c05|dev_010|2026-09-06|multiple-sales-channels|Thang 1/26 doanh thu don ban tai quay bao nhieu, don ban qua dien thoai bao nhieu?|list:[648052000.0, 31254500.0]
+42|q_21b93db251ef|dev_008|2025-02-24|orders-count|30 ngay gan nhat quan co bao nhieu don?|number:1586
+43|q_21c1f1a2bf98|dev_005|2026-05-10|growth-pct|Dthu thang 2 nam 2026 so cung ky nam ngoai tang hay giam bnhiu %?|percent:-8.91
+44|q_2362d5a2c101|dev_005|2026-05-10|growth-pct|So cùng kỳ năm trước, doanh thu tháng 4/2026 tăng/giảm mấy phần trăm?|percent:10.13
+45|q_23f483dd4193|dev_001|2025-11-14|orders-count|Tuần này cửa hàng có mấy đơn thế?|number:279
+46|q_2536e243a16c|dev_012|2026-08-31|revenue|Quý 2/2026 tổng dthu bnhiu rứa?|number:284964500
+47|q_262952036572|dev_001|2026-01-27|top-products|3 mặt hàng bán chạy nhất tuần rồi là những mặt hàng nào?|list:["Mì Hảo Hảo tôm chua cay", "Sữa tươi Vinamilk 180ml", "Snac
+48|q_29e1057e3fbd|dev_001|2026-03-11|growth-pct|Doanh thu thang nay tang hay giam may % so voi cung so ngay thang truoc?|percent:-24.18
+49|q_2ac539902fe6|dev_002|2026-05-24|growth-pct|Thang 2/26 so voi cung thang nam truoc, doanh thu thay doi bao nhieu %?|percent:-19.98
+50|q_2dc771b39303|dev_013|2026-06-30|days-min-revenue|Tháng 6/2026 có bao nhiêu ngày bán được từ 15 triệu trở lên ha?|number:4
+51|q_2e131da8a651|dev_007|2026-09-19|cancel-rate|Th6/2026 đơn bị huỷ chiếm mấy % z?|percent:2.15
+52|q_2ed4740ec705|dev_002|2026-05-24|growth-pct|Dthu th 3/26 tang truong bnhiu % so th 3/25?|percent:-8.88
+53|q_2edd77d63f85|dev_010|2026-09-06|cancel-rate|Tỉ nệ huỷ đơn th7/2026 bnhiu %?|percent:2.86
+54|q_2fba3cf485d7|dev_003|2026-08-21|growth-pct|So với cùng tháng năm rồi, doanh thu tháng 5/2026 của quán thay đổi mấy %?|percent:7.66
+55|q_30afaf6d51ca|dev_011|2026-07-31|best-revenue-day|Thang 11 nam 2025 ngay nao doanh thu cao nhta?|date:"2025-11-12"
+56|q_30b4b858e958|dev_004|2025-05-15|top-products|Tóp 5 sp bán nhiều nhất tuần rồi là gì z?|list:["Đá 4x6", "Cát xây tô", "Đá 1x2", "Bạt xanh cam khổ 4m", "C
+57|q_318e4b474262|dev_009|2025-08-23|revenue|Bữa qua tiệm bán được bao nhiêu tiền dzậy?|number:15753000
+58|q_31cad30c7e96|dev_012|2026-08-31|revenue|Tổng dthu tháng 2/26 là bnhiu hè?|number:103895500
+59|q_31ee2863c718|dev_003|2026-03-24|orders-count|Cho em hỏi từ đầu năm đến hết hôm nay quán đã có tổng cộng bao nhiêu đơn hàng ạ?|number:9302
+60|q_32201ceda2ad|dev_003|2026-08-21|revenue|Tổng dthu th3/2025 của quán là nhiêu z?|number:236545000
+61|q_32235635199c|dev_005|2026-05-10|revenue|Doanh thu tháng 1/2025 của sốp mình được nhiêu ha?|number:310042400
+62|q_32e315da86e6|dev_010|2026-09-06|best-revenue-day|Th9/2025 ngay nao thu ve nhieu doanh thu nhat?|date:"2025-09-03"
+63|q_33dcfa1e37c9|dev_001|2026-07-08|cancel-rate|Th7/2025 đh bị huỹ chiếm bnhiu %?|percent:3.33
+64|q_34e7f4ed662a|dev_005|2026-05-10|cancel-rate|Tháng 8/25 tiệm bị huỷ mấy % đơn rứa?|percent:1.02
+65|q_358aa8d56087|dev_011|2026-07-31|orders-count|Quý 4/2025 tiệm bán được bao nhiêu đơn vậy?|number:772
+66|q_37305e6af527|dev_008|2025-08-20|revenue|Tong tien ban hang tuan truoc?|number:259604500
+67|q_373a4857ee55|dev_003|2026-08-21|days-min-revenue|Thang 3 nam 2025 co may ngay quan ban duoc tu 7.600.000 dong tro len?|number:15
+68|q_3766bf6cf1c6|dev_011|2026-07-31|orders-count|Q1/2026 tiem co tat ca bao nhieu don?|number:844
+69|q_37d9de7f49d9|dev_001|2026-07-08|growth-pct|Dthu T4/2026 thay đổi mấy % so với tháng liền trước z?|percent:-4.14
+70|q_38b56b8238b5|dev_005|2025-07-09|orders-count|Cửa hàng bán được bao nhiêu đơn trong 7 ngày gần nhất?|number:550
+71|q_3992410a9fd6|dev_004|2026-05-10|revenue|30 ngày gần nhất bán được bao nhiêu tiền|number:871054300
+72|q_39b7dafd15a3|dev_003|2026-08-21|size-volume|5-2025 quan ban ra bao nhieu ly size L, cong het cac mon?|number:1808
+73|q_39f9f14db2a0|dev_007|2026-09-19|cancel-count|Th2/2026 có mấy đơn huỷ z?|number:25
+74|q_3b30972705b7|dev_004|2026-06-10|revenue|T1/2025 ban duoc bao nhieu tien?|number:781147800
+75|q_3cac54cdb967|dev_001|2025-02-11|revenue|Dthu 7 ngay gan nhat bnhiu z?|number:93247100
+76|q_3cd196c4dc4d|dev_007|2026-09-19|cancel-count|7/2026 quan bi huy bao nhieu don?|number:29
+77|q_3d231754f550|dev_003|2026-08-21|growth-pct|So với tháng ngay trước đó, dthu th4/2026 lên xuống mấy % vậy?|percent:-6.63
+78|q_3d519482d665|dev_007|2026-04-10|orders-count|Bữa nay quán bán được mấy đơn rồi?|number:61
+79|q_3d543c5b23c8|dev_010|2026-09-06|group-share|Th6/2025 dthu nhóm bỉm tã chiếm bnhiu % dthu cả tháng?|percent:19.11
+80|q_3e6a7564332d|dev_012|2026-08-31|best-revenue-day|Ngày nào trong tháng 10 năm 2025 tiệm bán được nhiều tiền nhất?|date:"2025-10-04"
+81|q_3e9418af3a85|dev_008|2025-04-23|revenue|Dthu của tiệm trong 7 ngày gần nhất được bnhiu vậy?|number:236728100
+82|q_40a6843b2c37|dev_012|2025-11-06|revenue|Tong tien ban hang hom qua?|number:4038000
+83|q_416be8994e14|dev_008|2026-07-22|days-min-revenue|T3/2025 co bao nhieu ngay doanh thu dat tu 34.000.000 dong tro len?|number:14
+84|q_41e962bb640f|dev_006|2025-06-11|revenue|Tuần trước cửa hàng bán được bao nhiêu tiền nhỉ?|number:52256600
+85|q_4217e6c4305e|dev_003|2026-08-21|product-quantity|Th11/2025 Bánh tiramisu bán đc mấy cái?|number:87
+86|q_4263ec258265|dev_013|2026-06-30|average-order|Giá trị trung bình một đơn tháng 6/2026 là bao nhiêu?|number:533259
+87|q_4375c623b7c7|dev_012|2026-08-31|best-revenue-day|Trong tháng 1, ngày mà tiệm bán ra nhiều tiền nhất là ngày nào nhỉ?|date:"2026-01-31"
+88|q_44ae4ba9010d|dev_005|2026-05-10|cancel-count|05/2025 co bao nhieu don bi huy?|number:24
+89|q_45cb42f4dc7b|dev_002|2026-05-24|growth-pct|Doanh thu th8/2025 so voi thang lien truoc thay doi may %?|percent:4.48
+90|q_4633acb03075|dev_005|2025-05-13|growth-pct|Tháng này tới giờ dthu so với tháng trước tăng hay giảm mấy % z?|percent:16.57
+91|q_4647d2db74e4|dev_010|2026-09-06|orders-count|Quý 3/2025 tiệm có bao nhiêu đơn hàng nhỉ?|number:4206
+92|q_468d8ef6f198|dev_006|2026-08-08|customer-group-revenue|Th nay nhom khach si mua tong bnhiu dthu?|number:9814900
+93|q_4807f35b3b8c|dev_006|2026-08-08|product-quantity|07/2025 bán được bao nhiêu miếng Băng cá nhân Urgo Transparent hộp 100 miếng?|number:777
+94|q_4809f845893d|dev_003|2026-08-21|days-min-revenue|Tháng 10/2025 có mấy bữa quán bán được từ 9.100.000 đồng trở lên?|number:6
+95|q_4838293f61b5|dev_006|2025-04-22|average-order|Tuần rồi bình quân mỗi đơn đem dề bao nhiêu doanh thu vậy?|number:110615
+96|q_48469d4fc5d1|dev_009|2026-06-24|best-revenue-day|Th8/2025 doanh thu ngay nao cao nhat?|date:"2025-08-30"
+97|q_48958d7402b0|dev_013|2026-06-30|growth-pct|So với tháng trước đó, doanh thu tháng 6/2026 tăng hay giảm mấy phần trăm?|percent:-12.06
+98|q_48964017991a|dev_004|2026-06-10|average-order|Cho tôi hỏi tháng 6/2025 trung bình mội đơn hàng mang lại bao nhiêu doanh thu?|number:1241350
+99|q_49286a4905a7|dev_003|2026-08-21|revenue|Dthu th 7/26 được nhiêu z?|number:271015900
+100|q_49b8346acb90|dev_001|2026-07-08|revenue|Th11/2025 doanh thu tiệm được bao nhiêu vậy?|number:288326400
+101|q_49f27251c376|dev_003|2026-04-03|revenue|30 ngày gần nhất doanh thu được bao nhiêu?|number:268842600
+102|q_4b2f4e1688fa|dev_006|2026-08-08|cancel-count|T4/2026 có mấy đơn bị huỷ ha?|number:29
+103|q_4cdc20a8b400|dev_008|2026-07-22|cancel-rate|Tỉ lệ huỷ đơn th3/2025 mấy phần trăm vậy?|percent:2.78
+104|q_4cffc6443c2c|dev_001|2026-07-08|revenue|Dthu th1/2026 đc bnhiu z?|number:283530300
+105|q_4d15340145ad|dev_012|2026-08-31|best-revenue-day|T8/2026 ngay nao ban duoc nhieu tien nhat?|date:"2026-08-30"
+106|q_4d7022ecbc52|dev_010|2026-09-06|growth-pct|Dthu thang 5/26 so voi thang 5/25 tang truong bnhiu %?|percent:7.82
+107|q_4df5a9b089cd|dev_008|2025-04-27|orders-count|Tu dau nam toi hom nay quan co tat ca bao nhieu don?|number:7146
+108|q_4dff582efe40|dev_005|2025-09-26|top-products|Tuần trước, 5 sản phẩm nào bán chạy nhất?|list:["Decolgen Forte hộp 30 vỉ x 4 viên", "Panadol Extra hộp 15 
+109|q_4e3c77d294d3|dev_006|2026-08-08|channel-share|hoi nhanh, th5/2026 dthu don ban tai quay chiem bn % tong dthu kua shop mik luon|percent:89.37
+110|q_4e7e3bde5a15|dev_011|2026-07-31|revenue|Cho em xin tỗng doanh thu quý 3/2025 cũa cửa hàng ạ.|number:3195832500
+111|q_4ef479fd4803|dev_002|2026-05-24|growth-pct|So voi thang lien truoc, th10/2025 doanh thu len xuong bao nhieu %?|percent:4.67
+112|q_4fe561cc6493|dev_007|2026-09-19|cancel-rate|07/2025 tỉ lệ đơn huỷ bnhiu %?|percent:1.91
+113|q_508b7320c153|dev_012|2026-08-31|revenue|Trong quý 3 năm 2025, doanh thu của cửa hàng được bao nhiêu tiền?|number:261978500
+114|q_5176249df658|dev_014|2026-02-03|average-order|Doanh thu trung bình trên một đơn tuần trước là bao nhiêu?|number:3591550
+115|q_51ba2dc4fd49|dev_003|2025-12-09|average-order|Tuần trước doanh thu bình quân mỗi đơn hàng là bao nhiêu?|number:71391
+116|q_53b6abf6f47b|dev_013|2026-03-31|average-order|Cho tôi hỏi doanh thu trung bình mỗi đơn của tuần trước là bao nhiêu?|number:529711
+117|q_5415c46d8a2e|dev_001|2026-07-08|days-min-revenue|Th2/2026 có mấy ngày dthu từ 18 triệu trở lên z?|number:13
+118|q_545c34b86eb0|dev_009|2026-06-24|orders-count|Chong quý 1/2025 tiệm bán được bao nhiêu đơn?|number:4080
+119|q_547fb41358ed|dev_010|2026-09-06|growth-pct|Th 6/26 dthu so với th 6/25 tăng hay giảm mấy %?|percent:15.9
+120|q_54bbf080f0cd|dev_002|2026-05-24|top-products|Liệt kê 3 mặt hàng bán chạy nhất tháng 6/2025.|list:["Cà phê đen (M)", "Trà đào cam sả (M)", "Cà phê sữa (M)"]
+121|q_5598af728eea|dev_006|2026-08-08|top-products|Th11/2025 top 3 sp bán chạy nhất là gì z?|list:["Băng cá nhân Urgo Transparent hộp 100 miếng", "Tiffy Dey h
+122|q_5599ff7c9e28|dev_013|2026-06-30|revenue|Từ đầu năm nay đến hôm nay, tổng doanh thu cửa hàng là bao nhiêu?|number:2263267000
+123|q_55e2e56d2787|dev_001|2026-07-08|best-revenue-day|Thang 5 nam 2026 ngay nao tiem ban duoc nhieu tien nhat vay?|date:"2026-05-30"
+124|q_56f2859cb47d|dev_010|2026-09-06|average-order|Doanh thu bình quân 1 đơn T12/2025 là bao nhiêu nhỉ?|number:470469
+125|q_5816b4178500|dev_008|2026-07-22|growth-pct|Th1/2026 dthu so với th1/2025 lên hay xuống bao nhiêu % thế?|percent:38.52
+126|q_58215441e762|dev_008|2026-07-22|growth-pct|Doanh thu thang 5/2026 dem so voi thang 5 nam ngoai thi thay doi bao nhieu phan tram?|percent:6.01
+127|q_585664a97754|dev_002|2025-11-02|orders-count|Hôm qua có mấy đơn rứa?|number:135
+128|q_5860bae9659f|dev_001|2026-01-28|growth-pct|Dthu th này so với cùng số ngày đầu th trước hơn hay kém mấy % z?|percent:-2.72
+129|q_5896bf2cce00|dev_002|2026-05-24|cancel-rate|Tỉ lệ đh huỷ T4/2025 bnhiu % z?|percent:1.87
+130|q_596f5cfa121c|dev_003|2026-08-21|product-revenue|Tháng 5/2026 bán Cà phê muối (M) được bao nhiêu tiền?|number:4401000
+131|q_599dbed4790f|dev_009|2026-04-05|orders-count|Hôm qua tiệm có bao nhiêu đơn hàng?|number:39
+132|q_5b4680c1ccf2|dev_008|2026-06-14|top-products|Tuan nay ban chay nhat la mat hang nao?|string:"Bia Sài Gòn Special lon"
+133|q_5b50ea8b0bae|dev_005|2026-05-10|product-revenue|Tiền bán Savi Losartan 50mg hộp 3 vỉ x 10 viên tháng 2/2025 là bao nhiêu?|number:665800
+134|q_5c5d114695ca|dev_010|2026-09-06|cancel-rate|Ti le don huy th6/2026 la bao nhieu %?|percent:2.46
+135|q_5cb9576befc6|dev_009|2026-06-24|revenue|Tong cong thang 5 nam 2025 tiem ban duoc bao nhieu tien?|number:500782000
+136|q_5d6f195dd3e7|dev_004|2026-06-10|average-order|Hồi tháng 1 năm 2025 bình quân mỗi đơn đem về bao nhiêu doanh thu thế?|number:1261951
+137|q_5dce492e5f1a|dev_001|2026-07-08|growth-pct|Dthu T3/2026 tăng hay giảm mấy % so cùng kỳ năm trước?|percent:19.19
+138|q_5e570feb5c4c|dev_005|2026-05-10|growth-pct|So với cùng tháng năm trước, doanh thu tháng 3 năm 2026 thay đổi mấy phần trăm?|percent:5.58
+139|q_60f97553a06e|dev_005|2025-05-02|revenue|coi jùm mik, từ đầu năm nay tới hết hôm nay dthu kủa shop đc bnhiu rooif đó??|number:1127667200
+140|q_617cccfd98d1|dev_004|2026-06-10|cancel-count|Hồi T3/2025 bị huỷ mấy đơn vậy?|number:8
+141|q_618001244985|dev_004|2026-06-10|cancel-count|8-2025 bi huy may don?|number:6
+142|q_61cfc26159fa|dev_002|2025-05-03|revenue|Doanh thu bữa qua của quán tổng cộng được bao nhiêu?|number:8999000
+143|q_622165f81458|dev_011|2025-09-27|orders-count|Hôm nay tiệm bán được bao nhiêu đơn rồi nhỉ?|number:8
+144|q_624351bf768f|dev_006|2026-08-08|payment-revenue|6/2025 các đơn trả bằng chuyển khoản đem về bao nhiêu doanh thu?|number:81273400
+145|q_62ec9b7dc79b|dev_004|2026-06-10|top-products|Cho tôi 5 mặt hàng bán chạy nhất trong tháng 3/2025.|list:["Cát xây tô", "Cát san lấp", "Đá mi bụi", "Lưới B40 mạ kẽm 
+146|q_64045044c253|dev_003|2026-08-21|product-quantity|Th 3/25 quan ban ra bao nhieu cai Banh croissant?|number:112
+147|q_663c209f7209|dev_002|2026-05-20|orders-count|Hom qua chot duoc may don?|number:73
+148|q_690a98214478|dev_006|2025-11-24|growth-pct|Doanh thu thang nay so voi cung so ngay cua thang truoc tang hay giam may %?|percent:6.96
+149|q_69a3f480bb53|dev_011|2026-07-28|revenue|Hqua dthu bnhiu thế?|number:6542000
+150|q_6a138cfe1257|dev_014|2026-09-30|growth-pct|Th8/2025 dthu tăng hay giãm mấy % so với tháng trước đó?|percent:36.52
+151|q_6bd9c92d0d7e|dev_004|2026-06-10|growth-pct|Doanh thu tháng 2/2026 lên hay xuống mấy % so với cùng kỳ năm rồi?|percent:-35.32
+152|q_6bf3c6b59786|dev_008|2026-07-22|channel-share|Thang 1 nam 2026 don ban tai quay chiem may % tong dthu?|percent:89.94
+153|q_6c18fd06a115|dev_006|2025-06-06|orders-count|Hom nay ban duoc may don?|number:63
+154|q_6c89c24d2349|dev_013|2026-06-30|orders-min-revenue|Tháng 7/2025 có mấy đơn tiền hàng từ 780.000đ trở lên?|number:154
+155|q_6cb10c20f215|dev_010|2026-09-06|debt-repayment|Thang 7/25 khach tra no mua chiu tong bnhiu tien?|number:27994658
+156|q_6cb40ee1f329|dev_006|2026-08-08|product-quantity|Cho mình xem Costar Omega 3 1000mg lọ 100 viên trong T12/2025 bán được bao nhiêu lọ?|number:33
+157|q_6cd986ac9717|dev_005|2026-05-10|cancel-count|Số đơn huỷ th2/2025?|number:20
+158|q_6d9ad1c46242|dev_013|2026-06-04|revenue|Tuần trước tổng doanh thu được bao nhiêu nhỉ?|number:97668500
+159|q_6fbb662472fc|dev_004|2025-12-21|revenue|Tuần trước bán được bao nhiêu tiền z?|number:180499600
+160|q_715e9ea420ef|dev_006|2026-08-08|days-min-revenue|Th2/2026 bnhiu ngày dthu từ 8.400.000đ trở lên?|number:13
+161|q_7616f1a1f0ee|dev_002|2026-05-24|revenue|Doanh thu T1/2026 quán được bao nhiêu hỉ?|number:222284500
+162|q_7672cf2a7ca9|dev_005|2026-04-03|revenue|Năm ni, tính từ đầu năm đến hết hôm nay, doanh thu của tiệm được bao nhiêu?|number:877769700
+163|q_77ce65543f25|dev_003|2026-08-21|average-order|T12/2025 dthu trung bình mỗi đơn bnhiu?|number:71736
+164|q_78360acadac0|dev_003|2026-08-21|days-min-revenue|7/2026 có bnhiu ngày dthu đạt từ 8.900.000 đồng trở lên?|number:13
+165|q_79b2abb21862|dev_012|2025-10-05|revenue|Hôm qua tiệm thu về bao nhiêu doanh thu?|number:5602000
+166|q_7bc2b2afb992|dev_006|2026-08-08|growth-pct|So voi thang truoc, doanh thu th5/2026 tang hay giam bao nhieu %?|percent:5.94
+167|q_7c851b82747f|dev_004|2025-10-28|revenue|Dthu tu dau nam toi het hom nay la bao nhieu z?|number:8514803300
+168|q_7cba4252429f|dev_014|2026-07-21|average-order|Trung bình mỗi đơn tuần trước mang về bao nhiêu doanh thu?|number:5228708
+169|q_7dbd343490cd|dev_009|2026-06-24|orders-count|Quy 1/2026 tong cong co bao nhieu don?|number:4205
+170|q_7e293cd1013a|dev_010|2026-04-28|revenue|Doanh thu hôm qua của cửa hàng là bao nhiêu?|number:14923000
+171|q_7e7b3dc1de86|dev_008|2026-07-22|multiple-sales-channels|6/2025 dthu don tai quay bao nhieu, don qua dien thoai bao nhieu?|list:[941525700.0, 44454500.0]
+172|q_7f8c9bee1754|dev_005|2026-05-10|revenue|Thang 6/25 tiem ban duoc bao nhieu tien?|number:275540400
+173|q_8046cdbac1d4|dev_004|2026-06-10|days-min-revenue|Thang 1/2026 co may ngay dthu tu 40.000.000 dong tro len?|number:3
+174|q_81ad9f46a16d|dev_005|2025-12-31|top-customers|Top 5 khách hàng mua nhiều tiền nhất tuần rồi là ai?|list:["Kiều Hà Minh", "Quách Hồng Thanh", "Đặng Hoa Trang", "Diệp
+175|q_81bd98f792f6|dev_010|2026-09-06|customer-group-revenue|Th4/2026 khach nhom than thiet mang ve bao nhieu doanh thu?|number:138500500
+176|q_827cb0083082|dev_005|2026-05-10|days-min-revenue|Đếm giùm mấy ngày trong th1/2026 dthu cả ngày từ 9.300.000 đồng trở lên nha|number:14
+177|q_837cd5892764|dev_004|2025-10-22|growth-pct|Doanh thu tháng này so với cùng số ngày đầu tháng rồi tăng hay giảm mấy %?|percent:1.8
+178|q_84201f553dff|dev_003|2026-08-21|cancel-count|Tháng 2 năm 2026 có bnhiu đơn bị huỷ z?|number:51
+179|q_8426163ea7bd|dev_001|2025-12-08|revenue|Tuan truoc tong doanh thu duoc bao nhieu?|number:67776600
+180|q_84ccc0e4f51d|dev_010|2026-09-06|customer-group-share|Khach nhom than thiet 08/2026 mang ve may % tong doanh thu cua hang?|percent:21.15
+181|q_85b3a96e689b|dev_010|2026-09-06|group-revenue|5/2025 nhom binh sua ban duoc tong cong bao nhieu tien?|number:52787000
+182|q_86198c3c128b|dev_006|2025-07-20|top-products|Tuần này 5 mặt hàng nào bán chạy nhất?|list:["Prednisolon 5mg Boston chai 500 viên", "Băng cá nhân Urgo 
+183|q_8620011d3670|dev_009|2026-06-24|revenue|Dthu th2/2025 bnhiu?|number:611276000
+184|q_8728cb609428|dev_001|2026-07-08|growth-pct|2/26 so với cùng kỳ năm trước, doanh thu lên hay xuống bao nhiêu % vậy?|percent:45.88
+185|q_88aeb2f7b1a7|dev_009|2026-06-20|revenue|Hqua có dthu tổng bnhiu?|number:17912000
+186|q_8df7e247960b|dev_003|2026-08-21|growth-pct|Doanh thu tháng 4/2026 so với cùng kỳ năm ngoái thay đổi bao nhiêu phần trăm?|percent:20.41
+187|q_8eacb946fa1a|dev_005|2026-04-07|revenue|Tien ban hang 7 ngay gan nhat duoc bao nhieu?|number:76743200
+188|q_8ee6eb9187d0|dev_003|2026-08-21|orders-min-revenue|Trong th8/2025, đơn có doanh thu từ 52.000đ trở lên đếm được mấy đơn vậy?|number:1726
+189|q_8fef6f1e6ff0|dev_001|2026-02-20|orders-count|Hôm nay bán đc mấy đơn rồi ta?|number:128
+190|q_900c545f4ed7|dev_003|2026-08-21|average-order|07/2026 doanh thu binh quan 1 don dc bao nhieu|number:71735
+191|q_90375e5beeab|dev_004|2025-04-09|orders-count|Tuần này tiệm bán được bao nhiêu đơn rồi nhỉ?|number:54
+192|q_908d0d681cd8|dev_006|2026-08-08|days-min-revenue|6-2026 co may ngay ban duoc tu 9.700.000 dong tro len?|number:8
+193|q_928423a8bbc6|dev_006|2026-08-08|growth-pct|Dthu tháng 7/26 so với tháng 7/25 tăng hay giảm bnhiu %?|percent:9.68
+194|q_92c6660df209|dev_001|2026-07-08|cancel-count|T2/2025 tiem co bao nhieu don bi huy?|number:48
+195|q_976e38598dde|dev_006|2026-08-08|customer-group-revenue|Th7/2026 nhóm khách thân thiết mang về dthu bnhiu?|number:53434000
+196|q_9956cc60cbb1|dev_003|2026-08-21|growth-pct|Th 11/25 doanh thu tang hay giam bao nhieu % so voi thang truoc?|percent:-3.76
+197|q_99f979b5d0b4|dev_012|2026-08-31|growth-pct|So với tháng trước đó, 7/2026 dthu lên hay xuống mấy %?|percent:3.07
+198|q_9a905959d8ff|dev_005|2025-06-28|orders-count|tu dau nam den het hom nay cua hang co tong cong bao nhieu don hang|number:14398
+199|q_9ab76e4d9f5e|dev_006|2025-09-23|top-customers|Tuần rồi 3 khách nào mua nhiều tiền nhất vậy?|list:["Lưu Bảo Long", "Triệu Thảo Hùng", "Lý Hà Trung"]
+200|q_9b5377726889|dev_002|2026-05-24|orders-count|Quý 2/2025 quán có mấy đơn rứa?|number:9935
+201|q_9b5bf8a560a1|dev_008|2025-07-04|revenue|Dthu 30 ngày gần nhât được nhiêu vậy?|number:1036508100
+202|q_9e28638a40cb|dev_001|2026-04-04|revenue|Từ đầu năm tới chừ tiệm bán được bao nhiêu tiền rồi?|number:1123614700
+203|q_9ed7874d83b8|dev_006|2026-08-08|revenue|quy 2/2025 doanh thu tiem minh duoc bao nhieu|number:729367600
+204|q_a0046e6fede0|dev_006|2026-08-08|group-revenue|2/2026 nhóm giảm đau hạ sốt dthu bnhiu?|number:16364700
+205|q_a05a32f136e4|dev_004|2026-05-18|orders-count|Từ đầu năm tới bây chừ cửa hàng lên được tổng cộng bao nhiêu đơn?|number:2638
+206|q_a119f396d2af|dev_004|2026-06-10|cancel-rate|2-2025 bao nhieu phan tram don bi huy?|percent:0.77
+207|q_a13017cca903|dev_009|2026-06-24|revenue|Quý 1/2026 tiệm có tổng doanh thu bao nhiêu?|number:2007153000
+208|q_a33f5513b520|dev_010|2026-09-06|average-order|Doanh thu trung bình trên một đơn tháng 11/25 là bao nhiêu?|number:455768
+209|q_a420c0b8ca8a|dev_003|2026-02-10|revenue|Doanh thu từ đầu năm tới hết hôm nay là bao nhiêu?|number:343873000
+210|q_a77ff9dcc3e7|dev_002|2026-05-24|top-products|be oi th10/2025 top 3 mon ban nhiu nhut la j z ha|list:["Cà phê sữa (M)", "Cà phê đen (M)", "Bạc xỉu (M)"]
+211|q_a79c3c340077|dev_002|2026-05-24|growth-pct|So voi T4/2025 thi T4/2026 doanh thu tang truong bao nhieu %?|percent:10.7
+212|q_a85371a13fe2|dev_011|2026-07-31|top-products|Th7/2026 mat hang nao ban chay nhat the?|string:"Cáp C"
+213|q_ab1417ed8c1b|dev_004|2026-06-10|orders-min-revenue|Tháng 5/2026 có bao nhiêu đơn hàng có doanh thu từ 1.800.000 đồng trở lên?|number:165
+214|q_ab14596b6b93|dev_001|2026-07-08|growth-pct|T10/2025 dthu hơn hay kém th trước nhiêu %?|percent:-1.22
+215|q_ab595fc253e0|dev_001|2026-02-03|average-order|Tuần trước khách mua trung bình mội đơn hết bao nhiêu tiền?|number:141073
+216|q_acb6a360a60d|dev_010|2026-01-15|revenue|Doanh thu của cửa hàng ngày hôm qua là bao nhiêu?|number:18425500
+217|q_acfd51bb9870|dev_009|2025-09-02|revenue|Cả ngày hôm nay doanh thu được bao nhiêu?|number:10706000
+218|q_ad5492b5897c|dev_010|2026-09-06|cancel-rate|Tháng 6 năm 2025 tỉ lệ đơn huỷ là mấy % vậy?|percent:2.95
+219|q_af1b6f2ebf9b|dev_001|2025-11-22|revenue|Từ đầu năm tới nay dthu đc bnhiu z?|number:3084538200
+220|q_afc5f7f5f476|dev_004|2026-04-06|revenue|Hnay dthu duoc bnhiu roi?|number:44176800
+221|q_b0ce2336c79b|dev_003|2026-08-21|revenue|2-2026 tong doanh thu duoc bao nheiu?|number:179247100
+222|q_b189b9465fe7|dev_006|2026-08-08|best-revenue-day|2/26 ngày nào dthu cao nhất z?|date:"2026-02-02"
+223|q_b290d99f9130|dev_004|2026-06-10|growth-pct|alo, dthu shop mik th4/2026 tăng hay giảm bnhiu % so vs th4/2025 zạ|percent:-0.37
+224|q_b2bbe9c1e9fc|dev_002|2026-05-24|product-quantity|Tháng 2/2025 bán ra bao nhiêu ly Cà phê sữa (M)?|number:227
+225|q_b36cb72072f1|dev_010|2026-09-06|cancel-count|Thang 4 nam 2026 co bao nhieu don bi huy?|number:50
+226|q_b3c5bd56d757|dev_001|2026-07-08|cancel-count|5-2026 huỷ mất mấy đơn z?|number:52
+227|q_b53e7cf12ac2|dev_003|2026-08-21|top-products|Tháng 7/2025 top 5 hàng bán chạy nhất là gì?|list:["Cà phê sữa (M)", "Trà đào cam sả (M)", "Bạc xỉu (M)", "Trà
+228|q_b61b5951799d|dev_010|2026-09-06|group-share|Trong th5/2026, nhóm ăn dặm đóng góp bao nhiêu phần trăm doanh thu cả cửa hàng?|percent:4.55
+229|q_b6f52d2a9ace|dev_006|2026-08-08|group-revenue|Chị cho em hỏi th 8/25 nhóm dụng cụ y tế bán được bao nhiêu tiền ạ?|number:8156800
+230|q_b70a59e2e970|dev_007|2026-09-19|cancel-rate|Tháng 10/25 bao nhiêu % đơn bị huỷ z?|percent:2.25
+231|q_b723bbe29e20|dev_001|2026-07-08|orders-min-revenue|T11/2025 có mấy đh dthu từ 400.000đ trở lên?|number:181
+232|q_b82c713cb7b5|dev_004|2026-06-10|orders-min-revenue|thang 10 nam 2025 co bao nhieu don doanh thu tu 550.000 dong tro len|number:329
+233|q_ba477e8e6161|dev_004|2026-06-10|growth-pct|04/2025 dthu so voi thang truoc tang hay giam may %?|percent:6.05
+234|q_ba875ec0872f|dev_010|2026-09-06|revenue|Dthu th 8/26 tính tất cả bnhiu?|number:702007000
+235|q_bae86e8e80f2|dev_011|2026-07-31|revenue|Tiền bán 06/2026, nhiêu z?|number:1062222500
+236|q_bb4017bc0666|dev_006|2026-08-08|cancel-rate|09/2025 tỉ lệ huỷ đơn là bnhiu %?|percent:1.04
+237|q_bfe72da5b2f7|dev_004|2026-06-10|average-order|08/2025 dthu bình quân mỗi đơn được bnhiu?|number:1295900
+238|q_bff16856342f|dev_005|2026-05-08|revenue|Tuần này tính tới hôm nay doanh thu cửa hàng là bao nhiêu?|number:8067600
+239|q_c03e79a805ac|dev_004|2026-06-10|revenue|Th9/2025 tiem tong doanh thu duoc bao nhieu vay?|number:861922400
+240|q_c04e8d3d46b0|dev_009|2026-06-24|revenue|Tháng 3/2026 tiệm bán được bao nhiêu tiềng?|number:558558500
+241|q_c0f375f0d480|dev_006|2026-08-08|cancel-rate|Th 5/26 co bao nhieu phan tram don bi huy vay?|percent:0.98
+242|q_c120861e5dd1|dev_002|2025-07-09|revenue|Tổng doanh thu hôm qua quán được bao nhiêu?|number:5851000
+243|q_c1976ad22afb|dev_004|2026-06-10|days-min-revenue|Th9/2025 có mấy ngày dthu từ 43 triệu trở lên vậy?|number:3
+244|q_c2ba3823e50f|dev_002|2026-05-24|cancel-rate|Ti le huy don T2/2025 bao nhieu %?|percent:1.98
+245|q_c2eaa7985cf2|dev_001|2026-07-08|growth-pct|T5/2026 doanh thu so voi T5/2025 len hay xuong bao nhieu % z?|percent:6.91
+246|q_c34ede239480|dev_004|2026-06-10|product-quantity|Trong tháng 5 năm 2026 cửa hàng bán được mấy cây Ống PVC Bình Minh D90 cây 4m?|number:37
+247|q_c4b294bc0479|dev_009|2026-06-24|revenue|Tong tien ban quy 2/2025 la bao nhieu?|number:1480662000
+248|q_c65b4afeafd1|dev_005|2026-05-10|growth-pct|e ơi dthu shop mik th5/2025 so vs thang lien trc do tang hay giam mí % z nghen|percent:17.21
+249|q_c8c553b90c18|dev_005|2026-05-10|orders-min-revenue|T3/2026 có mấy đơn tiền hàng từ 42.000 đồng trở lên z?|number:1246
+250|q_c9c0246005b6|dev_013|2026-06-30|days-min-revenue|Có mấy ngày trong tháng 9/2025 cửa hàng bán được từ 15.000.000 đồng trở lên?|number:3
+251|q_ca2c1d05618a|dev_008|2026-07-22|cancel-rate|Thang nay bao nhieu % don bi huy vay?|percent:2.66
+252|q_ca9e9c233325|dev_006|2026-08-08|debt-repayment|Tháng 9/2025 tiệm thu được bao nhiêu tiền khách trả nợ cho các đơn bán thiếu?|number:3140750
+253|q_cb0b3be99b62|dev_010|2026-09-06|growth-pct|Doanh thu tháng 7/2026 so với tháng 7 năm rồi tăng hay giảm mấy %?|percent:0.15
+254|q_cc69cb411f24|dev_005|2026-05-10|cancel-count|có bao nhiêu đơn huỷ trong th10/2025|number:27
+255|q_cd0cfcf59c38|dev_008|2026-07-22|average-order|Nhờ bạn tính dúp doanh thu bình quân chên mỗi đơn của tháng 9/2025.|number:520092
+256|q_cd3203f2d813|dev_005|2026-05-10|product-quantity|Tháng 9 năm 2025 Nurofen for Children hỗn dịch chai 60ml bán được mấy chai vậy?|number:97
+257|q_cda272637d58|dev_003|2026-08-21|payment-revenue|Tháng này doanh thu các đơn trả bằng chuyển khoản được bao nhiêu?|number:66580800
+258|q_cf5c5dac1b20|dev_003|2026-08-21|product-revenue|Tháng 7/2026 bán Topping Trân châu đen được bao nhiêu tiền?|number:896000
+259|q_d29c19d6d13e|dev_009|2026-06-24|revenue|Tiền bán hàng của cửa hàng trong quý 1 năm 2025 là bao nhiêu?|number:1815020000
+260|q_d3ef941d6105|dev_008|2026-07-22|growth-pct|So voi thang truoc, th2/2025 doanh thu hon hay kem bao nhieu %?|percent:-1.24
+261|q_d4b2f0aaf69a|dev_001|2026-07-08|product-revenue|Tháng 8/2025 bán Bia Sài Gòn Special 330ml được bao nhiêu tiền?|number:2108000
+262|q_d4d9ce010db3|dev_013|2026-06-30|orders-min-revenue|Tháng 6/2026 có mấy đơn có tiền hàng từ 450.000 đồng trở lên?|number:307
+263|q_d69464555c58|dev_010|2025-11-17|orders-count|Hom qua tiem len duoc may don vay?|number:35
+264|q_d721d81da2d5|dev_006|2025-12-28|total-debt-snapshot|Tới hết ngày 28/12/2025, anh xem giúp em tổng tiền khách còn nợ ở các đơn đã đặt quá 7 ngày là bao nhiêu ạ?|number:2267700
+265|q_d778fbbd804e|dev_010|2026-09-06|growth-pct|ua, dthu wan mik th7/2025 so vs thang trc do tang hay giam bn % the nhi|percent:6.39
+266|q_d857fdab9c0a|dev_002|2026-05-24|growth-pct|ủa th4/2026 dthu shop mik tăng hay giảm mí % so vs thang trc zị hen 😅|percent:-5.94
+267|q_d8da698d3e5d|dev_010|2026-09-06|orders-count|Quy 2/2026 ban duoc bao nhieu don hang?|number:4267
+268|q_d965d0bc2205|dev_004|2026-06-10|growth-pct|03/2025 doanh thu tang hay giam may % so voi thang lien truoc?|percent:36.64
+269|q_dad922a3924a|dev_001|2025-06-23|revenue|Tuần trước dthu được bnhiu z?|number:52408300
+270|q_dbb084b9361d|dev_002|2026-05-24|revenue|5/25 quan thu ve bao nhieu doanh thu?|number:245571500
+271|q_de25e5a7e1c6|dev_003|2025-06-28|revenue|Tuần này doanh thu được bao nhiêu?|number:44458000
+272|q_dec759a2f085|dev_002|2026-05-24|product-quantity|Tháng 4/2026 bán ra bao nhiêu ly Latte (M)?|number:7
+273|q_e0e7974d6923|dev_003|2026-08-21|growth-pct|Th4/2025 dthu hơn hay kém tháng trước mấy %?|percent:-9.51
+274|q_e2a2674f8f4d|dev_011|2026-03-09|revenue|Doanh thu hom nay bao nhieu z?|number:85964500
+275|q_e2bedb87cc3d|dev_010|2026-09-06|revenue|Tổng dthu quý 1/2026, bnhiu?|number:2509876000
+276|q_e4641e459f38|dev_013|2025-09-09|top-customers|Tuần rồi, 5 khách nào chi tiêu nhiều nhất?|list:["Lương Anh Thảo", "Đinh Thảo Thanh", "Hà Lan Châu", "Nguyễn
+277|q_e4fd11ebbadf|dev_012|2026-08-31|revenue|Th5/2026 dthu cũa tiệm ra bao nhiêu rứa?|number:106139500
+278|q_e5fc1ce4c0a1|dev_006|2025-07-06|revenue|hom nay doanh thu cua hang bao nhieu?|number:6504600
+279|q_e6c703f05070|dev_002|2026-05-24|cancel-count|th4/2025 kó bnhiu đơn bị huỷ zậy?|number:63
+280|q_e6ffb654ce0b|dev_005|2026-05-10|cancel-rate|Tháng này đơn huỷ chiếm nhiêu % toàn bộ đơn z?|percent:0.8
+281|q_e76cb855b50c|dev_002|2026-05-24|cancel-count|2/25 bi huy bao nhieu don?|number:57
+282|q_e848f74be11e|dev_010|2026-09-06|revenue|Trong tháng 4 năm 2026, sốp có doanh thu bao nhiêu tiền?|number:685147500
+283|q_e93bd9fb7c9a|dev_004|2026-06-10|days-min-revenue|08/2025 co bao nhieu ngay ban duoc tu 39.000.000 dong tro len?|number:4
+284|q_e97f2c304dc0|dev_006|2026-08-08|group-share|3-2026 nhom ho cam cum chiem may phan tram tong doanh thu?|percent:9.37
+285|q_ea97617772d0|dev_008|2026-07-22|growth-pct|Th4/2026 so voi thang lien truoc, doanh thu tang giam bao nhieu %?|percent:-6.83
+286|q_eb7f3881e7e9|dev_009|2026-06-24|best-revenue-day|Trong tháng 6 năm 2025, tiệm bán được nhiều tiền nhất vào ngày nào?|date:"2025-06-28"
+287|q_ec9ca5f0dec1|dev_013|2026-06-30|revenue|Cho tôi biết doanh thu tháng 12/2025.|number:371490500
+288|q_ede70b7f6c13|dev_002|2026-05-24|top-customers|Th9/2025 3 khach nao chi nhieu tien nhat?|list:["Châu Quang Khánh", "Đặng Trung Huy", "Vũ Bích Phong"]
+289|q_edf890b68dfd|dev_010|2026-05-18|orders-count|Bữa qua tiệm có mấy đơn hen?|number:46
+290|q_ee860111a8df|dev_011|2026-04-10|revenue|Hôm qua cửa hàng mình doanh thu được bao nhiêu nhỉ?|number:7000000
+291|q_ef0073de2935|dev_010|2026-09-06|revenue|10/2025 tiệm mình thu được bao nhiêu doanh thu thế?|number:674966000
+292|q_f04b126554e3|dev_003|2026-08-21|cancel-count|Thang 5 nam 2025 quan co bao nhieu don bi huy?|number:62
+293|q_f0c8b2fbb77f|dev_011|2026-01-12|revenue|Hom qua tiem ban duoc bao nhieu tien?|number:42609000
+294|q_f118a00dc479|dev_002|2026-05-24|best-revenue-day|Thang 7 nam 2025 ngay nao ban dat nhat, tinh theo doanh thu?|date:"2025-07-27"
+295|q_f156d23d04fe|dev_004|2026-06-04|orders-count|Tuần này tổng cộng mấy đơn rồi z?|number:102
+296|q_f15ae79ed4ba|dev_008|2026-07-22|cancel-rate|Ti le huy don th8/2025 bnhiu %?|percent:2.26
+297|q_f16bd70756d1|dev_008|2025-09-03|revenue|Năm nay từ đầu năm tới hết hnay tiệm có dthu bnhiu nhỉ?|number:8345409300
+298|q_f20f4f3ec923|dev_006|2026-08-08|product-quantity|5-2025 tiệm bán ra bnhiu viên Panadol 500mg hộp 10 vỉ x 12 viên?|number:950
+299|q_f264ab49a2c8|dev_006|2026-08-08|product-quantity|Nature's Bounty Vitamin E 400 IU chai 30 viên T5/2026 bán được mấy chai?|number:64
+300|q_f274c9241995|dev_004|2026-06-10|cancel-rate|Thang 5/25 ti le don bi huy la may phan tram z?|percent:0.98
+301|q_f4e0630ebcb1|dev_002|2025-07-26|revenue|Bữa nay quán bán được bao nhiêu tiền rồi?|number:9485500
+302|q_f53d89a0743e|dev_008|2026-07-22|revenue|Doanh thu tháng 9/25 đuowc nhiêu vậy?|number:1072429200
+303|q_f66f667088cb|dev_001|2026-07-08|top-products|T6/2026 3 mặt hàng nào bán chạy nhất?|list:["Mì Hảo Hảo tôm chua cay", "Nước suối Aquafina 500ml", "Trứ
+304|q_f823bf8a8442|dev_006|2026-08-08|revenue|Doanh thu T10/2025 được bao nhiêu?|number:273224000
+305|q_f82dc784b8c9|dev_004|2026-06-10|revenue|4/26 doanh thu đạt bao nhiêu ạ?|number:835990000
+306|q_f86ac4d1df98|dev_003|2026-08-21|best-revenue-day|Trong tháng 7, quán đạt doanh thu cao nhất vào ngày nào ạ?|date:"2026-07-26"
+307|q_f9f2c930f630|dev_006|2026-03-23|orders-count|7 ngày gần nhất cửa hàng bán được mấy đơn?|number:497
+308|q_fb290d8944ec|dev_010|2026-09-06|best-revenue-day|Trong thangs 7/2025, ngày bán đc nhiều tiền nhất là ngày naof?|date:"2025-07-14"
+309|q_fc4223c66403|dev_010|2026-09-06|customer-group-share|Anh xem giúp em, tháng 12/2025 khách nhóm sỉ chiếm bao nhiêu phần trăm tổng doanh thu ạ?|percent:8.26
+310|q_fc4f06f3006b|dev_005|2026-05-10|growth-pct|Dthu T6/2025 so tháng liền trước tăng hay giảm mấy %?|percent:-6.57
+311|q_fc8cdf9ab156|dev_006|2026-08-08|orders-min-revenue|Tháng 10 năm 2025 có mấy đơn tiền hàng từ 280.000đ trở lên vậy?|number:244
+312|q_fd38dda74f47|dev_014|2026-09-30|revenue|Tổng dthu T1/2026 đc bnhiu?|number:1823098500
+313|q_fe2a9de157ee|dev_013|2026-06-30|days-min-revenue|Tháng 12/2025 có bao nhiêu ngày đạt doanh thu từ 18.000.000 đồng trở lên?|number:0
+314|q_fe5788dae82e|dev_002|2026-05-24|revenue|Th 12/25 doanh thu cua quan duoc bao nhieu vay?|number:224943500
+315|q_ff354156a3c4|dev_006|2026-08-08|customer-group-share|Dthu nhóm khách sỉ chiếm mấy % tổng dthu tháng 6/26?|percent:13.53
+316|q_ffbacc923206|dev_004|2025-12-30|average-order|Tuần trước bình quân mỗi đơn bnhiu tiền?|number:1406409
+317|q_ffc8757f6b7d|dev_008|2026-07-22|orders-min-revenue|Th7/2025 dem giup minh so don co dthu tu 1.000.000 dong tro len.|number:229

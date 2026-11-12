@@ -1,0 +1,18 @@
+gate: allowed kinds = ['average-order', 'best-revenue-day', 'cancel-count', 'cancel-rate', 'channel-share', 'customer-group-revenue', 'customer-group-share', 'days-min-revenue', 'debt-repayment', 'group-revenue', 'group-share', 'growth-pct', 'item-unit-price', 'm6-best-month', 'm6-increasing', 'm6-list', 'multiple-payment-revenues', 'multiple-sales-channels', 'orders-count', 'orders-min-revenue', 'payment-revenue', 'price-change-qty-pct', 'product-quantity', 'product-revenue', 'revenue', 'size-volume', 'top-customer', 'top-customers', 'top-products', 'x-cust-min-orders', 'x-revenue', 'x-top-spender', 'x-top-spenders', 'x-unit-qty']
+dev_002: 41 questions done (1s)
+dev_004: 96 questions done (2s)
+dev_013: 57 questions done (2s)
+dev_007: 60 questions done (3s)
+dev_003: 129 questions done (5s)
+dev_008: 99 questions done (7s)
+dev_005: 87 questions done (9s)
+dev_001: 87 questions done (10s)
+dev_012: 50 questions done (10s)
+dev_009: 21 questions done (10s)
+dev_006: 111 questions done (13s)
+dev_014: 63 questions done (14s)
+dev_010: 59 questions done (15s)
+dev_011: 40 questions done (15s)
+WROTE submissions\public_v7.jsonl rows 1000 types {'abstain': 523, 'number': 313, 'list': 33, 'percent': 90, 'date': 31, 'string': 5, 'boolean': 5}
+answered 477 / 1000 | gated/extra: {'gated:customer-repeat-rate': 17, 'gated:most-frequent-customer': 7, 'gated:products-min-orders': 6, 'gated:m6-growth': 7, 'gated:payment-share': 1, 'gated:repeat-customer-count': 4, 'gated:sales-channel-revenue': 1}
+[DONE-MARKER] 

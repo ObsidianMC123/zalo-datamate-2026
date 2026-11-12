@@ -1,0 +1,29 @@
+dev_001: file_cat names=60 codes=60 alias=0 | all groups=13 mapped_amount=1.000
+    groups: {'gia vị': 9, 'nước giải khát': 7, 'chăm sóc cá nhân': 7, 'hoá phẩm': 6, 'sữa': 5, 'bánh kẹo': 5, 'mì gói': 4, 'đồ ăn vặt': 4, 'bia': 3, 'gạo': 3, 'thực phẩm': 3, 'thuốc lá': 2, 'đồ dùng': 2}
+dev_002: file_cat names=0 codes=0 alias=0 | all groups=0 mapped_amount=0.000
+    groups: {}
+dev_003: file_cat names=50 codes=50 alias=0 | all groups=9 mapped_amount=1.000
+    groups: {'cà phê': 16, 'trà': 8, 'trà sữa': 8, 'sinh tố': 4, 'nước ép': 4, 'topping': 4, 'soda': 2, 'đá xay': 2, 'bánh': 2}
+dev_004: file_cat names=0 codes=0 alias=0 | all groups=0 mapped_amount=0.000
+    groups: {}
+dev_005: file_cat names=80 codes=80 alias=0 | all groups=11 mapped_amount=1.000
+    groups: {'tiêu hoá': 13, 'vitamin khoáng chất': 12, 'giảm đau hạ sốt': 9, 'ho cảm cúm': 9, 'thực phẩm chức năng': 8, 'dùng ngoài': 7, 'dị ứng': 7, 'mắt mũi họng': 5, 'dụng cụ y tế': 4, 'kháng sinh': 3, 'tim mạch tiểu đường': 3}
+dev_006: file_cat names=0 codes=0 alias=0 | all groups=11 mapped_amount=1.000
+    groups: {'tiêu hoá': 13, 'vitamin khoáng chất': 12, 'giảm đau hạ sốt': 9, 'ho cảm cúm': 9, 'thực phẩm chức năng': 8, 'dùng ngoài': 7, 'dị ứng': 7, 'mắt mũi họng': 5, 'dụng cụ y tế': 4, 'kháng sinh': 3, 'tim mạch tiểu đường': 3}
+dev_007: file_cat names=61 codes=61 alias=0 | all groups=11 mapped_amount=1.000
+    groups: {'chiên xào': 10, 'cơm mì cháo': 8, 'nướng': 7, 'rau': 5, 'bia': 5, 'lẩu': 5, 'gỏi': 5, 'hải sản': 5, 'khai vị': 5, 'nước uống': 5, 'phí dịch vụ': 1}
+dev_008: file_cat names=61 codes=61 alias=0 | all groups=11 mapped_amount=1.000
+    groups: {'chiên xào': 10, 'cơm mì cháo': 8, 'nướng': 7, 'rau': 5, 'bia': 5, 'lẩu': 5, 'gỏi': 5, 'hải sản': 5, 'khai vị': 5, 'nước uống': 5, 'phí dịch vụ': 1}
+dev_009: file_cat names=0 codes=0 alias=0 | all groups=0 mapped_amount=0.000
+    groups: {}
+dev_010: file_cat names=60 codes=0 alias=0 | all groups=12 mapped_amount=1.000
+    groups: {'sữa bột': 10, 'ăn dặm': 8, 'bỉm tã': 7, 'đồ dùng': 7, 'bình sữa': 6, 'chăm sóc da': 6, 'quần áo sơ sinh': 5, 'tắm gội': 3, 'sức khoẻ': 3, 'đồ chơi': 3, 'khăn ướt': 1, 'sữa pha sẵn': 1}
+dev_011: file_cat names=59 codes=0 alias=59 | all groups=3 mapped_amount=0.102
+    groups: {'máy mới': 28, 'phụ kiện': 18, 'máy cũ': 13}
+dev_012: file_cat names=0 codes=0 alias=0 | all groups=0 mapped_amount=0.000
+    groups: {}
+dev_013: file_cat names=77 codes=0 alias=34 | all groups=12 mapped_amount=1.005
+    groups: {'sữa bột': 18, 'bỉm tã': 16, 'ăn dặm': 8, 'đồ dùng': 7, 'bình sữa': 6, 'chăm sóc da': 6, 'quần áo sơ sinh': 5, 'tắm gội': 3, 'sức khoẻ': 3, 'đồ chơi': 3, 'khăn ướt': 1, 'sữa pha sẵn': 1}
+dev_014: file_cat names=59 codes=0 alias=59 | all groups=3 mapped_amount=0.185
+    groups: {'máy mới': 28, 'phụ kiện': 18, 'máy cũ': 13}
+[DONE-MARKER]  

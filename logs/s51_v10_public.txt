@@ -1,0 +1,59 @@
+# dev_001 0s
+# dev_002 0s
+# dev_003 46s
+# dev_004 54s
+# dev_005 54s
+# dev_006 56s
+# dev_007 56s
+# dev_008 103s
+# dev_009 103s
+# dev_010 103s
+# dev_011 103s
+# dev_012 103s
+# dev_013 106s
+# dev_014 107s
+v-debt-aging       {'public': 4}
+v-debt-count       {'public': 6}
+v-debt-flow2       {'public': 3}
+v-debt-older       {'public': 5}
+v-debt-repay       {'public': 4}
+v-debt-top         {'public': 4}
+v-debt-total       {'public': 1}
+v-import-top-ncc   {'public': 3}
+v-import-total     {'public': 5}
+TOTAL {'public': 35}
+public  v-debt-aging       003 2025-07-06 pred=[382834, 387167, 357338] gold=null(None) det=X=2025-07-06 n=31 | Đến ngày 06/07/2025 tiền khách còn nợ chia theo tuổi nợ 0–7, 8–15 và trên 15 ngày thì mỗi nhóm nhiêu z?
+public  v-debt-aging       003 2026-04-05 pred=[449900, 448500, 437072] gold=null(None) det=X=2026-04-05 n=29 | Tinh den het ngay 05/04/2026, no con lai xep theo 3 nhom tuoi no 0–7 ngay, 8–15 ngay, tren 15 ngay thi tung nh
+public  v-debt-aging       003 2026-06-17 pred=[325500, 295834, 277502] gold=null(None) det=X=2026-06-17 n=20 | Nợ còn lại đến ngày 17/06/2026, tách theo tuổi nợ 0–7, 8–15 và trên 15 ngày, mỗi nhóm bnhiu tiền?
+public  v-debt-aging       006 2025-12-17 pred=[2506050, 250200, 1954218] gold=null(None) det=X=2025-12-17 n=21 | Đến hết 17/12/2025 chia tiền nợ còn lại theo tuổi nợ 0–7 ngày, 8–15 ngày và trên 15 ngày, từng nhóm có bao nhi
+public  v-debt-count       003 2025-07-02 pred=33 gold=null(None) det=X=2025-07-02 | Đến hết ngày 02/07/2025, số khách còn công nợ với cửa hàng là bao nhiêu?
+public  v-debt-count       003 2025-07-16 pred=21 gold=null(None) det=X=2025-07-16 | Tính đến hết ngày 16/07/2025, có bao nhiêu khách còn nợ cửa hàng?
+public  v-debt-count       003 2026-05-15 pred=39 gold=null(None) det=X=2026-05-15 | Đến hết ngày 15/05/2026, cửa hàng còn bao nhiêu khách hàng chưa trả hết nợ?
+public  v-debt-count       006 2025-06-16 pred=19 gold=null(None) det=X=2025-06-16 | Tính tới ngày 16/06/2025, còn bnhiu khách thiếu tiền tiệm z?
+public  v-debt-count       006 2025-11-16 pred=16 gold=null(None) det=X=2025-11-16 | Đếm dúp các khách còn thiếu tiền đến hết 16/11/2025 được bao nhiêu người nhé?
+public  v-debt-count       006 2025-12-13 pred=20 gold=null(None) det=X=2025-12-13 | Den het ngay 13/12/2025 tiem con bao nhieu khach no chua tra xong?
+public  v-debt-flow2       003 2026-08-21 pred=[14000, 31000] gold=null(None) det=luu son hang 2025-10-01..2025-10-31 | Khách Lưu Sơn Hằng tháng 10 năm 2025 nợ thêm bnhiu, trả đc bnhiu? Cho số nợ thêm trước rồi số trả được.
+public  v-debt-flow2       006 2026-08-08 pred=[16000, 16000] gold=null(None) det=diep hong hong 2026-03-01..2026-03-31 | T3/2026 Diệp Hồng Hồng ghi nợ thêm nhiêu, trả nợ lại nhiêu vậy?
+public  v-debt-flow2       006 2026-08-08 pred=[8000, 4000] gold=null(None) det=le son trung 2026-07-01..2026-07-31 | Le Son Trung T7/2026: no them bnhiu tien, tra no bnhiu?
+public  v-debt-older       003 2025-06-09 pred=704836 gold=null(None) det=X=2025-06-09 N=7 | ad ơi tíh tới hết ngày 9/6/2025 á, tien khach kòn nợ o nhug don dat hon 7 ngay chua tra het la bnhiu
+public  v-debt-older       003 2026-04-22 pred=1134302 gold=null(None) det=X=2026-04-22 N=7 | Tinh den het ngay 22/04/2026, khach con no o cac don dat qua 7 ngay tong bao nhieu tien?
+public  v-debt-older       003 2026-07-11 pred=1196905 gold=null(None) det=X=2026-07-11 N=7 | Tính đến hết 11/07/2026, đơn đặt hơn 7 ngày khách chưa trả xong còn nợ quán bnhiu?
+public  v-debt-older       006 2025-10-10 pred=587068 gold=null(None) det=X=2025-10-10 N=7 | Tính đến hết 10/10/2025, các khoản nợ có tuổi nợ quá 7 ngày còn bnhiu tiền?
+public  v-debt-older       006 2025-12-28 pred=2078600 gold=null(None) det=X=2025-12-28 N=7 | Tới hết ngày 28/12/2025, anh xem giúp em tổng tiền khách còn nợ ở các đơn đã đặt quá 7 ngày là bao nhiêu ạ?
+public  v-debt-repay       003 2026-08-21 pred=1368009 gold=null(None) det=None 2026-08-01..2026-08-21 | Th nay khach tra no cho quan duoc bnhiu tien roi?
+public  v-debt-repay       003 2026-08-21 pred=1944503 gold=null(None) det=None 2025-07-01..2025-07-31 | Trong tháng 7/2025 quán thu được bao nhiêu tiền khách trả bớt nợ cho các đơn mua thiếu?
+public  v-debt-repay       003 2026-08-21 pred=3100314 gold=null(None) det=None 2026-06-01..2026-06-30 | 06/2026 khach tra bot no mua chiu duoc bnhiu tien?
+public  v-debt-repay       006 2026-08-08 pred=2294053 gold=null(None) det=None 2025-11-01..2025-11-30 | Tháng 11 năm 2025 tiệm đòi được bnhiu tiền nợ từ khách mua chịu?
+public  v-debt-top         003 2025-06-30 pred={"columns": ["khach_hang", "so_tien_no"] gold=null(None) det=X=2025-06-30 | Liệt kê 5 khách nợ nhiều nhất tính đến hết ngày 30/06/2025, kèm số tiền còn nợ.
+public  v-debt-top         003 2026-05-12 pred={"columns": ["khach_hang", "so_tien_no"] gold=null(None) det=X=2026-05-12 | Top 5 khách hàng có công nợ lớn nhất đến hết ngày 12/05/2026 và số nợ của từng người?
+public  v-debt-top         003 2026-06-12 pred={"columns": ["khach_hang", "so_tien_no"] gold=null(None) det=X=2026-06-12 | Top 3 khách hàng có công nợ lớn nhất đến hết ngày 12/06/2026 và số nợ của từng người?
+public  v-debt-top         006 2026-05-08 pred={"columns": ["khach_hang", "so_tien_no"] gold=null(None) det=X=2026-05-08 | tíh tới ngày 8/5/2026, 3 khách nợ nhìu nhứt là ai, từg ngừi kòn nợ bnhiu giùm nhoa
+public  v-debt-total       006 2026-03-27 pred=966068 gold=null(None) det=X=2026-03-27 n=15 | Tới ngày 27/03/2026 tiền khách nợ chưa thu còn bnhiu?
+public  v-import-top-ncc   003 2026-08-21 pred="Cty Hà Sơn" gold=null(None) det=2025-06-01..2025-06-30 [('Cty Hà Sơn', 25897000.0), ('Cty Đà | check jum th6/2025 wan mik nhap hang cuar ncc nao nhiu tien nhut do ha
+public  v-import-top-ncc   004 2026-06-10 pred="Cty Nguyễn Hương" gold=null(None) det=2026-01-01..2026-01-31 [('Cty Nguyễn Hương', 256812000.0), ( | th1/2026 shop mik nhap tien hang kủa ncc nào lớn nhứt z hen
+public  v-import-top-ncc   006 2026-08-08 pred="Cty Trương Hoa" gold=null(None) det=2026-08-01..2026-08-08 [('NCC003', 16350000.0), ('NCC004', 1 | Thang nay nhap cua ncc nao nhieu tien nhat z?
+public  v-import-total     004 2026-06-10 pred=1637142000 gold=null(None) det=2025-01-01..2025-01-31 n=16 | Th1/2025 nhập hàng tổng bnhiu tiền?
+public  v-import-total     006 2026-08-08 pred=42484200 gold=null(None) det=2026-08-01..2026-08-08 n=8 | Tien hang nhap vo thang nay tong la bao nhieu z?
+public  v-import-total     007 2026-09-19 pred=209655700 gold=null(None) det=2026-09-01..2026-09-19 n=18 | Tiền nhập hàng th này, tổng bnhiu?
+public  v-import-total     008 2026-07-22 pred=414492100 gold=null(None) det=2025-06-01..2025-06-30 n=28 | Tháng 6/2025 quán đánh hàng về hết bao nhiêu tiền?
+public  v-import-total     008 2026-07-22 pred=530899800 gold=null(None) det=2026-03-01..2026-03-31 n=30 | Th3/2026 quan chi nhap hang bao nhieu tien?

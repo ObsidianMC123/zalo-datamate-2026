@@ -1,0 +1,60 @@
+=== list: 35 cau, status {'abstain': 31, 'correct': 4} gold {'list': 34, 'unanswerable': 1}
+   ab revenue | doanh thu 3 thang lien nhau ket thuc o thang 12 2025 la bao nhieu moi thang tu thang cu den thang moi | [173866200, 156289700, 158205600] | asof 
+   ab revenue | doanh thu 3 thang lien nhau ket thuc o thang 11 2025 la bao nhieu moi thang tu thang cu den thang moi | [158241500, 173866200, 156289700] | asof 
+   ab revenue | doanh thu 3 thang lien nhau ket thuc o thang 5 2026 la bao nhieu moi thang tu thang cu den thang moi | [160685800, 183718800, 164094900] | asof 
+   ab revenue | doanh thu 3 thang lien nhau ket thuc o thang 3 2026 la bao nhieu moi thang tu thang cu den thang moi | [389514000, 269031700, 398881600] | asof 
+   ab revenue | cho toi doanh thu cua thang 8 2025 thang 9 2025 va thang 10 2025 ghi lan luot theo thu tu do | [368766700, 348311500, 379300800] | asof 
+   ab revenue | cho toi doanh thu cua thang 2 2026 thang 3 2026 va thang 4 2026 ghi lan luot theo thu tu do | [269031700, 398881600, 384850400] | asof 
+   ab revenue | doanh thu tung thang cua 3 thang 11 2025 12 2025 1 2026 lan luot la bao nhieu | [359106000, 377663800, 389514000] | asof 
+   ab revenue | tu thang 9 2025 den thang 11 2025 doanh thu moi thang la bao nhieu ghi 3 so theo thu tu thoi gian | [348311500, 379300800, 359106000] | asof 
+   ab revenue | doanh thu tung thang cua 3 thang 11 2025 12 2025 1 2026 lan luot la bao nhieu | [264914500, 305793500, 295438500] | asof 
+   ab debt-repayment | cho hoi thang 3 2025 khach dinh tam long ghi no them bao nhieu va tra no duoc bao nhieu ghi hai so theo thu tu no them tra duoc | [80000, 40000] | asof 
+   ab debt-repayment | thang 3 2025 khach to dung thao ghi no them bao nhieu va tra no duoc bao nhieu ghi hai so theo thu tu no them tra duoc | [74000, 37000] | asof 
+   ab debt-repayment | thang 7 2026 khach cao thu hanh ghi no them bao nhieu va tra no duoc bao nhieu ghi hai so theo thu tu no them tra duoc | [17000, 8500] | asof 
+   co multiple-sales-channels | cho hoi doanh thu cac don ban qua zalo oa va doanh thu cac don ban tai quay thang nay lan luot la bao nhieu | [16970600, 244446600] | asof 
+   ab revenue | liet ke doanh thu 3 thang lien tiep tu thang 2 2025 den thang 4 2025 theo thu tu thoi gian | [337066700, 266675100, 263443400] | asof 
+=== best_month: 16 cau, status {'abstain': 16} gold {'date': 16}
+   ab unhandled | tu thang 8 2025 toi thang 10 2025 thang nao cua hang ban duoc nhieu tien nhat | "2025-10" | asof 
+   ab revenue | xet 3 thang 1 2026 2 2026 va 3 2026 doanh thu thang nao lon nhat | "2026-02" | asof 
+   ab revenue | thang nao doanh thu cao nhat trong ba thang 1 2026 2 2026 3 2026 | "2026-03" | asof 
+   ab revenue | cho hoi trong cac thang 7 2025 8 2025 va 9 2025 cua hang co doanh thu cao nhat vao thang nao | "2025-08" | asof 
+   ab revenue | trong 3 thang tu thang 9 2025 den thang 11 2025 thang nao co doanh thu cao nhat | "2025-10" | asof 
+   ab revenue | xet 3 thang 3 2025 4 2025 va 5 2025 doanh thu thang naof lon nhat | "2025-05" | asof 
+   ab revenue | xet 3 thang 10 2025 11 2025 va 12 2025 doanh thu thang nao lon nhat | "2025-11" | asof 
+   ab revenue | trong cac thang 11 2025 12 2025 va 1 2026 cua hang co doanh thu cao nhat vao thang nao | "2025-12" | asof 
+   ab revenue | trong 3 thang tu thang 6 2026 den thang 8 2026 thang nao co doanh thu cao nhat | "2026-08" | asof 
+   ab unhandled | tu thang 4 2025 toi thang 6 2025 thang nao cua hang ban duoc nhieu tien nhat | "2025-05" | asof 
+   ab revenue | trong cac thang 5 2025 6 2025 va 7 2025 cua hang co doanh thu cao nhat vao thang nao | "2025-07" | asof 
+   ab empty-business-data | tu thang 12 2025 toi thang 2 2026 thang nao cua hang ban duoc nhieu tien nhat | "2026-02" | asof 
+   ab revenue | trong cac thang 11 2025 12 2025 va 1 2026 cua hang co doanh thu cao nhat vao thang nao | "2025-12" | asof 
+   ab unhandled | tu thang 10 2025 toi thang 12 2025 thang nao cua hang ban duoc nhieu tien nhat | "2025-10" | asof 
+=== bool_up: 21 cau, status {'abstain': 21} gold {'boolean': 21}
+   ab revenue | tu thang 11 2025 qua thang 12 2025 thang 1 2026 doanh thu co tang lien tuc khong | true | asof 
+   ab revenue | doanh thu 3 thang 4 2026 5 2026 6 2026 co tang lien tuc khong | false | asof 
+   ab revenue | tu thangs 9 2025 qua thang 10 2025 r thang 11 2025 doanh thu co tang lien tuc hok vaayj | false | asof 
+   ab revenue | tu thang 8 2025 den thang 10 2025 doanh thu thang sau co luon cao hon thang truoc khong | false | asof 
+   ab revenue | tu thang 7 2025 qua thang 8 2025 thang 9 2025 doanh thu co tang lien tuc khong | false | asof 
+   ab revenue | doanh thu co tang lien tuc qua 3 thang 4 2026 5 2026 6 2026 khong | false | asof 
+   ab revenue | doanh thu 3 thang 2 2026 3 2026 4 2026 co tang lien tuc khong | false | asof 
+   ab revenue | doanh thu co tang lien tuc qua 3 thang 4 2026 5 2026 6 2026 khong | true | asof 
+   ab revenue | doanh thu 3 thang 5 2025 6 2025 7 2025 co tang lien tuc ko | true | asof 
+   ab revenue | doanh thu 3 thang 4 2026 5 2026 6 2026 cos tang lien tuc khoong | false | asof 
+   ab revenue | tu thang 2 2026 den thang 4 2026 doanh thu thang sau co luon cao hon thang truoc khong | true | asof 
+   ab revenue | check gium doanh thu co tang lien tuc qua 3 thang 4 2025 5 2025 6 2025 khong | false | asof 
+   ab revenue | doanh thu 3 thang 5 2025 6 2025 7 2025 co tang lien tuc khong | true | asof 
+   ab revenue | cho hoi doanh thu 3 thang 6 2026 7 2026 8 2026 co tang lien tuc khong | true | asof 
+=== diff: 33 cau, status {'correct': 13, 'abstain': 20} gold {'percent': 32, 'number': 1}
+   co price-change-qty-pct | nhang quang tri bo doi gia tu 26 000d len 27 500d vao ngay 24 01 2026 7 ngay ke tu ngay do ban duoc nhieu hay it hon 7 ngay lien truoc bao nhieu tinh theo bo | 57.14 | asof 
+   co price-change-qty-pct | pho vifon bo doi gia tu 9 000d len 9 400d vao ngay 29 06 2025 7 ngay ke tu ngay do ban duoc nhieu hay it hon 7 ngay lien truoc bao nhieu tinh theo goi | 11.11 | asof 
+   ab time-period-not-understood | xem giup nuoc suoi lavie 1 5l doi gia tu 10 000d len 10 500d vao ngay 27 01 2026 30 ngay ke tu ngay do ban duoc nhieu hay it hon 30 ngay lien truoc bao nhieu tinh theo chai | 104.95 | asof 
+   co price-change-qty-pct | tra vai l doi gia tu 45 000d len 47 000d vao ngay 24 05 2026 30 ngay ke tu ngay do ban duoc nhieu hay it hon 30 ngay lien truoc bao nhieu tinh theo ly | -0.62 | asof 
+   ab growth-pct | tuan truoc ca chieu so voi ca sang thi doanh thu chenh bao nhieu | -16.41 | asof 
+   ab comparison-other-metric | xem giup thang 2 2026 ca chieu so voi ca sang thi so don chenh bao nhieu | -22.51 | asof 
+   ab growth-pct | ee tuan doanh thu ca chieu chenh ca sangs nhieu | -24.9 | asof 
+   ab comparison-other-metric | thang 9 2025 so don ca chieu chenh ca sang bao nhieu phan tram | -18.52 | asof 
+   ab growth-pct | cho hoi tuan truoc ca chieu so voi ca sang thi doanh thu chenh bao nhieu | -5.36 | asof 
+   ab growth-pct | tuan truoc ca chieu so voi ca sang thi doanh thu chenh bao nhieu | 40.45 | asof 
+   co price-change-qty-pct | pin panasonic aa doi gia tu 22 000d len 23 000d vao ngay 02 06 2026 30 ngay ke tu ngay do ban duoc nhieu hay it hon 30 ngay lien truoc bao nhieu tinh theo vi | -53.52 | asof 
+   ab comparison-other-metric | tuan truoc so don ca chieu chenh ca sang bao nhieu phan tram | 31.39 | asof 
+   co price-change-qty-pct | topping pudding trung doi gia tu 10 000d len 10 500d vao ngay 20 07 2026 7 ngay ke tu ngay do ban duoc nhieu hay it hon 7 ngay lien truoc bao nhieu tinh theo phan | 12.5 | asof 
+   ab time-period-not-understood | nuoc ep cam l doi gias tu 45 000d len 47 000d vao ngay 15 08 2025 14 ngay ke tu ngay do ban duoc nhieu hay it hon 14 ngay lien truoc bao nhieu tinh theo ly do | -30.91 | asof 

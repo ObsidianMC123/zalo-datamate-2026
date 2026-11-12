@@ -1,0 +1,12 @@
+# BẢN NHÁP — đổi base image theo Docker guideline chính thức của BTC (RTX 5090 cần CUDA >= 12.8).
+# Bản hiện tại chỉ dùng CPU (luật + SQLite) nên chạy được với python slim.
+FROM python:3.11-slim
+WORKDIR /app
+RUN pip install --no-cache-dir openpyxl
+COPY datamate/ datamate/
+COPY pipeline/ pipeline/
+COPY config/ config/
+COPY docker/predict.sh /app/predict.sh
+RUN mkdir -p logs && chmod +x /app/predict.sh
+# Khi thêm Qwen: COPY weights vào image (vd /app/models/Qwen3-4B) vì lúc chấm KHÔNG có mạng.
+CMD ["bash", "/app/predict.sh"]

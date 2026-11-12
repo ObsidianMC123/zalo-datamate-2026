@@ -1,0 +1,4 @@
+split train {'correct': 72, 'wrong': 1}
+abstain reasons {'pc-no-product': 6, 'pc-unit-factor-unknown': 3}
+transitions {'v4 abstain -> correct': 72, 'v4 abstain -> wrong': 1}
+WRONG q_bf768dfb33a0 biz_118 pred=-53.89 gold=percent:-47.54 | pc key=catsanlap n=14 d=2026-05-19 before=193 after=89 units={'m3': 1.0, 'xe 4m3': 4.0} | Cho mình hỏi so số m3 Cát san lấp bán ra trong 14 ngày kể từ ngày 19/05/2026, ngày tăng gi

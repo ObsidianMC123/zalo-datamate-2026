@@ -1,0 +1,785 @@
+status {'correct': 2222, 'abstain': 669, 'wrong': 69, 'gated-correct': 36, 'gated-wrong': 4}
+wrong by kind {'top-products': 23, 'product-revenue': 14, 'product-quantity': 13, 'revenue': 7, 'orders-count': 4, 'group-share': 2, 'size-volume': 2, 'customer-group-revenue': 1, 'y-orders-min-rev': 1, 'cancel-rate': 1, 'price-change-qty-pct': 1}
+   98 ('product-quantity', 'number', 'abstain')
+   89 ('empty-business-data', 'number', 'abstain')
+   82 ('unhandled', 'number', 'abstain')
+   47 ('unsupported-accounting', 'number', 'abstain')
+   26 ('time-period-not-understood', 'number', 'abstain')
+   25 ('empty-business-data', 'percent', 'abstain')
+   24 ('revenue', 'number', 'abstain')
+   19 ('total-debt-snapshot', 'number', 'abstain')
+   14 ('unhandled', 'string', 'abstain')
+   14 ('customer-repeat-rate', 'percent', 'gated-correct')
+   13 ('revenue', 'percent', 'abstain')
+   13 ('empty-business-data', 'string', 'abstain')
+   12 ('product-quantity', 'list', 'abstain')
+   12 ('debt-repayment', 'number', 'abstain')
+   12 ('empty-business-data', 'date', 'abstain')
+   11 ('unhandled', 'list', 'abstain')
+   11 ('debt-repayment', 'list', 'abstain')
+   11 ('empty-business-data', 'list', 'abstain')
+   10 ('most-frequent-customer', 'string', 'gated-correct')
+   10 ('unhandled', 'unanswerable', 'abstain')
+    9 ('product-quantity', 'unanswerable', 'abstain')
+    9 ('total-debt-snapshot', 'table', 'abstain')
+    8 ('top-customers', 'list', 'abstain')
+    8 ('group-revenue', 'number', 'abstain')
+    7 ('unsupported-accounting', 'string', 'abstain')
+    7 ('time-period-not-understood', 'unanswerable', 'abstain')
+    7 ('product-revenue', 'number', 'abstain')
+    6 ('unsupported-accounting', 'unanswerable', 'abstain')
+    5 ('revenue', 'unanswerable', 'abstain')
+    5 ('top-customer-debt-snapshot', 'table', 'abstain')
+    5 ('payment-share', 'percent', 'gated-correct')
+    5 ('unsupported-accounting', 'list', 'abstain')
+    4 ('time-period-not-understood', 'percent', 'abstain')
+    4 ('total-debt-snapshot', 'list', 'abstain')
+    4 ('sales-channel-revenue', 'number', 'gated-correct')
+    3 ('revenue', 'list', 'abstain')
+    3 ('products-min-orders', 'number', 'gated-wrong')
+    3 ('product-revenue', 'unanswerable', 'abstain')
+    3 ('unsupported-debt-snapshot', 'number', 'abstain')
+    3 ('empty-business-data', 'boolean', 'abstain')
+    3 ('empty-business-data', 'table', 'abstain')
+    2 ('growth-pct', 'unanswerable', 'abstain')
+    2 ('best-revenue-day', 'unanswerable', 'abstain')
+    2 ('total-debt-snapshot', 'unanswerable', 'abstain')
+    2 ('unsupported-debt-snapshot', 'table', 'abstain')
+    2 ('base-unit-quantity', 'number', 'gated-correct')
+    2 ('revenue', 'boolean', 'abstain')
+    2 ('debt-repayment', 'unanswerable', 'abstain')
+    2 ('group-share', 'unanswerable', 'abstain')
+    2 ('group-share', 'percent', 'abstain')
+    2 ('item-unit-price', 'number', 'abstain')
+    2 ('time-period-not-understood', 'date', 'abstain')
+    2 ('base-unit-quantity', 'number', 'abstain')
+    1 ('top-products', 'list', 'abstain')
+    1 ('top-products', 'unanswerable', 'abstain')
+    1 ('multiple-payment-revenues', 'unanswerable', 'abstain')
+    1 ('multiple-sales-channels', 'unanswerable', 'abstain')
+    1 ('payment-revenue', 'number', 'abstain')
+    1 ('customer-group-revenue', 'number', 'abstain')
+    1 ('multiple-payment-revenues', 'list', 'abstain')
+    1 ('products-min-orders', 'number', 'gated-correct')
+    1 ('repeat-customer-count', 'unanswerable', 'gated-wrong')
+    1 ('most-frequent-customer', 'unanswerable', 'abstain')
+    1 ('cancel-count', 'unanswerable', 'abstain')
+    1 ('cancel-rate', 'unanswerable', 'abstain')
+    1 ('channel-share', 'unanswerable', 'abstain')
+    1 ('time-period-not-understood', 'list', 'abstain')
+    1 ('unsupported-debt', 'number', 'abstain')
+    1 ('best-revenue-day', 'date', 'abstain')
+    1 ('revenue', 'string', 'abstain')
+    1 ('empty-business-data', 'unanswerable', 'abstain')
+    1 ('customer-repeat-rate', 'unanswerable', 'abstain')
+    1 ('orders-count', 'unanswerable', 'abstain')
+    1 ('payment-revenue', 'unanswerable', 'abstain')
+base-unit-quantity       abstain        number       128 95                                                 | Số lon bán được hôm qua là bao nhiêu, cộng mọi mặt hàng tính theo lon?
+base-unit-quantity       abstain        number       129 53                                                 | Số lon bán được hôm qua là bao nhiêu, cộng mọi mặt hàng tính theo lon?
+base-unit-quantity       gated-correct  number       111 214                                                | so ly ban dc bua qua la bao nhieu, cong moi mat hang tinh theo ly ta
+base-unit-quantity       gated-correct  number       129 59                                                 | bữa qua toongr cộng bán dduwowcj bnhiu lon
+best-revenue-day         abstain        date         123 "2028-11-20"                                       | Tính đến hết ngày 28/06/2026, lô Kẹo ngậm Bổ phế Nam Hà Candy hộp 10 vỉ x 8 viên gần hết hạn nhất có hạn dùng ngày nào?
+best-revenue-day         abstain        unanswerable 103 null                                               | Xem giúp tháng 3/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+best-revenue-day         abstain        unanswerable 121 null                                               | tháng 2/2025 ngày nào cửa hàng bán đươc nhiều tiền nhất vaayj
+cancel-count             abstain        unanswerable 118 null                                               | thang 3/2026 co bnhiu don bi huy vi giao tre
+cancel-rate              abstain        unanswerable 121 null                                               | trong thang 2/2025, ti le don huy la bao nhieu %
+channel-share            abstain        unanswerable 121 null                                               | Tháng này, doanh thu các đơn bán qua điện thoại chiếm bao nhiêu phần trăm tổng doanh thu?
+customer-group-revenue   abstain        number       109 146456                                             | tháng 5/2025, trung bình mỗi đơn của khách nhóm thân thiết là bao nhiêu tiền hàng
+customer-repeat-rate     abstain        unanswerable 130 null                                               | trong so khach da mua hang thang 7/2026, bnhiu % mua tu 8 don tro len
+customer-repeat-rate     gated-correct  percent      103 33.79                                              | trong so khach co mua thang 2 nam 2026, ti le khach mua it nhat 6 don la bao nhieu %
+customer-repeat-rate     gated-correct  percent      103 34.95                                              | bao nhieu % khach hang trong thang 4/2025 mua tu 4 don tro len
+customer-repeat-rate     gated-correct  percent      103 37.14                                              | trong số khachs có mua tháng 8 năm 2025, tỉ lệ khách mua ít nhất 4 đơn là bnhiu %
+customer-repeat-rate     gated-correct  percent      103 58.77                                              | Tháng 7/2025 khách mua từ 3 đơn trở lên chiếm bao nhiêu % số khách đã mua vậy?
+customer-repeat-rate     gated-correct  percent      103 62.5                                               | bao nhiu % khach hang trong thang 9/2025 mua tu 3 don tro len do
+customer-repeat-rate     gated-correct  percent      109 62.05                                              | tháng 1/2026 khách mua từ 3 đơn trở lên chiếm bao nhiu % số khách đã mua
+customer-repeat-rate     gated-correct  percent      117 48.28                                              | Trong số khách đã mua hàng tháng 3/2026, bao nhiêu phần trăm mua từ 4 đơn trở lên?
+customer-repeat-rate     gated-correct  percent      117 73.56                                              | thang 1/2026 khach mua tu 3 don tro len chiem bao nhieu % so khach da mua
+customer-repeat-rate     gated-correct  percent      118 23.77                                              | Tháng 6/2026 khách mua từ 4 đơn trở lên chiếm bao nhiêu % số khách đã mua nhỉ?
+customer-repeat-rate     gated-correct  percent      118 27.75                                              | Trong số khách có mua tháng 1 năm 2026, tỉ lệ khách mua ít nhất 4 đơn là bao nhiêu %?
+customer-repeat-rate     gated-correct  percent      118 27.93                                              | trong số khách đã mua hàng tháng 7/2026, bnhiu phần trăm mua từ 4 đơn trở lên
+customer-repeat-rate     gated-correct  percent      118 29.2                                               | trong so khach da mua hang thang 5/2026, bn phan tram mua tu 4 don tro len nhi
+customer-repeat-rate     gated-correct  percent      121 50.63                                              | trong so khach co mua thang 8 nam 2026, ti le khach mua it nhat 5 don la bnhiu %
+customer-repeat-rate     gated-correct  percent      123 53.9                                               | trong số khách đã mua hàng tháng 8/2025, nhiêu % mua từ 4 đơn trở lên
+debt-repayment           abstain        list         106 [17000, 8500]                                      | e thang 7/2026 khach cao thu hanh ghi no them bao nhieu va tra no dc bao nhieu? ghi hai so theo thu tu: no them, tra duoc
+debt-repayment           abstain        list         106 [74000, 37000]                                     | thang 3/2025 khach To Dung Thao ghi no them bao nhieu va tra no dc bao nhieu? Ghi hai so theo thu tu: no them, tra duoc
+debt-repayment           abstain        list         106 [78000, 25000]                                     | Tháng 7/2025, Võ Thảo Khánh ghi nợ thêm bao nhiêu tiền và đã trả nợ được bao nhiêu?
+debt-repayment           abstain        list         106 [80000, 40000]                                     | Cho mình hỏi tháng 3/2025 khách Đinh Tâm Long ghi nợ thêm bao nhiêu và trả nợ được bao nhiêu? Ghi hai số theo thứ tự: nợ thêm, trả được.
+debt-repayment           abstain        list         109 [11000, 5500]                                      | Tháng 6/2026 khách Tô Phúc Huy ghi nợ thêm bao nhiêu và trả nợ đc bao nhiêu? Ghi hai số theo thứ tự: nợ thêm, trả được.
+debt-repayment           abstain        list         109 [130500, 43500]                                    | trong tháng 3/2025, khách Giang Phương Thu mua chịu thêm nhiêu và trả bớt nợ được bao nhiêu? Trả lời hai số: nợ thêm, trả được
+debt-repayment           abstain        list         109 [194600, 22400]                                    | Cho mình hỏi trong tháng 2/2026, khách Cao Hà Mai mua chịu thêm bao nhiêu và trả bớt nợ được bao nhiêu? Trả lời hai số: nợ thêm, trả được.
+debt-repayment           abstain        list         109 [77000, 25766]                                     | Cho tôi biết tháng này khách Lê Bảo Hoàng nợ thêm bao nhiêu tiền, đã trả bớt nợ đc bao nhiêu
+debt-repayment           abstain        list         123 [139000, 46333]                                    | Tháng 1/2026 khách Vương Hạnh Chi ghi nợ thêm bao nhiêu và trả nợ đc bao nhiêu? Ghi hai số theo thứ tự: nợ thêm, trả được.
+debt-repayment           abstain        list         123 [900, 300]                                         | tháng này khách quách bình anh ghi nợ thêm bao nhiu và trả nợ đươc bao nhiêu? ghi hai số theo thứ tự: nợ thêm, trả được
+debt-repayment           abstain        list         123 [921000, 311500]                                   | Cho hỏi trong tháng 4/2026, khách Hà Loan Sơn mua chịu thêm bao nhiêu và trả bớt nợ được bao nhiêu? Trả lời hai số: nợ thêm, trả được.
+debt-repayment           abstain        number       106 1393999                                            | Trong tháng này, tiền khách trả bớt nợ các đơn mua chịu đc bao nhiêu?
+debt-repayment           abstain        number       106 2842173                                            | trong tháng 5/2025, tiền khách trả bớt nợ các đơn mua chịu được bao nhiêu
+debt-repayment           abstain        number       109 111                                                | đến hết ngày 24/04/2026, cuwar hàng còn bao nhiêu khách chưa trả hết nợ
+debt-repayment           abstain        number       109 22960316                                           | Tháng 6/2026 cửa hàng thu được bao nhiêu tiền khách trả nợ?
+debt-repayment           abstain        number       109 23368734                                           | e thang 8/2025 khach tra no cho cac don da mua chiu total bao nhieu tien
+debt-repayment           abstain        number       109 26629614                                           | tháng 10/2025 cửa hàng thu dc bao nhiêu tiền khách trả nợ
+debt-repayment           abstain        number       109 26665796                                           | Trong tháng 11/2025, tiền khách trả bớt nợ các đơn mua chịu được bao nhiêu?
+debt-repayment           abstain        number       109 29274252                                           | cho hoi trong thang 7/2025, tien khach tra bot no cac don mua chiu dc bao nhieu
+debt-repayment           abstain        number       109 31715542                                           | coi gium thang 1/2026 thu hoi duoc bn tien cong no tu khach mua chiu
+debt-repayment           abstain        number       109 4900679                                            | tháng này thu hồi được nhiêu tiền công nợ từ khách mua chịu
+debt-repayment           abstain        number       127 3478999                                            | Trong tháng 3/2026, tiền khách trả bớt nợ các đơn mua chịu được bao nhiêu?
+debt-repayment           abstain        number       129 1985499                                            | trong tháng 1/2025, tiền khách trả bớt nợ các đơn mua chịu đươc bao nhiêu
+debt-repayment           abstain        unanswerable 112 null                                               | Tháng này thu hồi được bao nhiêu tiền công nợ từ khách mua chịu?
+debt-repayment           abstain        unanswerable 112 null                                               | tháng này, bạch hùng ngân ghi nợ thêm bn tiền và đã trả nợ được bao nhiêu
+empty-business-data      abstain        boolean      124 false                                              | Từ tháng 4/2025 qua tháng 5/2025 rồi tháng 6/2025, doanh thu có tăng liên tục không?
+empty-business-data      abstain        boolean      124 true                                               | Xu hướng doanh thu 3 tháng 6/2025 → 7/2025 → 8/2025: có phải tháng 7/2025 cao hơn tháng 6/2025 và tháng 8/2025 cao hơn tháng 7/2025 nhỉ?
+empty-business-data      abstain        boolean      124 true                                               | tu thang 9/2025 den thang 11/2025, doanh thu thang sau co luon cao hon thang trc khong
+empty-business-data      abstain        date         124 "2025-05-03"                                       | doanh thu ngày nào cao nhất trong tháng 5 năm 2025
+empty-business-data      abstain        date         124 "2025-06-21"                                       | tháng 6/2025 ngày nào cửa hàng bán dc nhìu tiền nhất
+empty-business-data      abstain        date         124 "2025-08-22"                                       | ê ngày nào trong tháng 8/2025 doanh thu cao nhất
+empty-business-data      abstain        date         124 "2026-02"                                          | tu thang 12/2025 toi thang 2/2026, thang nao cua hang ban duoc nhiu tien nhat vay
+empty-business-data      abstain        date         124 "2028-07-06"                                       | lo dau gio xanh con o chai 12ml gan het han nhat co han dung ngay nao
+empty-business-data      abstain        date         124 "2028-08-06"                                       | Cho mình hỏi theo tồn kho ngày 25/05/2026, lô Siro ăn ngon Ích Nhi Plus chai 100ml gần hết hạn nhất có hạn dùng là ngày nào?
+empty-business-data      abstain        date         126 "2025-03-28"                                       | Tháng 3/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+empty-business-data      abstain        date         126 "2025-05-10"                                       | tháng 5/2025 ngày nào cửa hàng bán được nhìu tiền nhất
+empty-business-data      abstain        date         126 "2025-11-15"                                       | xem giup ngay nao trong thang 11/2025 doanh thu cao nhat
+empty-business-data      abstain        date         126 "2025-12-27"                                       | Tháng 12/2025 ngày nào cửa hàng bán đc nhiều tiền nhất?
+empty-business-data      abstain        date         126 "2026-01-03"                                       | trong thang 1/2026, xet theo dthu, ngay nao ban dat nhat
+empty-business-data      abstain        date         126 "2026-03-14"                                       | Trong tháng 3/2026, xét theo dthu, ngày nào bán đắt nhất?
+empty-business-data      abstain        list         124 ["Lâm Đạt Linh", "Hoàng Hằng Hiếu", "Nghiêm Châu T | Cho mình 5 khách mua nhiều tiền nhất tháng 6/2025.
+empty-business-data      abstain        list         124 ["Otrivin 0,1% xịt mũi chai 10ml", "Nhiệt kế điện  | nhung san pham nao dang con hang co han dung tu 25/05/2026 den het 22/09/2026
+empty-business-data      abstain        list         124 ["Panadol 500mg hộp 10 vỉ x 12 viên", "Berberin 10 | Giúp mình liệt kê 3 mặt hàng bán chạy nhất tháng 4/2026.
+empty-business-data      abstain        list         124 ["Panadol 500mg hộp 10 vỉ x 12 viên", "Berberin 10 | Tuần rồi top 5 hàng bán chạy nhất là gì?
+empty-business-data      abstain        list         124 [10000, 10000]                                     | khach Phung Dat Trang thang 2/2025 no them bao nhieu, tra duoc bao nhieu
+empty-business-data      abstain        list         124 [23000, 15332]                                     | tháng này khách bạch hằng long ghi nợ thêm bao nhiêu và trả nợ đươc bao nhiêu? ghi hai số theo thứ tự: nợ thêm, trả được
+empty-business-data      abstain        list         124 [2800, 1866]                                       | trong tháng 1/2025, khách nghiêm mai hiếu mua chiuj thêm bao nhiêu và trả bớt nợ được bao nhiêu? trả lời hai số: nợ thêm, trả dduwowcj
+empty-business-data      abstain        list         124 [287435200, 346554700, 309693800]                  | dthu 3 tháng liền nhau kết thúc ở tháng 6/2025 là bao nhiêu mỗi tháng, từ tháng cũ đến tháng mới
+empty-business-data      abstain        list         124 [530000, 530000]                                   | trong tháng này, khách huỳnh nhung đức mua chịu thêm nhiêu và trả bớt nợ đc bao nhieeu? trả lời hai số: nợ thêm, trả được
+empty-business-data      abstain        list         124 [59400, 59400]                                     | Trong tháng 1/2025, khách Hà Lan Nhung mua chịu thêm bao nhiêu và trả bớt nợ được bao nhiêu? Trả lời hai số: nợ thêm, trả được.
+empty-business-data      abstain        list         124 [623734, 415234, 339868]                           | tính đến hết ngày 17/01/2026, phân tuổi nợ còn lại theo 3 nhóm 0–7 ngày, 8–15 ngày, trên 15 ngày: mỗi nhóm bn tiền
+empty-business-data      abstain        number       124 -62275893                                          | Xem giúp trừ hết chi phí rồi thì tháng 1/2025 còn lãi ròng bao nhiêu?
+empty-business-data      abstain        number       124 101603                                             | Khách nhóm thân thiết tháng 6/2025 mua trung bình bao nhiêu tiền hàng mỗi đơn?
+empty-business-data      abstain        number       124 10637600                                           | check giùm tính riêng ngày hôm nay, doanh thu của cửa hàng đươc bn tiền ta
+empty-business-data      abstain        number       124 108                                                | coi gium ton kho bio-acimin gold men vi sinh hop 30 goi cuoi ngay hom nay la bn goi
+empty-business-data      abstain        number       124 109008900                                          | Tháng 2/2026 nhân viên mã NV001 bán được bao nhiêu tiền?
+empty-business-data      abstain        number       124 110808                                             | Tháng 4/2025 doanh thu bình quân mỗi đơn hàng là bao nhiêu?
+empty-business-data      abstain        number       124 114391                                             | Trung bình mỗi đơn tháng 2/2025 mang về bao nhiêu doanh thu?
+empty-business-data      abstain        number       124 11527                                              | số đơn từ đầu nawm tới hết bữa nay là bao nhiêu
+empty-business-data      abstain        number       124 118399                                             | cho hoir giá trị trung bình một đơn tháng 5/2025 laf bao nhiu
+empty-business-data      abstain        number       124 123635700                                          | Xem giúp tháng 2/2026 tiền hàng các đơn do nhân viên mã NV002 bán cộng lại là bao nhiêu?
+empty-business-data      abstain        number       124 131825900                                          | xem giup tong tien ban hang cua ca sang thang 1/2025 la bao nhiu
+empty-business-data      abstain        number       124 134198773                                          | het ngay 25/05/2026, so hang con trong kho dang bao nhieu tien, tinh theo gia von do
+empty-business-data      abstain        number       124 150182                                             | Giá nhập bình quân một hộp Gaviscon hộp 24 gói x 10ml trong tháng 11 năm 2025 là bao nhiêu?
+empty-business-data      abstain        number       124 15840225                                           | Tháng 7/2025 cửa hàng lãi ròng được bao nhiêu tiền nhỉ?
+empty-business-data      abstain        number       124 20455                                              | Tháng 8/2025 giá nhập bình quân một hộp Oresol 245 DHG hộp 20 gói là bao nhiêu?
+empty-business-data      abstain        number       124 212577400                                          | coi gium tong tien hang nhap vao thang 2/2025 la bn
+empty-business-data      abstain        number       124 23444700                                           | Tháng 3/2025 nhóm mắt mũi họng bán được bao nhiêu tiền?
+empty-business-data      abstain        number       124 24                                                 | Đến hết ngày 12/11/2025, số khách còn công nợ với cửa hàng là bao nhiêu nhỉ?
+empty-business-data      abstain        number       124 25                                                 | Tính đến hết ngày 11/12/2025, có bao nhiêu khách còn nợ cửa hàng?
+empty-business-data      abstain        number       124 26                                                 | den het ngay 04/03/2026, so khach con cong no voi cua hang la bao nhieu
+empty-business-data      abstain        number       124 269023                                             | Tháng 3/2025 cửa hàng nhập Salonpas cao dán hộp 24 gói x 10 miếng bình quân bao nhiêu tiền một hộp nhỉ?
+empty-business-data      abstain        number       124 27                                                 | đến hết ngày 21/10/2025, số khách còn công nợ với cửa hàng là bao nhiêu
+empty-business-data      abstain        number       124 2744100                                            | tinh den het ngay 01/02/2026, cac don dat da hon 7 ngay ma khach chua tra het con no bn tien
+empty-business-data      abstain        number       124 282738400                                          | Tổng tiền nhập hàng tháng 3/2026 là bao nhiêu?
+empty-business-data      abstain        number       124 2829684                                            | coi giùm tháng 6/2025 cửa hàng thu đc bnhiu tiền khách trả nợ
+empty-business-data      abstain        number       124 2837562                                            | Trong tháng 5/2025, tiền khách trả bớt nợ các đơn mua chịu được bao nhiêu?
+empty-business-data      abstain        number       124 2854                                               | 30 ngày gần nhất cửa hàng bán được mấy đơn
+empty-business-data      abstain        number       124 287435200                                          | Tháng 4/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+empty-business-data      abstain        number       124 288                                                | Tháng 6/2025 có bao nhiêu đơn hàng có dthu từ 270.000 đồng trở lên?
+empty-business-data      abstain        number       124 292217500                                          | Tháng 9/2025 bán hàng không cần đơn bác sĩ được bao nhiêu tiền?
+empty-business-data      abstain        number       124 2954200                                            | Thuốc có hoạt chất Natri clorid tháng này bán được tổng cộng bao nhiêu tiền?
+empty-business-data      abstain        number       124 2996996                                            | trong thang 8/2025, tien khach tra bot no cac don mua chiu duoc bao nhiu
+empty-business-data      abstain        number       124 30                                                 | Cho hỏi đến hết ngày 21/06/2025, số khách còn công nợ với cửa hàng là bao nhiêu?
+empty-business-data      abstain        number       124 3053200                                            | Tháng 3/2026 các thuốc có hoạt chất Natri clorid bán được bao nhiêu tiền?
+empty-business-data      abstain        number       124 3074400                                            | thang 11/2025 cac thuoc co hoat chat natri clorid ban dc bnhiu tien z
+empty-business-data      abstain        number       124 31                                                 | Xem giúp đến hết ngày 28/06/2025, số khách còn công nợ với cửa hàng là bao nhiêu?
+empty-business-data      abstain        number       124 314535600                                          | Tháng 1/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+empty-business-data      abstain        number       124 3175400                                            | thuốc có hoạt chất loratadin thangs 6/2025 bán được tổng cộng bnhiu tiền
+empty-business-data      abstain        number       124 328957800                                          | coi gium tong dthu thang 7 nam 2025 la bn
+empty-business-data      abstain        number       124 344876900                                          | cho hỏi tháng 1/2025 tổng giá trị các phiếu nhập hàng là bnhiu
+empty-business-data      abstain        number       124 346167                                             | Tính đến hết ngày 26/10/2025, các đơn đặt đã hơn 15 ngày mà khách chưa trả hết còn nợ bao nhiêu tiền?
+empty-business-data      abstain        number       124 346554700                                          | tổng doanh thu tháng 5 năm 2025 là bao nhiêu
+empty-business-data      abstain        number       124 356487300                                          | Trừ thuốc kê đơn ra, tháng 4/2026 các mặt hàng còn lại bán đc bao nhiêu tiền
+empty-business-data      abstain        number       124 363                                                | Tuần trước ca chiều có bao nhiêu đơn hàng?
+empty-business-data      abstain        number       124 363955500                                          | tháng 11/2025 cửa hàng bán dc total bao nhiêu tieenf
+empty-business-data      abstain        number       124 389                                                | Tháng 10/2025 cửa hàng bán được tổng cộng bao nhiêu viên Zyrtec 10mg hộp 1 vỉ x 10 viên?
+empty-business-data      abstain        number       124 40358700                                           | tháng 8/2025 dthu từ khách nhóm sỉ dc nhiêu
+empty-business-data      abstain        number       124 40407500                                           | Cho tôi biết dthu các đơn của khách nhóm sỉ tháng 4/2025.
+empty-business-data      abstain        number       124 40893700                                           | thang 4/2025 dthu tu khach nhom than thiet dc bao nhieu vay
+empty-business-data      abstain        number       124 41                                                 | Chênh lệch nhập trừ bán của Smecta hộp 30 gói trong tháng 4 năm 2026 là bao nhiêu gói?
+empty-business-data      abstain        number       124 4598548                                            | trong tháng này, tiền khách trả bowts nợ các đơn mua chịu được bao nhiêu
+empty-business-data      abstain        number       124 5                                                  | Theo tồn kho ngày 25/05/2026, có mấy lô hàng còn tồn sẽ hết hạn từ nay đến hết ngày 22/09/2026?
+empty-business-data      abstain        number       124 65000                                              | e gia ban mot chai Siro an ngon Ich Nhi Plus chai 100ml vao ngay 09/08/2025 la bao nhieu
+empty-business-data      abstain        number       124 71                                                 | hnay kho còn tồn bao nhiêu chai Siro ăn ngon Ích Nhi Plus chai 100ml lúc cuối ngày?
+empty-business-data      abstain        number       124 7510800                                            | Thuốc có hoạt chất Paracetamol tháng 7/2025 bán được tổng cộng bao nhiêu tiền?
+empty-business-data      abstain        number       124 8                                                  | co may ngay trong thang 2/2026 cua hang ban duoc tu 15.000.000 dong tro len
+empty-business-data      abstain        number       124 8125158                                            | Lợi nhuận ròng tháng 6 năm 2025 là bao nhiêu?
+empty-business-data      abstain        number       124 948973                                             | Tính đến hết ngày 25/05/2026, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền?
+empty-business-data      abstain        number       124 95                                                 | Cho hỏi cuối ngày hôm nay Plusssz Max Multivitamin viên sủi tuýp 20 viên còn bao nhiêu tuýp?
+empty-business-data      abstain        number       126 10889000                                           | Tổng dthu hôm qua là bao nhiêu?
+empty-business-data      abstain        number       126 10893000                                           | Xem giúp tiền bán Nghêu hấp sả tháng 12/2025 là bao nhiêu?
+empty-business-data      abstain        number       126 115                                                | Trong tháng 2 năm 2025 cửa hàng bán được mấy đĩa Bò lá lốt nướng?
+empty-business-data      abstain        number       126 11615500                                           | Xem giúp tổng doanh thu hôm qua là bao nhiêu?
+empty-business-data      abstain        number       126 11618000                                           | hqua cửa hàng bán đc bao nhiêu tiền?
+empty-business-data      abstain        number       126 13563000                                           | tiền bán gỏi xoài khô cá sặc tháng 5/2025 là bao nhiu
+empty-business-data      abstain        number       126 1466639100                                         | trong quy 1 nam 2026, dthu cua cua hang duoc bao nhieu tien
+empty-business-data      abstain        number       126 15698900                                           | cho tooi biết dthu bữa qua
+empty-business-data      abstain        number       126 1616422300                                         | Tổng doanh thu quý 4/2025 là bao nhiêu?
+empty-business-data      abstain        number       126 1678470000                                         | quý 2 năm 2025 cửa hàng bán đc tổng cộng bao nhiêu tiền
+empty-business-data      abstain        number       126 1704759500                                         | Trong quý 3 năm 2025, doanh thu của cửa hàng được bao nhiêu tiền?
+empty-business-data      abstain        number       126 17552400                                           | coi gium cho toi biet dthu hom qua
+empty-business-data      abstain        number       126 21102500                                           | Hôm qua cửa hàng bán được bao nhiêu tiền ạ?
+empty-business-data      abstain        number       126 22392500                                           | bua qua doanh thu duoc bao nhieu
+empty-business-data      abstain        number       126 24728400                                           | hnay cửa hàng bán đc bao nhiêu tiền?
+empty-business-data      abstain        number       126 435686000                                          | Tổng doanh thu tháng 2 năm 2025 là bao nhiêu vậy?
+empty-business-data      abstain        number       126 516649000                                          | Doanh thu tháng 4/2026 bao nhiêu?
+empty-business-data      abstain        number       126 528715000                                          | Tháng 11/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+empty-business-data      abstain        number       126 545592500                                          | thang 6/2025 cua hang ban duoc tong cong bao nhieu tien
+empty-business-data      abstain        number       126 561179000                                          | doanh thu thang 9/2025 bnhiu
+empty-business-data      abstain        number       126 562140000                                          | Tổng doanh thu tháng 3 năm 2025 là bao nhiêu vậy?
+empty-business-data      abstain        number       126 566800200                                          | doanh thu tháng 5/2026 bao nhiêu
+empty-business-data      abstain        number       126 566827500                                          | Tổng doanh thu tháng 7 năm 2025 là bao nhiêu?
+empty-business-data      abstain        number       126 571124700                                          | Cho hỏi tháng 1/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+empty-business-data      abstain        number       126 6368000                                            | xem giúp dthu của Lẩu nấm hải sản trong tháng 5 năm 2025 là bn
+empty-business-data      abstain        number       126 66                                                 | tháng 1/2026 bán ra bao nhiu đĩa Gỏi khoai môn hải sản đó
+empty-business-data      abstain        number       126 77                                                 | số đĩa gỏi bò bóp thấu bán đươc trong tháng 12/2025 là bn
+empty-business-data      abstain        number       126 79                                                 | Tháng 8/2025 bán ra bao nhiêu đĩa Lòng mề gà xào sa tế ạ?
+empty-business-data      abstain        number       126 9784000                                            | tong dthu bua qua la bao nhiu nhi
+empty-business-data      abstain        number       126 99000                                              | Ngày 03/05/2026 cửa hàng bán Vú heo nướng sa tế với đơn giá bao nhiêu một đĩa?
+empty-business-data      abstain        percent      124 -15.17                                             | doanh thu tu dau thang nay den het hnay tang hay giam bao nhieu phan tram so vs cung ky thang roi
+empty-business-data      abstain        percent      124 -8.64                                              | thang 2/2025 dthu thay doi bao nhiu % so voi thang lien trc
+empty-business-data      abstain        percent      124 0.93                                               | thang 1/2026 ti le don bi huy la bao nhieu %
+empty-business-data      abstain        percent      124 0.99                                               | tháng này cửa hangf có bn % đơn bij huỷ
+empty-business-data      abstain        percent      124 1.06                                               | tháng 9/2025 cửa hangf có bao nhiêu % đơn bij huỷ
+empty-business-data      abstain        percent      124 129.11                                             | coi giùm Cefuroxim 500mg Vidipha hộp 10 vỉ x 10 viên tăng giá lên 3.600đ: so 30 ngày kể từ ngày tăng vs 30 ngày ngay trc thì số viên bán ra 
+empty-business-data      abstain        percent      124 14.37                                              | cho hoi thang 6/2025, dthu tu khach nhom than thiet chiem bao nhiu phan tram tong doanh thu cua cua hang
+empty-business-data      abstain        percent      124 15.49                                              | Tháng 3/2026, doanh thu từ khách nhóm thân thiết chiếm bao nhiêu phần trăm tổng doanh thu của cửa hàng?
+empty-business-data      abstain        percent      124 2.71                                               | Doanh thu thuốc kê đơn tháng này bằng bao nhiêu phần trăm tổng doanh thu?
+empty-business-data      abstain        percent      124 2.85                                               | Tỉ lệ doanh thu thuốc kê đơn trên tổng doanh thu tháng 5/2025 là bao nhiêu %?
+empty-business-data      abstain        percent      124 23.02                                              | doanh thu tet nam nay so vs tet nam truoc thay doi may phan tram ha
+empty-business-data      abstain        percent      124 28.48                                              | Từ hồi Prospan siro ho chai 100ml lên giá 97.500đ, so 30 ngày kể từ ngày đổi giá với 30 ngày trước đó, trung bình mỗi ngày số chai bán ra tă
+empty-business-data      abstain        percent      124 3.0                                                | Doanh thu tháng 1/2026 tăng hay giảm bao nhiêu phần trăm so với tháng trước?
+empty-business-data      abstain        percent      124 3.61                                               | coi gium dthu nhom hang di ung chiem bao nhiu phan tram tong doanh thu thang 5 nam 2025
+empty-business-data      abstain        percent      124 3.87                                               | Tháng 1/2025 thuốc kê đơn chiếm bao nhiêu phần trăm doanh thu của nhà thuốc?
+empty-business-data      abstain        percent      124 30.97                                              | Doanh thu tháng 2 năm 2026 tăng trưởng bao nhiêu % so với tháng 2 năm 2025?
+empty-business-data      abstain        percent      124 35.48                                              | Kể từ khi Prospan siro ho chai 100ml lên giá 97.500 đồng/chai, 14 ngày đầu bán đc nhiều hay ít hơn 14 ngày liền trước đó bao nhiêu phần trăm
+empty-business-data      abstain        percent      124 38.36                                              | Bao nhiêu % khách trong tháng 2/2026 mua từ 6 đơn trở lên
+empty-business-data      abstain        percent      124 391.3                                              | Acemuc Kids 200mg hộp 30 gói tăng giá lên 3.200đ: so 7 ngày kể từ ngày tăng với 7 ngày ngay trước thì số gói bán ra tăng hay giảm bao nhiêu 
+empty-business-data      abstain        percent      124 40.23                                              | Kể từ khi Decolgen Forte hộp 30 vỉ x 4 viên lên giá 1.400 đồng/viên, 14 ngày đầu bán được nhiều hay ít hơn 14 ngày liền trước đó bao nhiêu p
+empty-business-data      abstain        percent      124 5.87                                               | ti trong cua nhom giam dau ha sot trong dthu thang 10/2025 la bao nhieu %
+empty-business-data      abstain        percent      124 6.22                                               | dthu thang 7/2025 tang hay giam bao nhieu % so voi th truoc
+empty-business-data      abstain        percent      124 69.57                                              | Từ ngày 16/03/2025, Fugacar 500mg hộp 1 viên tăng giá lên 23.000đ. So 7 ngày kể từ ngày 16/03/2025 với 7 ngày ngay trước đó, số viên bán ra 
+empty-business-data      abstain        percent      124 7.35                                               | Cho mình hỏi so với cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu %?
+empty-business-data      abstain        percent      124 9.85                                               | Tháng 11/2025 nhóm tiêu hoá chiếm bao nhiêu % doanh thu?
+empty-business-data      abstain        string       124 "Berberin 100mg Mekophar chai 100 viên"            | san pham ban dc nhiu nhat tuan roi la chi
+empty-business-data      abstain        string       124 "Costar Omega 3 1000mg lọ 100 viên"                | Hàng nào có tổng lãi gộp cao nhất tháng 4/2025 vậy?
+empty-business-data      abstain        string       124 "Costar Omega 3 1000mg lọ 100 viên"                | tháng 2/2025 mặt hàng naof lời nhất
+empty-business-data      abstain        string       124 "Cty Ông Hải"                                      | coi giumf nhà cung cấp nào có tổng tiền nhaapj hàng lớn nhất tháng 4/2025
+empty-business-data      abstain        string       124 "NV001"                                            | Ai là người bán có doanh thu cao nhất tháng 2 năm 2025?
+empty-business-data      abstain        string       124 "NV003"                                            | Trong tháng 2/2026, nhân viên nào có doanh thu cao nhất?
+empty-business-data      abstain        string       124 "Nghiêm Dương Khoa"                                | Tháng 6/2025 ai là khách mua nhiều lần nhất, tính theo số đơn?
+empty-business-data      abstain        string       124 "Panadol Extra hộp 15 vỉ x 12 viên"                | Tháng 11/2025 mặt hàng nào bán chạy nhất?
+empty-business-data      abstain        string       124 "Ông Trang Đạt"                                    | Khách mua nhiều tiền nhất tháng 7/2025 là ai?
+empty-business-data      abstain        string       126 "Bia Heineken lon"                                 | Hàng nào bán chạy nhất tháng 1/2025?
+empty-business-data      abstain        string       126 "Bia Tiger Bạc lon"                                | thang 4/2025 hang nao ban chay nhat nhi
+empty-business-data      abstain        string       126 "Bia Tiger lon"                                    | Cho hỏi sản phẩm bán được nhiều nhất trong tháng 8 năm 2025 là gì?
+empty-business-data      abstain        string       126 "Rau muống xào tỏi"                                | Mặt hàng bán chạy nhất tháng 1 năm 2026 là mặt hàng nào vậy?
+empty-business-data      abstain        table        124 {"columns": ["khach_hang", "so_tien_no"], "rows":  | Cho bảng 3 khách còn nợ nhiều nhất tính đến hết ngày 05/10/2025, kèm số tiền còn nợ.
+empty-business-data      abstain        table        124 {"columns": ["khach_hang", "so_tien_no"], "rows":  | liệt kê 3 khách nợ nhìu nhất tính đến hết ngày 07/07/2025, kèm số tiền còn nợ
+empty-business-data      abstain        table        124 {"columns": ["khach_hang", "so_tien_no"], "rows":  | tính đến hết ngày 10/08/2025, 3 khách nào đang nợ nhìu nhất, mỗi người còn nợ bao nhiêu
+empty-business-data      abstain        unanswerable 124 null                                               | e thang 1/2026 khach nu mua tong cong bao nhieu tien
+group-revenue            abstain        number       112 109636000                                          | dthu nhóm hàng cà phê tháng 10 năm 2025 là nhiêu
+group-revenue            abstain        number       112 63445000                                           | thang 10/2025 cac mat hang nhom tra sua thu duoc total bn tien
+group-revenue            abstain        number       112 65734000                                           | thang 7/2025 cac mat hang nhom tra sua thu duoc tong cong bao nhieu tien
+group-revenue            abstain        number       115 130638500                                          | Tháng 9/2025 nhóm gas & nước bán được bao nhiêu tiền?
+group-revenue            abstain        number       118 106735000                                          | Tháng 5/2026 các mặt hàng nhóm xi măng thu được tổng cộng bao nhiêu tiền?
+group-revenue            abstain        number       118 98784000                                           | Tháng 7/2025 các mặt hàng nhóm xi măng thu được tổng cộng bao nhiêu tiền?
+group-revenue            abstain        number       130 144889000                                          | Tháng 6/2026 các mặt hàng nhóm cơm mì cháo thu được tổng cộng bao nhiêu tiền?
+group-revenue            abstain        number       130 272663000                                          | tháng 9/2025 các mặt hàng nhóm lẩu thu đc tổng cộng bao nhiêu tiền
+group-share              abstain        percent      115 15.44                                              | tỉ trọng của nhóm gas & nước trong doanh thu tháng 2/2026 là bnhiu %
+group-share              abstain        percent      118 12.26                                              | ê dthu nhóm hàng gas & nước chiếm bao nhiêu phần trăm tổng doanh thu tháng 4 năm 2026
+group-share              abstain        unanswerable 112 null                                               | check gium dthu nhom hang sinh to chiem bnhiu % tong doanh thu thang 3 nam 2025
+group-share              abstain        unanswerable 112 null                                               | ti trong cua nhom ca phe trong dthu thang 2/2025 la bao nhieu %
+growth-pct               abstain        unanswerable 103 null                                               | coi gium so vs thang lien trc, doanh thu thang 4 nam 2025 thay doi bao nhieu % do
+growth-pct               abstain        unanswerable 106 null                                               | Tháng 2/2025 doanh thu thay đổi bao nhiêu % so với tháng liền trước?
+item-unit-price          abstain        number       119 20000                                              | Xem giúp ngày 01/05/2026 cửa hàng bán Povidine 10% chai 90ml giá bao nhiêu một chai?
+item-unit-price          abstain        number       121 58000                                              | ngay 25/07/2025 cua hang ban otrivin 0,1% xit mui chai 10ml voi don gia bnhiu mot chai
+most-frequent-customer   abstain        unanswerable 112 null                                               | khach nao mua nhieu don hang nhat thang 3/2026 ha
+most-frequent-customer   gated-correct  string       103 "Mai Dương Hoa"                                    | Tháng 1/2026 ai là khách mua nhiều lần nhất, tính theo số đơn?
+most-frequent-customer   gated-correct  string       106 "Tống Huy Bình"                                    | tháng 11/2025 ai là khách mua nhìu lần nhất, tính theo số đơn đó
+most-frequent-customer   gated-correct  string       106 "Đinh Đức Bích"                                    | Khách nào mua nhiều đơn hàng nhất tháng 7/2025?
+most-frequent-customer   gated-correct  string       109 "Trương Thảo Long"                                 | khach nao mua nhiu don hang nhat thang 4/2025
+most-frequent-customer   gated-correct  string       117 "Đinh Bảo Châu"                                    | khach nao mua nhieu don nhat thang 12/2025 ha
+most-frequent-customer   gated-correct  string       117 "Đinh Quang Phúc"                                  | khách nào mua nhìu đơn nhất tháng 11/2025 vậy
+most-frequent-customer   gated-correct  string       118 "Mai Bích Dũng"                                    | thang 8/2026 khach nao mua nhieu don nhat
+most-frequent-customer   gated-correct  string       118 "Đinh Giang Hạnh"                                  | Cho hỏi ai là khách có số đơn mua nhiều nhất trong tháng 1 năm 2026?
+most-frequent-customer   gated-correct  string       121 "Hứa Đạt Chi"                                      | Khách nào mua nhiều đơn hàng nhất tháng 10/2025?
+most-frequent-customer   gated-correct  string       121 "Đỗ Bích Linh"                                     | trong tháng 5/2025, khách nào mua nhìu đơn nhất
+multiple-payment-revenues abstain        list         109 [118148600, 13977600]                              | Tháng 7/2026, doanh thu các đơn trả bằng tiền mặt là bao nhiêu, doanh thu các đơn trả bằng COD là bao nhiêu?
+multiple-payment-revenues abstain        unanswerable 105 null                                               | So dthu các đơn trả bằng COD với doanh thu các đơn trả bằng ví điện tử tháng 10/2025: mỗi bên bao nhiêu?
+multiple-sales-channels  abstain        unanswerable 105 null                                               | tháng này, dthu các đơn bán tại quầy là nhiêu, doanh thu các đơn bán qua zalo oa là bao nhiêu z
+orders-count             abstain        unanswerable 130 null                                               | check giùm tháng 2/2025 ai là khách mua nhìu lần nhất, tính theo số đơn ta
+payment-revenue          abstain        number       106 11754500                                           | thangs 5/2025 dthu các đơn trả bawngf cod đươc bao nhiêu
+payment-revenue          abstain        unanswerable 130 null                                               | dthu các đơn trả bằng COD và doanh thu các đơn trả bằng tiền mặt tháng này lần lượt là bao nhiêu
+payment-share            gated-correct  percent      106 20.42                                              | Tháng 2/2025, doanh thu các đơn trả bằng ví điện tử chiếm bao nhiêu phần trăm tổng doanh thu?
+payment-share            gated-correct  percent      111 40.3                                               | thang 7/2026, dthu cac don tra bang tm chiem bao nhieu phan tram tong doanh thu
+payment-share            gated-correct  percent      127 41.43                                              | cho hoi thang 10/2025, dthu cac don tra bang ck chiem bao nhieu phan tram tong doanh thu ha
+payment-share            gated-correct  percent      127 44.5                                               | Doanh thu các đơn trả bằng tiền mặt tháng này bằng bao nhiêu % tổng doanh thu tháng này?
+payment-share            gated-correct  percent      129 39.21                                              | trong tong dthu thang 4/2025, doanh thu cac don tra bang ck chiem bnhiu %
+product-quantity         abstain        list         105 [16, 1]                                            | Tồn cuối hôm nay của Bánh croissant là mấy hộp chẵn, mấy cái lẻ?
+product-quantity         abstain        list         106 [13, 2]                                            | Cuối ngày hôm nay Bánh croissant còn mấy hộp chẵn, mấy cái lẻ?
+product-quantity         abstain        list         117 [19, 2]                                            | cuoi ngay hom nay Cat xay to trong kho con bao nhiu xe 4m3 chan, le bao nhieu m3
+product-quantity         abstain        list         117 [5, 6]                                             | cuối ngày hoom nay lưới B40 mạ kẽm khổ 1.5m còn mấy cuộn 10m chẵn, maays m lẻ
+product-quantity         abstain        list         117 [6, 3]                                             | cuoi ngay hom nay Da mi bui con may xe 4m3 chan, may m3 le
+product-quantity         abstain        list         117 [9, 3]                                             | cuoi ngay hom nay da 4x6 con may xe 4m3 chan, may m3 le
+product-quantity         abstain        list         121 [16, 1]                                            | Xem giúp hết hôm nay trong kho còn bao nhiêu hộp Clorpheniramin 4mg DHG hộp 10 vỉ x 20 viên nguyên và bao nhiêu vỉ lẻ?
+product-quantity         abstain        list         121 [16, 9]                                            | Cho mình hỏi cuối ngày hôm nay Cetirizin 10mg Domesco hộp 10 vỉ x 10 viên trong kho còn bao nhiêu vỉ chẵn, lẻ bao nhiêu viên?
+product-quantity         abstain        list         121 [8, 6]                                             | cuoi ngay hom nay keo ngam bo phe nam ha candy hop 10 vi x 8 vien trong kho con bao nhieu vi chan, le bao nhieu vien
+product-quantity         abstain        list         121 [9, 2]                                             | xem giúp tồn cuối bữa nay của amoxicillin 500mg domesco hộp 10 vỉ x 10 viên là mấy vỉ chẵn, mấy viên lẻ z
+product-quantity         abstain        list         122 [2, 22]                                            | Cho hỏi cuối ngày hôm nay Savi Losartan 50mg hộp 3 vỉ x 10 viên còn mấy hộp chẵn, mấy viên lẻ?
+product-quantity         abstain        list         122 [4, 15]                                            | cuoi ngay hom nay salonpas cao dan hop 24 goi x 10 mieng trong kho con bao nhieu hop chan, le bao nhieu goi
+product-quantity         abstain        number       101 45                                                 | Tháng 7/2025 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg?
+product-quantity         abstain        number       102 40                                                 | tháng 9/2025 món nếp cái hoa vàng bán đươc tổng cộng bnhiu kg
+product-quantity         abstain        number       103 22                                                 | Tháng 5/2025 mặt hàng Nếp cái hoa vàng bán đc tổng cộng bao nhiêu kg?
+product-quantity         abstain        number       103 30                                                 | thang 10/2025 mat hang Nep cai hoa vang ban dc tong cong bnhiu kg
+product-quantity         abstain        number       103 40                                                 | Tháng 8/2025 mặt hàng Nếp cái hoa vàng bán đc tổng cộng bao nhiêu kg
+product-quantity         abstain        number       105 122880                                             | Tháng 2/2025 giá nhập bình quân một hộp Bánh tiramisu là bao nhiêu?
+product-quantity         abstain        number       105 8                                                  | Cuối ngày hôm nay Bánh tiramisu còn bao nhiêu cái vậy?
+product-quantity         abstain        number       105 87081                                              | Giá nhập bình quân một hộp Bánh croissant trong tháng 12 năm 2025 là bao nhiêu?
+product-quantity         abstain        number       105 97                                                 | Giúp mình tính đến cuối ngày hôm nay, trong kho còn mấy cái Bánh croissant?
+product-quantity         abstain        number       106 124                                                | Tháng 3/2026 cửa hàng bán đc tổng cộng bao nhiêu cái Bánh tiramisu?
+product-quantity         abstain        number       106 5                                                  | Cho mình hỏi lấy số nhập trừ số bán của Bánh croissant trong tháng 10/2025 thì được bao nhiêu cái?
+product-quantity         abstain        number       106 80                                                 | het hnay, banh croissant con lai may cai trong kho ha
+product-quantity         abstain        number       106 92897                                              | Tháng 5/2026 giá nhập bình quân một hộp Bánh croissant là bao nhiêu vậy?
+product-quantity         abstain        number       107 27                                                 | Tháng 5/2025 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg?
+product-quantity         abstain        number       107 31                                                 | Tháng 1/2026 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg?
+product-quantity         abstain        number       108 19                                                 | het bua nay, Xa bong Lifebuoy 90g con lai may cuc trong kho
+product-quantity         abstain        number       108 293647                                             | trong tháng 2/2025, Nước rửa chén Sunlight 750g nhập vào giá bình quân một thùng là bao nhiu
+product-quantity         abstain        number       108 32                                                 | Tháng 5/2025 mặt hàng Nếp cái hoa vàng bán đc tổng cộng bao nhiêu kg?
+product-quantity         abstain        number       108 34                                                 | cho hỏi hnay kho còn tồn bao nhiu gói đậu phộng rang muối 200g lúc cuối ngày
+product-quantity         abstain        number       108 37                                                 | Tháng 4/2026 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg?
+product-quantity         abstain        number       108 395429                                             | Giá nhập bình quân một thùng Nước mắm Nam Ngư 750ml trong tháng 6 năm 2025 là bao nhiêu?
+product-quantity         abstain        number       108 507613                                             | Giá nhập bình quân một thùng Bột giặt OMO 3kg trong tháng 6 năm 2025 là bao nhiêu ạ?
+product-quantity         abstain        number       108 633455                                             | Tháng 4/2025 giá nhập bình quân một thùng Dầu ăn Simply 2L là bao nhiêu vậy?
+product-quantity         abstain        number       109 113069                                             | Tháng 4/2026 giá nhập bình quân một thùng Mì Hảo Hảo tôm chua cay là bao nhiêu?
+product-quantity         abstain        number       109 200556                                             | Trong tháng 1/2025, Mì Omachi sườn hầm nhập vào giá bình quân một thùng là bao nhiêu ạ?
+product-quantity         abstain        number       109 273                                                | Tổng số lon Bia Tiger 330ml bán trong tháng 4/2026 là bao nhiêu?
+product-quantity         abstain        number       109 3                                                  | hôm nay kho còn tồn bao nhiu hộp Kem đánh răng P/S 180g lúc cuối ngày
+product-quantity         abstain        number       109 326609                                             | Trong tháng 11/2025, Giấy vệ sinh Pulppy 10 cuộn nhập vào giá bình quân một thùng là bao nhiêu?
+product-quantity         abstain        number       109 41                                                 | thang 4/2026 hang nep cai hoa vang ban duoc tong cong bn kg
+product-quantity         abstain        number       109 445333                                             | Giá nhập bình quân một thùng Bia Heineken 330ml trong tháng 9 năm 2025 là bao nhiêu?
+product-quantity         abstain        number       109 97765                                              | Tháng 3/2025 giá nhập bình quân một thùng Nước suối Lavie 1.5L là bao nhiêu?
+product-quantity         abstain        number       111 60                                                 | thang 6/2025 mat hang Espresso (double) ban duoc tong cong bao nhieu ly
+product-quantity         abstain        number       111 63                                                 | Tháng 2/2025 mặt hàng Cà phê muối (L) bán được tổng cộng bao nhiêu ly?
+product-quantity         abstain        number       113 145                                                | Tháng 3/2026 mặt hàng Thép Pomina D10 cây 11.7m bán đc tổng cộng bao nhiêu cây
+product-quantity         abstain        number       114 61                                                 | Tháng 2/2025 mặt hàng Keo dán ống PVC Bình Minh 200g bán được tổng cộng bao nhiêu lon?
+product-quantity         abstain        number       115 115                                                | tháng 5/2025 hàng nước khoáng lavie 19L bán được tổng cộng nhiêu bình
+product-quantity         abstain        number       115 20                                                 | Xem giúp tháng 1/2026 mặt hàng Chống thấm Kova CT-11A tường 20kg bán được tổng cộng bao nhiêu thùng?
+product-quantity         abstain        number       115 58                                                 | Cho hỏi tháng 4/2026 mặt hàng Dây điện Cadivi CV 2.5 cuộn 100m bán được tổng cộng bao nhiêu cuộn?
+product-quantity         abstain        number       117 104122                                             | tháng 8/2025 cửa hàng nhập thép pomina D10 cây 11.7m bình quân bao nhiêu tieenf một cây
+product-quantity         abstain        number       117 116                                                | Tháng 8/2025 bán ra bao nhiêu m Tôn lạnh Hoa Sen 0.4mm?
+product-quantity         abstain        number       117 17                                                 | Tháng 4/2026 mặt hàng Máy bơm nước Panasonic GP-129JXK 125W bán được tổng cộng bao nhiêu cái?
+product-quantity         abstain        number       117 203032                                             | Giá nhập bình quân một cây Thép Pomina D14 cây 11.7m trong tháng 5 năm 2025 là bao nhiêu nhỉ?
+product-quantity         abstain        number       117 203470                                             | Tháng 4/2026 giá nhập bình quân một Bộ van dây gas Namilux là bao nhiêu?
+product-quantity         abstain        number       117 63522                                              | tháng 1/2025 giá nhập bình quân một cây băng keo điện nano 20 yard là bao nhiu
+product-quantity         abstain        number       117 75                                                 | Hết hôm nay, Gas Saigon Petro 12kg còn lại mấy bình trong kho?
+product-quantity         abstain        number       117 76                                                 | tính đến cuối ngày hôm nay, trong kho còn mấy bao Bột trét Jotun nội thất 40kg
+product-quantity         abstain        number       119 101304                                             | Tháng 2/2026 giá nhập bình quân một hộp Phosphalugel hộp 26 gói là bao nhiêu?
+product-quantity         abstain        number       119 147900                                             | Trong tháng 10/2025, Gaviscon hộp 24 gói x 10ml nhập vào giá bình quân một hộp là bao nhiêu nhỉ?
+product-quantity         abstain        number       119 272400                                             | Giá nhập bình quân một hộp Salonpas cao dán hộp 24 gói x 10 miếng trong tháng 3 năm 2025 là bao nhiêu?
+product-quantity         abstain        number       119 28676                                              | Trong tháng 1/2026, UPSA-C 1g viên sủi tuýp 10 viên nhập vào giá bình quân một tuýp là bao nhiêu?
+product-quantity         abstain        number       119 36730                                              | trong tháng 4/2026, Hapacol 250 hộp 24 gói nhập vào giá bình quân một hộp là bao nhiêu
+product-quantity         abstain        number       119 37453                                              | Trong tháng 4/2025, Hapacol 250 hộp 24 gói nhập vào giá bình quân một hộp là bao nhiêu?
+product-quantity         abstain        number       119 38933                                              | Giá nhập bình quân một hộp Efferalgan 500mg viên sủi hộp 4 vỉ x 4 viên trong tháng 2 năm 2026 là bao nhiêu vậy?
+product-quantity         abstain        number       119 55                                                 | trong thang 4 nam 2025 cua hang ban dc may tuyp voltaren emulgel 1% tuyp 20g
+product-quantity         abstain        number       119 71143                                              | trong tháng 11/2025, acemuc kids 200mg hộp 30 gói nhập vào giá bình quân một hộp laf bao nhiêu
+product-quantity         abstain        number       119 77                                                 | Tháng 7/2025 mặt hàng Otrivin 0,1% xịt mũi chai 10ml bán được tổng cộng bao nhiêu chai?
+product-quantity         abstain        number       119 86414                                              | trong thang 6/2025, yumangel hop 20 goi nhap vao gia binh quan mot hop la bao nhiu vay
+product-quantity         abstain        number       119 94                                                 | Giúp mình tính đến cuối ngày hôm nay, trong kho còn mấy viên Strepsils Cool hộp 2 vỉ x 12 viên?
+product-quantity         abstain        number       120 109                                                | Tháng 2/2025 bán ra bao nhiêu tuýp Acyclovir Stella kem 5% tuýp 5g vậy?
+product-quantity         abstain        number       120 114                                                | Số lọ Costar Omega 3 1000mg lọ 100 viên bán được trong tháng 3/2026 là bao nhiêu ạ?
+product-quantity         abstain        number       120 115219                                             | Tháng 5/2025 giá nhập bình quân một hộp Smecta hộp 30 gói là bao nhiêu?
+product-quantity         abstain        number       120 134                                                | Hết hnay, Amlodipin 5mg Domesco hộp 3 vỉ x 10 viên còn lại mấy viên trong kho
+product-quantity         abstain        number       120 142133                                             | Trong tháng 12/2025, Enterogermina 2 tỷ/5ml hộp 20 ống nhập vào giá bình quân một hộp là bao nhiêu?
+product-quantity         abstain        number       120 155962                                             | Trong tháng 10/2025, Gofen 400 hộp 5 vỉ x 10 viên nang nhập vào giá bình quân một hộp là bao nhiêu vậy?
+product-quantity         abstain        number       120 166200                                             | thang 7/2025 gia nhap binh quan mot hop calcium corbiere extra 10ml hop 30 ong la bao nhieu
+product-quantity         abstain        number       120 21463                                              | Giá nhập bình quân một hộp Oresol 245 DHG hộp 20 gói trong tháng 2 năm 2026 là bao nhiêu ạ?
+product-quantity         abstain        number       120 23                                                 | hết hnay, Enterogermina 2 tỷ/5ml hộp 20 ống còn lại mấy ống trong kho
+product-quantity         abstain        number       120 28302                                              | coi gium thang 2/2026 gia nhap binh quan mot tuyp upsa-c 1g vien sui tuyp 10 vien la bao nhieu
+product-quantity         abstain        number       120 34                                                 | Xem giúp hết hôm nay, Băng cá nhân Urgo Transparent hộp 100 miếng còn lại mấy miếng trong kho?
+product-quantity         abstain        number       120 36                                                 | het hom nay, Efticol 0,9% loc 10 lo x 10ml con lai may lo trong kho
+product-quantity         abstain        number       120 63                                                 | Hôm nay kho còn tồn bao nhiêu viên Metformin Stella 500mg hộp 6 vỉ x 10 viên lúc cuối ngày nhỉ?
+product-quantity         abstain        number       120 73                                                 | Số hộp Pharmaton Essential hộp 30 viên bán được trong tháng 7/2025 là bao nhiêu?
+product-quantity         abstain        number       120 76                                                 | tinh den cuoi ngay hom nay, trong kho con may chai prospan siro ho chai 100ml
+product-quantity         abstain        number       120 89200                                              | Xem giúp trong tháng 2/2025, Yumangel hộp 20 gói nhập vào giá bình quân một hộp là bao nhiêu?
+product-quantity         abstain        number       120 94                                                 | Cuối ngày hôm nay Fugacar 500mg hộp 1 viên còn bao nhiêu viên?
+product-quantity         abstain        number       121 25                                                 | Xem giúp tháng 8/2025 mặt hàng Blackmores Bio C 1000mg hộp 31 viên bán được tổng cộng bao nhiêu hộp?
+product-quantity         abstain        number       121 84                                                 | tính đến cuối ngày hôm nay, trong kho còn mấy lọ V.Rohto Vitamin nhỏ mắt lọ 13ml vậy
+product-quantity         abstain        number       121 96                                                 | thang 3/2026 hang Siro ho cam Ich Nhi chai 90ml ban dc tong cong bao nhieu chai do
+product-quantity         abstain        number       122 158                                                | tháng 1/2025 mặt hàng Nurofen for Children hỗn dịch chai 60ml bán đươc tổng cộng bao nhiêu chai nhỉ
+product-quantity         abstain        number       123 -28                                                | Tháng 3/2025, số nhập trừ số bán của Telfast HD 180mg hộp 3 vỉ x 10 viên là bao nhiêu viên?
+product-quantity         abstain        number       123 162                                                | cuoi ngay hom nay Yumangel hop 20 goi con bao nhieu goi
+product-quantity         abstain        number       123 16372                                              | check gium thang 1/2025 gia nhap binh quan mot hop clorpheniramin 4mg dhg hop 10 vi x 20 vien la bao nhieu
+product-quantity         abstain        number       123 192000                                             | Cho hỏi tháng 4/2026 giá nhập bình quân một hộp Panadol Extra hộp 15 vỉ x 12 viên là bao nhiêu?
+product-quantity         abstain        number       123 211400                                             | Giá nhập bình quân một hộp Telfast HD 180mg hộp 3 vỉ x 10 viên trong tháng 8 năm 2025 là bao nhiêu nhỉ?
+product-quantity         abstain        number       123 57133                                              | thang 8/2025 gia nhap binh quan mot hop zyrtec 10mg hop 1 vi x 10 vien la bao nhiu
+product-quantity         abstain        number       123 588                                                | Tháng 1/2025 cửa hàng bán được tổng cộng bao nhiêu viên Gofen 400 hộp 5 vỉ x 10 viên nang?
+product-quantity         abstain        number       128 167                                                | Giúp mình tính đến cuối ngày hôm nay, trong kho còn mấy lon Bia Tiger Bạc lon?
+product-quantity         abstain        number       128 19                                                 | e tinh den cuoi ngay hom nay, trong kho con may lon coca-cola lon
+product-quantity         abstain        number       128 371368                                             | thang 6/2025 gia nhap binh quan mot thung bia tiger lon la bao nhiu
+product-quantity         abstain        number       128 396632                                             | giá nhập bình quân một thùng Bia Tiger lon trong tháng 3 năm 2026 là bao nhiêu
+product-quantity         abstain        number       128 406957                                             | Giá nhập bình quân một thùng Bia Tiger Bạc lon trong tháng 5 năm 2026 là bao nhiêu?
+product-quantity         abstain        number       128 48                                                 | tinh den cuoi ngay hom nay, trong kho con may chai nuoc suoi
+product-quantity         abstain        number       128 481846                                             | tháng 4/2026 giá nhập bình quân một thùng bia heineken lon là bao nhiu
+product-quantity         abstain        number       128 496800                                             | Xem giúp trong tháng 4/2025, Bia Heineken lon nhập vào giá bình quân một thùng là bao nhiêu?
+product-quantity         abstain        number       128 58                                                 | thang 5/2025 mat hang ma heo nuong nuoc mam ban duoc tong cong bao nhieu dia
+product-quantity         abstain        number       128 77                                                 | thang 11/2025 mat hang goi khoai mon hai san ban duoc tong cong bao nhieu dia
+product-quantity         abstain        number       129 182                                                | thang 9/2025 mat hang Chan ga ngam sa tac ban duoc tong cong bao nhiu dia
+product-quantity         abstain        number       130 215                                                | Xem giúp tháng 9/2025 mặt hàng Đậu que xào tỏi bán được tổng cộng bao nhiêu đĩa?
+product-quantity         abstain        unanswerable 103 null                                               | het hom nay, bia tiger 330ml con lai may lon trong kho ha
+product-quantity         abstain        unanswerable 112 null                                               | Hết hôm nay trong kho còn bao nhiêu hộp Bánh croissant nguyên và bao nhiêu cái lẻ?
+product-quantity         abstain        unanswerable 112 null                                               | coi giumf tieenf bán Trà vải (L) tháng 3/2025 là bao nhiêu
+product-quantity         abstain        unanswerable 118 null                                               | Cho mình hỏi giá nhập bình quân một cây Thép Pomina D12 cây 11.7m trong tháng 6 năm 2025 là bao nhiêu?
+product-quantity         abstain        unanswerable 118 null                                               | Cuối ngày hôm nay CB Panasonic MCB 2P 20A còn bao nhiêu cái?
+product-quantity         abstain        unanswerable 118 null                                               | heets hoom nay trong kho còn bnhiu cây băng keo điện nano 20 yard nguyên và bao nhiêu cuộn lẻ đó
+product-quantity         abstain        unanswerable 118 null                                               | hết hôm nay, gạch thẻ đặc 4x8x18 còn laij mấy viên trong kho
+product-quantity         abstain        unanswerable 121 null                                               | trong thang 2/2026, acemuc kids 200mg hop 30 goi nhap vao gia binh quan mot hop la bao nhiu
+product-quantity         abstain        unanswerable 130 null                                               | hôm nay kho còn tồn bao nhiêu lon coca-cola lon lúc cuối ngày
+product-revenue          abstain        number       109 195733                                             | Tháng 3/2025 cửa hàng nhập Trà xanh 0 độ 455ml bình quân bao nhiêu tiền một thùng?
+product-revenue          abstain        number       109 368727                                             | thang 2/2025 cua hang nhap nuoc lau san sunlight 1L binh quan bnhiu tien mot thung z
+product-revenue          abstain        number       116 9435000                                            | Doanh thu của Tôn lạnh Hoa Sen 0.4mm trong tháng 7 năm 2025 là bao nhiêu?
+product-revenue          abstain        number       117 3188000                                            | ê tháng 4/2026 bán bay thợ hồ total 160mm được nhiêu tiền
+product-revenue          abstain        number       117 6037000                                            | doanh thu của bộ đèn tuýp led T8 1.2m 18W rạng đông trong tháng 4 năm 2025 là bao nhiêu
+product-revenue          abstain        number       123 40893                                              | thang 1/2025 cua hang nhap biosubtyl-ii hop 25 goi binh quan bao nhieu tien mot hop ha
+product-revenue          abstain        number       128 396800                                             | thang 1/2026 cua hang nhap bia tiger bac lon binh quan bao nhieu tien mot thung
+product-revenue          abstain        unanswerable 106 null                                               | dthu của cà phê muối (l) trong tháng 1 năm 2025 là bnhiu
+product-revenue          abstain        unanswerable 112 null                                               | Tháng 4/2026 cửa hàng nhập Bánh tiramisu bình quân bao nhiêu tiền một hộp vậy?
+product-revenue          abstain        unanswerable 122 null                                               | Cho hỏi tháng 2/2025 cửa hàng nhập Hapacol 150 hộp 24 gói bình quân bao nhiêu tiền một hộp?
+products-min-orders      gated-correct  number       112 23                                                 | Trong tháng 7 năm 2026, số sản phẩm xuất hiện ở từ 140 đơn hàng khác nhau trở lên là bao nhiêu?
+products-min-orders      gated-wrong    number       106 13                                                 | thang 2/2026 co bao nhieu mat hang xuat hien trong it nhat 107 don hang
+products-min-orders      gated-wrong    number       106 23                                                 | check gium thang 3/2026 co bao nhieu mat hang xuat hien trong it nhat 123 don
+products-min-orders      gated-wrong    number       130 15                                                 | Trong tháng 8 năm 2025, số sản phẩm xuất hiện ở từ 187 đơn khác nhau trở lên là bao nhiêu
+repeat-customer-count    gated-wrong    unanswerable 112 null                                               | Bao nhiêu khách mua ít nhất 11 đơn trong tháng 10 năm 2025?
+revenue                  abstain        boolean      112 false                                              | doanh thu 3 tháng 4/2026, 5/2026, 6/2026 cos tăng liên tục khoong
+revenue                  abstain        boolean      121 false                                              | Xu hướng doanh thu 3 tháng 9/2025 → 10/2025 → 11/2025: có phải tháng 10/2025 cao hơn tháng 9/2025 và tháng 11/2025 cao hơn tháng 10/2025 ạ?
+revenue                  abstain        list         105 [359106000, 377663800, 389514000]                  | Doanh thu từng tháng của 3 tháng 11/2025, 12/2025, 1/2026 lần lượt là bao nhiêu?
+revenue                  abstain        list         106 [264914500, 305793500, 295438500]                  | Doanh thu từng tháng của 3 tháng 11/2025, 12/2025, 1/2026 lần lượt là bao nhiêu?
+revenue                  abstain        list         130 [1249474500, 1332037000, 1312108000]               | cho hỏi dthu từng tháng của 3 tháng 11/2025, 12/2025, 1/2026 lần lượt là bao nhiêu
+revenue                  abstain        number       103 14                                                 | dem so ngay trong thang 5 nam 2026 ma doanh thu ca ngay tu 5.500.000 dong tro len
+revenue                  abstain        number       105 2457                                               | Xem giúp trong tháng 5 năm 2025, số đơn có doanh thu ≥ 55.000 đồng là bao nhiêu?
+revenue                  abstain        number       105 7                                                  | đếm số ngày trong tháng 10 năm 2025 mà dthu cả ngày từ 13.000.000 đồng trở lên
+revenue                  abstain        number       105 86833                                              | thang 6/2025 cua hang nhap banh croissant binh quan bn tien mot hop
+revenue                  abstain        number       108 42558200                                           | dthu từ khách nhóm thân thiết tháng 7/2025 là bao nhiêu?
+revenue                  abstain        number       108 44472100                                           | cho toi biet doanh thu cac don cua khach nhom si thang 6/2025
+revenue                  abstain        number       108 50864400                                           | Tính doanh thu các đơn do khách nhóm thân thiết mua tháng 3/2026.
+revenue                  abstain        number       108 51347700                                           | Giúp mình tính doanh thu các đơn do khách nhóm thân thiết mua tháng 1/2025.
+revenue                  abstain        number       108 53041200                                           | Cho tôi biết doanh thu các đơn của khách nhóm sỉ tháng 8/2025.
+revenue                  abstain        number       108 62799800                                           | dthu từ khách nhóm sỉ tháng 1/2025 là bao nhiu
+revenue                  abstain        number       116 158609000                                          | nhom gas & nuoc thang 9/2025 ban duoc bao nhieu tien z
+revenue                  abstain        number       117 235                                                | Trong tháng 5 năm 2025, số đơn có doanh thu ≥ 1.500.000 đồng là bao nhiêu vậy?
+revenue                  abstain        number       117 445                                                | Trong tháng 3 năm 2025, số đơn có dthu ≥ 590.000 đồng là bao nhiêu?
+revenue                  abstain        number       117 509                                                | Cho hỏi trong tháng 1 năm 2026, số đơn có doanh thu ≥ 580.000 đồng là bao nhiêu?
+revenue                  abstain        number       118 12                                                 | đếm số ngày trong tháng 9 năm 2025 mà dthu cả ngày từ 59.000.000 đồng trở lên
+revenue                  abstain        number       121 15                                                 | dem so ngay trong thang 9 nam 2025 ma dthu ca ngay tu 7.900.000 dong tro len
+revenue                  abstain        number       122 14                                                 | Đếm số ngày trong tháng 6 năm 2026 mà dthu cả ngày từ 8.600.000 đồng trở lên.
+revenue                  abstain        number       122 15                                                 | Đếm số ngày trong tháng 3 năm 2026 mà doanh thu cả ngày từ 7.900.000 đồng trở lên.
+revenue                  abstain        number       122 19264600                                           | Tháng 2/2026 nhóm giảm đau hạ sốt bán được bao nhiêu tiền?
+revenue                  abstain        number       123 66148900                                           | nhan vien Bui Dung Lan thang 1/2026 ban duoc tong cong bao nhieu tien ha
+revenue                  abstain        number       128 137235000                                          | coi gium tinh dthu cac don do khach nhom than thiet mua thang 9/2025
+revenue                  abstain        number       128 138616000                                          | Tính doanh thu các đơn do khách nhóm thân thiết mua tháng 11/2025.
+revenue                  abstain        number       128 153509000                                          | dthu từ khách nhóm thân thiết tháng 6/2026 là bao nhiêu?
+revenue                  abstain        number       130 250                                                | trong tháng 7 năm 2026, số đơn có doanh thu ≥ 1.100.000 đồng là bnhiu
+revenue                  abstain        percent      108 13.77                                              | trong tổng doanh thu tháng này, phaanf của khachs nhóm thân thiết là mấy %
+revenue                  abstain        percent      108 14.48                                              | trong tổng dthu tháng 4/2026, phần của khachs nhoms thân thiết là mấy %
+revenue                  abstain        percent      108 16.99                                              | ti trong dthu cua khach nhom si trong tong doanh thu thang nay la bao nhieu phan tram
+revenue                  abstain        percent      108 18.41                                              | Trong tổng dthu tháng 3/2025, phần của khách nhóm thân thiết là mấy phần trăm
+revenue                  abstain        percent      109 5.27                                               | dthu các đơn bán qua ddieenj thoại tháng 1/2025 bằng bnhiu % tổng doanh thu tháng 1/2025
+revenue                  abstain        percent      120 2.75                                               | ti le doanh thu thuoc ke don tren tong doanh thu thang 1/2026 la bao nhieu %
+revenue                  abstain        percent      120 2.8                                                | Xem giúp tỉ lệ doanh thu thuốc kê đơn trên tổng doanh thu tháng 12/2025 là bao nhiêu %?
+revenue                  abstain        percent      121 2.4                                                | ti le doanh thu thuoc ke don tren tong doanh thu thang 8/2026 la bao nhieu % vay
+revenue                  abstain        percent      123 3.05                                               | Tỉ lệ dthu thuốc kê đơn trên tổng doanh thu tháng này là bao nhiêu %?
+revenue                  abstain        percent      128 16.76                                              | trong tong doanh thu thang nay, phan cua khach nhom than thiet la may %
+revenue                  abstain        percent      128 17.19                                              | khach nhom than thiet dong gop bn % tong dthu thang 8/2025
+revenue                  abstain        percent      128 19.13                                              | thang 7/2025, doanh thu tu khach nhom than thiet chiem bao nhieu phan tram tong doanh thu cua cua hang nhi
+revenue                  abstain        percent      128 20.34                                              | Tỉ trọng doanh thu của khách nhóm thân thiết trong tổng doanh thu tháng 12/2025 là bao nhiêu phần trăm ạ?
+revenue                  abstain        string       123 "NV001"                                            | ai la nguoi ban co doanh thu cao nhat thang 4 nam 2026
+revenue                  abstain        unanswerable 103 null                                               | dthu thang 2/2025 bnhiu
+revenue                  abstain        unanswerable 103 null                                               | trong thang 5/2026, khach nu chiem bnhiu % doanh thu
+revenue                  abstain        unanswerable 106 null                                               | tổng dthu tháng 1 năm 2025 là bao nhiu
+revenue                  abstain        unanswerable 109 null                                               | cho hỏi trong tháng 12/2025, khách nữ chiếm bao nhiu % doanh thu
+revenue                  abstain        unanswerable 112 null                                               | thang 3/2025 cua hang ban duoc tong cong bao nhieu tien ha
+sales-channel-revenue    gated-correct  number       108 217607800                                          | tháng 3/2025 doanh thu các đơn bán tại quầy đươc nhiêu
+sales-channel-revenue    gated-correct  number       108 284581200                                          | dthu các đơn bán tại quầy tháng 1/2026 là bao nhiêu?
+sales-channel-revenue    gated-correct  number       111 12198500                                           | Tháng 1/2026 doanh thu các đơn bán qua Zalo OA được bao nhiêu?
+sales-channel-revenue    gated-correct  number       127 1011002000                                         | thang 5/2026 dthu cac don ban tai quay duoc bao nhieu
+time-period-not-understood abstain        date         123 "2029-04-20"                                       | Lô Oresol 245 DHG hộp 20 gói gần hết hạn nhất có hạn dùng ngày nào?
+time-period-not-understood abstain        date         123 "2029-05-12"                                       | lô acyclovir stella kem 5% tuýp 5g gần hết hạn nhất có hạn dùng ngày nào
+time-period-not-understood abstain        list         123 ["Siro ho Bổ phế Nam Hà Chỉ Khái Lộ chai 125ml", " | hàng nào hết hạn trong 120 ngày tới, từ 28/06/2026 đến hết 26/10/2026, mà hiện vẫn còn tồn kho
+time-period-not-understood abstain        number       103 1                                                  | giai đoạn từ 25/06/2026 đến heets 01/07/2026 có tổng cộng mấy mặt hàng ees, bán ko dc món nào hả
+time-period-not-understood abstain        number       103 2                                                  | Cho mình hỏi trong giai đoạn từ 14/12/2025 đến hết 20/12/2025 có bao nhiêu mặt hàng không bán được cái nào?
+time-period-not-understood abstain        number       103 2                                                  | Trong giai đoạn từ 23/07/2025 đến hết 29/07/2025, bao nhiêu mặt hàng bị ế?
+time-period-not-understood abstain        number       103 3                                                  | giai đoạn từ 21/07/2025 đến heets 27/07/2025 có mấy món ế, k bán dc cái nào
+time-period-not-understood abstain        number       115 1                                                  | Giai đoạn từ 05/07/2025 đến hết 11/07/2025, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào ạ?
+time-period-not-understood abstain        number       115 1                                                  | Trong giai đoạn từ 01/07/2025 đến hết 07/07/2025 có bao nhiêu mặt hàng ko bán đc cái nào
+time-period-not-understood abstain        number       115 2                                                  | Giai đoạn từ 16/03/2026 đến hết 22/03/2026, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào?
+time-period-not-understood abstain        number       115 2                                                  | đếm giúp tôi số mawtj hàng ế đến mức trong giai đoạn từ 29/07/2025 đến hết 04/08/2025 không bán dc lần nào
+time-period-not-understood abstain        number       115 3                                                  | Có bao nhiêu mặt hàng vẫn đang bán mà trong giai đoạn từ 22/10/2025 đến hết 28/10/2025 không bán ra đc cái nào?
+time-period-not-understood abstain        number       115 3                                                  | Đếm giúp tôi số mặt hàng bán chậm đến mức trong giai đoạn từ 06/05/2025 đến hết 12/05/2025 không bán được lần nào.
+time-period-not-understood abstain        number       115 4                                                  | Trong giai đoạn từ 20/10/2025 đến hết 26/10/2025, bao nhiêu mặt hàng bị ế nhỉ?
+time-period-not-understood abstain        number       115 5                                                  | Giai đoạn từ 07/10/2025 đến hết 13/10/2025, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào?
+time-period-not-understood abstain        number       115 5                                                  | giai đoạn từ 20/02/2026 đến hết 26/02/2026 có total mấy mawtj hàng ế, bán hông dc cái nào
+time-period-not-understood abstain        number       115 6                                                  | giai đoạn từ 19/02/2026 đến hết 25/02/2026 có total mấy mặt hàng ế, bán ko đc cái nào
+time-period-not-understood abstain        number       116 0                                                  | giai đoạn từ 12/08/2025 đến hết 10/09/2025 có tổng cộng mấy mặt hàng ế, bán ko được cái nào
+time-period-not-understood abstain        number       116 1                                                  | Giai đoạn từ 29/11/2025 đến hết 05/12/2025 có tổng cộng mấy mặt hàng ế, bán ko được cái nào?
+time-period-not-understood abstain        number       116 1                                                  | trong giai đoạn từ 20/06/2026 đến hết 26/06/2026, bnhiu mặt hàng bị ế
+time-period-not-understood abstain        number       116 2                                                  | xem giúp trong giai đoạn từ 05/10/2025 đến hết 11/10/2025, bnhiu mặt hàng bị ế
+time-period-not-understood abstain        number       116 2                                                  | đếm giúp tôi số mặt hàng ế đến mức trong giai đoạn từ 11/11/2025 đến hết 17/11/2025 không bans dc lần nào
+time-period-not-understood abstain        number       116 3                                                  | trong giai đoạn từ 07/10/2025 đến hết 13/10/2025, bao nhiu mặt hàng bị ế
+time-period-not-understood abstain        number       116 4                                                  | Có bao nhiêu mặt hàng vẫn đang bán mà trong giai đoạn từ 12/02/2026 đến hết 18/02/2026 không bán ra được cái nào?
+time-period-not-understood abstain        number       116 4                                                  | Giai đoạn từ 15/02/2026 đến hết 21/02/2026, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào nhỉ?
+time-period-not-understood abstain        number       118 1                                                  | e co bao nhiu mat hang van dang ban ma trong giai doan tu 06/09/2025 den het 19/09/2025 khong ban ra duoc cai nao
+time-period-not-understood abstain        number       118 2                                                  | giai đoạn từ 13/03/2026 đến hết 19/03/2026 có tổng cộng mấy mặt hàng ế, bán không đc cái nào
+time-period-not-understood abstain        number       118 3                                                  | giai đoạn từ 17/02/2026 đến hết 23/02/2026, cửa hàng có mấy mặt hàng ees hẳn, ko ai mua cái nào
+time-period-not-understood abstain        number       123 7899400                                            | tiền vốn đang nằm ở các lô còn tồn có hạn dùng từ 28/06/2026 đến hết 26/09/2026 là bnhiu vậy
+time-period-not-understood abstain        percent      103 -7.14                                              | Từ ngày 25/12/2025, Xúc xích Vissan 5 cây tăng giá lên 26.000đ. So 7 ngày kể từ ngày 25/12/2025 với 7 ngày ngay trước đó, số gói bán ra thay
+time-period-not-understood abstain        percent      103 104.95                                             | xem giup nuoc suoi lavie 1.5L doi gia tu 10.000đ len 10.500đ vao ngay 27/01/2026. 30 ngay ke tu ngay do ban duoc nhieu hay it hon 30 ngay li
+time-period-not-understood abstain        percent      103 52.94                                              | từ ngày 27/01/2026, Nước suối Lavie 1.5L tăng giá lên 10.500đ. So 14 ngày kể từ ngày 27/01/2026 vs 14 ngày ngay trước đó, số chai bán ra tha
+time-period-not-understood abstain        percent      112 -30.91                                             | nước ép cam (l) đổi gias từ 45.000đ lên 47.000đ vào ngày 15/08/2025. 14 ngày kể từ ngày đó bán được nhìu hay ít hơn 14 ngày liền trc bnhiu %
+time-period-not-understood abstain        unanswerable 106 null                                               | Hàng nào hết hạn trong 120 ngày tới, từ 14/09/2026 đến hết 12/01/2027, mà hiện vẫn còn tồn kho vậy?
+time-period-not-understood abstain        unanswerable 117 null                                               | Có bao nhiêu khách hàng ở đường Trần Não?
+time-period-not-understood abstain        unanswerable 117 null                                               | những sp nào đang còn hàng có hạn dùng từ 20/05/2026 đến heets 18/08/2026
+time-period-not-understood abstain        unanswerable 118 null                                               | cửa hàng có mấy khách nhà ở đường Hai Bà Trưng
+time-period-not-understood abstain        unanswerable 122 null                                               | có bnhiu khách hàng ở đường hậu giang
+time-period-not-understood abstain        unanswerable 123 null                                               | thuốc có hoạt chất nhôm phosphat người lớn nên uống mỗi lần mấy viên
+time-period-not-understood abstain        unanswerable 130 null                                               | nhung sp nao dang con hang co han dung tu 29/08/2026 den het 27/12/2026
+top-customer-debt-snapshot abstain        table        106 {"columns": ["khach_hang", "so_tien_no"], "rows":  | top 3 khách có công nợ lớn nhất đến hết ngày 14/09/2026 và số nợ cuar từng nguwowif
+top-customer-debt-snapshot abstain        table        123 {"columns": ["khach_hang", "so_tien_no"], "rows":  | top 5 khách hàng có công nợ lớn nhất đến hết ngày 12/10/2025 và số nợ của từng người
+top-customer-debt-snapshot abstain        table        127 {"columns": ["khach_hang", "so_tien_no"], "rows":  | Top 3 khách hàng có công nợ lớn nhất đến hết ngày 28/07/2026 và số nợ của từng người?
+top-customer-debt-snapshot abstain        table        129 {"columns": ["khach_hang", "so_tien_no"], "rows":  | xem giúp top 3 khách hàng có công nợ lớn nhất đến hết ngày 14/08/2026 và số nợ của từng người
+top-customer-debt-snapshot abstain        table        129 {"columns": ["khach_hang", "so_tien_no"], "rows":  | xem giúp top 5 khách có công nợ lớn nhất đến hết ngày 14/08/2026 và số nợ của từng người
+top-customers            abstain        list         106 ["Vương Phương Loan", "Kiều Hà Tâm", "Đào Dương Gi | xem giúp tháng 3 năm 2026, 3 khách nào chi tiêu nhìu nhất
+top-customers            abstain        list         108 ["Chung Mai Châu", "Đoàn Bích Khoa", "Hứa Bích An" | cho tôi 5 khách mua nhìu tiền nhất tháng 1/2025
+top-customers            abstain        list         111 ["Cao Long Minh", "Ông Quang Hoàng", "Hoàng Trung  | Tháng 2 năm 2025, 5 khách nào chi tiêu nhiều nhất?
+top-customers            abstain        list         119 ["Hồ Linh Khoa", "La Chi Hoa", "Lâm Khánh An", "Tr | e liet ke 5 khach chi tieu nhiu nhat trong thang 4 nam 2025
+top-customers            abstain        list         119 ["Mai Hoa Nhung", "Tạ Thảo Tâm", "Ông Hằng Bảo"]   | Cho tôi 3 khách mua nhiều tiền nhất tháng 9/2025.
+top-customers            abstain        list         119 ["Đoàn Mai Hồng", "Trương Hồng Lan", "Vũ Bảo Hạnh" | Liệt kê 5 khách chi tiêu nhiều nhất trong tháng 3 năm 2025.
+top-customers            abstain        list         120 ["Đàm Hà Duy", "La Sơn Lan", "Từ Giang Hiếu"]      | thang 1 nam 2026, 3 khach nao chi tieu nhiu nhat
+top-customers            abstain        list         128 ["Triệu Cường Thanh", "Nghiêm Bình Hằng", "Triệu M | Top 5 khách hàng mua nhiều tiền nhất tháng 5/2026 là ai?
+top-products             abstain        list         102 ["Mì Hảo Hảo tôm chua cay", "Snack Oishi tôm cay 4 | check gium cho toi 5 mon ban chay nhat trong thang 4/2025
+top-products             abstain        unanswerable 103 null                                               | Giúp mình liệt kê 5 mặt hàng bán chạy nhất tháng 3/2025.
+total-debt-snapshot      abstain        list         106 [403500, 857334, 229836]                           | Giúp mình tính đến hết ngày 26/07/2025, khách còn nợ bao nhiêu ở nhóm tuổi nợ 0–7 ngày, 8–15 ngày và trên 15 ngày?
+total-debt-snapshot      abstain        list         109 [5005901, 4768387, 5155326]                        | tính đến hết ngày 22/04/2026, khách còn nợ bao nhiêu ở nhóm tuổi nợ 0–7 ngày, 8–15 ngày và trên 15 ngày
+total-debt-snapshot      abstain        list         123 [437700, 862750, 59867]                            | tuoi no khach den het ngay 24/10/2025: so tien con no cua nhom 0–7 ngay, 8–15 ngay, tren 15 ngay lan luot la bao nhieu
+total-debt-snapshot      abstain        list         123 [616900, 427900, 650]                              | Đến hết ngày 04/12/2025, số tiền còn nợ chia theo tuổi nợ 0–7, 8–15 và trên 15 ngày là bao nhiêu?
+total-debt-snapshot      abstain        number       106 1005670                                            | Tính đến hết ngày 16/12/2025, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền?
+total-debt-snapshot      abstain        number       106 1877506                                            | Xem giúp khách còn nợ cửa hàng tổng cộng bao nhiêu tính đến hết ngày 20/09/2025?
+total-debt-snapshot      abstain        number       106 28                                                 | Đến hết ngày 17/12/2025, số khách còn công nợ với cửa hàng là bao nhiêu?
+total-debt-snapshot      abstain        number       106 290169                                             | den het ngay 30/10/2025, nhung don dat cach do hon 15 ngay ma chua tra het con no tong cong bn
+total-debt-snapshot      abstain        number       106 35                                                 | Đến hết ngày 19/06/2026, số khách còn công nợ với cửa hàng là bao nhiêu nhỉ?
+total-debt-snapshot      abstain        number       106 650836                                             | Tính đến hết ngày 05/04/2025, tổng số tiền khách còn nợ ở các đơn đã đặt quá 7 ngày là bao nhiêu?
+total-debt-snapshot      abstain        number       106 873502                                             | Tính đến hết ngày 23/03/2026, khách còn nợ cửa hàng tổng cộng bao nhiêu tiền?
+total-debt-snapshot      abstain        number       109 121                                                | Giúp mình tính đến hết ngày 14/06/2025, có bao nhiêu khách còn nợ cửa hàng?
+total-debt-snapshot      abstain        number       111 1828785                                            | tính đến hết ngày 19/08/2026, khách hàng còn nowj cửa hàng tổng cộng bao nhiêu tiền
+total-debt-snapshot      abstain        number       111 35                                                 | Tính đến hết ngày 19/08/2026, có bao nhiêu khách còn nợ cửa hàng?
+total-debt-snapshot      abstain        number       123 1240050                                            | tong cong no khach hang chua thu den het ngay 24/08/2025 la bao nhieu
+total-debt-snapshot      abstain        number       123 1271554                                            | khach con no cua hang tong cong bao nhieu tinh den het ngay 15/05/2026
+total-debt-snapshot      abstain        number       123 1616036                                            | tính đến hết ngày 29/03/2026, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền
+total-debt-snapshot      abstain        number       123 21                                                 | Đến hết ngày 23/06/2025, số khách còn công nợ với cửa hàng là bao nhiêu?
+total-debt-snapshot      abstain        number       123 229268                                             | xem giúp tính đến hết ngày 27/02/2026, tổng số tiền khách còn nợ ở các đơn đã đặt quá 15 ngày là bao nhiêu
+total-debt-snapshot      abstain        number       123 51036                                              | Tính đến hết ngày 08/10/2025, tổng số tiền khách còn nợ ở các đơn đã đặt quá 15 ngày là bao nhiêu?
+total-debt-snapshot      abstain        number       123 828084                                             | Tính đến hết ngày 28/06/2026, khách còn nợ cửa hàng tổng cộng bao nhiêu tiền
+total-debt-snapshot      abstain        number       127 2525501                                            | Khách còn nợ cửa hàng tổng cộng bao nhiêu tính đến hết ngày 28/07/2026?
+total-debt-snapshot      abstain        number       129 2854584                                            | Tính đến hết ngày 14/08/2026, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền?
+total-debt-snapshot      abstain        table        106 {"columns": ["khach_hang", "so_tien_no"], "rows":  | Giúp mình tính đến hết ngày 29/10/2025, 3 khách nào đang nợ nhiều nhất, mỗi người còn nợ bao nhiêu?
+total-debt-snapshot      abstain        table        106 {"columns": ["khach_hang", "so_tien_no"], "rows":  | cho bảng 3 khách còn nowj nhiều nhất tính ddeens hết ngày 30/06/2026, kèm số tiền còn nợ
+total-debt-snapshot      abstain        table        106 {"columns": ["khach_hang", "so_tien_no"], "rows":  | tính đến hết ngày 27/10/2025, 3 khách nào đang nợ nhiều nhất, mỗi người còn nợ bao nhiêu
+total-debt-snapshot      abstain        table        109 {"columns": ["khach_hang", "so_tien_no"], "rows":  | Cho mình bảng 3 khách còn nợ nhiều nhất tính đến hết ngày 05/08/2026, kèm số tiền còn nợ.
+total-debt-snapshot      abstain        table        109 {"columns": ["khach_hang", "so_tien_no"], "rows":  | cho bang 5 khach con no nhieu nhat tinh den het ngay 27/03/2026, kem so tien con no
+total-debt-snapshot      abstain        table        111 {"columns": ["khach_hang", "so_tien_no"], "rows":  | Giúp mình liệt kê 5 khách nợ nhiều nhất tính đến hết ngày 19/08/2026, kèm số tiền còn nợ.
+total-debt-snapshot      abstain        table        111 {"columns": ["khach_hang", "so_tien_no"], "rows":  | Liệt kê 3 khách nợ nhiều nhất tính đến hết ngày 19/08/2026, kèm số tiền còn nợ.
+total-debt-snapshot      abstain        table        123 {"columns": ["khach_hang", "so_tien_no"], "rows":  | liet ke 3 khach no nhieu nhat tinh den het ngay 28/06/2026, kem so tien con no
+total-debt-snapshot      abstain        table        127 {"columns": ["khach_hang", "so_tien_no"], "rows":  | Tính đến hết ngày 28/07/2026, 5 khách nào đang nợ nhiều nhất, mỗi người còn nợ bao nhiêu?
+total-debt-snapshot      abstain        unanswerable 105 null                                               | liệt kê 3 khách nợ nhiều nhất tính đến hết ngày 24/06/2026, kèm số tiền còn nợ
+total-debt-snapshot      abstain        unanswerable 117 null                                               | cho bảng 3 khách còn nợ nhìu nhất tính đến hết ngày 20/05/2026, kèm số tiền còn nợ
+unhandled                abstain        list         103 ["Thái Sơn Sơn", "Đỗ Bảo Long", "Đỗ Duy Khánh", "T | 5 khach co tong tien mua cao nhat tuan roi la ai
+unhandled                abstain        list         106 [30000, 10000]                                     | Khách Vũ Cường Quân tháng 9/2025 nợ thêm bao nhiêu, trả được bao nhiêu nhỉ?
+unhandled                abstain        list         109 [174800, 7000]                                     | Xem giúp khách Thái Nhung Hải tháng này nợ thêm bao nhiêu, trả được bao nhiêu?
+unhandled                abstain        list         109 [302000, 178000]                                   | cho hỏi khách đoàn thảo sơn tháng 1/2026 nợ thêm bn, trả được bao nhiêu vaayj
+unhandled                abstain        list         109 [345000, 102000]                                   | cho hoi khach Ha Anh Tam thang 8/2025 no them bao nhiu, tra dc bao nhieu do
+unhandled                abstain        list         117 ["Kiều Bảo Khoa", "Huỳnh Phúc Huy", "Phan Hạnh Kho | 3 khách hàng có tổng tiền mua cao nhất tuần rồi là ai nhỉ?
+unhandled                abstain        list         120 ["Panadol 500mg hộp 10 vỉ x 12 viên", "Panadol Ext | cho hỏi 5 mawtj hangf chạy nhất tháng 12/2025 là những mặt hàng nào
+unhandled                abstain        list         123 ["Vương Khoa Quang", "Tô Đức Mai", "Diệp Hiếu Khán | Xem giúp 3 khách hàng có tổng tiền mua cao nhất tuần rồi là ai?
+unhandled                abstain        list         127 ["Bia Tiger lon", "Bia Sài Gòn Special lon", "Nước | cho toi 3 mon hot nhat trong thang 3/2026
+unhandled                abstain        list         128 ["Bia Tiger lon", "Bia Sài Gòn Special lon", "Rau  | 5 best seller thang 2/2026 la nhung mat hang nao
+unhandled                abstain        list         130 ["Bia Tiger lon", "Bia Heineken lon", "Cánh gà chi | top 5 sp ban nhiu nhat tuan roi la nhung gi ha
+unhandled                abstain        number       103 1                                                  | dem giup toi so mon ban cham den muc trong 7 ngay gan nhat khong ban dc lan nao
+unhandled                abstain        number       103 3                                                  | check gium trong 7 ngay gan nhat co bao nhieu mat hang ko ban duoc cai nao ta
+unhandled                abstain        number       105 116822200                                          | tổng tiền hàng nhập vào tháng 3/2026 là bnhiu
+unhandled                abstain        number       106 11                                                 | trong tháng 11/2025, bao nhiêu sp có mặt trong ít nhất 145 bill
+unhandled                abstain        number       106 1176170                                            | tới hết ngày 17/10/2025, cửa hàng còn bn tiền khách nợ chưa thu
+unhandled                abstain        number       106 12211000                                           | revenue cac don tra bang cod thang 3/2026 la bn
+unhandled                abstain        number       106 1426171                                            | Đến hết ngày 11/04/2025, số tiền khách còn thiếu là bao nhiêu?
+unhandled                abstain        number       106 190133805                                          | xem giúp cho tôi biết lời gộp tháng 9 nawm 2025
+unhandled                abstain        number       106 28                                                 | Có bao nhiêu khách đang còn thiếu tiền cửa hàng tính tới hết ngày 12/04/2025 nhỉ?
+unhandled                abstain        number       106 361668                                             | đến hết ngày 25/04/2026, các khoản nợ có tuổi quá 15 ngày còn bao nhiu tiền
+unhandled                abstain        number       106 57377500                                           | tong tien hang nhap vao thang 3/2025 la bao nhieu ta
+unhandled                abstain        number       106 88056900                                           | tháng 4/2026 nhaapj hàng hết bnhiu tieenf
+unhandled                abstain        number       108 214340400                                          | tong tien hang nhap vao thang 4/2025 la bn
+unhandled                abstain        number       109 120                                                | có bao nhiêu khách đang còn thiếu tiền cửa hàng tính tới hết ngày 30/08/2025
+unhandled                abstain        number       109 14                                                 | thang 3/2026 co may mat hang dc mua o 84 don khac nhau tro len do
+unhandled                abstain        number       109 38623432                                           | tháng 10/2025 lời gộp của cửa hàng là bao nhiêu
+unhandled                abstain        number       109 5                                                  | dem so mat hang co mat o ≥ 112 don khac nhau trong thang 10/2025
+unhandled                abstain        number       109 569091                                             | tháng 2/2025 cửa hàng nhập Hạt nêm Knorr 400g bình quân bn tiền một thùng
+unhandled                abstain        number       110 50                                                 | hnay cửa hangf có nhiêu ddown
+unhandled                abstain        number       112 23                                                 | thang 10/2025 co may mat hang dc mua o 124 don khac nhau tro len ta
+unhandled                abstain        number       112 5                                                  | e thang 1/2026 co may mat hang duoc mua o 246 don khac nhau tro len
+unhandled                abstain        number       112 64297000                                           | tuần rồi cửa hàng bán đc bnhiu tieenf
+unhandled                abstain        number       114 26                                                 | hqua cos tổng cộng nhiêu ddown
+unhandled                abstain        number       115 6340000                                            | tháng 4/2025 bans ống pvc bình minh D50 cây 4m được nhiêu tieenf
+unhandled                abstain        number       116 112575000                                          | thang 7/2025 cac mat hang nhom xi mang thu duoc tong cong bao nhieu tien
+unhandled                abstain        number       116 55                                                 | Cộng mọi mặt hàng tính theo cây, hôm qua bán ra được mấy cây ạ?
+unhandled                abstain        number       117 0                                                  | 7 ngày gần nhất, cửa hàng có mấy mặt hàng ế hẳn, ko ai mua cái nào?
+unhandled                abstain        number       117 1                                                  | Có bao nhiêu mặt hàng vẫn đang bán mà trong 7 ngày gần nhất không bán ra được cái nào?
+unhandled                abstain        number       117 4                                                  | Có bao nhiêu mặt hàng vẫn đang bán mà trong 7 ngày gần nhất không bán ra được cái nào?
+unhandled                abstain        number       117 5                                                  | co bao nhieu mat hang van dang ban ma trong 7 ngay gan nhat ko ban ra duoc cai nao
+unhandled                abstain        number       117 549                                                | thang 2/2025 xe da giao tong cong may dot hang
+unhandled                abstain        number       117 602                                                | tháng này xe đã giao tổng cộng mấy đợt hàng
+unhandled                abstain        number       117 60953                                              | xem giúp trong tháng 4/2026, nước kiềm ion life 19L nhập vào giá bình quân một bình là bn hả
+unhandled                abstain        number       117 699                                                | xem giup trong thang 9/2025, xe cho dc bao nhiu dot hang
+unhandled                abstain        number       117 729                                                | check gium thang 8/2025 xe da giao tong cong may dot hang
+unhandled                abstain        number       117 735                                                | trong thang 7/2025, xe cho duoc bn dot hang
+unhandled                abstain        number       117 781                                                | ddeems soos đợt giao hàng trong tháng 3/2025
+unhandled                abstain        number       117 812                                                | thang 4/2026 cua hang da cho giao bnhiu dot hang cho khach
+unhandled                abstain        number       117 814                                                | trong tháng 3/2026, xe chở đươc bn đợt hàng
+unhandled                abstain        number       117 872                                                | Giúp mình đếm số đợt giao hàng trong tháng 1/2026.
+unhandled                abstain        number       117 988475                                             | gia nhap binh quan mot xe 4m3 cat xay to trong thang 1 nam 2026 la bn
+unhandled                abstain        number       118 1                                                  | Trong 14 ngày gần nhất có bao nhiêu mặt hàng không bán được cái nào?
+unhandled                abstain        number       118 1015                                               | trong thang 3/2025, xe cho duoc bao nhiu dot hang
+unhandled                abstain        number       118 121                                                | Cho mình hỏi 7 ngày gần nhất cửa hàng bán ra tổng cộng mấy m3?
+unhandled                abstain        number       118 2                                                  | xem giup co bao nhiu mat hang van dang ban ma trong 7 ngay gan nhat khong ban ra dc cai nao
+unhandled                abstain        number       118 248                                                | 7 ngay gan nhat cua hang ban ra tong cong may cay
+unhandled                abstain        number       118 28                                                 | Tháng 2/2025 có mấy mặt hàng được mua ở 35 đơn khác nhau trở lên?
+unhandled                abstain        number       118 290                                                | tháng này cửa hàng đã chở giao bao nhiêu đợt hàng cho khách nhỉ
+unhandled                abstain        number       118 3                                                  | 7 ngày gần nhất có tổng cộng mấy mặt hàng ế, bán không được cái nào?
+unhandled                abstain        number       118 5                                                  | thang 2/2025 co may mat hang dc mua o 61 don khac nhau tro len nhi
+unhandled                abstain        number       118 6                                                  | Trong tháng 8 năm 2025, số sp xuất hiện ở từ 64 đơn khác nhau trở lên là bao nhiêu
+unhandled                abstain        number       118 6                                                  | tháng 5/2025 có mấy mặt hàng đc mua ở 78 đơn khác nhau trở lên z
+unhandled                abstain        number       118 737                                                | tháng 2/2025 có total bao nhiu đợt giao hangf
+unhandled                abstain        number       118 946                                                | Tháng 4/2026 xe đã giao tổng cộng mấy đợt hàng?
+unhandled                abstain        number       118 983                                                | cho hỏi tháng 7/2025 có tổng cộng bao nhiu đợt giao hàng z
+unhandled                abstain        number       118 985                                                | Đếm số đợt giao hàng trong tháng 4/2025.
+unhandled                abstain        number       118 986                                                | tháng 8/2025 xe ddax giao total mấy đợt hàng
+unhandled                abstain        number       119 104880600                                          | tổng tieenf hangf nhập vào tháng 1/2026 là bao nhiu
+unhandled                abstain        number       119 203                                                | hnay kho còn tồn bnhiu miếng băng cá nhân urgo transparent hộp 100 miếng lúc cuối ngày
+unhandled                abstain        number       119 21522                                              | cho hỏi tháng 11/2025 giá nhập bình quân một lốc efticol 0,9% lốc 10 lọ x 10ml là bn
+unhandled                abstain        number       119 220                                                | hqua cửa hàng bán ra tổng cộng mấy gói?
+unhandled                abstain        number       119 82                                                 | coi giùm hôm nay kho còn tồn bn tuýp kudos vitamin c 1000mg viên sủi tuýp 20 viên lúc cuối ngayf
+unhandled                abstain        number       120 1                                                  | Đến cuối ngày 12/06/2026, shop có mấy mặt hàng đang hết hàng?
+unhandled                abstain        number       120 232149000                                          | Tổng tiền hàng nhập vào tháng 7/2025 là bao nhiêu?
+unhandled                abstain        number       120 248216500                                          | tổng tiền hàng nhập vaof tháng 12/2025 là bao nhiu đó
+unhandled                abstain        number       120 30436                                              | thang 2/2025 cua hang nhap Hapacol 150 hop 24 goi binh quan bn tien mot hop
+unhandled                abstain        number       120 327                                                | Số gói bán được hqua là bao nhiêu, cộng mọi mặt hàng tính theo gói?
+unhandled                abstain        number       120 63478                                              | trong thang 2/2025, berocca performance vien sui tuyp 10 vien nhap vao gia binh quan mot tuyp la bnhiu
+unhandled                abstain        number       120 84444                                              | coi giùm giá nhập bình quân một hộp Amoxicillin 500mg Domesco hộp 10 vỉ x 10 viên trong tháng 2 năm 2026 là nhiêu
+unhandled                abstain        number       121 11971200                                           | coi giùm tháng 6/2025 các mặt hàng nhóm dụng cụ y tế thu được tổng cộng bn tiền
+unhandled                abstain        number       121 72942600                                           | revenue tuần rồi của cuwar hàng laf bnhiu
+unhandled                abstain        number       122 29033500                                           | Tháng 1/2025 các mặt hàng nhóm dùng ngoài thu được tổng cộng bao nhiêu tiền?
+unhandled                abstain        number       123 10                                                 | lay so nhap tru so ban cua salonpas cao dan hop 24 goi x 10 mieng trong thang 1/2026 thi dc bnhiu goi
+unhandled                abstain        number       123 103443                                             | thang 9/2025 cua hang nhap phosphalugel hop 26 goi binh quan bn tien mot hop
+unhandled                abstain        number       123 5                                                  | tinh den het ngay 28/06/2026, co may mat hang con lo ton sap het han trong 90 ngay toi, tuc han dung tu 28/06/2026 den het 26/09/2026
+unhandled                abstain        number       127 140                                                | cộng mọi mặt hàng tính theo lon, bữa qua bán ra được mấy lon
+unhandled                abstain        number       128 163                                                | tính đến cuối ngày hôm nay, trong kho conf maays lon bia heineken lon
+unhandled                abstain        number       128 307548300                                          | Tổng tiền hàng nhập vào tháng 12/2025 là bao nhiêu?
+unhandled                abstain        number       128 371368                                             | trong thang 4/2025, bia tiger lon nhap vao gia binh quan mot thung la bn
+unhandled                abstain        number       128 395368                                             | trong tháng 5/2025, bia tiger lon nhập vào giá bình quân một thùng là bn z
+unhandled                abstain        number       130 12                                                 | tháng 7/2025 có bao nhiêu mặt hàng xuaats hiện trong its nhất 202 đơn
+unhandled                abstain        number       130 5                                                  | Tháng 4/2025 có mấy mặt hàng được mua ở 231 đơn khác nhau trở lên?
+unhandled                abstain        string       101 "Snack Oishi tôm cay 40g"                          | xem giúp tháng 9/2025 hàng nào chạy nhất
+unhandled                abstain        string       105 "Cty Thân Ngọc"                                    | coi giùm tháng 5/2026 cuwar hàng nhập nhiều tiền hàng nhất từ nhaf cung cấp nào
+unhandled                abstain        string       105 "La Hương Quang"                                   | ai la khach hang chi tieu nhiu nhat tuan roi
+unhandled                abstain        string       109 "Giấy vệ sinh Pulppy 10 cuộn"                      | cho hỏi thangs 10/2025 hàng nào lời nhất
+unhandled                abstain        string       113 "Xi măng Hà Tiên PCB40 bao 50kg"                   | ê tháng 7/2025 hàng nào chạy nhất
+unhandled                abstain        string       114 "Gạch ống 8x8x18 Tuynel"                           | thang 6/2025 hang nao chay nhat
+unhandled                abstain        string       114 "Xi măng Hà Tiên PCB40 bao 50kg"                   | check giùm sp bán dc nhieeuf nhất trong tháng 5 năm 2026 là chi
+unhandled                abstain        string       118 "La Nam Khánh"                                     | Khách nào chi nhiều tiền nhất cho cửa hàng tuần rồi?
+unhandled                abstain        string       118 "Mai Bích Dũng"                                    | Cho mình hỏi tháng 4/2025 khách hàng nào mua nhiều đơn nhất?
+unhandled                abstain        string       118 "Xi măng Hà Tiên PCB40 bao 50kg"                   | sp bán dc nhiều nhất tuần rồi là gì
+unhandled                abstain        string       119 "Panadol Extra hộp 15 vỉ x 12 viên"                | Sản phẩm bán đc nhiều nhất trong tháng 6 năm 2026 là gì
+unhandled                abstain        string       121 "Decolgen Forte hộp 30 vỉ x 4 viên"                | tuan roi hang nao chay nhat
+unhandled                abstain        string       123 "Costar Glucosamine HCl 1500mg lọ 30 viên"         | tháng 7/2025 hàng nào lời nhất hả
+unhandled                abstain        string       123 "Cty Chung Khoa"                                   | Tháng 1/2025 cửa hàng nhập nhiều tiền hàng nhất từ nhà cung cấp nào?
+unhandled                abstain        unanswerable 103 null                                               | thang 3/2025 cua hang ban duoc tong cong bnhiu tien
+unhandled                abstain        unanswerable 103 null                                               | Đến hết ngày 09/07/2026, số tiền khách còn thiếu là bao nhiêu?
+unhandled                abstain        unanswerable 105 null                                               | So tiền mua hàng tháng 11/2025 của khách ở đường Nguyễn Tất Thành với khách ở đường Bạch Đằng: bên nào nhiều hơn?
+unhandled                abstain        unanswerable 106 null                                               | 3 mặt hangf chạy nhất tháng 1/2025 là những mặt hàng nào
+unhandled                abstain        unanswerable 112 null                                               | bn khach mua it nhat 14 don trong thang 12 nam 2025
+unhandled                abstain        unanswerable 121 null                                               | Khách nào chi nhiều tiền nhất cho cửa hàng trong tháng 2/2025?
+unhandled                abstain        unanswerable 121 null                                               | Xem giúp tháng 4/2026 khách ở đường Nguyễn Văn Linh mua tổng cộng bao nhiêu tiền?
+unhandled                abstain        unanswerable 121 null                                               | thang 3/2026, tra hang vi loi va tra vi mua nham, ben nao nhieu don hon
+unhandled                abstain        unanswerable 122 null                                               | Tháng 11/2025 khách nam mua tổng cộng bao nhiêu tiền?
+unhandled                abstain        unanswerable 130 null                                               | dem so khach da mua ≥ 8 don trong thang 12/2025
+unsupported-accounting   abstain        list         121 [3, 17]                                            | ton kho gaviscon hop 24 goi x 10ml cuoi ngay hom nay dc may hop chan va may goi le
+unsupported-accounting   abstain        list         121 [8, 8]                                             | Tồn kho Air-X 80mg viên nhai hộp 10 vỉ x 10 viên cuối ngày hôm nay được mấy vỉ chẵn và mấy viên lẻ?
+unsupported-accounting   abstain        list         122 [4, 9]                                             | tồn kho efticol 0,9% lốc 10 lọ x 10ml cuối ngày hôm nay được mấy lốc chẵn và mấy lọ lẻ
+unsupported-accounting   abstain        list         122 [5, 13]                                            | tồn kho Telfast HD 180mg hộp 3 vỉ x 10 viên cuoois ngày hôm nay dc mấy hộp chẵn và mấy viên lẻ vậy
+unsupported-accounting   abstain        list         122 [8, 9]                                             | ton kho strepsils cool hop 2 vi x 12 vien cuoi ngay hom nay dc may hop chan va may vien le
+unsupported-accounting   abstain        number       105 133369700                                          | tháng 2/2025 cửa hàng bỏ ra bao nhiêu tiền nhập hàng
+unsupported-accounting   abstain        number       105 90216000                                           | tháng này cửa hàng bỏ ra bao nhiu tiền nhập hàng
+unsupported-accounting   abstain        number       106 215776976                                          | tinh lai gop thang 12/2025
+unsupported-accounting   abstain        number       106 24534359                                           | tính theo giá vốn, tiền hàng nằm trong kho vào cuối ngày 14/09/2026 là bao nhieeu
+unsupported-accounting   abstain        number       106 39480100                                           | Tháng này tổng giá trị các phiếu nhập hàng là bao nhiêu?
+unsupported-accounting   abstain        number       106 93227900                                           | Xem giúp tháng 1/2026 cửa hàng bỏ ra bao nhiêu tiền nhập hàng?
+unsupported-accounting   abstain        number       108 219772200                                          | tháng 10/2025 nhập hàng hết bn tiền hả
+unsupported-accounting   abstain        number       108 238808200                                          | Tháng này nhập hàng hết bao nhiêu tiền?
+unsupported-accounting   abstain        number       108 259869400                                          | thang 3/2026 nhap hang het bao nhieu tien
+unsupported-accounting   abstain        number       108 372681800                                          | tổng tiền nhập hàng tháng 1/2025 là nhiêu
+unsupported-accounting   abstain        number       108 380727600                                          | thang 2/2026 tong gia tri cac phieu nhap hang la bn
+unsupported-accounting   abstain        number       109 38056035                                           | Tháng 4/2025 lãi gộp của cửa hàng là bao nhiêu?
+unsupported-accounting   abstain        number       109 39075577                                           | Xem giúp tháng 7/2025 lãi gộp của cửa hàng là bao nhiêu?
+unsupported-accounting   abstain        number       109 41262283                                           | thang 8/2025 lai gop cua cua hang la bao nhiu
+unsupported-accounting   abstain        number       109 50                                                 | ton kho banh oreo 133g cuoi ngay hom nay la bao nhieu goi
+unsupported-accounting   abstain        number       109 60249741                                           | cho toi biet lai gop thang 2 nam 2026
+unsupported-accounting   abstain        number       109 70371249                                           | Giúp mình tính theo giá vốn, tiền hàng nằm trong kho vào cuối ngày 05/08/2026 là bao nhiêu?
+unsupported-accounting   abstain        number       117 1018135000                                         | tong tien nhap hang thang 4/2025 la bnhiu
+unsupported-accounting   abstain        number       117 1106110000                                         | Tháng 9/2025 tổng giá trị các phiếu nhập hàng là bao nhiêu?
+unsupported-accounting   abstain        number       117 668060000                                          | Tháng 2/2026 cửa hàng bỏ ra bao nhiêu tiền nhập hàng nhỉ?
+unsupported-accounting   abstain        number       119 105791400                                          | xem giúp tháng 10/2025 nhập hàng hết bao nhiu tiền vậy
+unsupported-accounting   abstain        number       119 180720800                                          | tháng 1/2025 cửa hàng bỏ ra bnhiu tiền nhập hàng
+unsupported-accounting   abstain        number       119 37843200                                           | tổng tieenf nhập hàng tháng này là bnhiu
+unsupported-accounting   abstain        number       119 85                                                 | Xem giúp tồn kho Efferalgan 500mg viên sủi hộp 4 vỉ x 4 viên cuối ngày hôm nay là bao nhiêu viên?
+unsupported-accounting   abstain        number       119 96110900                                           | Tháng 11/2025 tổng giá trị các phiếu nhập hàng là bao nhiêu?
+unsupported-accounting   abstain        number       120 133201000                                          | toongr tieenf nhập hàng tháng này là bao nhiêu
+unsupported-accounting   abstain        number       120 140729655                                          | tinh theo gia von, tien hang nam trong kho vao cuoi ngay 12/06/2026 la bao nhieu ha
+unsupported-accounting   abstain        number       120 150                                                | ton kho Otrivin 0,1% xit mui chai 10ml cuoi ngay hom nay la bao nhieu chai vay
+unsupported-accounting   abstain        number       120 213028800                                          | Tháng 11/2025 cửa hàng bỏ ra bao nhiêu tiền nhập hàng vậy?
+unsupported-accounting   abstain        number       120 22                                                 | Tồn kho Plusssz Max Multivitamin viên sủi tuýp 20 viên cuối ngày hôm nay là bao nhiêu tuýp vậy?
+unsupported-accounting   abstain        number       120 220195300                                          | thang 4/2025 nhap hang het bao nhiu tien
+unsupported-accounting   abstain        number       120 23                                                 | Tồn kho Bisolvon 8mg hộp 3 vỉ x 10 viên cuối ngày hôm nay là bao nhiêu viên ạ?
+unsupported-accounting   abstain        number       120 234634900                                          | coi gium thang 10/2025 nhap hang het bao nhieu tien
+unsupported-accounting   abstain        number       120 306464500                                          | Cho mình hỏi tổng tiền nhập hàng tháng 1/2025 là bao nhiêu?
+unsupported-accounting   abstain        number       120 34                                                 | ton kho nuoc muoi sinh ly natri clorid 0,9% vinh phuc chai 500ml cuoi ngay hom nay la bnhiu chai
+unsupported-accounting   abstain        number       120 38                                                 | check gium ton kho povidine 10% chai 90ml cuoi ngay hom nay la bao nhiu chai ha
+unsupported-accounting   abstain        number       120 75                                                 | ton kho gofen 400 hop 5 vi x 10 vien nang cuoi ngay hom nay la bao nhieu vien
+unsupported-accounting   abstain        number       123 103634067                                          | Hết ngày 28/06/2026, số hàng còn trong kho đáng bao nhiêu tiền, tính theo giá vốn?
+unsupported-accounting   abstain        number       123 125343200                                          | Tháng 5/2025 tổng giá trị các phiếu nhập hàng là bao nhiêu?
+unsupported-accounting   abstain        number       123 165512500                                          | Tháng 6/2025 tổng giá trị các phiếu nhập hàng là bao nhiêu nhỉ?
+unsupported-accounting   abstain        number       123 166510800                                          | tong tien nhap hang thang 1/2026 la bao nhieu
+unsupported-accounting   abstain        number       128 286621500                                          | Tháng 9/2025 tổng giá trị các phiếu nhập hàng là bao nhiêu?
+unsupported-accounting   abstain        number       128 299250000                                          | check giùm tháng 11/2025 tổng giá trị các phiếu nhập hàng là bn
+unsupported-accounting   abstain        number       128 337361200                                          | Xem giúp tháng 8/2026 nhập hàng hết bao nhiêu tiền?
+unsupported-accounting   abstain        number       128 354305900                                          | tháng 10/2025 nhập hàng hết bao nhiêu tiền
+unsupported-accounting   abstain        number       128 43                                                 | tồn kho bia tiger lon cuối ngày hôm nay là bnhiu lon
+unsupported-accounting   abstain        number       128 89526400                                           | tháng này tổng giá trị các phiếu nhập hàng là bao nhiu
+unsupported-accounting   abstain        string       105 "Cty Dương An"                                     | thangs 3/2025 tiền nhập hàng từ nhà cung cấp nào cao nhất
+unsupported-accounting   abstain        string       105 "Cty Thân Ngọc"                                    | Nhà cung cấp nào được cửa hàng nhập hàng nhiều tiền nhất tháng này vậy?
+unsupported-accounting   abstain        string       117 "Cty Phạm Giang"                                   | Cho mình hỏi tháng 11/2025 tiền nhập hàng từ nhà cung cấp nào cao nhất?
+unsupported-accounting   abstain        string       123 "Blackmores Bio C 1000mg hộp 31 viên"              | thang 4/2026, hang nao co lai gop ca thang cao nhat z
+unsupported-accounting   abstain        string       123 "Costar Omega 3 1000mg lọ 100 viên"                | Sản phẩm mang lại lợi nhuận gộp lớn nhất trong tháng 3 năm 2025 là gì vậy?
+unsupported-accounting   abstain        string       123 "Costar Omega 3 1000mg lọ 100 viên"                | Xem giúp hàng nào có tổng lãi gộp cao nhất tháng 1/2026?
+unsupported-accounting   abstain        string       123 "Cty Tăng Giang"                                   | thang 9/2025 tien nhap hang tu nha cung cap nao cao nhat
+unsupported-accounting   abstain        unanswerable 103 null                                               | Cho hỏi tổng tiền nhập hàng tháng này là bao nhiêu?
+unsupported-accounting   abstain        unanswerable 103 null                                               | Cuối ngày 09/07/2026, tổng giá trị hàng còn trong kho tính theo giá vốn là bao nhiêu tiền?
+unsupported-accounting   abstain        unanswerable 103 null                                               | ton kho Sua TH true MILK 180ml cuoi ngay hom nay duoc may loc chan va may hop le ta
+unsupported-accounting   abstain        unanswerable 103 null                                               | tồn kho red bull 250ml cuối ngày hôm nay là bao nhiêu lon
+unsupported-accounting   abstain        unanswerable 122 null                                               | Cho hỏi tháng 3/2025 cửa hàng lãi gộp bao nhiêu tiền?
+unsupported-accounting   abstain        unanswerable 130 null                                               | Cho hỏi tồn kho Bia Tiger lon cuối ngày hôm nay là bao nhiêu lon?
+unsupported-debt         abstain        number       123 24                                                 | đến hết ngày 21/06/2025, cửa hàng còn bao nhiu khách chưa trả hết nợ
+unsupported-debt-snapshot abstain        number       109 102                                                | den het ngay 19/10/2025, so khach con cong no voi cua hang la bnhiu z
+unsupported-debt-snapshot abstain        number       109 108                                                | tinh den het ngay 04/08/2026, co bao nhiu khach con no cua hang
+unsupported-debt-snapshot abstain        number       123 428550                                             | tinh den het ngay 04/12/2025, cac don dat da hon 7 ngay ma khach chua tra het con no bn tien
+unsupported-debt-snapshot abstain        table        106 {"columns": ["khach_hang", "so_tien_no"], "rows":  | tinh den het ngay 14/09/2026, 5 khach nao dang no nhiu nhat, moi nguoi con no bnhiu ha
+unsupported-debt-snapshot abstain        table        123 {"columns": ["khach_hang", "so_tien_no"], "rows":  | cho hỏi tính đến hết ngày 12/07/2025, 5 khách nào đang nợ nhiều nhất, mỗi người còn nợ bao nhiu

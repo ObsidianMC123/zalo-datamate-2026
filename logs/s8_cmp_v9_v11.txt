@@ -1,0 +1,17 @@
+chuyen trang thai: {('abstain', 'correct'): 175}
+  v-import-avgprice                {'correct': 48}
+  v-import-total                   {'correct': 40}
+  v-debt-top                       {'correct': 16}
+  v-debt-total                     {'correct': 11}
+  v-debt-flow2                     {'correct': 11}
+  v-debt-repay                     {'correct': 11}
+  v-debt-count                     {'correct': 10}
+  v-import-top-ncc                 {'correct': 7}
+  v-debt-older                     {'correct': 6}
+  g-gp-total                       {'correct': 6}
+  g-gp-top                         {'correct': 5}
+  v-debt-aging                     {'correct': 4}
+
+=== cau MOI tra loi SAI ===
+
+=== cau cu dung/sai bi doi ===

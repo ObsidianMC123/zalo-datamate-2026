@@ -1,0 +1,80 @@
+chuyen trang thai: {('abstain', 'correct'): 62, ('abstain', 'wrong'): 16}
+  revenue                          {'wrong': 3, 'correct': 29}
+  orders-count                     {'wrong': 2, 'correct': 13}
+  revenue-difference               {'wrong': 6}
+  repeat-customer-count            {'wrong': 3, 'correct': 2}
+  top-customer                     {'correct': 4}
+  most-frequent-customer           {'correct': 4}
+  average-order                    {'correct': 3}
+  product-quantity                 {'correct': 2, 'wrong': 1}
+  product-revenue                  {'wrong': 1, 'correct': 1}
+  item-unit-price                  {'correct': 2}
+  debt-repayment                   {'correct': 2}
+
+=== cau MOI tra loi SAI ===
+- [revenue] coi gium thang 8/2025 dthu binh quan moi order la bao nhieu ha
+    canon: coi gium thang 8 2025 doanh thu binh cua hang moi order la bao nhieu
+    pred=278031800 number | gold=159057 number
+    info=canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-08-01' AND o.order_date < '2025-09-01')
+- [repeat-customer-count] bao nhiu % khach hang trong thang 9/2025 mua tu 3 don tro len do
+    canon: bao nhieu khach hang trong thang 9 2025 mua tu 3 don tro len do
+    pred=130 number | gold=62.5 percent
+    info=canon|SELECT COUNT(*) FROM (SELECT o.customer FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-09-01' AND o.order_date < '2025-10-01' AND o.custom
+- [revenue-difference] coi gium so vs thang lien trc, doanh thu thang 4 nam 2025 thay doi bao nhieu % do
+    canon: coi gium so vs thang lien truoc doanh thu thang 4 2025 thay doi bao nhieu do
+    pred=172060200 number | gold=null unanswerable
+    info=canon|SELECT ((SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-04-01' AND o.order_date < '2025-05-01')-(SELECT 
+- [revenue-difference] Cho mình hỏi từ đầu tháng này đến hết hôm nay, doanh thu thay đổi bao nhiêu % so với cùng kỳ tháng trước?
+    canon: cho hoi tu dau thang nay den het hom nay doanh thu thay doi bao nhieu so voi cung ky thang truoc
+    pred=-28668400 number | gold=-4.49 percent
+    info=canon|SELECT ((SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-11-03' AND o.order_date < '2025-11-04')-(SELECT 
+- [orders-count] Từ 1/1 năm nay đến hết hnay đã bán đc bao nhiêu đơn?
+    canon: tu 1 1 nam nay den het hom nay da ban duoc bao nhieu don
+    pred=166 number | gold=17709 number
+    info=canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '2026-04-17' AND o.order_date < '2026-04-18')
+- [revenue-difference] Từ đầu tháng này đến hết hôm nay, dthu thay đổi bao nhiêu % so với cùng kỳ tháng trước?
+    canon: tu dau thang nay den het hom nay doanh thu thay doi bao nhieu so voi cung ky thang truoc
+    pred=-141274700 number | gold=2.06 percent
+    info=canon|SELECT ((SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-05-14' AND o.order_date < '2025-05-15')-(SELECT 
+- [revenue-difference] tu dau thang nay den het bua nay, dthu thay doi bnhiu % so voi cung ky th truoc
+    canon: tu dau thang nay den het hom nay doanh thu thay doi bao nhieu so voi cung ky th truoc
+    pred=-325782100 number | gold=-6.36 percent
+    info=canon|SELECT ((SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o.order_date >= '2026-06-10' AND o.order_date < '2026-06-11')-(SELECT 
+- [product-revenue] thang 5/2026 ban mi hao hao tom chua cay dc bn tien
+    canon: thang 5 2026 ban mi hao hao tom chua cay duoc bao nhieu tien
+    pred=2521900 number | gold=2896400 number
+    info=canon|SELECT COALESCE(SUM(l.amount),0) FROM order_lines l JOIN orders o ON l.order_id=o.id WHERE o.status='valid' AND o.order_date >= '2026-05-01' AND o.order_d
+- [repeat-customer-count] bn khach mua it nhat 14 don trong thang 12 nam 2025
+    canon: bao nhieu khach mua it nhat 14 don trong thang 12 2025
+    pred=0 number | gold=null unanswerable
+    info=canon|SELECT COUNT(*) FROM (SELECT o.customer FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-12-01' AND o.order_date < '2026-01-01' AND o.custom
+- [revenue-difference] từ đầu tháng này đến hết hôm nay, doanh thu thay đổi bnhiu % so vs cùng kỳ th trước
+    canon: tu dau thang nay den het hom nay doanh thu thay doi bao nhieu so vs cung ky th truoc
+    pred=-1164377800 number | gold=19.85 percent
+    info=canon|SELECT ((SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o.order_date >= '2026-04-23' AND o.order_date < '2026-04-24')-(SELECT 
+- [revenue-difference] từ đầu tháng này đến hết bữa nay, doanh thu thay đổi bao nhiu % so vs cùng kỳ th trước
+    canon: tu dau thang nay den het hom nay doanh thu thay doi bao nhieu so vs cung ky th truoc
+    pred=43233400 number | gold=0.29 percent
+    info=canon|SELECT ((SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-08-17' AND o.order_date < '2025-08-18')-(SELECT 
+- [revenue] dthu tháng 4/2026 hown hay kém th trước bao nhiêu % vậy
+    canon: doanh thu thang 4 2026 hown hay kem th truoc bao nhieu
+    pred=309657200 number | gold=-10.51 percent
+    info=canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o.order_date >= '2026-04-01' AND o.order_date < '2026-05-01')
+- [orders-count] Từ 1/1 năm nay đến hết hôm nay đã bán đc bao nhiêu đơn?
+    canon: tu 1 1 nam nay den het hom nay da ban duoc bao nhieu don
+    pred=102 number | gold=18217 number
+    info=canon|SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-07-18' AND o.order_date < '2025-07-19')
+- [product-quantity] coi giùm tháng 11/2025 bans Enterogermina 2 tỷ/5ml hộp 20 ống đc bn tieenf
+    canon: coi gium thang 11 2025 bans enterogermina 2 ty 5ml hop 20 ong duoc bao nhieu tieenf
+    pred=194 number | gold=7574100 number
+    info=canon|SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l JOIN orders o ON l.order_id=o.id WHERE o.status='valid' AND o.order_date >= '2025-11-01' AND o.
+- [repeat-customer-count] trong so khach da mua hang thang 7/2026, bnhiu % mua tu 8 don tro len
+    canon: trong so khach da mua hang thang 7 2026 bao nhieu mua tu 8 don tro len
+    pred=0 number | gold=null unanswerable
+    info=canon|SELECT COUNT(*) FROM (SELECT o.customer FROM orders o WHERE o.status='valid' AND o.order_date >= '2026-07-01' AND o.order_date < '2026-08-01' AND o.custom
+- [revenue] từ đầu tháng này đến hết bữa nay, dthu hown hay kém cungf kỳ th trước mấy %
+    canon: tu dau thang nay den het hom nay doanh thu hown hay kem cungf ky th truoc may
+    pred=33835000 number | gold=-0.8 percent
+    info=canon|SELECT (SELECT COALESCE(SUM(o.revenue),0) FROM orders o WHERE o.status='valid' AND o.order_date >= '2025-08-20' AND o.order_date < '2025-08-21')
+
+=== cau cu dung/sai bi doi ===

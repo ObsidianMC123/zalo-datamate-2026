@@ -1,0 +1,18 @@
+gate: allowed kinds = ['average-order', 'best-revenue-day', 'cancel-count', 'cancel-rate', 'channel-share', 'customer-group-revenue', 'customer-group-share', 'days-min-revenue', 'debt-repayment', 'group-revenue', 'group-share', 'growth-pct', 'item-unit-price', 'multiple-payment-revenues', 'multiple-sales-channels', 'orders-count', 'orders-min-revenue', 'payment-revenue', 'price-change-qty-pct', 'product-quantity', 'product-revenue', 'revenue', 'size-volume', 'top-customer', 'top-customers', 'top-products']
+dev_002: 41 questions done (1s)
+dev_004: 96 questions done (1s)
+dev_013: 57 questions done (1s)
+dev_007: 60 questions done (2s)
+dev_003: 129 questions done (3s)
+dev_008: 99 questions done (4s)
+dev_005: 87 questions done (5s)
+dev_001: 87 questions done (6s)
+dev_012: 50 questions done (6s)
+dev_009: 21 questions done (6s)
+dev_006: 111 questions done (8s)
+dev_014: 63 questions done (8s)
+dev_010: 59 questions done (8s)
+dev_011: 40 questions done (9s)
+WROTE submissions\public_v5.jsonl rows 1000 types {'abstain': 650, 'number': 224, 'percent': 89, 'date': 15, 'list': 19, 'string': 3}
+answered 350 / 1000 | gated/extra: {'gated:customer-repeat-rate': 15, 'gated:repeat-customer-count': 12, 'gated:most-frequent-customer': 6, 'gated:products-min-orders': 6, 'gated:payment-share': 1}
+[DONE-MARKER] 

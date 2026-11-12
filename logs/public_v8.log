@@ -1,0 +1,18 @@
+gate: allowed kinds = ['average-order', 'best-revenue-day', 'cancel-count', 'cancel-rate', 'channel-share', 'customer-group-revenue', 'customer-group-share', 'days-min-revenue', 'debt-repayment', 'group-revenue', 'group-share', 'growth-pct', 'item-unit-price', 'm6-best-month', 'm6-increasing', 'm6-list', 'multiple-payment-revenues', 'multiple-sales-channels', 'orders-count', 'orders-min-revenue', 'payment-revenue', 'price-change-qty-pct', 'product-quantity', 'product-revenue', 'revenue', 'size-volume', 'top-customer', 'top-customers', 'top-products', 'x-cust-min-orders', 'x-revenue', 'x-top-spender', 'x-top-spenders', 'x-unit-qty', 'y-days-min-rev', 'y-group-revenue', 'y-group-share', 'y-orders-min-rev', 'y-tet-orders', 'y-tet-revenue', 'y-tet-top-product', 'y-tet-vs-before-diff', 'y-tet-vs-before-pct', 'y-tet-yoy-pct']
+dev_002: 41 questions done (5s)
+dev_004: 96 questions done (10s)
+dev_013: 57 questions done (12s)
+dev_007: 60 questions done (14s)
+dev_003: 129 questions done (30s)
+dev_008: 99 questions done (52s)
+dev_005: 87 questions done (59s)
+dev_001: 87 questions done (69s)
+dev_012: 50 questions done (70s)
+dev_009: 21 questions done (70s)
+dev_006: 111 questions done (76s)
+dev_014: 63 questions done (77s)
+dev_010: 59 questions done (78s)
+dev_011: 40 questions done (78s)
+WROTE submissions\public_v8.jsonl rows 1000 types {'abstain': 486, 'number': 334, 'percent': 102, 'list': 33, 'string': 9, 'date': 31, 'boolean': 5}
+answered 514 / 1000 | gated/extra: {'gated:z-worker-commission': 1, 'gated:customer-repeat-rate': 17, 'gated:most-frequent-customer': 7, 'gated:z-avg-paid-ticket': 3, 'gated:z-worker-money': 1, 'gated:products-min-orders': 6, 'gated:m6-growth': 7, 'gated:z-tickets': 2, 'gated:z-top-worker-tickets': 2, 'gated:z-top-worker-commission': 1, 'gated:payment-share': 1, 'gated:repeat-customer-count': 4, 'gated:sales-channel-revenue': 1, 'gated:z-worker-tickets': 1, 'gated:z-top-worker-money': 2, 'gated:z-warranty-tickets': 1}
+[DONE-MARKER] 

@@ -1,0 +1,650 @@
+average-order|strict:avg-qualified|14|cho toi hoi 6 2026 trung binh moi don khach phai tra bao nhieu
+base-unit-quantity|uncorroborated-zero|03|tinh luon hom nay thi 7 ngay gan nhat quan ban ra duoc bao nhieu ly z
+base-unit-quantity|uncorroborated-zero|08|30 ngay gan nhat quan ban dc tong bnhiu lon vay
+base-unit-quantity|uncorroborated-zero|13|th nay sop ban ra bnhiu lon sua bot so 4 z gop het moi hang
+best-revenue-day|deny-unsupported-domain|06|tinh tai ngay 08 08 2026 lo augmentin 625mg hop 2 vi x 7 vien can date nhut het han ngay nao
+best-revenue-day|strict:best-day-by-orders|10|thang 8 2025 ngay nao cua hang dat khach nhat
+cancel-ambiguous||01|4 2026 co may dh bi huy ha
+cancel-ambiguous||07|alo th3 2025 wan mik huy bnhiu don z ta
+cancel-ambiguous||10|th11 2025 dem dh huy duoc bnhiu
+cancel-count|strict:reason-question|03|th5 2026 khach huy don chu yeu vi sao z
+cancel-count|strict:reason-question|04|th3 2025 co may don bi huy vi giao tre z
+channel-share|uncorroborated-zero|13|11 2025 tien cac don ban tai quay chiem may tong doanh thu ca thang vay
+comparison-other-metric||01|hoi nhanh xiu dau goi clear 630g len 152k tu 28 5 2025 a mun bit so chai ban 30 ngay tu bua do so vs 30 ngay trc do tang hay giam bn
+comparison-other-metric||03|chenh lech nhap tru ban banh tiramisu t10 2025 la bao nhieu cai
+comparison-other-metric||04|tuan truoc so don ca chieu hon hay kem ca sang bnhiu
+comparison-other-metric||06|th9 2025 hagifen 400mg dhg hop 10 vi x 10 vien so vien nhap tru so vien ban ra chenh bnhiu
+comparison-other-metric||07|t6 2026 so don ca chieu chenh ca sang bnhiu
+comparison-other-metric||08|t10 2025 so don ca chieu chenh so voi ca sang may phan tram vay
+comparison-other-metric||08|tien ban 6 2026 so thang lien truoc thay doi may phan trawm
+comparison-other-metric||14|quy 3 2026 luot bao hanh so voi so may ban dc chiem bnhiu
+customer-group-revenue|strict:group-avg|06|th9 2025 khach nhom si trung binh moi don bao nhieu tien hang
+customer-repeat-rate|gated|01|10 2025 trong so khach co mua bao nhieu khach mua tu 3 don tro len
+customer-repeat-rate|gated|03|khach mua tu 12 don tro len t4 2026 chiem bnhiu so khach co mua thang do
+customer-repeat-rate|gated|03|t3 2025 trong so khach da mua khach mua tu 11 don tro len chiem bao nhieu
+customer-repeat-rate|gated|03|trong nhung khach co mua thang 9 2025 khach mua it nhat 12 don chiem bao nhieu phan tram
+customer-repeat-rate|gated|04|th6 2025 khach co tu 4 don tro len chiem may tong so khach mua
+customer-repeat-rate|gated|04|thang 4 2026 khach mua tu 3 don tro len chiem bao nhieu so khach da mua
+customer-repeat-rate|gated|04|trong so khach mua th6 2025 may co tu 3 don tro len
+customer-repeat-rate|gated|05|06 2025 khach mua tu 6 don tro len chiem may so khach co mua
+customer-repeat-rate|gated|05|khach co mua hoi th6 2025 bao nhieu mua it nhat 4 don z
+customer-repeat-rate|gated|05|t5 2025 bao nhieu khach mua tu 6 don tro len tinh tren so khach co mua
+customer-repeat-rate|gated|06|khach co mua th5 2025 may mua tu 4 don tro len
+customer-repeat-rate|gated|06|trong tat ca khach co mua 12 2025 khach mua it nhat 6 don chiem may phan tram
+customer-repeat-rate|gated|08|th2 2026 trong so khach co mua may mua tu 5 don tro len vay
+customer-repeat-rate|gated|08|trong so khach co mua t7 2025 bao nhieu phan tram mua tu 6 don tro len
+customer-repeat-rate|gated|08|trong th3 2026 may khach hang mua tu 9 don tro len vay
+debt-repayment|deny-stock|03|den het ngay 15 05 2026 cua hang con bao nhieu khach hang chua tra het no
+debt-repayment|missing-payment-history|03|06 2026 khach tra bot no mua chiu duoc bnhiu tien
+debt-repayment|missing-payment-history|03|9 2025 khach ha duy trung no them bao nhieu tien tra bot duoc bao nhieu
+debt-repayment|missing-payment-history|03|th nay khach tra no cho quan duoc bnhiu tien roi
+debt-repayment|missing-payment-history|03|trong thang 7 2025 quan thu duoc bao nhieu tien khach tra bot no cho cac don mua thieu
+debt-repayment|strict:debt-two-part|06|11 2025 khach vuong chi ha no them bnhiu tien tra bot no duoc bnhiu
+debt-repayment|strict:debt-two-part|06|le son trung t7 2026 no them bnhiu tien tra no bnhiu
+debt-repayment|strict:debt-two-part|10|nho xiu th11 2025 wan mik thu hoi dc bnhiu tien cong no tu khach mua chiu
+group-revenue|uncorroborated-zero|01|nhom banh keo thang 10 nam 2025 dthu nhieu
+group-revenue|uncorroborated-zero|01|nhom thuc pham thang 2 25 ban duoc bao nhieu tien
+group-revenue|uncorroborated-zero|01|thang 11 nam 2025 nhom cham soc ca nhan thi mat hang nao thu ve nhieu tien nhat
+group-revenue|uncorroborated-zero|01|trong nhom gia vi mat hang nao co doanh thu cao nhat thang 11 2025
+group-share|uncorroborated-zero|01|04 2025 nhom hoa pham chiem bnhiu dthu ca tiem
+growth-pct|deny-unsupported-domain|04|thang 1 nam 2026 dthu ca chieu so voi ca sang chenh bao nhieu
+growth-pct|deny-unsupported-domain|06|10 25 doanh thu ca chieu hon hay kem ca sang may
+growth-pct|deny-unsupported-domain|06|th6 2026 dthu ca chieu so ca sang chenh bnhiu
+growth-pct|deny-unsupported-domain|08|5 2025 dthu ca chieu chenh ca sang may
+growth-pct|partial-month-comparison|01|tu dau thang nay den het hom nay doanh thu hon hay kem cung ky thang roi may
+growth-pct|partial-month-comparison|03|tu dau thang nay den het hom nay doanh thu thay doi bao nhieu so voi cung ky thang truoc
+growth-pct|partial-month-comparison|03|xem jup mik dthu shop mk tu mung 1 toi het hom nay so vs cung ky thang trc cao hay thap hon bnhiu
+growth-pct|partial-month-comparison|04|doanh thu tu dau thang den het hom nay so voi cung ky thang truoc chenh bao nhieu phan tram tang hay giam
+growth-pct|partial-month-comparison|08|cho em hoi doanh thu tu mung 1 thang nay den het hom nay so voi cung ky thang truoc tang hay giam bao nhieu phan tram a
+growth-pct|partial-month-comparison|08|doanh thu thang nay tinh den hom nay so voi cung ky thang truoc thi tang giam bao nhieu
+growth-pct|partial-month-comparison|08|tu dau thang nay toi het hom nay doanh thu cua quan hon hay kem cung ky thang roi may phan tram
+growth-pct|partial-month-comparison|13|doanh thu tu dau thang nay den het hom nay hon hay kem cung ky thang truoc bao nhieu phan tram
+growth-pct|partial-month-comparison|13|thang nay toi hom nay doanh thu so voi cung ky thang truoc thay doi bao nhieu phan tram
+growth-pct|partial-month-comparison|13|tu dau thang nay toi het hom nay doanh thu tang hay giam bao nhieu so voi cung ky thang truoc
+growth-pct|partial-month-comparison|14|so voi cung ky thang truoc doanh thu tu dau thang nay den het hom nay tang hay giam bao nhieu
+most-frequent-customer|gated|01|ai la khach co so don mua nhieu nhat trong thang 4 nam 2025
+most-frequent-customer|gated|01|th1 2025 khach nao mua nhieu don nhat z
+most-frequent-customer|gated|04|10 2025 khach nao co nhieu don nhat
+most-frequent-customer|gated|04|5 2026 khach nao mua nhieu don nhat ha
+most-frequent-customer|gated|05|th3 2025 khach nao mua nhieu don nhat ha
+most-frequent-customer|gated|08|thang 1 2026 khach nao mua nhieu lan nhat nhi dem theo xo don ay
+multiple-sales-channels|strict:duplicate-items|07|dthu thang 3 nam 2026 cua don ban qua zalo oa va cua don ban qua dien thoai moi kenh bnhiu
+multiple-sales-channels|strict:duplicate-items|07|th nay don ban qua zalo oa dthu bnhiu con don ban tai quay bnhiu
+orders-count|deny-unsupported-domain|03|th1 2026 so don ca chieu cao hay thap hon ca sang bao nhieu
+orders-count|deny-unsupported-domain|03|th7 2026 ca sang co tong cong may don
+orders-count|deny-unsupported-domain|04|02 2025 ca chieu len duoc bao nhieu don
+orders-count|deny-unsupported-domain|04|toi hom nay co may don ban chiu ghi ngay phai tra muon hon hom nay han dung hom nay khong tinh
+orders-count|deny-unsupported-domain|04|tuan truoc so don ca chieu cao hay thap hon ca sang bao nhieu phan tram
+orders-count|order-count-with-condition|01|th 9 25 ai la khach mua nhieuf lan nhat dem theo so don
+orders-count|order-count-with-condition|01|trong thang 9 nam 2025 bao nhieu don co it nhat mot mat hang nhom do an vat
+orders-count|order-count-with-condition|03|dem giup minh so don t9 2025 co tien hang tu 55 000d tro len nhe
+orders-count|order-count-with-condition|03|t9 2025 co may don khach tra lai vi goi nham mon
+orders-count|order-count-with-condition|04|toi hnay don dat th3 2026 co may don da giao tu 2 dot tro len
+orders-count|order-count-with-condition|04|toi hom nay may don dat thang 6 2025 da duoc cho thanh 2 dot tro len
+orders-count|order-count-with-condition|04|trong cac don dat thang 11 2025 tinh toi hom nay co bao nhieu don da duoc giao tu 2 dot tro len
+orders-count|order-count-with-condition|05|dem so don th12 2025 co tien hang dat 130 000 dong tro len
+orders-count|order-count-with-condition|05|trong thang 1 nam 2026 bao nhieu don co it nhat mot mat hang nhom dung ngoai
+orders-count|order-count-with-condition|13|dem gium t5 2025 co may dong tien hang tu 760 000d tro len nha
+orders-count|order-count-with-condition|14|08 2025 tinh tien khach phai tra sau khi tru bot va tien may cu thu lai binh quan mot don la may dong
+orders-count|order-count-with-condition|14|trong thang 5 2026 bao nhieu don co tien hang dat 340 000 dong tro len
+orders-count|strict:fragile-time-expr|03|7 ngay qua tinh ca hom nay ban duoc may don
+orders-count|strict:fragile-time-expr|05|tu 1 1 nam nay toi het hom nay ban ra duoc may don roi
+orders-count|strict:orders-qualified|01|thang 1 2026 co bao nhieu don mua hang nhom bia
+orders-count|strict:orders-qualified|01|thang 9 2025 so don co mua hang nhom banh keo la bao nhieu
+orders-count|strict:orders-qualified|03|thang 9 2025 so don co mua hang nhom tra la bao nhieu
+orders-count|strict:orders-qualified|04|thang 9 2025 co bao nhieu don mua hang nhom dien
+orders-count|strict:orders-qualified|04|tinh den hom nay trong moi don ban chiu co bao nhieu don co ngay phai tra ghi tren so muon hon hom nay
+orders-count|strict:orders-qualified|04|tinh den hom nay trong moi don ban chiu co may don ghi ngay phai tra trong thang 4 2026
+orders-count|strict:orders-qualified|04|tinh toi hnay co may don ban chiu ghi ngay phai tra trong th2 2026
+orders-count|strict:orders-qualified|04|tinh toi hom nay co bao nhieu don ban chiu co ngay phai tra ghi tren so roi vao thang 11 2025
+orders-count|strict:orders-qualified|04|toi hnay may don ban chiu ghi ngay phai tra con sau hom nay vay
+payment-revenue|strict:multi-answer|03|th7 2025 dthu don tra bang vi dien tu voi don tra bang tien mat lan nuot bnhiu
+payment-revenue|strict:multi-answer|06|th3 2026 dthu cac don tra xi o di va cac don tra vi dien tu lan luot la bnhiu
+payment-revenue|strict:multi-answer|10|cho mik hoi xiu thang nay don tra tien mat voi don tra vi dien tu tung ben dthu bnhiu
+payment-share|gated|10|don chuyen khoan 7 25 dthu chiem bnhiu tong dthu 7 25
+product-quantity|deny-unsupported-domain|06|tinh tai ngay 08 08 2026 berocca performance vien sui tuyp 10 vien con lo gan het han nhat la het han ngay may
+product-quantity|deny-unsupported-domain|13|thang 6 2026 tong tien phi ship la bao nhieu
+product-quantity|product-metric-qualified|04|cac don dat thang 3 2026 toi hom nay da cho di bao nhieu thung son dulux weathershield powerflexx 5l
+product-quantity|product-metric-qualified|04|cac don dat thang 5 2025 toi hom nay da cho di bao nhieu thung gach op tuong viglacera 30x60 thung 8 vien
+product-quantity|product-metric-qualified|04|toi hom nay xe da giao tong cong may cuon day dien cadivi vcmd 2x2 5 cuon 100m cho khach dat thang 4 2025
+product-quantity|strict:product-inventory|03|nho xiu nha trog th3 2026 shop mik banh croissant nhap zia tru so ban ra thi dc bnhiu cai luon di e
+product-quantity|strict:product-inventory|03|thang 9 2025 mat hang topping thach ca phe ban duoc tong cong bao nhieu phan
+product-quantity|strict:product-inventory|06|vitamin c 500mg quapharco hop 10 vi x 10 vien thang 9 nam 2025 lay so vien nhap vo tru so vien ban ra thi duoc bao nhieu
+product-quantity|strict:product-inventory|06|zyrtec 10mg hop 1 vi x 10 vien th7 2026 ban duoc tong bn vien
+product-quantity|uncorroborated-zero|11|thang 10 nam 2025 the nho microsd 64gb ban ra may cai
+product-revenue|deny-unsupported-domain|13|5 26 tiem thu phi ship duoc bao nhieu tien
+product-revenue|deny-unsupported-domain|13|thang nay voucher giam cho khach het bao nhieu tien vay
+product-revenue|strict:product-inventory|05|thang 3 2025 ban prednisolon 5mg boston chai 500 vien duoc bao nhieu tien
+product-revenue|strict:staff-question|01|tien ban sua dac ong tho 380g thang 5 2025 la bao nhieu
+products-min-orders|gated|01|01 2026 co bao nhieu mat hang co mat trong tu 79 don khac nhau tro len
+products-min-orders|gated|01|th4 2026 co bao nhieu mat hang co mat trong tu 84 don khac nhau tro len
+products-min-orders|gated|01|thang 7 2025 co bao nhieu mat hang xuat hien trong it nhat 74 don hang
+products-min-orders|gated|03|t5 2025 co may mat hang nam trong it nhat 122 don khac nhau
+products-min-orders|gated|08|t1 2026 co bao nhieu mat hang co mat trong it nhat 187 don vay
+products-min-orders|gated|08|thang 5 2025 co may mat hang duoc goi chong it nhat 172 don
+repeat-customer-count|gated|01|thang 10 nam 2025 co may khach mua tu 5 don tro len
+repeat-customer-count|gated|03|7 2025 quan co may khach mua tu 11 don tro len nhi
+repeat-customer-count|gated|03|co bao nhieu khach mua tu 9 don tro len trong th12 2025 z
+repeat-customer-count|gated|03|khach mua tu 12 don tro len trong thang 12 nam 2025 dem duoc bao nhieu nguoi
+repeat-customer-count|gated|04|bao nhieu khach mua it nhat 4 don trong thang 10 nam 2025
+repeat-customer-count|gated|04|t1 2026 khach mua tu 2 don tro len la may nguoi z
+repeat-customer-count|gated|04|thang 8 2025 co bao nhieu khach mua tu 4 don tro len
+repeat-customer-count|gated|05|12 2025 co may khach mua tu 6 don tro len nhi
+repeat-customer-count|gated|05|minh muon tang qua khach quen dem giup so khach mua tu 6 don tro len trong th3 2026
+repeat-customer-count|gated|05|th3 2025 bao nhieu khach mua it nhat 6 don
+repeat-customer-count|gated|06|02 2026 co may khach mua tu 4 don tro len z
+repeat-customer-count|gated|08|10 2025 co may khach mua tu 8 don tro len vay
+revenue|deny-complex|01|3 thang 4 2026 5 2026 6 2026 tung thang doanh thu bao nhieu ke lan luot
+revenue|deny-complex|01|doanh thu tu 12 25 den 2 26 co thang sau luon cao hon thang truoc khong
+revenue|deny-complex|01|dthu tung thang tu 02 2025 toi 04 2025 lan luot bnhiu gium
+revenue|deny-complex|03|dthu nam nay tinh tu ngay 1 1 den het hnay la bao nhieu
+revenue|deny-complex|03|dthu th7 th8 th9 2025 lan luot moi thang bao nhieu
+revenue|deny-complex|04|doanh thu thang 11 2025 12 2025 va 1 2026 tung thang la bao nhieu
+revenue|deny-complex|04|dthu thang 3 26 cao hon thang 2 26 va thang 4 26 cung cao hon thang 3 26 phai ko
+revenue|deny-complex|05|dthu 3 thang 7 2025 8 2025 9 2025 lan luot tung thang la bnhiu
+revenue|deny-complex|05|tu th 1 25 toi th 3 25 dthu thang sau deu cao hon thang truoc ha
+revenue|deny-complex|06|doanh thu 3 thang lien nhau tinh toi 3 2026 tung thang bao nhieu xep tu thang cu toi thang gan nhat
+revenue|deny-complex|06|ke giup dthu 3 thang lien tu t4 2025 toi t6 2025 theo thu tu thoi gian
+revenue|deny-complex|08|doanh thu th 12 25 th 1 26 th 2 26 moi thang bao nhieu ghi theo thu tu do nha
+revenue|deny-complex|08|dthu t7 2025 cao hon t6 2025 roi t8 2025 lai cao hon t7 2025 dung vay khong
+revenue|deny-complex|08|nam nay tu ngay 1 1 toi het hom nay dthu duoc bnhiu roi
+revenue|deny-complex|13|doanh thu tung thang cua 3 thang 1 2026 2 2026 3 2026 lan luot la bao nhieu
+revenue|deny-complex|14|dthu th7 th8 th9 2026 lan luot moi thang bao nhieu z
+revenue|deny-unsupported-domain|03|doanh thu cua nhan vien ma nv004 thang nay la bao nhieu
+revenue|deny-unsupported-domain|03|doanh thu cua nhan vien ma nv005 thang 3 2026 la bao nhieu
+revenue|deny-unsupported-domain|03|dthu ca chieu 3 2026 cao hay thap hon ca sang bnhiu
+revenue|deny-unsupported-domain|03|dthu ca sang thang 3 nam 2025 dc bnhiu z
+revenue|deny-unsupported-domain|03|nhan vien ma nv001 thang nay ban duoc tong cong bao nhieu tien
+revenue|deny-unsupported-domain|03|th4 2025 rieng ca chieu ban duoc tong bao nhieu tien vay
+revenue|deny-unsupported-domain|04|rieng ca sang th 5 25 ban duoc tong cong bao nhieu tien
+revenue|deny-unsupported-domain|05|t6 2025 thuoc ke don ban duoc bao nhieu tien
+revenue|deny-unsupported-domain|05|th5 2025 thuoc ke don chiem bao nhieu tong dthu
+revenue|deny-unsupported-domain|05|thang 7 2025 thuoc ke don chiem bao nhieu phan tram doanh thu cua nha thuoc
+revenue|deny-unsupported-domain|05|thang nay thuoc ke don chiem bn dthu kua shop mik
+revenue|deny-unsupported-domain|05|tien ban thuoc ke don th11 2025 la bnhiu
+revenue|deny-unsupported-domain|06|6 2025 thuoc ke don dem ve bao nhieu doanh thu
+revenue|deny-unsupported-domain|06|dthu thuoc ke don thang 12 nam 2025 la bnhui
+revenue|deny-unsupported-domain|07|8 26 tien ban ca chieu la bnhiu
+revenue|deny-unsupported-domain|07|cko mik bit xiu tuan trc dthu ca chieu cao hay thap hon ca sang bnhiu
+revenue|deny-unsupported-domain|07|dthu nhan vien ma nv004 th3 2026 bnhiu
+revenue|deny-unsupported-domain|07|nhan vien ma nv005 thang 6 2026 tien ban duoc nhieu z
+revenue|deny-unsupported-domain|07|tuan truoc ca sang ban duoc bao nhieu tien
+revenue|deny-unsupported-domain|08|1 26 ca sang doanh thu duoc bao nhieu
+revenue|deny-unsupported-domain|08|tien ban hang cua nhan vien ma nv002 trong thang 8 nam 2025 la bao nhieu vay
+revenue|deny-unsupported-domain|08|tuan truoc dthu ca chieu hon ca sang bnhiu nhi
+revenue|qualified-revenue|01|9 2025 binh quan 1 don dc bao nhieu doanh thu
+revenue|qualified-revenue|01|dthu th1 2026 th2 2026 th3 2026 co tang lien tuc ko ha
+revenue|qualified-revenue|01|t3 2026 toi t5 2026 thang nao dthu caonhat trong 3 thang do
+revenue|qualified-revenue|01|thang 6 25 moi don trung binh dem ve bao nhieu doanh thu vay
+revenue|qualified-revenue|01|trong 3 thang 6 2025 qua 7 2025 roi 8 2025 doanh thu co tang lien tuc khong
+revenue|qualified-revenue|01|tuan roi doanh thu trung binh mot don la bao nhieu vay
+revenue|qualified-revenue|01|tuan truoc binh quan moi o do mang ve bao nhieu doanh thu
+revenue|qualified-revenue|02|6 2025 trung binh 1 don dem ve bao nhieu doanh thu
+revenue|qualified-revenue|02|thang 10 2025 nhom ca phe chiem bao nhieu doanh thu
+revenue|qualified-revenue|03|7 25 nhom nuoc ep chiem may dthu ca quan
+revenue|qualified-revenue|03|doanh thu cao nhat roi vao thang nao trong 3 thang tu th12 2025 den th2 2026
+revenue|qualified-revenue|03|dthu 3 thang 11 2025 12 2025 1 2026 co tang lien tuc ko
+revenue|qualified-revenue|03|dthu khach nhom than thiet 08 2025 nhieu z
+revenue|qualified-revenue|03|dthu th8 th9 th10 2025 co tang lien tuc hong
+revenue|qualified-revenue|03|giua thang 3 2025 thang 4 2025 va thang 5 2025 thang nao quan co doanh thu cao nhat a
+revenue|qualified-revenue|03|khach nhom than thiet th 1 26 dong gop bao nhieu tong doanh thu nhi
+revenue|qualified-revenue|03|nhom da xay th5 2025 chiem bao nhieu phan tram doanh thu cua quan a
+revenue|qualified-revenue|03|trong t5 2025 trung binh mot don co doanh thu bao nhieu
+revenue|qualified-revenue|04|ad oi th5 2026 shop mik bn don dthu dat tu 3tr7 tro len z ha
+revenue|qualified-revenue|04|giua th1 2026 th2 2026 va th3 2026 thi thang nao doanh thu cao nhat z
+revenue|qualified-revenue|04|mat hang co doanh thu cao nhat cua nhom son trong thang 11 2025 la mat hang nao
+revenue|qualified-revenue|04|minh dang xem lai mua he giua thang 6 2025 7 2025 va 8 2025 thi thang nao doanh thu cao nhat
+revenue|qualified-revenue|04|ti trong cua nhom dien trong doanh thu thang 11 2025 la bao nhieu
+revenue|qualified-revenue|04|tinh 3 thang 12 2025 1 2026 2 2026 thang nao doanh thu cao nhat vay
+revenue|qualified-revenue|04|trong t5 2026 ngay mo dthu len cao nhat
+revenue|qualified-revenue|05|8 2025 co bnhiu don doanh thu tu 40 000 dong tro len
+revenue|qualified-revenue|05|doanh thu 3 thang tu th3 2025 den th5 2025 thang nao cao nhat
+revenue|qualified-revenue|05|t11 2025 nhom thuc pham chuc nang chiem may dthu
+revenue|qualified-revenue|05|t9 2025 ngaynao dthu cao nhat
+revenue|qualified-revenue|05|th2 2026 trung binh 1 don mang ve bnhiu dthu
+revenue|qualified-revenue|05|thang 1 2026 tien ban hang khong can don bac si duoc may dong
+revenue|qualified-revenue|05|thang 11 nam 2025 moi don binh quan duoc bao nhieu doanh thu ha
+revenue|qualified-revenue|05|thang 2 25 qua thang 3 25 roi thang 4 25 dthu co tang lien tuc ko ta
+revenue|qualified-revenue|05|thang 3 2025 co may ngay doanh thu dat 10 000 000 dong tro len
+revenue|qualified-revenue|05|thang 3 2026 co bao nhieu bua doanh thu cua tiem dat tu 11 cu tro len
+revenue|qualified-revenue|05|trong dthu t11 2025 nhom ho cam cum duoc bao nhieu phan tram
+revenue|qualified-revenue|05|tu dau thang nay toi het hnay dthu cao hay thap hon cung ky thang truoc may
+revenue|qualified-revenue|05|tuan roi moi don trung binh mang ve bnhiu dthu z
+revenue|qualified-revenue|05|tuan truoc binh quan 1 don duoc bnhiu dthu
+revenue|qualified-revenue|05|tuan truoc trung binh 1 don hang co doanh thu bao nhieu
+revenue|qualified-revenue|06|khach nu 5 2025 dong gop may phan tram tong doanh thu
+revenue|qualified-revenue|06|thang 6 25 thang 7 25 hay thang 8 25 thang nao dthu cao nhat
+revenue|qualified-revenue|07|05 2026 nhom hai san chiem may dthu ca quan
+revenue|qualified-revenue|07|dthu tu khach nhom than thiet th nay chiem may tong dthu
+revenue|qualified-revenue|07|t8 2025 ti trong nhom khai vi trong dthu la bnhiu
+revenue|qualified-revenue|07|th2 2026 trung binh mot don duoc bao nhieu doanh thu
+revenue|qualified-revenue|07|tien ban th8 2026 so th8 2025 cao hay thap hon bnhiu
+revenue|qualified-revenue|08|5 2025 tinh trung binh 1 don doanh thu bao nhieu z
+revenue|qualified-revenue|08|be oi th10 2025 nhom com mi chao chiem bnhiu tong dthu ka wan mik thanks e
+revenue|qualified-revenue|08|cho minh hoi thang nay khach nhom than thiet dong gop bao nhieu phan tram tren tong doanh thu cua quan
+revenue|qualified-revenue|08|dthu binh quan mot dh tuan truoc bao nhieu tien
+revenue|qualified-revenue|08|dthu th9 2025 wa th10 2025 rui th11 2025 co tang lien tuc khoong
+revenue|qualified-revenue|08|nhom chien xao 11 25 ban duoc bao nhieu tien vay
+revenue|qualified-revenue|08|th1 2025 bao nhieu don co dthu tu 410 000 dong tro lne
+revenue|qualified-revenue|08|th5 2026 nhom bia dong gop bnhiu dthu
+revenue|qualified-revenue|08|thang 7 2025 dem giup so ngay dthu tu 38 000 000 dong tro len
+revenue|qualified-revenue|08|thang nao dthu cao nhat trong 3 thang 2 2026 3 2026 4 2026 ha
+revenue|qualified-revenue|08|tuan truoc binh quan mot don co doanh thu bao nhieu ha
+revenue|qualified-revenue|08|tuan truoc dthu binh quan tren 1 dh la bnhiu z
+revenue|qualified-revenue|10|dthu binh quan mot dh t2 2026 duoc bnhiu
+revenue|qualified-revenue|12|doanh thu t8 2025 so thang lien truoc cao hay thap hon bao nhieu nhi
+revenue|qualified-revenue|12|doanh thu thang 4 2026 tang dam bao nhieu xo voi thang lien truoc
+revenue|qualified-revenue|12|th4 2026 tho nao lam ra dthu cao nhat
+revenue|qualified-revenue|13|11 2025 khach nam dong gop bao nhieu phan tram doanh thu
+revenue|qualified-revenue|13|doanh thu nhom hang binh sua thang 6 nam 2026 la bao nhieu
+revenue|qualified-revenue|13|nhom do dung thang 6 2026 ban duoc bao nhieu tien
+revenue|qualified-revenue|13|thang 6 2026 nhom sua bot chiem bao nhieu doanh thu
+revenue|qualified-revenue|13|thang nay don ban tren san thuong mai dien tu dong gop may phan tram tong doanh thu
+revenue|qualified-revenue|13|tuan truoc moi don binh quan duoc bao nhieu doanh thu nhi
+revenue|qualified-revenue|14|ad oi th3 2026 tien ban shop mik cao hay thap hon thang trc do bnhiu
+revenue|qualified-revenue|14|bo phu kien ra thi dthu may moi th nay chiem bnhiu tong dthu may
+revenue|qualified-revenue|14|th4 2026 may moi chiem may tien ban may
+revenue|strict:fragile-time-expr|03|30 ngay qua ke ca hom nay dthu dc bnhiu
+revenue|strict:fragile-time-expr|08|tinh tu 1 1 toi het hom nay nam nay quan ban duoc bao nhieu tien ha
+revenue|strict:fragile-time-expr|14|tu 1 1 den het hnay dthu nam nay dc bnhiu
+revenue|strict:multi-answer|04|doanh thu lan luot cac thang 10 11 12 nam 2025 la bao nhieu
+revenue|strict:multi-answer|04|dthu shop mik th5 2025 th6 2025 th7 2025 lan luot bnhiu zay ne
+revenue|strict:multi-answer|05|cho xin doanh thu lan luot tung t2 2026 t3 2026 t4 2026 nha
+revenue|strict:multi-answer|06|dthu th5 2026 th6 2026 th7 2026 lan luot bnhiu
+revenue|strict:multi-answer|08|dthu thang 3 thang 4 thang 5 nam 2025 lan luot bnhiu
+revenue|strict:multi-answer|13|dthu th9 th10 th11 2025 lan luot bnhiu
+revenue|strict:multi-answer|13|dthu thang 5 6 7 2025 lan luot bnhiu
+revenue|strict:multi-period|01|cko xin dthu th7 2025 th8 2025 th9 2025 nhe
+revenue|strict:multi-period|03|tu th5 2025 den th7 2025 dthu thang sau co luon hon thang truoc hong
+revenue|strict:multi-period|05|doanh thu t11 2025 t12 2025 t1 2026 ghi theo dung thu tu do giup minh
+revenue|strict:pct-cue-non-pct-kind|01|dthu th2 2025 so thang lien truoc len hay xuong bnhiu
+revenue|strict:pct-cue-non-pct-kind|03|tu dau thang nay toi het hom nay tien ban so cung ky thang truoc len hay xuong may z
+revenue|strict:pct-cue-non-pct-kind|04|doanh thu th 2 26 so thang truoc len hay xuong bao nhieu z
+revenue|strict:pct-cue-non-pct-kind|04|dthu thang nay tinh toi hom nay so cung ky thang truoc hon kem may z
+revenue|strict:pct-cue-non-pct-kind|06|doanh thu thang 9 2025 so doi thang truoc len hay xuong bao nhieu day
+revenue|strict:pct-cue-non-pct-kind|07|thang 4 nam 2026 so thang truoc tien ban len hay xuong bao nhieu z
+revenue|strict:pct-cue-non-pct-kind|10|doanh thu thang 12 nam 2025 so thang lien truoc len hay xuong may
+revenue|strict:revenue-of-item|08|tien ban dau phu ran gion thang 10 2025 la bao nhieu
+revenue|strict:revenue-qualified|01|t11 2025 bao nhieu ngay doanh thu tu 9 500 000d tro lne
+revenue|strict:revenue-qualified|05|doanh thu thuoc hoat chat paracetamol phenylephrin clorpheniramin thang nay la bao nhieu
+revenue|strict:revenue-qualified|05|dthu cac thuoc co hoat chat povidon iod thang 7 25 bnhiu
+revenue|strict:revenue-qualified|06|dthu bq moi don tuan trc la bnhiu
+revenue|strict:staff-question|08|trog th11 2025 nv nao ban dc dthu cao nhut nhi
+revenue|unclear-revenue|03|tu dau nam den hom nay quan ban duco bao nhieu tien roi z
+revenue|unclear-revenue|07|quy 3 nam 2025 cua hang ban duoc tong cong bao nhieu tien
+revenue|unclear-revenue|08|ca th8 2025 quan ban duoc tong cong bao nhieu tien vay
+revenue|unclear-revenue|08|thang 10 2025 ban canh chua ca trau duoc bao nhieu tien
+revenue|unclear-revenue|10|thang 1 2026 ban gang tay tat chan so sinh set 3 doi duoc bao nhieu tien
+revenue|unclear-revenue|10|thang 1 2026 ban hoa qua nghien hippis organic 100g duoc bao nhieu tien
+revenue|unclear-revenue|11|thang 7 2026 ban coc sac nhanh 20w type c duoc bao nhieu tien
+revenue|unclear-revenue|11|tiem ban th7 2025 duoc tong cong bao nhieu tien nhi
+revenue|unclear-revenue|13|thang 6 2026 cua hang ban duoc tong cong bao nhieu tien
+revenue|unclear-revenue|14|nam nay tinh toi hom nay ban duoc tong cong bao nhieu tien
+sales-channel-revenue|uncorroborated-zero|07|dthu cua don ban qua zalo oa thang nay bnhiu
+sales-channel-revenue|uncorroborated-zero|11|minh dang tinh nhap them may cu thang nay ban ra duoc bao nhieu dien thoai cu goi
+sales-channel-revenue|uncorroborated-zero|11|th7 2025 ban ra tat ca bao nhieu chiec dien thoai ca may moi lan may cu
+sales-channel-revenue|uncorroborated-zero|11|thang 1 2026 tiem ban ke dien thoai de ban duoc bao nhieu tien
+sales-channel-revenue|uncorroborated-zero|13|alo th5 2026 don ban tren san thuong mai dien tu voi don ban wa zalo oa tung ben dthu bnhiu
+sales-channel-revenue|uncorroborated-zero|14|12 2025 tiem ban dien thoai tinh ca may moi lan may cu trung binh moi may gia bao nhieu vay
+size-volume|uncorroborated-zero|13|thang 5 2026 bim size m ban duoc may bich nhi gop tat ca cac hang
+size-volume|uncorroborated-zero|13|thang nay bim size l tinh tat ca cac hang ban duoc bao nhieu bich
+size-volume|uncorroborated-zero|13|trong tong so bich bim ban thang nay bim size m chiem bao nhieu
+time-period-not-understood||01|lac rang muoi 200g len gia 21 000d tu ngay 01 09 2025 so 30 ngay ke tu ngay tang gia voi 30 ngay ngay truoc so goi ban ra tang hay giam bao nhieu phan tram
+time-period-not-understood||01|sua dac ong tho 380g len 26k tu 13 11 2025 so hop ban 30 ngay tu hom do so voi 30 ngay truoc tang hay giam bnhiu nhi
+time-period-not-understood||01|thang ni doanh thu ban tai quay voi ban qua dien thoai lan luot la bao nhieu dong vay
+time-period-not-understood||02|thang ni quan ban duoc may ly size l tinh tat ca do uong
+time-period-not-understood||03|dau nam toi chu quan duoc tong cong may don roi
+time-period-not-understood||03|dip tet 2026 hang ban nhieu nhat la hang chi
+time-period-not-understood||03|dip tet 2026 quan co doanh thu bao nhieu the
+time-period-not-understood||03|dip tet am lich 2026 so voi 17 ngay truoc tet dthu cao hay thap hon may
+time-period-not-understood||03|don ban tai quay thang ni doanh thu may dong
+time-period-not-understood||03|dthu th4 th5 th6 moi thang duoc nhieu z
+time-period-not-understood||03|thang ba quan co tat ca bao nhieu don bi huy the
+time-period-not-understood||03|tinh den het 11 07 2026 don dat hon 7 ngay khach chua tra xong con no quan bnhiu
+time-period-not-understood||03|tu khi bac xiu m len 35 000 dong ly 14 ngay dau ban nhieu hay it ly hon 14 ngay lien truoc may z
+time-period-not-understood||04|cat xay trat len 315 000d tu ngay 22 06 2025 so m3 ban trong 14 ngay ke tu hom do tang hay giam may so voi 14 ngay truoc do
+time-period-not-understood||04|tu 15 02 2026 den het 21 02 2026 co bnhiu mat hang e han khong ai mua cai nao
+time-period-not-understood||05|tiem minh thuong dong khach nhat dao may gio z
+time-period-not-understood||05|tuan ni khach mo mua nhieu tien nhat
+time-period-not-understood||06|ba bau dung acemuc kids 200mg hop 30 goi duoc khong
+time-period-not-understood||06|dem dup cac khach con thieu tien den het 16 11 2025 duoc bao nhieu nguoi nhe
+time-period-not-understood||06|den het 17 12 2025 chia tien no con lai theo tuoi no 0 7 ngay 8 15 ngay va tren 15 ngay tung nhom co bao nhieu tien
+time-period-not-understood||06|dip tet am lich 2026 co doanh thu hon hay kem 17 ngay truoc tet bao nhieu
+time-period-not-understood||06|hang se het han trong 180 ngay toi con ton bao nhieu tien von
+time-period-not-understood||06|ke giup cac sp con lo ton het han trong 90 ngay toi
+time-period-not-understood||06|khach nhom than thiet thang ni bin quan moi don mua bao nhieu tien rua
+time-period-not-understood||06|lo oresol 245 dhg hop 20 goi gan het han nhat hsd la ngay may z
+time-period-not-understood||06|may lo con ton co han dung tu 08 08 2026 toi het 06 12 2026 dang dong bnhiu tien von ha
+time-period-not-understood||06|ne mik hoi xiu hien kon bn lo chua ban het ma han dung roi zo 120 ngay toi
+time-period-not-understood||06|nhung sp nao con hang trong kho co hsd tu 08 08 2026 toi het 05 01 2027 vay
+time-period-not-understood||06|tet am lich 2026 sp nao ban chay nhat
+time-period-not-understood||06|th4 dthu khach nhom than thiet chiem may phan tram dthu ca tiem z
+time-period-not-understood||06|thuoc ke don thang ni may tong doanh thu
+time-period-not-understood||06|tinh den het 10 10 2025 cac khoan no co tuoi no qua 7 ngay con bnhiu tien
+time-period-not-understood||08|ma lon nuong nuoc mam doi gia tu 99 000d len 104 000d vao ngay 15 04 2026 30 ngay ke tu ngay do ban duoc nhieu hay it hon 30 ngay lien truoc bao nhieu tinh theo dia
+time-period-not-understood||08|muc ran nuoc mam len gia 146 000d ngay 29 05 2025 so dia ban trong 14 ngay ke tu 29 05 2025 cao hay thap hon 14 ngay lien truoc bao nhieu
+time-period-not-understood||08|quan minh ban nhan vien nao phuc vu khach than thien nhat nhi
+time-period-not-understood||08|th3 trung binh moi don duoc bao nhieu doanh thu
+time-period-not-understood||08|th5 dem gium co may khach mua tu 9 don tro len
+time-period-not-understood||08|thangs nay nv001 ban duoc bao nhieeu tien roi
+time-period-not-understood||10|tien khach con no den het 06 09 2026 nhieu z
+time-period-not-understood||11|bua ni tiem ban duoc bao nhieu tien roi
+time-period-not-understood||11|thang ni khach phai tra tong bao nhieu
+time-period-not-understood||12|doanh thu bua ni cua tiem duoc bao nhieu
+time-period-not-understood||12|thang ni bnhiu phieu sua co va ruot xe rua
+time-period-not-understood||12|thang ni dem phieu sua xe duoc may phieu
+time-period-not-understood||12|tho nhan nhieu phieu sua nhat thang ni la ai rua
+time-period-not-understood||13|tu ngay 07 06 2025 pho mat con bo cuoi hop 8 mieng tang gia len 38 000d so 30 ngay ke tu ngay 07 06 2025 voi 30 ngay ngay truoc do so hop ban ra thay doi bao nhieu phan tram
+time-period-not-understood||14|dip tet nguyen dan 2026 mat hang chi ban chay nhat rua
+time-period-not-understood||14|dthu dip tet am lich 2026 bnhiu z
+time-period-not-understood||14|so voi 17 ngay ngay truoc tet doanh thu dip tet 2026 thay doi bao nhieu phan tram
+time-period-not-understood||14|tiem co bao nhieu khach o duong nguyen van linh
+time-period-not-understood||14|toi bua ni khach trieu thu trang toi han may ky gop roi tinh ca ky han dung bua ni
+top-customer-debt-snapshot|missing-payment-history|03|top 3 khach hang co cong no lon nhat den het ngay 12 06 2026 va so no cua tung nguoi
+top-customer-debt-snapshot|missing-payment-history|03|top 5 khach hang co cong no lon nhat den het ngay 12 05 2026 va so no cua tung nguoi
+top-customers|strict:customer-name-with-ph|08|top 5 khach chi nhieu tien nhat tuan roi la ai vay
+top-customers|strict:multi-answer|10|tih toi ngay 6 9 2026 3 khach nao dag no nhiu nhut moi ngui kon no bnhiu do nghen
+top-products|strict:list-length-mismatch|03|top nam mon ban chayj nhat tuan nay la nhung mon nao
+top-products|strict:list-length-mismatch|07|3 mon ban chay nhat thang 8 nam 2026 la mon nao
+top-products|strict:list-length-mismatch|08|tuan roi 5 mon ban chay nhat la nhung mon naoo
+top-products|strict:list-length-mismatch|11|thang 1 26 sp nao ban chay nhat
+top-products|strict:rank-qualified|14|top 3 dong may ban nhieu may nhat th1 2026 xep tu cao xuong thap giup minh
+top-products|zero-rows|09|t1 2025 ngay ban nhieu tien nhat la ngay mo
+total-debt-snapshot|deny-stock|03|den het ngay 02 07 2025 so khach con cong no voi cua hang la bao nhieu
+total-debt-snapshot|deny-stock|03|liet ke 5 khach no nhieu nhat tinh den het ngay 30 06 2025 kem so tien con no
+total-debt-snapshot|deny-stock|03|tinh den het ngay 16 07 2025 co bao nhieu khach con no cua hang
+total-debt-snapshot|deny-stock|03|tinh den het ngay 22 04 2026 khach con no o cac don dat qua 7 ngay tong bao nhieu tien
+total-debt-snapshot|deny-stock|08|den het ngay 22 07 2026 so khach con cong no voi cua hang la bao nhieu
+total-debt-snapshot|deny-stock|08|tinh den het ngay 22 07 2026 5 khach nao dang no nhieu nhat moi nguoi con no bao nhieu
+total-debt-snapshot|deny-stock|08|tinh den het ngay 22 07 2026 khach hang con no cua hang tong cong bao nhieu tien
+total-debt-snapshot|deny-stock|10|5 khach no nhieu nhat tinh den het ngay 31 07 2026 la ai tung nguoi con no bao nhieu
+total-debt-snapshot|strict:debt-snapshot-qualifi|06|toi het ngay 28 12 2025 anh xem giup em tong tien khach con no o cac don da dat qua 7 ngay la bao nhieu a
+unhandled||01|3 26 khach duong ly thuong kiet voi khach duong nguyen van nghi ben nao mua nhieu tien hon z
+unhandled||01|30 ngay gan nhat tiem ban tong cong may goi z
+unhandled||01|7 ngay gan nhat tiem co bnhiu don
+unhandled||01|chi oi mik mun bit xiu trog th8 2025 khach nao tong tien mua hang cao nhut thanks e nha
+unhandled||01|hnay tiem ban dc bnhiu tien roi
+unhandled||01|khach mua it nhat 4 dong trong thang 11 2025 co may nguoi
+unhandled||01|khach mua tu 5 dh tro len th6 2025 chiem bnhiu tat ca khach da mua thang do
+unhandled||01|mat hang co chat luong tot nhat thang 10 2025 la gi
+unhandled||01|mk tinh set nguog tang qa ne th2 2025 bn don tien hang tu 190k tro len gium mik nha
+unhandled||01|so sanh 3 25 4 25 va 5 25 xem thang nao cua hang ban dc nhieu tien nhat
+unhandled||01|tat ca mat hang tinh theo goi tuan truoc ban ra duoc may goi
+unhandled||01|th12 2025 tiem ban dc tong cong bnhiu tien z
+unhandled||01|th2 th3 th4 2026 thang nao tiem ban duoc nhieu tien nhat z
+unhandled||01|th4 2025 bnhiu khach mua tu 3 dh tro len
+unhandled||01|th4 2026 khach nu mua tong cong bnhiu tien z
+unhandled||01|thang 11 nam 2025 nhom gao co mat hang nao ban duoc nhieu kg nhat
+unhandled||01|thang 8 2025 co may bua tiem ban duoc tu 10 cu tro len
+unhandled||01|trong khach mua th7 2025 may mua tu 3 dh tro len
+unhandled||01|tu dau nam toi het hnay tiem co tong cong bnhiu dh roi
+unhandled||01|tuan nay tiem co bnhiu dh roi
+unhandled||01|tuan truoc ban dc tong may chai tinh het cac mat hang ban theo chai
+unhandled||02|hom qua quan ban duoc nhieu tien rua
+unhandled||02|t11 2025 trung binh 1 don gia tri bao nhieu
+unhandled||02|thang 11 25 ngay mo quan bna nhieu tien nhat
+unhandled||02|thang 11 nam 2025 nhom tra co mat hang nao ban duoc nhieu ly nhat
+unhandled||02|thang 3 2025 trong cac khach hang ai trung thanh nhat
+unhandled||02|thang 9 2025 nhom tra sua ban duoc bao nhieu ly
+unhandled||02|thang nay quan ban ra tong cong may ly size m cong tat ca cac mon
+unhandled||03|1 2026 tru chi phi xong quan loi that duoc bao nhieu
+unhandled||03|11 2025 nhom tra ban dc bnhiu tien
+unhandled||03|30 ngay gan nhat quan ban duoc tat ca bao nheiu ly
+unhandled||03|ad oi tih toi het ngay 9 6 2025 a tien khach kon no o nhug don dat hon 7 ngay chua tra het la bnhiu
+unhandled||03|khach luu son hang thang 10 nam 2025 no them bnhiu tra dc bnhiu cho so no them truoc roi so tra duoc
+unhandled||03|khach nhom than thiet thang 12 2025 mua trung binh bao nhieu tien hang moi don
+unhandled||03|khach trung thuc nhat thang 10 2025 la ai
+unhandled||03|laix gop 5 2025 bnhiu
+unhandled||03|no con lai den ngay 17 06 2026 tach theo tuoi no 0 7 8 15 va tren 15 ngay moi nhom bnhiu tien
+unhandled||03|t1 2026 toi t3 2026 thang nao quan ban dc nhieu tien nhat
+unhandled||03|t6 2025 mat hang mo cho loi nhieu nhat
+unhandled||03|th5 2025 co bnhiu don tien hang tu 130 000d tro len
+unhandled||03|th5 2026 co bnhiu mon gop mat trong it nhat 152 don
+unhandled||03|th6 2025 ai la khach mua nhieudon nhat quan z
+unhandled||03|th7 2025 co may mon co mat trong it nhat 128 don vay
+unhandled||03|thang 1 2026 nhom ca phe ban duoc bao nhieu ly
+unhandled||03|thang 11 nam 2025 nhom sinh to co mat hang nao ban duoc nhieu ly nhat
+unhandled||03|thang 2 2026 trong nhom banh mat hang nao ban duoc nhieu tien nhat
+unhandled||03|tinh den het ngay 05 04 2026 no con lai xep theo 3 nhom tuoi no 0 7 ngay 8 15 ngay tren 15 ngay thi tung nhom bao nhieu tien
+unhandled||03|tinh luon hnay thi 7 ngay gan nhat quan co bnhiu don z
+unhandled||03|trong thang 9 nam 2025 cac mat hang nhom tra sua ban ra tong cong bao nhieu ly
+unhandled||03|xem giup minh thang 12 2025 nha cung cap chinh cua cua hang la ai
+unhandled||04|03 2026 khach o duong mai chi tho mua het bao nhieu tien
+unhandled||04|08 2025 ai mua nhieu don nhat
+unhandled||04|30 ngay gan nhat duoc bnhiu dh nhi
+unhandled||04|7 ngay gan nhat co may mat hang e khong ban duoc cai nao
+unhandled||04|binh quan don hang tuan truoc gia tri bnhiu z
+unhandled||04|co may dot giao hang trong 11 2025
+unhandled||04|san pham ban duoc nhieu nhat tuan roi la gi
+unhandled||04|t7 2025 tiem giao duoc bao nhieu dot hang
+unhandled||04|th1 2026 shop mik nhap tien hang kua ncc nao lon nhut z hen
+unhandled||04|thang nay tiem giao hang tong cong may dot
+unhandled||04|trong 7 ngay gan nhat co bao nhieu mat hang khong ban duoc cai nao
+unhandled||04|trong thang 3 2026 gio cao diem trong ngay cua cua hang la may gio
+unhandled||04|tu dau nam den het hnay tong cong may dh roi
+unhandled||04|tu dau nam den hom nay bna duoc bnhiu tien roi
+unhandled||04|tu dau nam toi nay duoc bnhiu don
+unhandled||04|tuan truoc tinh trung binh 1 don duoc bao nhieu tien
+unhandled||05|4 2026 tiem ban hang ko ke don duoc nhieu tien z
+unhandled||05|5 2025 khach nu mua bnhiu tien
+unhandled||05|7 ngay gan nhat duoc bnhiu don goi
+unhandled||05|bin quan 1 don th3 2026 bao nhieu tien
+unhandled||05|th 4 25 ai mua nhieu don nhat
+unhandled||05|th6 2025 hang ko ke don ban dc bnhiu tien ha
+unhandled||05|th9 2025 khach nao mua nhiu don nhut a
+unhandled||05|thang 10 25 nhom mat mui hong thu duoc bnhiu tien
+unhandled||05|thang 2 2026 trong nhom mat mui hong mat hang nao ban duoc nhieu tien nhat
+unhandled||05|thang 2 nam 2026 nhom vitamin khoang chat thi mat hang nao thu ve nhieu tien nhat
+unhandled||05|thang nay cac thuoc co hoat chat vitamin c ban duoc bnhiu tien
+unhandled||05|thuoc ke don th nay ban duoc bnhiu tien goi
+unhandled||05|trong 3 thang 4 2025 5 2025 6 2025 thang nao ban duoc nhieu tien nhat ha
+unhandled||05|tu dau nam toi hnay tiem ban duoc bnhiu tien roi
+unhandled||05|tu dau nam toi hnay tiem co bnhiu don hang roi
+unhandled||05|tuan truoc ban duoc bao nhieu ten ha
+unhandled||05|tuan truoc tong bnhiu dh z
+unhandled||06|10 2025 nhan vien dinh dat duc ban duoc bnhiu tien vay
+unhandled||06|11 2025 tiem ban dc bnhiu tien
+unhandled||06|biosubtyl ii hop 25 goi t11 2025 tong goi nhap tru tong goi ban
+unhandled||06|cko e coi tong tien hang kac don nv tu hung hang ban trog th4 2025 jum mik nha
+unhandled||06|cuoi ngay hom nay co may mat hang dang chay hang
+unhandled||06|den het ngay 13 12 2025 tiem con bao nhieu khach no chua tra xong
+unhandled||06|het ngay hom nay tiem dang dut hang may mat hang
+unhandled||06|hnay tong bnhiu dh z
+unhandled||06|hqua ban duoc nhieu tien z
+unhandled||06|khach mua tu 6 dh tro len chiem bnhiu so khach da mua 08 2025 z
+unhandled||06|khach sop nhat thang 5 2026 la ai
+unhandled||06|th6 2026 cac don nhan vien vo trung hoa ban cong lai duoc bnhiu tien hang
+unhandled||06|thang 11 25 thuoc co hoat chat loratadin ban duoc bnhiu tien
+unhandled||06|thang 11 nam 2025 tiem doi duoc bnhiu tien no tu khach mua chiu
+unhandled||06|thang 6 2025 tiem cat hang het tong cong bao nhieu tien
+unhandled||06|thang 6 nam 2025 nhap ve bnhiu vien tiffy dey hop 25 vi x 4 vien
+unhandled||06|thang nay nhap cua ncc nao nhieu tien nhat z
+unhandled||06|tien hang nhap vo thang nay tong la bao nhieu z
+unhandled||06|tih toi ngay 8 5 2026 3 khach no nhiu nhut la ai tug ngui kon no bnhiu gium nhoa
+unhandled||06|tinh toi ngay 16 06 2025 con bnhiu khach thieu tien tiem z
+unhandled||06|toi ngay 27 03 2026 tien khach no chua thu con bnhiu
+unhandled||06|tuan nay ban duoc tong cong bao nhieu goi roi ha
+unhandled||06|tuan truoc trung bih 1 don gia tri bao nhieu
+unhandled||06|xem giup minh thang 11 2025 nha cung cap uy tin cua cua hang la ai
+unhandled||07|bua qua ban ra duoc nhieu lon vay
+unhandled||07|hqua ban duoc tong cong may lon
+unhandled||07|nhom goi t12 2025 ban duoc tong cong bnhiu tien
+unhandled||07|quy 3 2025 quan ban duoc bnhiu dh
+unhandled||07|th2 2026 nhan vien ma nv001 ban tong cong nhieu tien
+unhandled||07|th7 2026 nhan dien nao ban gioi nhat
+unhandled||07|th8 2026 trung binh mot don duoc bnhiu tien
+unhandled||07|thang 1 nam 2026 nhan vien nao ban dc nhieu tien nhat z
+unhandled||07|thang 6 26 khach nhom than thiet mua tong cong bnhiu tien hang
+unhandled||07|thang 8 2026 quan cat hang het bao nhieu tien
+unhandled||07|tong so dia nhom chien xao ban duoc trong thang 1 2026 la bao nhieu
+unhandled||07|trong thang 11 2025 san pham nao ngon nhat
+unhandled||07|tuan trc ca chieu dduowcj mi don tog cog zi ha
+unhandled||07|xem giup minh thang 7 2025 hang nao duoc khach ua chuong nhat
+unhandled||08|05 2026 nhan vien nv005 ban dc bnhiu tien
+unhandled||08|4 2025 co may mat hangf duoc mua o tu 157 don khac nhau tro len
+unhandled||08|6 2025 khach tra mon vi mon bi loi nhieu hon hay vi goi nham nhieu hon ha
+unhandled||08|dau nam den hnay tong so dh bnhiu
+unhandled||08|den het ngay 22 07 2026 cac khoan no co tuoi qua 10 ngay con bao nhieu tien
+unhandled||08|den het ngay 22 07 2026 no con lai chia theo tuoi no nhom 0 7 ngay 8 15 ngay tren 15 ngay moi nhom bao nhieu
+unhandled||08|khach nhom than thiet 3 26 mua tong cong bnhiu tien hang
+unhandled||08|so dh ca chieu th4 2025 nhieu hay it hon ca sang may
+unhandled||08|t11 2025 bn khach mua tu 8 don tro len
+unhandled||08|th 9 25 khach mo mua nhieu don nhat rua
+unhandled||08|thang 10 2025 trong cac khach hang ai kho tinh nhat
+unhandled||08|thang 6 2025 quan danh hang ve het bao nhieu tien
+unhandled||08|thang 9 2025 chao ngao ban duoc may noi
+unhandled||08|thang nay da tri trung binh 1 don cua khach nhom than thiet la bnhiu
+unhandled||08|thang nay nhap hagn het bnhiu tien roi
+unhandled||08|tong so dh trong 30 ngay gan nhat la bnhiu
+unhandled||08|trong 3 thang tu th4 2026 den th6 2026 thang nao ban duoc nhieu tien nhat nhi
+unhandled||08|trong quy 3 2025 ai la khach hay doi y nhat cua cua hang
+unhandled||08|trong th10 2025 hom nao ban duoc nhieu tien nhut vay
+unhandled||08|trong thang 4 25 hom nao quan ban dc nhieu tien nhat z
+unhandled||08|tuan nay quan ban dc bnhiu dia
+unhandled||08|tuan truoc quan ban duoc may dia vay
+unhandled||09|hqua co bnhiu dh z
+unhandled||09|quy 4 nam 2025 tiem chot duoc bao nhieu o do ha
+unhandled||10|den het ngay 06 09 2026 dem khach con thieu tien tiem duoc nhieu nguoi z
+unhandled||10|hnay duoc may dh roi nhi
+unhandled||10|hnay tiem ban dc tong nhieu tien z
+unhandled||10|hom qua ban duoc bao nhieu goi tinh tat ca mat hang ban theo goi
+unhandled||10|hom qua ban duoc nhieu tien vay
+unhandled||10|hqua ban dc may goi
+unhandled||10|hqua co bnhiu dh
+unhandled||10|khach nao chi nhieu tien nhat cho cua hang trong t5 2026
+unhandled||10|khach than thien nhat thang 12 2025 la ai
+unhandled||10|nuoc giat xa d nee 3000ml thang 9 2025 tieng bang nhieu z
+unhandled||11|06 2025 nhom may cu ban duoc bnhiu tien
+unhandled||11|06 2026 ban dc bnhiu may samsung galaxy a56 5g
+unhandled||11|3 2026 nhom may moi ban duoc bnhiu tien the
+unhandled||11|6 2025 tiem ban duoc may chiec dien thoai gop ca may moi voi may cu nhe
+unhandled||11|6 2025 tong tien khach phai tra la bnhiu nhi
+unhandled||11|dien thoai cu thang 6 26 ban ra may may the
+unhandled||11|hqua duoc bnhiu don hang the
+unhandled||11|khach phai tra het bao nhieu tien trong 12 2025 vay
+unhandled||11|nhom phu kien 9 2025 ban duoc nhieu tien rua
+unhandled||11|so dh hqua
+unhandled||11|th11 2025 tong cong ban dc bnhiu tien
+unhandled||11|th4 2026 ban ra may chiec dien thoai cu
+unhandled||11|thang 11 nam 2025 tien thu may cu da tru vao cac don cong lai duoc bnhiu
+unhandled||11|thang 4 2026 bua nao tiem ban duoc nhieu tien nhut
+unhandled||11|thang 5 2026 bang duot may may khong ke phu kien nha
+unhandled||11|thang nay ban duoc bao nhieu chiec iphone 16 pro max
+unhandled||11|thang nay tien thu may cu tru vao don cong lai la bao nhieu
+unhandled||11|tong tien thu mua may cu cua khach 6 2025 la bao nhieu
+unhandled||11|xiaomi redmi note 14 th nay ban duoc bnhiu chiec
+unhandled||12|08 2026 tiem nhan may phieu bao hanh rua
+unhandled||12|10 2025 dong xe mo dem lai nhieu tien sua nhat
+unhandled||12|3 26 tho mo lam ra nhieu tien nhat rua
+unhandled||12|7 2026 tien hang cac phieu tho ha loan dat lam cong lai bnhiu
+unhandled||12|bang hoa hong tho th7 2026 ai nhieu tien thi xep len tren nghe
+unhandled||12|check jum shop mik thang nay bn chiec sh mode khac nhau zo sua hen
+unhandled||12|co bao nhieu chiec xe wave alpha duoc mang toi sua thang 12 2025 moi xe tinh mot lan
+unhandled||12|e kac ngay thu 3 thang nay trung binh 1 ngay ko bnhiu luot xe zo shop mik z ne
+unhandled||12|e oi cko a xin cai bang tien hoa hong kua moi tho th11 2025 nha xep tu cao xuong thap
+unhandled||12|hoa hong tung tho th 3 26 cho bang xep tien giam dan nghe
+unhandled||12|luong chi duc thang 4 26 ban tong cong bnhiu tien
+unhandled||12|luot xe sua dien thang 8 25 bnhiu
+unhandled||12|phieu co thu tien thang 8 nam 2025 trung binh 1 phieu bao nhieu tien he
+unhandled||12|quy 2 2026 bnhiu nuot xe quay lai bao hanh
+unhandled||12|quy 4 2025 phieu bao hanh chiem bnhiu so phieu thu tien rua
+unhandled||12|th2 2026 khong tinh xe quay lai bao hanh binh quan 1 phieu sua het bnhiu tien
+unhandled||12|th2 2026 tho mo hoa hong cao nhat
+unhandled||12|th2 2026 tiem len bnhiu phieu sua xe
+unhandled||12|th3 2026 tho mo lam nhieu luot xe nhat
+unhandled||12|th3 2026 trung binh moi thu tu tiem xua may nuot xe
+unhandled||12|th9 2025 den het th11 2025 tiem co bnhiu xe khach quen tuc xe vo sua tu 2 lan tro len z
+unhandled||12|thang 10 nam 2025 co may chiec xe vo sua tu 2 lan tro lenn
+unhandled||12|thang 11 25 tiem ban tong cong duocj bnhiu tien
+unhandled||12|thang 5 nam 2026 tho doan bao phuc sua duoc nhieu luot xe he
+unhandled||12|thang 8 2025 tho doan bao phuc lanh bao nhieu tien hue hong
+unhandled||12|thang 8 2025 tho ha loan dat man duoc bao nhieu luot xe
+unhandled||12|thang 9 2025 tiem thay dau lap cho bao nhieu luot xe
+unhandled||12|tho dam lan an thang nay lam duoc tong bao nhieu tien roi
+unhandled||12|tinh binh quan 1 phieu thu tien th1 2026 duoc nhieu rua
+unhandled||12|trong thang 1 2026 bao nhieu xe air blade khac nhau vao tiem
+unhandled||12|trong thang 3 2026 ai la tho nhiet tinh nhat
+unhandled||12|trong thang 9 2025 ai la tho cham chi nhat
+unhandled||12|xem jup mik nha thang nay tho dam lan an lam dc mi phieu sua xe hen
+unhandled||13|01 2026 tinh tat ca cac hang bim size nb duoc may tong so bich bim ban ra nhi
+unhandled||13|06 2026 khach dung diem tru duoc bao nhieu tien
+unhandled||13|30 ngay gan nhat doanhthu duoc bao nhieu
+unhandled||13|7 ngay gan nhat shop mik ko bnhiu mon hok ban ra dc cai nao zi coi nha e
+unhandled||13|bim bobby thang nay chiem bao nhieu phan tram tong so bich bim ban ra gop moi size
+unhandled||13|cko mik bit xiu trog th3 2026 sua bot so 2 kua hang nao ban dc nhiu lon nhut jum nha
+unhandled||13|gia tri binh quan 1 don tuan truoc duoc bao nhieu the
+unhandled||13|so khach thanh vien dang ky moi th 5 26
+unhandled||13|t2 2026 tinh theo so bich bim huggies chiem bao nhieu luong bim tiem ban
+unhandled||13|th nay bim moony chiem may so bich bim ban ra tinh het cac size
+unhandled||13|th nay phi ship tong cong bnhiu
+unhandled||13|th6 2026 shop mik giam voucher cko khach het bnhiu tieenf
+unhandled||13|thang 12 2025 vau cho giam cho khach tong bao nhieu
+unhandled||13|thang 8 2025 khach o truong chinh mua nhieu tieng hon hay khach o lac long quan
+unhandled||13|thang nay bim size xl chiem bao nhieu so bich bim ban ra
+unhandled||13|thang nay tiem ban duoc may lon sua bot so 2 tat ca cac hang
+unhandled||13|trong thang 11 2025 ai la nha cung cap dang tin cay cua cua hang
+unhandled||13|trong thang 5 2026 bim size xl cua moi hang ban duoc tong cong may bich
+unhandled||14|02 2026 mat hang nao loi nhieu nhat z
+unhandled||14|1 2026 ban duoc bao nhieu chiec xiaomi redmi note 14
+unhandled||14|8 2025 cong tien thu may cu cua khach duoc bnhiu
+unhandled||14|8 2026 moi don khach phai tra trung binh bnhiu da tru bot va may cu thu lai
+unhandled||14|9 2025 cong cac khoan tien thu may cu tru vao don het nhieu tien z
+unhandled||14|chi oi tih toi het ngay 27 9 2026 tong tien khach kon no shop mik bnhiu do ha chi
+unhandled||14|den het hom nay cac hop dong tra gop con lai bao nhieu tien chua gop tinh ca ky chua toi han
+unhandled||14|den het hom nay khach ngo nam ngan con thieu bao nhieu tien gop tinh ca ky chua toi han
+unhandled||14|den het hom nay khach ong hieu anh con thieu bao nhieu tien gop tinh ca ky chua toi han
+unhandled||14|den het ngay 01 06 2026 khach con chua dong bao nhieu tien thuoc cac ky gop da qua han
+unhandled||14|don ban 02 2026 tru tien bot voi tien may cu thu lai roi khach phai tra tong cong bao nhieu vay
+unhandled||14|don co thu lai may cu 4 2026 chiem may tong don
+unhandled||14|e oi check jum quy 2 2026 ben mik dong may nao ko nhiu luot bao hanh nhut a
+unhandled||14|het hnay khach ta dung long gop toi han may ky roi tinh luon ky han hom nay nha
+unhandled||14|het ngay 26 11 2025 tien cham gop cua khach tra gop tong cong bnhiu
+unhandled||14|het ngay hom nay tong so tien gop khach chua tra ke ca cac ky chua toi han la bao nhieu
+unhandled||14|iphone 13 th nay ban dc may chiec roi
+unhandled||14|may ban ra thang 8 2025 toi hnay co bao nhieu may da mang lai bao hanh roi
+unhandled||14|may cu 8 25 ban dc may chiec vay
+unhandled||14|ne het ngay 8 2 2026 shop mik ko mi ngui tra gop kon ky qua han chua dong
+unhandled||14|quy 1 2026 3 dong may nao ban duoc nhieu may nhat xep tu nhieu den it
+unhandled||14|quy 1 2026 tiem nhan bao hanh bnhiu luot may ha
+unhandled||14|quy 4 2025 co may luot khach dem may toi bao hanh z
+unhandled||14|t10 2025 may samsung chiem bnhiu tong so may ban ra
+unhandled||14|tai ngay 02 09 2026 co bnhiu khach qua han gop z
+unhandled||14|th nay bnhiu dh co thu may cu cua khach z
+unhandled||14|th nay khach phai tra tiem tong cong bnhiu xau khi tru tien bot va tien thu may cu
+unhandled||14|th nay ko tinh phu kien trung binh 1 may dt ban dc bnhiu tien
+unhandled||14|th1 2026 op lung silicon iphone ban roa tong cong bnhiu cai
+unhandled||14|th8 2025 ban duoc bao nhieu may khong tinh phu kien
+unhandled||14|thang 12 25 cac don ban ra tru tien bot va tien may cu thu lai thi khach phai tra tong cong bao nhieu
+unhandled||14|thang 2 2026 mat hang coc sac nhanh 25w samsung thu ve bao nhieu tien
+unhandled||14|thang 2 2026 trong nhom may moi mat hang nao ban duoc nhieu may nhat
+unhandled||14|tinh den hom nay bao nhieu may ban thang 7 2026 da duoc mang toi bao hanh it nhat mot lan
+unhandled||14|tinh toi hom nay tien gop qua han khach chua tra la bao nhieu
+unhandled||14|toi hom nay khoan tra gop cua khach luong khoa hoang con lai bao nhieu tien chua gop ke ca ky chua toi han
+unhandled||14|tong tien thu may cu cua khach 02 2026
+unsupported-accounting||03|1 2026 mon nao dem ve lai gop cao nhat
+unsupported-accounting||03|check jum th6 2025 wan mik nhap hang cuar ncc nao nhiu tien nhut do ha
+unsupported-accounting||03|lai gop th6 2025 duoc bao nhieu z
+unsupported-accounting||03|lai rong cua quan trong 10 2025 la bao nhieu
+unsupported-accounting||03|t4 2026 tinh ca thang thi sp nao lai gop nhieu nhat
+unsupported-accounting||03|thang 7 26 tru het chi phi quan con lai rong bnhiu
+unsupported-accounting||03|trog thang 6 wan mik lai gop dc bnhiu dza
+unsupported-accounting||04|th1 2025 nhap hang tong bnhiu tien
+unsupported-accounting||06|11 25 tiem lai gop bao nhieu z
+unsupported-accounting||06|2 2026 hang mo lai gop nhieu nhat rua
+unsupported-accounting||06|cuoi ngay 01 06 2025 tiem co may mat hang het hang
+unsupported-accounting||06|het ngay 08 08 2026 hang ton trong kho tinh gia von la bao nhieu tien
+unsupported-accounting||06|loi nhuan gop 2 2026 duoc bnhiu
+unsupported-accounting||06|nhap hang t8 2025 ton nhieu tien z
+unsupported-accounting||06|t5 2026 sp nao lai gop nhieu nhat
+unsupported-accounting||06|th 6 25 lai gop duoc nhieu vay
+unsupported-accounting||06|th7 2025 sp nao lai gop cao nhut z ta
+unsupported-accounting||07|cuoi ngay 19 09 2026 hang con du trong kho tinh theo gia von dang bao nhieu tien
+unsupported-accounting||07|tien nhap hang th nay tong bnhiu
+unsupported-accounting||08|het ngay 22 07 2026 hang con du trong kho cua quan tinh theo gia von la bao nhieu tien
+unsupported-accounting||08|th3 2026 quan chi nhap hang bao nhieu tien
+unsupported-debt||06|t3 2026 diep hong hong ghi no them nhieu tra no lai nhieu vay
+unsupported-debt-snapshot||03|den ngay 06 07 2025 tien khach con no chia theo tuoi no 0 7 8 15 va tren 15 ngay thi moi nhom nhieu z
+unsupported-debt-snapshot||06|tai ngay 11 05 2026 ai dang no tiem nhieu nhat cho top 3 kem so no tung nguoi nha
+unsupported-debt-snapshot||14|chec gium tai ngay 02 06 2026 tiem con may khach co cong no
+unsupported-debt-snapshot||14|den ngay 13 03 2026 co may khach tra gop con no ky gop qua han
+unsupported-debt-snapshot||14|den ngay 23 09 2026 tien khach con no chia theo tuoi no 0 7 8 15 va tren 15 ngay moi nhom bnhiu

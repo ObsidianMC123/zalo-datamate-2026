@@ -1,0 +1,31 @@
+public_v6.jsonl -> public_v7.jsonl: answered 450 -> 477
+cau cu bi DOI dap an: 0 []
+cau cu bi BO: 0 []
+cau MOI tra loi: 27 {'x-cust-min-orders': 11, 'x-unit-qty': 6, 'x-revenue': 9, 'x-top-spender': 1}
+x-cust-min-orders  01 85                                                 | thang 10 nam 2025 co may khach mua tu 5 don tro len
+x-cust-min-orders  01 171                                                | th4 2025 bnhiu khach mua tu 3 dh tro len
+x-cust-min-orders  03 103                                                | co bao nhieu khach mua tu 9 don tro len trong th12 2025 z
+x-cust-min-orders  03 52                                                 | 7 2025 quan co may khach mua tu 11 don tro len nhi
+x-cust-min-orders  04 52                                                 | thang 8 2025 co bao nhieu khach mua tu 4 don tro len
+x-cust-min-orders  04 48                                                 | bao nhieu khach mua it nhat 4 don trong thang 10 nam 2025
+x-cust-min-orders  05 87                                                 | th3 2025 bao nhieu khach mua it nhat 6 don
+x-cust-min-orders  05 92                                                 | 12 2025 co may khach mua tu 6 don tro len nhi
+x-cust-min-orders  06 197                                                | 02 2026 co may khach mua tu 4 don tro len z
+x-cust-min-orders  08 4                                                  | t11 2025 bn khach mua tu 8 don tro len
+x-cust-min-orders  08 4                                                  | 10 2025 co may khach mua tu 8 don tro len vay
+x-revenue          01 282622500                                          | th12 2025 tiem ban dc tong cong bnhiu tien z
+x-revenue          07 2568866500                                         | quy 3 nam 2025 cua hang ban duoc tong cong bao nhieu tien
+x-revenue          08 1186091500                                         | ca th8 2025 quan ban duoc tong cong bao nhieu tien vay
+x-revenue          10 20023000                                           | hnay tiem ban dc tong nhieu tien z
+x-revenue          11 897850000                                          | tiem ban th7 2025 duoc tong cong bao nhieu tien nhi
+x-revenue          12 91808000                                           | thang 11 25 tiem ban tong cong duocj bnhiu tien
+x-revenue          13 429012000                                          | thang 6 2026 cua hang ban duoc tong cong bao nhieu tien
+x-revenue          13 445238500                                          | 30 ngay gan nhat doanhthu duoc bao nhieu
+x-revenue          14 3148004000                                         | nam nay tinh toi hom nay ban duoc tong cong bao nhieu tien
+x-top-spender      10 "Trịnh Quang Nhung"                                | khach nao chi nhieu tien nhat cho cua hang trong t5 2026
+x-unit-qty         03 1288                                               | tinh luon hom nay thi 7 ngay gan nhat quan ban ra duoc bao nhieu ly z
+x-unit-qty         03 5880                                               | 30 ngay gan nhat quan ban duoc tat ca bao nheiu ly
+x-unit-qty         08 1708                                               | tuan truoc quan ban duoc may dia vay
+x-unit-qty         08 1581                                               | tuan nay quan ban dc bnhiu dia
+x-unit-qty         10 20                                                 | hom qua ban duoc bao nhieu goi tinh tat ca mat hang ban theo goi
+x-unit-qty         10 38                                                 | hqua ban dc may goi

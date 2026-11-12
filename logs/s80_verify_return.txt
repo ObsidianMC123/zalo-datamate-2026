@@ -1,0 +1,19 @@
+SHEET Sheet1 1079
+   ('Ngày', 'Ca', 'Mã NV', 'Tiền mặt thu', 'Tiền mặt hoàn khách', 'Tiền mặt ròng của ca')
+   (datetime.datetime(2025, 3, 1, 0, 0), 'sáng', 'NV002', 2403000, 0, 2403000)
+   (datetime.datetime(2025, 3, 1, 0, 0), 'chiều', 'NV003', 1719000, 0, 1719000)
+   (datetime.datetime(2025, 3, 2, 0, 0), 'sáng', 'NV003', 2548000, 0, 2548000)
+   (datetime.datetime(2025, 3, 2, 0, 0), 'chiều', 'NV004', 2064000, 0, 2064000)
+   (datetime.datetime(2025, 3, 3, 0, 0), 'sáng', 'NV004', 1673000, 0, 1673000)
+HDR ('Ngày', 'Ca', 'Mã NV', 'Tiền mặt thu', 'Tiền mặt hoàn khách', 'Tiền mặt ròng của ca')
+order status Counter({'Xong': 61254, 'Đã hủy đơn': 1296, 'Khách trả': 261, 'Đang vận chuyển': 28})
+Khach tra orders 261 pm Counter({'Tiền mặt': 127, 'Chuyển khoản': 98, 'Ví điện tử': 36})
+sum TT cash 9018000.0 sum paid cash 9018000.0
+sum TT all 18544500.0 sum paid all 18544500.0
+COL 0 Ngày sum 0.0 nonzero 0
+COL 1 Ca sum 0.0 nonzero 0
+COL 2 Mã NV sum 0.0 nonzero 0
+COL 3 Tiền mặt thu sum 1773705012.0 nonzero 1078
+COL 4 Tiền mặt hoàn khách sum 10473500.0 nonzero 234
+COL 5 Tiền mặt ròng của ca sum 1763231512.0 nonzero 1078
+[DONE-MARKER]

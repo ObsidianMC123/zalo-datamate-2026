@@ -1,0 +1,21 @@
+##### dev_012
+== customers 0 ['customer_code', 'name', 'customer_group']
+== order_lines 0 ['order_id', 'product', 'sku', 'quantity', 'base_quantity', 'amount', 'unit_price', 'unit']
+== orders 6060 ['id', 'order_date', 'status', 'customer', 'channel', 'payment', 'total', 'revenue']
+    ('repair_000000001', '2025-07-01', 'valid', '', '', '', 120000.0, 120000.0)
+    ('repair_000000002', '2025-07-01', 'valid', '', '', '', 270000.0, 270000.0)
+    ('repair_000000003', '2025-07-01', 'valid', '', '', '', 440000.0, 440000.0)
+== payments 0 ['order_id', 'payment_date', 'amount']
+== products 0 ['sku', 'name', 'product_group', 'base_unit']
+##### dev_014
+== customers 0 ['customer_code', 'name', 'customer_group']
+== order_lines 10107 ['order_id', 'product', 'sku', 'quantity', 'base_quantity', 'amount', 'unit_price', 'unit']
+    ('T7-2025|1', 'IP16 128 đen', '', 1.0, 1.0, 19990000.0, 19990000.0, '')
+    ('T7-2025|1', 'Ốp lưng silicon iPhone', '', 1.0, 1.0, 120000.0, 120000.0, '')
+    ('T7-2025|2', 'Ốp trong', '', 1.0, 1.0, 80000.0, 80000.0, '')
+== orders 6334 ['id', 'order_date', 'status', 'customer', 'channel', 'payment', 'total', 'revenue']
+    ('T7-2025|1', '2025-07-01', 'valid', 'Triệu Linh An 0327988481', '', '', 0.0, 20110000.0)
+    ('T7-2025|2', '2025-07-01', 'valid', 'Bùi Khoa Hoàng 0701076413', '', '', 0.0, 80000.0)
+    ('T7-2025|3', '2025-07-01', 'valid', '', '', '', 0.0, 550000.0)
+== payments 0 ['order_id', 'payment_date', 'amount']
+== products 0 ['sku', 'name', 'product_group', 'base_unit']

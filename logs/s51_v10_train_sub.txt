@@ -1,0 +1,26 @@
+# biz_105 15s
+# biz_106 92s
+# biz_108 102s
+# biz_109 145s
+# biz_119 157s
+# biz_120 174s
+# biz_123 175s
+# biz_124 224s
+# biz_127 225s
+# biz_128 236s
+# biz_129 236s
+v-debt-aging       {'correct': 4}
+v-debt-count       {'correct': 9}
+v-debt-flow2       {'correct': 11}
+v-debt-older       {'correct': 6}
+v-debt-repay       {'correct': 11}
+v-debt-top         {'correct': 14}
+v-debt-total       {'correct': 10}
+v-gp-total         {'wrong': 2, 'correct': 5}
+v-import-avgprice  {'correct': 44}
+v-import-top-ncc   {'correct': 6}
+v-import-total     {'correct': 37}
+TOTAL {'correct': 157, 'wrong': 2}
+wrong   v-gp-total         106 2026-09-14 pred=188029915 gold=190133805(number) det=2025-09-01..2025-09-30 rev=271124500.0 cost=83094585.0 | xem giúp cho tôi biết lời gộp tháng 9 nawm 2025
+wrong   v-gp-total         106 2026-09-14 pred=213860805 gold=215776976(number) det=2025-12-01..2025-12-31 rev=305793500.0 cost=91932695.0 | tinh lai gop thang 12/2025
+[DONE-MARKER] 

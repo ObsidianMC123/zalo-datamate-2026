@@ -1,0 +1,20 @@
+chuyen trang thai: {('abstain', 'correct'): 140}
+  x-revenue                        {'correct': 73}
+  x-unit-qty                       {'correct': 21}
+  orders-count                     {'correct': 12}
+  x-top-spender                    {'correct': 11}
+  x-top-spenders                   {'correct': 5}
+  x-cust-min-orders                {'correct': 5}
+  growth-pct                       {'correct': 3}
+  average-order                    {'correct': 2}
+  cancel-rate                      {'correct': 2}
+  channel-share                    {'correct': 1}
+  cancel-count                     {'correct': 1}
+  price-change-qty-pct             {'correct': 1}
+  revenue                          {'correct': 1}
+  best-revenue-day                 {'correct': 1}
+  group-share                      {'correct': 1}
+
+=== cau MOI tra loi SAI ===
+
+=== cau cu dung/sai bi doi ===

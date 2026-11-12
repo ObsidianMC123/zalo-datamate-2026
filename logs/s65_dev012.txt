@@ -1,0 +1,55 @@
+gate z-* {}
+dev_012 q 50 answered 12
+load (6060, {'Hà Loan Đạt': 32.0, 'Lương Chi Đức': 25.0, 'Đoàn Bảo Phúc': 28.0, 'Đàm Lan An': 33.0})
+wm {'A.Đức': 'Lương Chi Đức', 'Đức': 'Lương Chi Đức', 'a Đức': 'Lương Chi Đức', 'a Phúc': 'Đoàn Bảo Phúc', 'A.Phúc': 'Đoàn Bảo Phúc', 'Phúc': 'Đoàn Bảo Phúc', 'A.An': 'Đàm Lan An', 'An': 'Đàm Lan An', 'a An': 'Đàm Lan An', 'a Đạt': 'Hà Loan Đạt', 'Đạt': 'Hà Loan Đạt', 'A.Đạt': 'Hà Loan Đạt'}
+ckpt kinds Counter({'unhandled': 21, 'revenue': 7, 'z-avg-paid-ticket': 3, 'best-revenue-day': 3, 'm6-growth': 2, 'z-tickets': 2, 'z-top-worker-tickets': 2, 'z-top-worker-money': 2, 'z-worker-commission': 1, 'z-worker-money': 1, 'z-top-worker-commission': 1, 'growth-pct': 1, 'z-worker-tickets': 1, 'time-period-not-understood': 1, 'z-warranty-tickets': 1, 'x-revenue': 1})
+abstain z-worker-commission y|Đoàn Bảo Phúc | Tháng 8/2025 thợ Đoàn Bảo Phúc lãnh bao nhiêu tiền huê hồng?
+abstain z-avg-paid-ticket y| | Th2/2026 không tính xe quay lại bảo hành, bình quân 1 phiếu sửa hết bnhiu tiền?
+abstain z-worker-money y|Đàm Lan An | Tho Dam Lan An thang nay lam duoc tong bao nhieu tien roi?
+abstain unhandled  | check jum, shop mik thang nay bn chiec SH Mode khac nhau zo sua hen
+abstain m6-growth m6|2025-8 vs 2025-7 | Doanh thu T8/2025 so thang lien truoc, cao hay thap hon bao nhieu % nhi?
+abstain unhandled  | Bảng hoa hồng thợ th7/2026, ai nhiều tiền thì xếp lên trên nghe.
+abstain unhandled  | Hoa hồng từng thợ th 3/26, cho bảng xếp tiền giảm dần nghe?
+number revenue SELECT (SELECT COALESCE(SUM(o.revenue),0 | Quý 2/2026 tổng dthu bnhiu rứa?
+abstain z-tickets y| | Tháng ni đếm phiếu sửa xe được mấy phiếu?
+number revenue SELECT (SELECT COALESCE(SUM(o.revenue),0 | Tổng dthu tháng 2/26 là bnhiu hè?
+abstain unhandled  | 10/2025 dòng xe mô đem lại nhiều tiền sửa nhất?
+abstain unhandled  | Tháng 8/2025 thợ Hà Loan Đạt mần được bao nhiêu lượt xe?
+abstain z-avg-paid-ticket y| | Phiếu có thu tiền tháng 8 năm 2025 trung bình 1 phiếu bao nhiêu tiền hè?
+abstain unhandled  | Trong tháng 3/2026, ai là thợ nhiệt tình nhất?
+abstain z-top-worker-tickets y| | Th3/2026 thợ mô làm nhiều lựơt xe nhất?
+abstain z-top-worker-commission y| | Th2/2026 thợ mô hoa hồng cao nhất?
+date best-revenue-day SELECT o.order_date FROM orders o WHERE  | Ngày nào trong tháng 10 năm 2025 tiệm bán được nhiều tiền nhất?
+abstain z-tickets y| | Th2/2026 tiệm lên bnhiu phiếu sửa xe?
+number revenue SELECT (SELECT COALESCE(SUM(o.revenue),0 | Tong tien ban hang hom qua?
+date best-revenue-day SELECT o.order_date FROM orders o WHERE  | Trong tháng 1, ngày mà tiệm bán ra nhiều tiền nhất là ngày nào nhỉ?
+date best-revenue-day SELECT o.order_date FROM orders o WHERE  | T8/2026 ngay nao ban duoc nhieu tien nhat?
+abstain unhandled  | Lượt xe sửa điện tháng 8/25 bnhiu?
+number revenue SELECT (SELECT COALESCE(SUM(o.revenue),0 | Trong quý 3 năm 2025, doanh thu của cửa hàng được bao nhiêu tiền?
+abstain unhandled  | Th3/2026 trung bình mỗi thứ Tư tiệm xửa mấy nượt xe?
+abstain unhandled  | Trong tháng 1/2026, bao nhiêu xe Air Blade khác nhau vào tiệm?
+abstain unhandled  | Quý 4/2025 phiếu bảo hành chiếm bnhiu % số phiếu thu tiền rứa?
+number revenue dialect|SELECT (SELECT COALESCE(SUM(o.re | Doanh thu bữa ni của tiệm được bao nhiêu?
+number revenue SELECT (SELECT COALESCE(SUM(o.revenue),0 | Hôm qua tiệm thu về bao nhiêu doanh thu?
+abstain unhandled  | Tháng 9/2025 tiệm thay dầu láp cho bao nhiêu lượt xe?
+abstain unhandled  | Tháng 10 năm 2025 có mấy chiếc xe vô sửa từ 2 lần trở lênn?
+abstain unhandled  | Tháng 5 năm 2026 thợ Đoàn Bảo Phúc sửa được nhiêu lượt xe hè?
+abstain unhandled  | ê, kac ngay thứ 3 thang nay trung binh 1 ngay kó bnhiu luot xe zô shop mik z nè 📊
+percent growth-pct SELECT ROUND(100.0*((SELECT COALESCE(SUM | So với tháng trước đó, 7/2026 dthu lên hay xuống mấy %?
+abstain z-worker-tickets y|Đàm Lan An | xem júp mik nha, tháng này thợ Đàm Lan An làm đc mí phiếu sửa xe hen
+abstain unhandled  | Trong tháng 9/2025, ai là thợ chăm chỉ nhất?
+abstain z-top-worker-money y| | 3/26 thợ mô làm ra nhiều tiền nhất rứa?
+abstain unhandled  | Luong Chi Duc thang 4/26 ban tong cong bnhiu tien?
+abstain z-top-worker-tickets y| | Thợ nhận nhiều phiếu sửa nhất tháng ni là ai rứa?
+abstain z-top-worker-money y| | Th4/2026 thợ nào làm ra dthu cao nhất?
+abstain unhandled  | Có bao nhiêu chiếc xe Wave Alpha được mang tới sửa tháng 12/2025, mỗi xe tính một lần?
+abstain unhandled  | Th9/2025 đến hết th11/2025 tiệm có bnhiu xe khách quen, tức xe vô sửa từ 2 lần trở lên z?
+abstain time-period-not-understood  | Tháng ni bnhiu phiếu sửa có vá ruột xe rứa?
+abstain unhandled  | e ơi cko a xin cái bảng tien hoa hồng kua mọi thợ th11/2025 nha, xep tu cao xuong thap
+abstain unhandled  | Quý 2/2026 bnhiu nượt xe quay lại bảo hành?
+abstain m6-growth m6|2026-4 vs 2026-3 | Doanh thu tháng 4/2026 tăng dảm bao nhiêu % xo với tháng liền trước?
+number revenue SELECT (SELECT COALESCE(SUM(o.revenue),0 | Th5/2026 dthu cũa tiệm ra bao nhiêu rứa?
+abstain z-warranty-tickets y| | 08/2026 tiệm nhận mấy phiếu bảo hành rứa?
+abstain z-avg-paid-ticket y| | Tính bình quân 1 phiếu thu tiền th1/2026 được nhiêu rứa?
+abstain unhandled  | 7-2026 tien hang cac phieu tho Ha Loan Dat lam cong lai bnhiu?
+number x-revenue x|2025-11-01..2025-11-30 | Tháng 11/25 tiệm bán tổng cộng đươcj bnhiu tiền?

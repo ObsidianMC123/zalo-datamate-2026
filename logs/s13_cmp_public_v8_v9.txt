@@ -1,0 +1,71 @@
+public_v8.jsonl -> public_v9.jsonl: answered 514 -> 581
+cau cu bi DOI dap an: 0 []
+cau cu bi BO: 0 []
+cau MOI tra loi: 67 {'w-mtd-growth': 14, 'w-drug-rx-pct': 4, 'w-drug-otc': 3, 'w-unanswerable': 8, 'w-shift-ord': 3, 'w-emp-top': 1, 'w-emp-revenue': 8, 'w-shift-rev': 4, 'w-shift-pct-rev': 5, 'w-shift-pct-ord': 6, 'w-drug-rx': 4, 'w-drug-active': 4, 'w-avg-order': 3}
+w-avg-order        01 166285                                             | tuan roi doanh thu trung binh mot don la bao nhieu vay
+w-avg-order        05 99192                                              | tuan roi moi don trung binh mang ve bnhiu dthu z
+w-avg-order        06 102978                                             | dthu bq moi don tuan trc la bnhiu
+w-drug-active      05 7255000                                            | dthu cac thuoc co hoat chat povidon iod thang 7 25 bnhiu
+w-drug-active      05 702100                                             | thang nay cac thuoc co hoat chat vitamin c ban duoc bnhiu tien
+w-drug-active      05 1461800                                            | doanh thu thuoc hoat chat paracetamol phenylephrin clorpheniramin thang nay la bao nhieu
+w-drug-active      06 2036700                                            | thang 11 25 thuoc co hoat chat loratadin ban duoc bnhiu tien
+w-drug-otc         05 267653200                                          | 4 2026 tiem ban hang ko ke don duoc nhieu tien z
+w-drug-otc         05 264831100                                          | th6 2025 hang ko ke don ban dc bnhiu tien ha
+w-drug-otc         05 291328400                                          | thang 1 2026 tien ban hang khong can don bac si duoc may dong
+w-drug-rx          05 7260700                                            | t6 2025 thuoc ke don ban duoc bao nhieu tien
+w-drug-rx          05 7504200                                            | tien ban thuoc ke don th11 2025 la bnhiu
+w-drug-rx          06 6952700                                            | dthu thuoc ke don thang 12 nam 2025 la bnhui
+w-drug-rx          06 7409700                                            | 6 2025 thuoc ke don dem ve bao nhieu doanh thu
+w-drug-rx-pct      05 3.28                                               | th5 2025 thuoc ke don chiem bao nhieu tong dthu
+w-drug-rx-pct      05 2.65                                               | thang nay thuoc ke don chiem bn dthu kua shop mik
+w-drug-rx-pct      05 2.43                                               | thang 7 2025 thuoc ke don chiem bao nhieu phan tram doanh thu cua nha thuoc
+w-drug-rx-pct      06 3.02                                               | thuoc ke don thang ni may tong doanh thu
+w-emp-revenue      03 53083800                                           | doanh thu cua nhan vien ma nv005 thang 3 2026 la bao nhieu
+w-emp-revenue      03 43662000                                           | nhan vien ma nv001 thang nay ban duoc tong cong bao nhieu tien
+w-emp-revenue      03 37010300                                           | doanh thu cua nhan vien ma nv004 thang nay la bao nhieu
+w-emp-revenue      07 158517500                                          | dthu nhan vien ma nv004 th3 2026 bnhiu
+w-emp-revenue      07 136837500                                          | th2 2026 nhan vien ma nv001 ban tong cong nhieu tien
+w-emp-revenue      07 172224000                                          | nhan vien ma nv005 thang 6 2026 tien ban duoc nhieu z
+w-emp-revenue      08 265178000                                          | 05 2026 nhan vien nv005 ban dc bnhiu tien
+w-emp-revenue      08 217711900                                          | tien ban hang cua nhan vien ma nv002 trong thang 8 nam 2025 la bao nhieu vay
+w-emp-top          08 "NV005"                                            | trog th11 2025 nv nao ban dc dthu cao nhut nhi
+w-mtd-growth       01 -3.27                                              | tu dau thang nay den het hom nay doanh thu hon hay kem cung ky thang roi may
+w-mtd-growth       03 -7.74                                              | tu dau thang nay den het hom nay doanh thu thay doi bao nhieu so voi cung ky thang truoc
+w-mtd-growth       03 -1.04                                              | tu dau thang nay toi het hom nay tien ban so cung ky thang truoc len hay xuong may z
+w-mtd-growth       03 -5.61                                              | xem jup mik dthu shop mk tu mung 1 toi het hom nay so vs cung ky thang trc cao hay thap hon bnhiu
+w-mtd-growth       04 -5.38                                              | dthu thang nay tinh toi hom nay so cung ky thang truoc hon kem may z
+w-mtd-growth       04 -8.31                                              | doanh thu tu dau thang den het hom nay so voi cung ky thang truoc chenh bao nhieu phan tram tang hay giam
+w-mtd-growth       05 -2.94                                              | tu dau thang nay toi het hnay dthu cao hay thap hon cung ky thang truoc may
+w-mtd-growth       08 23.76                                              | doanh thu thang nay tinh den hom nay so voi cung ky thang truoc thi tang giam bao nhieu
+w-mtd-growth       08 -33.15                                             | cho em hoi doanh thu tu mung 1 thang nay den het hom nay so voi cung ky thang truoc tang hay giam bao nhieu phan tram a
+w-mtd-growth       08 -4.97                                              | tu dau thang nay toi het hom nay doanh thu cua quan hon hay kem cung ky thang roi may phan tram
+w-mtd-growth       13 -8.24                                              | thang nay toi hom nay doanh thu so voi cung ky thang truoc thay doi bao nhieu phan tram
+w-mtd-growth       13 -0.06                                              | doanh thu tu dau thang nay den het hom nay hon hay kem cung ky thang truoc bao nhieu phan tram
+w-mtd-growth       13 4.27                                               | tu dau thang nay toi het hom nay doanh thu tang hay giam bao nhieu so voi cung ky thang truoc
+w-mtd-growth       14 -16.52                                             | so voi cung ky thang truoc doanh thu tu dau thang nay den het hom nay tang hay giam bao nhieu
+w-shift-ord        03 2141                                               | th7 2026 ca sang co tong cong may don
+w-shift-ord        04 169                                                | 02 2025 ca chieu len duoc bao nhieu don
+w-shift-ord        07 116                                                | tuan trc ca chieu dduowcj mi don tog cog zi ha
+w-shift-pct-ord    03 -19.73                                             | th1 2026 so don ca chieu cao hay thap hon ca sang bao nhieu
+w-shift-pct-ord    04 -86.79                                             | tuan truoc so don ca chieu hon hay kem ca sang bnhiu
+w-shift-pct-ord    04 -53.1                                              | tuan truoc so don ca chieu cao hay thap hon ca sang bao nhieu phan tram
+w-shift-pct-ord    07 48.92                                              | t6 2026 so don ca chieu chenh ca sang bnhiu
+w-shift-pct-ord    08 46.28                                              | so dh ca chieu th4 2025 nhieu hay it hon ca sang may
+w-shift-pct-ord    08 57.7                                               | t10 2025 so don ca chieu chenh so voi ca sang may phan tram vay
+w-shift-pct-rev    04 -51.33                                             | thang 1 nam 2026 dthu ca chieu so voi ca sang chenh bao nhieu
+w-shift-pct-rev    06 36.68                                              | th6 2026 dthu ca chieu so ca sang chenh bnhiu
+w-shift-pct-rev    07 -1.58                                              | cko mik bit xiu tuan trc dthu ca chieu cao hay thap hon ca sang bnhiu
+w-shift-pct-rev    08 48.09                                              | 5 2025 dthu ca chieu chenh ca sang may
+w-shift-pct-rev    08 61.07                                              | tuan truoc dthu ca chieu hon ca sang bnhiu nhi
+w-shift-rev        03 97689000                                           | th4 2025 rieng ca chieu ban duoc tong bao nhieu tien vay
+w-shift-rev        03 129564000                                          | dthu ca sang thang 3 nam 2025 dc bnhiu z
+w-shift-rev        04 946996800                                          | rieng ca sang th 5 25 ban duoc tong cong bao nhieu tien
+w-shift-rev        07 72476500                                           | tuan truoc ca sang ban duoc bao nhieu tien
+w-unanswerable     01 null                                               | mat hang co chat luong tot nhat thang 10 2025 la gi
+w-unanswerable     03 null                                               | khach trung thuc nhat thang 10 2025 la ai
+w-unanswerable     06 null                                               | xem giup minh thang 11 2025 nha cung cap uy tin cua cua hang la ai
+w-unanswerable     07 null                                               | trong thang 11 2025 san pham nao ngon nhat
+w-unanswerable     08 null                                               | quan minh ban nhan vien nao phuc vu khach than thien nhat nhi
+w-unanswerable     08 null                                               | thang 10 2025 trong cac khach hang ai kho tinh nhat
+w-unanswerable     08 null                                               | trong quy 3 2025 ai la khach hay doi y nhat cua cua hang
+w-unanswerable     10 null                                               | khach than thien nhat thang 12 2025 la ai

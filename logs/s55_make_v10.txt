@@ -1,0 +1,12 @@
+v-debt-aging         {'correct': 4} allowed=True
+v-debt-count         {'correct': 10} allowed=True
+v-debt-flow2         {'correct': 11} allowed=True
+v-debt-older         {'correct': 6} allowed=True
+v-debt-repay         {'correct': 11} allowed=True
+v-debt-top           {'correct': 16} allowed=True
+v-debt-total         {'correct': 11} allowed=True
+v-import-avgprice    {'correct': 48} allowed=True
+v-import-top-ncc     {'correct': 7} allowed=True
+v-import-total       {'correct': 40} allowed=True
+public_v10 answered 616 added {'v-import-top-ncc': 3, 'v-debt-flow2': 3, 'v-import-total': 5, 'v-debt-repay': 4, 'v-debt-aging': 4, 'v-debt-count': 6, 'v-debt-top': 4, 'v-debt-older': 5, 'v-debt-total': 1}
+[DONE-MARKER] 

@@ -1,0 +1,7 @@
+orders 6334 ret 68 trade 300 inst 235 warr 192 bad 0
+pay mismatch 0
+inst ok principal==n*gop 235 of 235
+Đinh Mai Hoa 2025-07-03 19980000.0 4380000 6 2600000.0 3 [(datetime.date(2025, 8, 5), 2600000), (datetime.date(2025, 9, 3), 2600000), (datetime.date(2025, 10, 7), 2600000.0), (datetime.date(2025, 11, 5), 2600000.0), (datetime.date(2025, 12, 5), 2600000), (datetime.date(2025, 12, 31), 2600000.0)] [datetime.date(2025, 8, 3), datetime.date(2025, 9, 3), datetime.date(2025, 10, 3), datetime.date(2025, 11, 3), datetime.date(2025, 12, 3), datetime.date(2026, 1, 3)] [2600000.0, 2600000.0, 2600000.0, 2600000.0, 2600000.0, 2600000.0]
+Hồ Hạnh Hồng 2025-07-04 3900000 1200000 3 900000 4 [(datetime.date(2025, 8, 1), 900000.0), (datetime.date(2025, 9, 11), 900000.0), (datetime.date(2025, 10, 5), 900000.0)] [datetime.date(2025, 8, 4), datetime.date(2025, 9, 4), datetime.date(2025, 10, 4)] [900000, 900000, 900000]
+Đỗ Trang Linh 2025-07-12 7770000.0 4170000 3 1200000.0 12 [(datetime.date(2025, 8, 19), 1200000.0), (datetime.date(2025, 9, 20), 1200000), (datetime.date(2025, 10, 27), 1200000)] [datetime.date(2025, 8, 12), datetime.date(2025, 9, 12), datetime.date(2025, 10, 12)] [1200000.0, 1200000.0, 1200000.0]
+inst stt in orders 235 pay-of-inst-order == gia? 235

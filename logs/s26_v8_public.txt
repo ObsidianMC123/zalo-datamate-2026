@@ -1,0 +1,50 @@
+dialect:cancel-count         {'public': 1}
+dialect:orders-count         {'public': 1}
+dialect:revenue              {'public': 2}
+dialect:top-customer         {'public': 1}
+y-days-min-rev               {'public': 4}
+y-group-revenue              {'public': 6}
+y-group-share                {'public': 9}
+y-orders-min-rev             {'public': 5}
+y-tet-revenue                {'public': 2}
+y-tet-top-product            {'public': 3}
+y-tet-vs-before-pct          {'public': 3}
+TOTAL new {'public': 37}
+HEALTH veto (kind, why, v7 status): {}
+public  dialect:cancel-count     003 pred=88 gold=null(None) det=dialect|SELECT COUNT(*) FROM orders o WH | thang ba quan co tat ca bao nhieu don bi huy the
+public  dialect:orders-count     003 pred=14170 gold=null(None) det=dialect|SELECT (SELECT COUNT(*) FROM ord | dau nam toi chu quan duoc tong cong may don roi
+public  dialect:revenue          011 pred=29100500 gold=null(None) det=dialect|SELECT (SELECT COALESCE(SUM(o.re | bua ni tiem ban duoc bao nhieu tien roi
+public  dialect:revenue          012 pred=3294000 gold=null(None) det=dialect|SELECT (SELECT COALESCE(SUM(o.re | doanh thu bua ni cua tiem duoc bao nhieu
+public  dialect:top-customer     005 pred="Phùng Thắng Bảo" gold=null(None) det=dialect|SELECT COALESCE(c.name,o.custome | tuan ni khach mo mua nhieu tien nhat
+public  y-days-min-rev           001 pred=7 gold=null(None) det=y|2025-08-01..2025-08-31>=10000000 | thang 8 2025 co may bua tiem ban duoc tu 10 cu tro len
+public  y-days-min-rev           005 pred=10 gold=null(None) det=y|2025-03-01..2025-03-31>=10000000 | thang 3 2025 co may ngay doanh thu dat 10 000 000 dong tro len
+public  y-days-min-rev           005 pred=9 gold=null(None) det=y|2026-03-01..2026-03-31>=11000000 | thang 3 2026 co bao nhieu bua doanh thu cua tiem dat tu 11 cu tro len
+public  y-days-min-rev           008 pred=15 gold=null(None) det=y|2025-07-01..2025-07-31>=38000000 | thang 7 2025 dem giup so ngay dthu tu 38 000 000 dong tro len
+public  y-group-revenue          001 pred=9763000 gold=null(None) det=y|thực phẩm | nhom thuc pham thang 2 25 ban duoc bao nhieu tien
+public  y-group-revenue          003 pred=49215000 gold=null(None) det=y|trà | 11 2025 nhom tra ban dc bnhiu tien
+public  y-group-revenue          011 pred=1074473000 gold=null(None) det=y|máy mới | 3 2026 nhom may moi ban duoc bnhiu tien the
+public  y-group-revenue          011 pred=168700000 gold=null(None) det=y|máy cũ | 06 2025 nhom may cu ban duoc bnhiu tien
+public  y-group-revenue          013 pred=16226000 gold=null(None) det=y|đồ dùng | nhom do dung thang 6 2026 ban duoc bao nhieu tien
+public  y-group-revenue          013 pred=33985000 gold=null(None) det=y|bình sữa | doanh thu nhom hang binh sua thang 6 nam 2026 la bao nhieu
+public  y-group-share            001 pred=16.59 gold=null(None) det=y|hoá phẩm | 04 2025 nhom hoa pham chiem bnhiu dthu ca tiem
+public  y-group-share            003 pred=4.19 gold=null(None) det=y|đá xay | nhom da xay th5 2025 chiem bao nhieu phan tram doanh thu cua quan a
+public  y-group-share            003 pred=6.08 gold=null(None) det=y|nước ép | 7 25 nhom nuoc ep chiem may dthu ca quan
+public  y-group-share            005 pred=24.91 gold=null(None) det=y|thực phẩm chức năng | t11 2025 nhom thuc pham chuc nang chiem may dthu
+public  y-group-share            005 pred=8.99 gold=null(None) det=y|ho cảm cúm | trong dthu t11 2025 nhom ho cam cum duoc bao nhieu phan tram
+public  y-group-share            007 pred=6.64 gold=null(None) det=y|khai vị | t8 2025 ti trong nhom khai vi trong dthu la bnhiu
+public  y-group-share            007 pred=8.21 gold=null(None) det=y|hải sản | 05 2026 nhom hai san chiem may dthu ca quan
+public  y-group-share            008 pred=4.14 gold=null(None) det=y|bia | th5 2026 nhom bia dong gop bnhiu dthu
+public  y-group-share            013 pred=44.41 gold=null(None) det=y|sữa bột | thang 6 2026 nhom sua bot chiem bao nhieu doanh thu
+public  y-orders-min-rev         004 pred=85 gold=null(None) det=y|2026-05-01..2026-05-31>=3700000 | ad oi th5 2026 shop mik bn don dthu dat tu 3tr7 tro len z ha
+public  y-orders-min-rev         005 pred=1210 gold=null(None) det=y|2025-08-01..2025-08-31>=40000 | 8 2025 co bnhiu don doanh thu tu 40 000 dong tro len
+public  y-orders-min-rev         005 pred=631 gold=null(None) det=y|2025-12-01..2025-12-31>=130000 | dem so don th12 2025 co tien hang dat 130 000 dong tro len
+public  y-orders-min-rev         008 pred=846 gold=null(None) det=y|2025-01-01..2025-01-31>=410000 | th1 2025 bao nhieu don co dthu tu 410 000 dong tro lne
+public  y-orders-min-rev         014 pred=224 gold=null(None) det=y|2026-05-01..2026-05-31>=340000 | trong thang 5 2026 bao nhieu don co tien hang dat 340 000 dong tro len
+public  y-tet-revenue            003 pred=84509600 gold=null(None) det=y|2026-02-10..2026-02-26 | dip tet 2026 quan co doanh thu bao nhieu the
+public  y-tet-revenue            014 pred=1246308000 gold=null(None) det=y|2026-02-10..2026-02-26 | dthu dip tet am lich 2026 bnhiu z
+public  y-tet-top-product        003 pred="Cà phê sữa (M)" gold=null(None) det=y|2026-02-10..2026-02-26 | dip tet 2026 hang ban nhieu nhat la hang chi
+public  y-tet-top-product        006 pred="Berberin 100mg Mekophar chai 100 viên" gold=null(None) det=y|2026-02-10..2026-02-26 | tet am lich 2026 sp nao ban chay nhat
+public  y-tet-top-product        014 pred="Kính cường lực 9D" gold=null(None) det=y|2026-02-10..2026-02-26 | dip tet nguyen dan 2026 mat hang chi ban chay nhat rua
+public  y-tet-vs-before-pct      003 pred=-43.66 gold=null(None) det=y|n=17 | dip tet am lich 2026 so voi 17 ngay truoc tet dthu cao hay thap hon may
+public  y-tet-vs-before-pct      006 pred=-16.02 gold=null(None) det=y|n=17 | dip tet am lich 2026 co doanh thu hon hay kem 17 ngay truoc tet bao nhieu
+public  y-tet-vs-before-pct      014 pred=41.14 gold=null(None) det=y|n=17 | so voi 17 ngay ngay truoc tet doanh thu dip tet 2026 thay doi bao nhieu phan tram

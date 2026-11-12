@@ -1,0 +1,63 @@
+q_cfcb5f8a241f dev_002 abstain | Thang ni quan ban duoc may ly size L, tinh tat ca do uong? | 
+q_1a312c2f71ac dev_004 abstain | Nước kiềm Ion Life 19L lên giá 79.500đ ngày 18/10/2025; lượng bình bán trong 30 ngày kể từ 18/10/2025 thay đổi bao nhiêu phần trăm so với 30 ngày liền trước? | 
+q_ce3bd6c20b25 dev_004 abstain | Tu 15/02/2026 den het 21/02/2026 co bnhiu mat hang e han, khong ai mua cai nao? | 
+q_e634d19ed4f2 dev_004 abstain | Gas Petrolimex 12kg đổi giá từ 520.000đ lên 546.000đ vào ngày 31/10/2025. 30 ngày kể từ ngày đó bán được nhiều hay ít hơn 30 ngày liền trước bao nhiêu %, tính theo bình? | 
+q_f963e5fc774c dev_004 abstain | Cát xây trát lên 315.000đ từ ngày 22/06/2025, số m3 bán trong 14 ngày kể từ hôm đó tăng hay giảm mấy % so với 14 ngày trước đó? | 
+q_51b767a7dd05 dev_013 abstain | Từ ngày 07/06/2025, Pho mát Con Bò Cười hộp 8 miếng tăng giá lên 38.000đ. So 30 ngày kể từ ngày 07/06/2025 với 30 ngày ngay trước đó, số hộp bán ra thay đổi bao nhiêu phần trăm? | 
+q_1c0ec38b3d82 dev_003 abstain | Dịp Tết 2026 quán có doanh thu bao nhiêu thế? | 
+q_2c8d4481ca57 dev_003 abstain | Dịp Tết âm lịch 2026 so với 17 ngày trước Tết, dthu cao hay thấp hơn mấy %? | 
+q_45d6cbc135b3 dev_003 abstain | Từ hồi Trà vải (L) lên giá 47.000đ, so 30 ngày kể từ ngày đổi giá với 30 ngày trước đó, trung bình mỗi ngày số ly bán ra tăng hay giảm bao nhiêu %? | 
+q_50152c2cebd6 dev_003 abstain | Đầu năm tới chừ quán được tổng cộng mấy đơn rồi? | 
+q_62010007db00 dev_003 abstain | Dthu th4, th5, th6 mỗi tháng được nhiêu z? | 
+q_665fbfdbfb70 dev_003 abstain | Đơn bán tại quầy tháng ni, doanh thu mấy đồng? | 
+q_715e82ce7602 dev_003 abstain | Tính đến hết 11/07/2026, đơn đặt hơn 7 ngày khách chưa trả xong còn nợ quán bnhiu? | 
+q_c810dcd56aa3 dev_003 abstain | Sau lần tăng giá Topping Thạch cà phê lên 7.400 đồng, số phần bán ra trong 30 ngày kể từ ngày tăng thay đổi bao nhiêu % so với 30 ngày liền trước? | 
+q_dd2362109dd4 dev_003 abstain | Từ khi Bạc xỉu (M) lên 35.000 đồng/ly, 14 ngày đầu bán nhiều hay ít ly hơn 14 ngày liền trước mấy % z? | 
+q_e4f0a9bdf74b dev_003 abstain | Dip Tet 2026 hang ban nhieu nhat la hang chi? | 
+q_ef01edd61255 dev_003 abstain | Tháng ba quán có tất cả bao nhiêu đơn bị huỷ thế? | 
+q_15711c61bb0d dev_008 abstain | Quán mình bạn nhân viên nào phục vụ khách thân thiện nhất nhỉ? | 
+q_56ffb6b638d7 dev_008 abstain | Má lợn nướng nước mắm đổi giá từ 99.000đ lên 104.000đ vào ngày 15/04/2026. 30 ngày kể từ ngày đó bán được nhiều hay ít hơn 30 ngày liền trước bao nhiêu %, tính theo đĩa? | 
+q_5f4f4f35f9fb dev_008 abstain | Th3 trung bình mỗi đơn được bao nhiêu doanh thu? | 
+q_65162e8741f6 dev_008 abstain | chị ơi, bữa 14/11/2025 mik tăng giá bo luc lac khoai tay tu 119k len 125k á, mún bít 7 ngay tu bua do so vs 7 ngay trc do bán nhìu hay ít hơn mí % | 
+q_6bf3b5bc42fc dev_008 abstain | Th5 đếm giùm có mấy khách mua từ 9 đơn trở lên? | 
+q_7260611e1637 dev_008 abstain | Thangs nay NV001 ban duoc bao nhieeu tien roi? | 
+q_f971c5fb2353 dev_008 abstain | Mực rán nước mắm lên giá 146.000đ ngày 29/05/2025, số đĩa bán trong 14 ngày kể từ 29/05/2025 cao hay thấp hơn 14 ngày liền trước bao nhiêu %? | 
+q_0ea6fdb19b86 dev_005 abstain | So số lọ Efticol 0,9% lốc 10 lọ x 10ml bán ra trong 30 ngày kể từ ngày 26/01/2026, ngày tăng giá lên 2.800đ, với 30 ngày ngay trước ngày đó: tăng hay giảm bao nhiêu %? | 
+q_18d3b12b578f dev_005 abstain | Tiffy Dey hộp 25 vỉ x 4 viên lên giá 1.200đ từ ngày 02/06/2025; so 14 ngày kể từ ngày tăng giá với 14 ngày ngay trước, lượng bán tính theo viên tăng hay giảm bao nhiêu phần trăm? | 
+q_1bd68f25b288 dev_005 abstain | Tiệm mình thường đông khách nhất dào mấy giờ z? | 
+q_378a68e7ff82 dev_005 abstain | Tiffy Dey hộp 25 vỉ x 4 viên đổi giá từ 1.200đ lên 1.300đ vào ngày 16/10/2025. 30 ngày kể từ ngày đó bán được nhiều hay ít hơn 30 ngày liền trước bao nhiêu %, tính theo viên? | 
+q_e39bf5fd32c6 dev_005 abstain | Tuần ni khách mô mua nhiều tiền nhất? | 
+q_1e3b66ee62f2 dev_001 abstain | Thang ni doanh thu ban tai quay voi ban qua dien thoai lan luot la bao nhieu dong vay? | 
+q_3b20bc6d6427 dev_001 abstain | Lạc rang muối 200g lên giá 21.000đ từ ngày 01/09/2025; so 30 ngày kể từ ngày tăng giá với 30 ngày ngay trước, số gói bán ra tăng hay giảm bao nhiêu phần trăm? | 
+q_d9f743469198 dev_001 abstain | Sua dac Ong Tho 380g len 26k tu 13/11/2025, so hop ban 30 ngay tu hom do so voi 30 ngay truoc tang hay giam bnhiu % nhi? | 
+q_2e00e336cad2 dev_012 abstain | Tháng ni đếm phiếu sửa xe được mấy phiếu? | 
+q_78126a171991 dev_012 abstain | Doanh thu bữa ni của tiệm được bao nhiêu? | 
+q_b3059f66db30 dev_012 abstain | Thợ nhận nhiều phiếu sửa nhất tháng ni là ai rứa? | 
+q_c38425d8aec8 dev_012 abstain | Tháng ni bnhiu phiếu sửa có vá ruột xe rứa? | 
+q_0389b0c41da6 dev_006 abstain | Dịp Tết âm lịch 2026 có doanh thu hơn hay kém 17 ngày trước Tết bao nhiêu %? | 
+q_0b78b53675c1 dev_006 abstain | Tết âm lịch 2026 sp nào bán chạy nhất? | 
+q_0ca19cd317cb dev_006 abstain | Kể giúp các sp còn lô tồn hết hạn trong 90 ngày tới. | 
+q_393267cfdee1 dev_006 abstain | Mấy lô còn tồn có hạn dùng từ 08/08/2026 tới hết 06/12/2026 đang đọng bnhiu tiền vốn ha? | 
+q_3c935a94dc79 dev_006 abstain | Đến hết 17/12/2025 chia tiền nợ còn lại theo tuổi nợ 0–7 ngày, 8–15 ngày và trên 15 ngày, từng nhóm có bao nhiêu tiền? | 
+q_411cb8ae0f94 dev_006 abstain | Lô Oresol 245 DHG hộp 20 gói gần hết hạn nhất, hsd là ngày mấy z? | 
+q_501cc0b20b1b dev_006 abstain | Kể từ ngày Acyclovir Stella kem 5% tuýp 5g tăng giá lên 18.000đ/tuýp, số tuýp bán trong 30 ngày đầu so với 30 ngày ngay trước đó nhiều hơn hay ít hơn bao nhiêu phần trăm? | 
+q_583a942f4d85 dev_006 abstain | Khách nhóm thân thiết tháng ni bìn quân mỗi đơn mua bao nhiêu tiền rứa? | 
+q_5e7b3b2822b9 dev_006 abstain | Tu khi Hapacol 250 hop 24 goi tang gia len 2.100d/goi, so goi ban trong 7 ngay ke tu ngay tang so voi 7 ngay lien truoc nhieu hay it hon bao nhieu %? | 
+q_6c4f54f5fb85 dev_006 abstain | Nhung sp nao con hang trong kho co hsd tu 08/08/2026 toi het 05/01/2027 vay? | 
+q_78569aa4cbd0 dev_006 abstain | Thuốc kê đơn tháng ni, mấy % tổng doanh thu? | 
+q_8c88fcb609eb dev_006 abstain | Phosphalugel hộp 26 gói từ hồi lên giá 5.400 đồng/gói, 30 ngày đầu bán nhiều hay ít hơn 30 ngày liền trước bao nhiêu %, tính theo số gói? | 
+q_bbfddbd1d363 dev_006 abstain | Tính đến hết 10/10/2025, các khoản nợ có tuổi nợ quá 7 ngày còn bnhiu tiền? | 
+q_c3439f11c9b0 dev_006 abstain | Hàng sẽ hết hạn trong 180 ngày tới còn tồn bao nhiêu tiền vốn? | 
+q_cfa36137a14a dev_006 abstain | Th4 dthu khách nhóm thân thiết chiếm mấy phần trăm dthu cả tiệm z? | 
+q_d3ed369d528c dev_006 abstain | Đếm dúp các khách còn thiếu tiền đến hết 16/11/2025 được bao nhiêu người nhé? | 
+q_fa1084dc1d3f dev_006 abstain | Bà bầu dùng Acemuc Kids 200mg hộp 30 gói được không? | 
+q_fb409424a396 dev_006 abstain | nè mik hỏi xíu, hiện kòn bn lô chua ban het mà hạn dùng rơi zô 120 ngay toi | 
+q_4e1c4ca89508 dev_014 abstain | Dịp Tết Nguyên đán 2026 mặt hàng chi bán chạy nhất rứa? | 
+q_733500e5c7a7 dev_014 abstain | Ngày 01/12/2025 Cáp Type-C sang Lightning 1m tăng giá từ 150.000đ lên 157.500đ. Số cái bán được trong 14 ngày kể từ ngày đó so với 14 ngày trước đó thay đổi bao nhiêu %? | 
+q_7c6452fd1c4b dev_014 abstain | Tiem co bao nhieu khach o duong Nguyen Van Linh? | 
+q_8e44f654589f dev_014 abstain | Tới bữa ni khách Triệu Thu Trang tới hạn mấy kỳ góp rồi, tính cả kỳ hạn đúng bữa ni? | 
+q_9c2c85d9330d dev_014 abstain | So với 17 ngày ngay trước Tết, doanh thu dịp Tết 2026 thay đổi bao nhiêu phần trăm? | 
+q_de76013dcb99 dev_014 abstain | Dthu dịp Tết âm lịch 2026 bnhiu z? | 
+q_d2c646bb39ec dev_010 abstain | Tiền khách còn nợ đến hết 06/09/2026, nhiêu z? | 
+q_8db0ee0aa5d1 dev_011 abstain | Tháng ni khách phãi trả tổng bao nhiêu? | 
+q_ed841139ac0a dev_011 abstain | Bữa ni tiệm bán được bao nhiêu tiền rồi? | 

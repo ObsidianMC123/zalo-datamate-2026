@@ -1,0 +1,521 @@
+{
+ "min_precision": 0.5,
+ "min_support": 5,
+ "kinds": {
+  "m6-list": {
+   "correct": 18,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v6 01/11/2026 train"
+  },
+  "m6-increasing": {
+   "correct": 18,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v6 01/11/2026 train"
+  },
+  "m6-best-month": {
+   "correct": 15,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v6 01/11/2026 train"
+  },
+  "m6-growth": {
+   "correct": 0,
+   "wrong": 0,
+   "precision": 0.0,
+   "allowed": false,
+   "note": "v6: chua co cau train de kiem, rulebook noi so con train cho thay %, TAT"
+  },
+  "average-order": {
+   "correct": 115,
+   "wrong": 33,
+   "precision": 0.777,
+   "allowed": true
+  },
+  "base-unit-quantity": {
+   "correct": 4,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": false
+  },
+  "best-revenue-day": {
+   "correct": 90,
+   "wrong": 8,
+   "precision": 0.9184,
+   "allowed": true
+  },
+  "cancel-count": {
+   "correct": 82,
+   "wrong": 4,
+   "precision": 0.9535,
+   "allowed": true
+  },
+  "cancel-rate": {
+   "correct": 118,
+   "wrong": 12,
+   "precision": 0.9077,
+   "allowed": true
+  },
+  "channel-share": {
+   "correct": 7,
+   "wrong": 1,
+   "precision": 0.875,
+   "allowed": true
+  },
+  "customer-group-revenue": {
+   "correct": 7,
+   "wrong": 3,
+   "precision": 0.7,
+   "allowed": true
+  },
+  "customer-group-share": {
+   "correct": 4,
+   "wrong": 3,
+   "precision": 0.5714,
+   "allowed": true
+  },
+  "customer-repeat-rate": {
+   "correct": 6,
+   "wrong": 7,
+   "precision": 0.4615,
+   "allowed": false
+  },
+  "days-min-revenue": {
+   "correct": 5,
+   "wrong": 1,
+   "precision": 0.8333,
+   "allowed": true
+  },
+  "debt-repayment": {
+   "correct": 12,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true
+  },
+  "group-revenue": {
+   "correct": 9,
+   "wrong": 4,
+   "precision": 0.6923,
+   "allowed": true
+  },
+  "group-share": {
+   "correct": 28,
+   "wrong": 3,
+   "precision": 0.9032,
+   "allowed": true
+  },
+  "growth-pct": {
+   "correct": 91,
+   "wrong": 10,
+   "precision": 0.901,
+   "allowed": true
+  },
+  "item-unit-price": {
+   "correct": 52,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true
+  },
+  "most-frequent-customer": {
+   "correct": 2,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": false
+  },
+  "multiple-payment-revenues": {
+   "correct": 6,
+   "wrong": 1,
+   "precision": 0.8571,
+   "allowed": true
+  },
+  "multiple-sales-channels": {
+   "correct": 10,
+   "wrong": 2,
+   "precision": 0.8333,
+   "allowed": true
+  },
+  "orders-count": {
+   "correct": 119,
+   "wrong": 9,
+   "precision": 0.9297,
+   "allowed": true
+  },
+  "orders-min-revenue": {
+   "correct": 7,
+   "wrong": 5,
+   "precision": 0.5833,
+   "allowed": true
+  },
+  "payment-revenue": {
+   "correct": 5,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true
+  },
+  "payment-share": {
+   "correct": 4,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": false
+  },
+  "price-change-qty-pct": {
+   "correct": 72,
+   "wrong": 1,
+   "precision": 0.9863,
+   "allowed": true
+  },
+  "product-quantity": {
+   "correct": 70,
+   "wrong": 39,
+   "precision": 0.6422,
+   "allowed": true
+  },
+  "product-revenue": {
+   "correct": 56,
+   "wrong": 22,
+   "precision": 0.7179,
+   "allowed": true
+  },
+  "products-min-orders": {
+   "correct": 1,
+   "wrong": 3,
+   "precision": 0.25,
+   "allowed": false
+  },
+  "repeat-customer-count": {
+   "correct": 5,
+   "wrong": 6,
+   "precision": 0.4545,
+   "allowed": false
+  },
+  "revenue": {
+   "correct": 272,
+   "wrong": 52,
+   "precision": 0.8395,
+   "allowed": true
+  },
+  "sales-channel-revenue": {
+   "correct": 4,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": false
+  },
+  "size-volume": {
+   "correct": 31,
+   "wrong": 2,
+   "precision": 0.9394,
+   "allowed": true
+  },
+  "top-customer": {
+   "correct": 6,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true
+  },
+  "top-customers": {
+   "correct": 25,
+   "wrong": 1,
+   "precision": 0.9615,
+   "allowed": true
+  },
+  "top-products": {
+   "correct": 33,
+   "wrong": 29,
+   "precision": 0.5323,
+   "allowed": true
+  },
+  "x-revenue": {
+   "correct": 73,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v7 01/11/2026 train (tools/s12_eval_extra.py, chi cau v6 abstain)"
+  },
+  "x-top-spender": {
+   "correct": 11,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v7 01/11/2026 train (tools/s12_eval_extra.py, chi cau v6 abstain)"
+  },
+  "x-top-spenders": {
+   "correct": 5,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v7 01/11/2026 train (tools/s12_eval_extra.py, chi cau v6 abstain)"
+  },
+  "x-cust-min-orders": {
+   "correct": 5,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v7 01/11/2026 train (tools/s12_eval_extra.py, chi cau v6 abstain)"
+  },
+  "x-unit-qty": {
+   "correct": 21,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v7 01/11/2026 train (tools/s12_eval_extra.py, chi cau v6 abstain); sau khi chan don vi tron (lon/cay/m3 quy doi)"
+  },
+  "x-prod-min-orders": {
+   "correct": 6,
+   "wrong": 5,
+   "precision": 0.545,
+   "allowed": false,
+   "note": "v7 01/11/2026 train (tools/s12_eval_extra.py, chi cau v6 abstain) TAT"
+  },
+  "x-top-product": {
+   "correct": 2,
+   "wrong": 3,
+   "precision": 0.4,
+   "allowed": false,
+   "note": "v7 01/11/2026 train (tools/s12_eval_extra.py, chi cau v6 abstain) TAT"
+  },
+  "x-top-products": {
+   "correct": 0,
+   "wrong": 3,
+   "precision": 0.0,
+   "allowed": false,
+   "note": "v7 01/11/2026 train (tools/s12_eval_extra.py, chi cau v6 abstain) TAT"
+  },
+  "y-group-share": {
+   "correct": 36,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v8 02/11/2026 train (tools/s26_eval_v8.py, chi cau v7 abstain)"
+  },
+  "y-group-revenue": {
+   "correct": 19,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v8 02/11/2026 train (tools/s26_eval_v8.py, chi cau v7 abstain)"
+  },
+  "y-orders-min-rev": {
+   "correct": 7,
+   "wrong": 1,
+   "precision": 0.875,
+   "allowed": true,
+   "note": "v8 02/11/2026 train (tools/s26_eval_v8.py, chi cau v7 abstain); 1 sai biz_112 2325 vs gold 2345 chua ro dinh nghia"
+  },
+  "y-days-min-rev": {
+   "correct": 4,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v8 02/11/2026 train (tools/s26_eval_v8.py, chi cau v7 abstain)"
+  },
+  "y-tet-top-product": {
+   "correct": 1,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v8 02/11/2026 train (tools/s26_eval_v8.py, chi cau v7 abstain) (it mau)"
+  },
+  "y-tet-vs-before-pct": {
+   "correct": 1,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v8 02/11/2026 train (tools/s26_eval_v8.py, chi cau v7 abstain) (it mau)"
+  },
+  "y-tet-yoy-pct": {
+   "correct": 2,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v8 02/11/2026 train (tools/s26_eval_v8.py, chi cau v7 abstain) (it mau)"
+  },
+  "y-tet-revenue": {
+   "correct": 0,
+   "wrong": 0,
+   "precision": null,
+   "allowed": true,
+   "note": "v8: train khong co cau; cung khoang Tet voi y-tet-*-pct (dung 3/3)"
+  },
+  "y-tet-orders": {
+   "correct": 0,
+   "wrong": 0,
+   "precision": null,
+   "allowed": true,
+   "note": "v8: train khong co cau"
+  },
+  "y-tet-vs-before-diff": {
+   "correct": 0,
+   "wrong": 0,
+   "precision": null,
+   "allowed": true,
+   "note": "v8: train khong co cau"
+  },
+  "w-avg-order": {
+   "correct": 1,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-drug-active": {
+   "correct": 40,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-drug-otc": {
+   "correct": 15,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-drug-rx": {
+   "correct": 8,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-drug-rx-pct": {
+   "correct": 14,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-emp-revenue": {
+   "correct": 7,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-emp-top": {
+   "correct": 3,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-mtd-growth": {
+   "correct": 54,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-shift-ord": {
+   "correct": 14,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-shift-pct-ord": {
+   "correct": 9,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-shift-pct-rev": {
+   "correct": 15,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-shift-rev": {
+   "correct": 37,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "w-unanswerable": {
+   "correct": 6,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v9 02/11/2026 train (tools/s37_eval_v9.py, chi cau v8 abstain)"
+  },
+  "v-debt-aging": {
+   "correct": 4,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v10 02/11/2026 train (tools/s51_eval_v10.py, chi cau v9 abstain)"
+  },
+  "v-debt-count": {
+   "correct": 10,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v10 02/11/2026 train (tools/s51_eval_v10.py, chi cau v9 abstain)"
+  },
+  "v-debt-flow2": {
+   "correct": 11,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v10 02/11/2026 train (tools/s51_eval_v10.py, chi cau v9 abstain)"
+  },
+  "v-debt-older": {
+   "correct": 6,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v10 02/11/2026 train (tools/s51_eval_v10.py, chi cau v9 abstain)"
+  },
+  "v-debt-repay": {
+   "correct": 11,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v10 02/11/2026 train (tools/s51_eval_v10.py, chi cau v9 abstain)"
+  },
+  "v-debt-top": {
+   "correct": 16,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v10 02/11/2026 train (tools/s51_eval_v10.py, chi cau v9 abstain)"
+  },
+  "v-debt-total": {
+   "correct": 11,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v10 02/11/2026 train (tools/s51_eval_v10.py, chi cau v9 abstain)"
+  },
+  "v-import-avgprice": {
+   "correct": 48,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v10 02/11/2026 train (tools/s51_eval_v10.py, chi cau v9 abstain)"
+  },
+  "v-import-top-ncc": {
+   "correct": 7,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v10 02/11/2026 train (tools/s51_eval_v10.py, chi cau v9 abstain)"
+  },
+  "v-import-total": {
+   "correct": 40,
+   "wrong": 0,
+   "precision": 1.0,
+   "allowed": true,
+   "note": "v10 02/11/2026 train (tools/s51_eval_v10.py, chi cau v9 abstain)"
+  }
+ },
+ "train_raw_pa": 0.3777,
+ "train_gated_pa": 0.3737
+}

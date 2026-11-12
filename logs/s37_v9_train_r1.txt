@@ -1,0 +1,230 @@
+w-avg-order      {'correct': 1}
+w-drug-active    {'correct': 39, 'wrong': 1}
+w-drug-otc       {'correct': 11, 'wrong': 4}
+w-drug-rx        {'correct': 6, 'wrong': 2}
+w-drug-rx-pct    {'correct': 12, 'wrong': 2}
+w-emp-revenue    {'correct': 7}
+w-emp-top        {'correct': 3}
+w-mtd-growth     {'correct': 54}
+w-shift-ord      {'correct': 14}
+w-shift-pct-ord  {'correct': 9}
+w-shift-pct-rev  {'correct': 15}
+w-shift-rev      {'correct': 37}
+TOTAL {'correct': 208, 'wrong': 9}
+correct w-avg-order    108 2026-05-29 pred=159937 gold=159937(number) det=2025-07-01..2025-07-31 n=1671 | dthu trung bình treen một đơn tháng 7/2025 là bnhiu
+correct w-drug-active  119 2026-07-13 pred=1111800 gold=1111800(number) det=2026-07-01..2026-07-13 natri clorid | Doanh thu thuốc hoạt chất Natri clorid tháng này là bao nhiêu?
+correct w-drug-active  119 2026-07-13 pred=1131400 gold=1131400(number) det=2025-09-01..2025-09-30 vitamin c | Tháng 9/2025 nhà thuốc thu được bao nhiêu tiền từ các thuốc có hoạt chất Vitamin C?
+correct w-drug-active  119 2026-07-13 pred=1462400 gold=1462400(number) det=2026-07-01..2026-07-13 paracetamol | Tháng này nhà thuốc thu được bao nhiêu tiền từ các thuốc có hoạt chất Paracetamol?
+correct w-drug-active  119 2026-07-13 pred=1929900 gold=1929900(number) det=2026-04-01..2026-04-30 loratadin | Tháng 4/2026 nhà thuốc thu được bao nhiêu tiền từ các thuốc có hoạt chất Loratadin?
+correct w-drug-active  119 2026-07-13 pred=3013600 gold=3013600(number) det=2025-04-01..2025-04-30 paracetamol phenylephrin cl | thang 4/2025 cac thuoc co hoat chat paracetamol + phenylephrin + clorpheniramin ban duoc bnhiu tien
+correct w-drug-active  119 2026-07-13 pred=4444000 gold=4444000(number) det=2025-09-01..2025-09-30 paracetamol | Doanh thu thuốc hoạt chất Paracetamol tháng 9/2025 là bao nhiêu?
+correct w-drug-active  119 2026-07-13 pred=4670900 gold=4670900(number) det=2026-07-01..2026-07-13 ibuprofen | thuoc co hoat chat ibuprofen thang nay ban duoc tong cong bao nhiu tien
+correct w-drug-active  119 2026-07-13 pred=5096000 gold=5096000(number) det=2025-02-01..2025-02-28 povidon iod | Doanh thu thuốc hoạt chất Povidon iod tháng 2/2025 là bao nhiêu?
+correct w-drug-active  119 2026-07-13 pred=6430800 gold=6430800(number) det=2025-03-01..2025-03-31 ibuprofen | coi gium revenue thuoc hoat chat ibuprofen thang 3/2025 la bnhiu nhi
+correct w-drug-active  119 2026-07-13 pred=812300 gold=812300(number) det=2026-07-01..2026-07-13 loratadin | thuoc co hoat chat loratadin thang nay ban duoc tong cong bao nhieu tien ta
+correct w-drug-active  120 2026-06-12 pred=10351400 gold=10351400(number) det=2025-09-01..2025-09-30 ibuprofen | Thuốc có hoạt chất Ibuprofen tháng 9/2025 bán được tổng cộng bao nhiêu tiền?
+correct w-drug-active  120 2026-06-12 pred=1059100 gold=1059100(number) det=2026-06-01..2026-06-12 cetirizin | tháng này các thuốc có hoạt chất Cetirizin bán được bao nhieeu tiền
+correct w-drug-active  120 2026-06-12 pred=2089900 gold=2089900(number) det=2025-09-01..2025-09-30 loratadin | Thuốc có hoạt chất Loratadin tháng 9/2025 bán được tổng cộng bao nhiêu tiền?
+correct w-drug-active  120 2026-06-12 pred=3274700 gold=3274700(number) det=2025-01-01..2025-01-31 paracetamol phenylephrin cl | Doanh thu thuốc hoạt chất Paracetamol + Phenylephrin + Clorpheniramin tháng 1/2025 là bao nhiêu?
+correct w-drug-active  120 2026-06-12 pred=3431800 gold=3431800(number) det=2026-03-01..2026-03-31 cetirizin | Tháng 3/2026 các thuốc có hoạt chất Cetirizin bán được bao nhiêu tiền nhỉ?
+correct w-drug-active  120 2026-06-12 pred=3668500 gold=3668500(number) det=2025-04-01..2025-04-30 paracetamol phenylephrin cl | Tháng 4/2025 các thuốc có hoạt chất Paracetamol + Phenylephrin + Clorpheniramin bán được bao nhiêu tiền?
+correct w-drug-active  120 2026-06-12 pred=3852000 gold=3852000(number) det=2026-06-01..2026-06-12 povidon iod | tháng này nhà thuốc thu dc bn tiền từ các thuốc có hoạt chất povidon iod
+correct w-drug-active  120 2026-06-12 pred=868700 gold=868700(number) det=2026-06-01..2026-06-12 natri clorid | Tháng này nhà thuốc thu đc bao nhiêu tiền từ các thuốc có hoạt chất Natri clorid?
+correct w-drug-active  121 2026-09-20 pred=1475400 gold=1475400(number) det=2026-09-01..2026-09-20 cetirizin | Tháng này các thuốc có hoạt chất Cetirizin bán được bao nhiêu tiền?
+correct w-drug-active  121 2026-09-20 pred=1694000 gold=1694000(number) det=2026-08-01..2026-08-31 vitamin c | coi gium thuoc co hoat chat Vitamin C thang 8/2026 ban duoc tong cong bao nhieu tien
+correct w-drug-active  121 2026-09-20 pred=2434200 gold=2434200(number) det=2026-09-01..2026-09-20 paracetamol phenylephrin cl | Tháng này nhà thuốc thu được bao nhiêu tiền từ các thuốc có hoạt chất Paracetamol + Phenylephrin + Clorpheniramin?
+correct w-drug-active  121 2026-09-20 pred=2623800 gold=2623800(number) det=2025-06-01..2025-06-30 cetirizin | cho hoi thang 6/2025 nha thuoc thu duoc bn tien tu cac thuoc co hoat chat Cetirizin
+correct w-drug-active  121 2026-09-20 pred=3708700 gold=3708700(number) det=2025-04-01..2025-04-30 paracetamol phenylephrin cl | Thuốc có hoạt chất Paracetamol + Phenylephrin + Clorpheniramin tháng 4/2025 bán đc tổng cộng bao nhiêu tiền?
+correct w-drug-active  121 2026-09-20 pred=8253000 gold=8253000(number) det=2025-10-01..2025-10-31 povidon iod | dthu thuốc hoạt chất Povidon iod tháng 10/2025 là bao nhiêu?
+correct w-drug-active  122 2026-07-17 pred=1730000 gold=1730000(number) det=2025-02-01..2025-02-28 vitamin c | Xem giúp thuốc có hoạt chất Vitamin C tháng 2/2025 bán được tổng cộng bao nhiêu tiền?
+correct w-drug-active  122 2026-07-17 pred=2057400 gold=2057400(number) det=2026-07-01..2026-07-17 cetirizin | Tháng này nhà thuốc thu được bao nhiêu tiền từ các thuốc có hoạt chất Cetirizin?
+correct w-drug-active  122 2026-07-17 pred=2281500 gold=2281500(number) det=2025-10-01..2025-10-31 vitamin c | thuốc có hoạt chất vitamin c tháng 10/2025 bán được tổng cộng bao nhiêu tiền
+correct w-drug-active  122 2026-07-17 pred=2575300 gold=2575300(number) det=2025-01-01..2025-01-31 loratadin | dthu thuốc hoạt chất Loratadin tháng 1/2025 là bao nhiêu?
+correct w-drug-active  122 2026-07-17 pred=2930900 gold=2930900(number) det=2025-05-01..2025-05-31 loratadin | Thuốc có hoạt chất Loratadin tháng 5/2025 bán được tổng cộng bao nhiêu tiền?
+correct w-drug-active  122 2026-07-17 pred=2974800 gold=2974800(number) det=2025-10-01..2025-10-31 natri clorid | Tháng 10/2025 nhà thuốc thu được bao nhiêu tiền từ các thuốc có hoạt chất Natri clorid ạ?
+correct w-drug-active  122 2026-07-17 pred=3091500 gold=3091500(number) det=2025-06-01..2025-06-30 loratadin | Thuốc có hoạt chất Loratadin tháng 6/2025 bán được tổng cộng bao nhiêu tiền?
+correct w-drug-active  122 2026-07-17 pred=3428100 gold=3428100(number) det=2025-05-01..2025-05-31 cetirizin | xem giup doanh thu thuoc hoat chat Cetirizin thang 5/2025 la bn
+correct w-drug-active  122 2026-07-17 pred=4050200 gold=4050200(number) det=2025-11-01..2025-11-30 cetirizin | thang 11/2025 nha thuoc thu duoc bnhiu tien tu cac thuoc co hoat chat Cetirizin
+correct w-drug-active  122 2026-07-17 pred=6600000 gold=6600000(number) det=2026-07-01..2026-07-17 povidon iod | Thuốc có hoạt chất Povidon iod tháng này bán đc tổng cộng bao nhiêu tiền
+correct w-drug-active  122 2026-07-17 pred=7485600 gold=7485600(number) det=2025-10-01..2025-10-31 paracetamol | dthu thuốc hoạt chất Paracetamol tháng 10/2025 là bao nhiêu?
+correct w-drug-active  123 2026-06-28 pred=1023400 gold=1023400(number) det=2025-08-01..2025-08-31 vitamin c | thang 8/2025 cac thuoc co hoat chat Vitamin C ban dc bao nhieu tien
+correct w-drug-active  123 2026-06-28 pred=1235500 gold=1235500(number) det=2026-06-01..2026-06-28 vitamin c | Doanh thu thuốc hoạt chất Vitamin C tháng này là bao nhiêu?
+correct w-drug-active  123 2026-06-28 pred=1636200 gold=1636200(number) det=2026-06-01..2026-06-28 cetirizin | Doanh thu thuốc hoạt chất Cetirizin tháng này là bao nhiêu?
+correct w-drug-active  123 2026-06-28 pred=6720000 gold=6720000(number) det=2025-12-01..2025-12-31 ibuprofen | thuoc co hoat chat ibuprofen thang 12/2025 ban dc tong cong bn tien
+correct w-drug-otc     119 2026-07-13 pred=129523500 gold=129523500(number) det=2026-04-01..2026-04-30 False | xem giúp tổng tiền bán các mặt hàng k kê đơn tháng 4/2026 là nhiêu
+correct w-drug-otc     119 2026-07-13 pred=130289800 gold=130289800(number) det=2026-05-01..2026-05-31 False | tháng 5/2026 dthu hàng hok kê đơn là bn ta
+correct w-drug-otc     119 2026-07-13 pred=137395800 gold=137395800(number) det=2025-06-01..2025-06-30 False | trừ thuốc kê đơn ra, tháng 6/2025 các mặt hàng còn lại bán đc bao nhiêu tiền hả
+correct w-drug-otc     119 2026-07-13 pred=61493400 gold=61493400(number) det=2026-07-01..2026-07-13 False | Tháng này doanh thu hàng không kê đơn là bao nhiêu vậy?
+correct w-drug-otc     120 2026-06-12 pred=124433900 gold=124433900(number) det=2026-06-01..2026-06-12 False | tru thuoc ke don ra, thang nay cac mat hang con lai ban dc bnhiu tien
+correct w-drug-otc     120 2026-06-12 pred=255203400 gold=255203400(number) det=2025-02-01..2025-02-28 False | tháng 2/2025 dthu hàng hông kê đơn là bao nhiêu
+correct w-drug-otc     120 2026-06-12 pred=307821900 gold=307821900(number) det=2025-11-01..2025-11-30 False | cho hoi thang 11/2025 nha thuoc ban hang k ke don dc bao nhieu tien
+correct w-drug-otc     120 2026-06-12 pred=310192800 gold=310192800(number) det=2025-10-01..2025-10-31 False | Cho hỏi tổng tiền bán các mặt hàng không kê đơn tháng 10/2025 là bao nhiêu?
+correct w-drug-otc     122 2026-07-17 pred=238810400 gold=238810400(number) det=2026-02-01..2026-02-28 False | Trừ thuốc kê đơn ra, tháng 2/2026 các mặt hàng còn lại bán được bao nhiêu tiền?
+correct w-drug-otc     122 2026-07-17 pred=240357900 gold=240357900(number) det=2025-07-01..2025-07-31 False | thang 7/2025 doanh thu hang k ke don la bao nhieu
+correct w-drug-otc     123 2026-06-28 pred=224796200 gold=224796200(number) det=2025-01-01..2025-01-31 False | Tháng 1/2025 dthu hàng không kê đơn là bao nhiêu?
+correct w-drug-rx      119 2026-07-13 pred=4278000 gold=4278000(number) det=2025-04-01..2025-04-30 True | thang 4/2025 nha thuoc ban thuoc ke don duoc bnhiu tien nhi
+correct w-drug-rx      120 2026-06-12 pred=11812100 gold=11812100(number) det=2025-07-01..2025-07-31 True | Tháng 7/2025 tiền bán thuốc kê đơn là bao nhiêu?
+correct w-drug-rx      120 2026-06-12 pred=8185900 gold=8185900(number) det=2025-08-01..2025-08-31 True | tháng 8/2025 nhà thuốc bans thuốc kê đơn đc bn tiền nhir
+correct w-drug-rx      120 2026-06-12 pred=9432000 gold=9432000(number) det=2025-03-01..2025-03-31 True | Cho tôi biết dthu thuốc kê đơn tháng 3/2025.
+correct w-drug-rx      123 2026-06-28 pred=5560800 gold=5560800(number) det=2025-11-01..2025-11-30 True | thang 11/2025 nha thuoc ban thuoc ke don dc bao nhieu tien
+correct w-drug-rx      123 2026-06-28 pred=5756000 gold=5756000(number) det=2025-08-01..2025-08-31 True | tháng 8/2025 thu được bao nhiêu tiền từ các thuốc phải kê đơn
+correct w-drug-rx-pct  119 2026-07-13 pred=2.32 gold=2.32(percent) det=2026-01-01..2026-01-31 True | thang 1/2026 thuoc ke don chiem bao nhieu % doanh thu cua nha thuoc
+correct w-drug-rx-pct  119 2026-07-13 pred=2.49 gold=2.49(percent) det=2025-05-01..2025-05-31 True | Trong tổng doanh thu tháng 5/2025, phần của thuốc kê đơn là bao nhiêu phần trăm ạ?
+correct w-drug-rx-pct  119 2026-07-13 pred=2.64 gold=2.64(percent) det=2025-03-01..2025-03-31 True | tháng 3/2025 tiền bán thuốc kê đơn chiếm mấy % tổng doanh thu
+correct w-drug-rx-pct  119 2026-07-13 pred=2.78 gold=2.78(percent) det=2025-09-01..2025-09-30 True | dthu thuoc ke don thang 9/2025 bang bn % tong doanh thu
+correct w-drug-rx-pct  121 2026-09-20 pred=2.27 gold=2.27(percent) det=2025-07-01..2025-07-31 True | trong tổng doanh thu tháng 7/2025, phần của thuốc kê đơn là bao nhiêu phần trăm
+correct w-drug-rx-pct  121 2026-09-20 pred=2.79 gold=2.79(percent) det=2026-09-01..2026-09-20 True | Cho hỏi tháng này thuốc kê đơn chiếm bao nhiêu phần trăm doanh thu của nhà thuốc?
+correct w-drug-rx-pct  121 2026-09-20 pred=2.89 gold=2.89(percent) det=2025-12-01..2025-12-31 True | tháng 12/2025 thuốc kê đơn chiếm bao nhiu % dthu của nhà thuoocs ta
+correct w-drug-rx-pct  121 2026-09-20 pred=2.95 gold=2.95(percent) det=2025-03-01..2025-03-31 True | Tháng 3/2025 tiền bán thuốc kê đơn chiếm mấy % tổng doanh thu?
+correct w-drug-rx-pct  121 2026-09-20 pred=3.66 gold=3.66(percent) det=2025-06-01..2025-06-30 True | thang 6/2025 thuoc ke don chiem bao nhiu % dthu cua nha thuoc ha
+correct w-drug-rx-pct  122 2026-07-17 pred=4.37 gold=4.37(percent) det=2026-07-01..2026-07-17 True | thang nay thuoc ke don chiem bao nhieu phan tram dthu cua nha thuoc
+correct w-drug-rx-pct  123 2026-06-28 pred=3.26 gold=3.26(percent) det=2025-04-01..2025-04-30 True | doanh thu thuoc ke don thang 4/2025 bang bao nhieu % tong doanh thu
+correct w-drug-rx-pct  123 2026-06-28 pred=3.7 gold=3.7(percent) det=2025-09-01..2025-09-30 True | Tháng 9/2025 tiền bán thuốc kê đơn chiếm mấy % tổng dthu?
+correct w-emp-revenue  108 2026-05-29 pred=101404200 gold=101404200(number) det=NV003 2025-12-01..2025-12-31 | nhân viên mã NV003 tháng 12/2025 bán dc tổng cộng bao nhiu tiền nhỉ
+correct w-emp-revenue  108 2026-05-29 pred=78896600 gold=78896600(number) det=NV001 2025-04-01..2025-04-30 | cho hoi dthu cua nhan vien ma NV001 thang 4/2025 la bao nhieu
+correct w-emp-revenue  108 2026-05-29 pred=90577800 gold=90577800(number) det=NV003 2025-09-01..2025-09-30 | check giùm nhân viên mã NV003 tháng 9/2025 bán được tổng cộng bn tiền
+correct w-emp-revenue  108 2026-05-29 pred=93064000 gold=93064000(number) det=NV003 2026-04-01..2026-04-30 | Tháng 4/2026 nhân viên mã NV003 bán được bao nhiêu tiền?
+correct w-emp-revenue  108 2026-05-29 pred=99411700 gold=99411700(number) det=NV002 2025-09-01..2025-09-30 | Nhân viên mã NV002 tháng 9/2025 bán được tổng cộng bao nhiêu tiền nhỉ?
+correct w-emp-revenue  109 2026-08-05 pred=95420600 gold=95420600(number) det=NV002 2025-05-01..2025-05-31 | Tháng 5/2025 nhân viên mã NV002 bán được bao nhiêu tiền?
+correct w-emp-revenue  109 2026-08-05 pred=95549800 gold=95549800(number) det=NV003 2026-01-01..2026-01-31 | Tháng 1/2026 nhân viên mã NV003 bán được bao nhiêu tiền?
+correct w-emp-top      108 2026-05-29 pred="NV001" gold="NV001"(string) det=2025-12-01..2025-12-31 [('NV001', 107140700.0), (' | Nhân viên bán giỏi nhất tháng 12/2025 là ai?
+correct w-emp-top      108 2026-05-29 pred="NV003" gold="NV003"(string) det=2025-07-01..2025-07-31 [('NV003', 95685900.0), ('N | coi giùm nhân viên bán giỏi nhất tháng 7/2025 là ai
+correct w-emp-top      109 2026-08-05 pred="NV002" gold="NV002"(string) det=2025-01-01..2025-01-31 [('NV002', 151589500.0), (' | nhan vien ban gioi nhat thang 1/2025 la ai
+correct w-mtd-growth   103 2025-09-22 pred=6.1 gold=6.1(percent) det=2025-09-01..2025-09-22 vs 2025-08-01..2025-08-22 | So với cùng kỳ tháng trước, dthu từ đầu tháng này đến hết hnay tăng hay giảm bao nhiêu %
+correct w-mtd-growth   103 2025-09-27 pred=0.92 gold=0.92(percent) det=2025-09-01..2025-09-27 vs 2025-08-01..2025-08-27 | So với cùng kỳ tháng trước, dthu từ đầu tháng này đến hết hnay tăng hay giảm bao nhiêu %
+correct w-mtd-growth   103 2025-11-06 pred=9.64 gold=9.64(percent) det=2025-11-01..2025-11-06 vs 2025-10-01..2025-10-06 | Doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu phần trăm so với cùng kỳ tháng trước nhỉ?
+correct w-mtd-growth   103 2025-12-07 pred=0.24 gold=0.24(percent) det=2025-12-01..2025-12-07 vs 2025-11-01..2025-11-07 | So với cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu %?
+correct w-mtd-growth   103 2025-12-12 pred=-0.7 gold=-0.7(percent) det=2025-12-01..2025-12-12 vs 2025-11-01..2025-11-12 | so vs cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết bữa nay tăng hay giảm nhiêu % hả
+correct w-mtd-growth   103 2026-02-20 pred=79.75 gold=79.75(percent) det=2026-02-01..2026-02-20 vs 2026-01-01..2026-01-20 | Doanh thu từ đầu tháng này đến hết hôm nay hơn hay kém cùng kỳ tháng trước bao nhiêu phần trăm?
+correct w-mtd-growth   103 2026-04-22 pred=4.52 gold=4.52(percent) det=2026-04-01..2026-04-22 vs 2026-03-01..2026-03-22 | Từ đầu tháng này đến hết hôm nay, doanh thu hơn hay kém cùng kỳ tháng trước mấy %?
+correct w-mtd-growth   103 2026-05-09 pred=-12.06 gold=-12.06(percent) det=2026-05-01..2026-05-09 vs 2026-04-01..2026-04-09 | tu dau thang nay den het bua nay, dthu hon hay kem cung ky thang truoc may %
+correct w-mtd-growth   103 2026-05-24 pred=-15.1 gold=-15.1(percent) det=2026-05-01..2026-05-24 vs 2026-04-01..2026-04-24 | Từ đầu tháng này đến hết hôm nay, doanh thu thay đổi bao nhiêu % so với cùng kỳ tháng trước?
+correct w-mtd-growth   103 2026-06-18 pred=23.78 gold=23.78(percent) det=2026-06-01..2026-06-18 vs 2026-05-01..2026-05-18 | So với cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu % ạ?
+correct w-mtd-growth   105 2025-05-14 pred=2.06 gold=2.06(percent) det=2025-05-01..2025-05-14 vs 2025-04-01..2025-04-14 | Từ đầu tháng này đến hết hôm nay, dthu thay đổi bao nhiêu % so với cùng kỳ tháng trước?
+correct w-mtd-growth   105 2025-11-03 pred=-4.49 gold=-4.49(percent) det=2025-11-01..2025-11-03 vs 2025-10-01..2025-10-03 | Cho mình hỏi từ đầu tháng này đến hết hôm nay, doanh thu thay đổi bao nhiêu % so với cùng kỳ tháng trước?
+correct w-mtd-growth   105 2025-11-17 pred=-1.76 gold=-1.76(percent) det=2025-11-01..2025-11-17 vs 2025-10-01..2025-10-17 | Xem giúp từ đầu tháng này đến hết hôm nay, doanh thu hơn hay kém cùng kỳ tháng trước mấy %?
+correct w-mtd-growth   105 2026-05-29 pred=2.83 gold=2.83(percent) det=2026-05-01..2026-05-29 vs 2026-04-01..2026-04-29 | dthu tu dau thang nay den het hom nay tang hay giam bao nhieu % so voi cung ky thang roi do
+correct w-mtd-growth   105 2026-06-10 pred=-6.36 gold=-6.36(percent) det=2026-06-01..2026-06-10 vs 2026-05-01..2026-05-10 | tu dau thang nay den het bua nay, dthu thay doi bnhiu % so voi cung ky th truoc
+correct w-mtd-growth   106 2025-08-20 pred=3.69 gold=3.69(percent) det=2025-08-01..2025-08-20 vs 2025-07-01..2025-07-20 | so vs cùng kỳ tháng rồi, dthu từ đầu tháng này đến hết hnay tăng hay giảm bn %
+correct w-mtd-growth   106 2025-12-26 pred=9.43 gold=9.43(percent) det=2025-12-01..2025-12-26 vs 2025-11-01..2025-11-26 | từ đầu tháng này đến hết hôm nay, doanh thu hơn hay kém cùng kỳ tháng trc mấy %
+correct w-mtd-growth   106 2026-08-31 pred=-3.33 gold=-3.33(percent) det=2026-08-01..2026-08-31 vs 2026-07-01..2026-07-31 | xem giup so voi cung ky th truoc, doanh thu tu dau thang nay den het hom nay tang hay giam bn %
+correct w-mtd-growth   109 2025-08-17 pred=8.99 gold=8.99(percent) det=2025-08-01..2025-08-17 vs 2025-07-01..2025-07-17 | So với cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu %?
+correct w-mtd-growth   112 2025-06-08 pred=15.2 gold=15.2(percent) det=2025-06-01..2025-06-08 vs 2025-05-01..2025-05-08 | Doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu phần trăm so với cùng kỳ tháng trước?
+correct w-mtd-growth   112 2025-06-15 pred=3.93 gold=3.93(percent) det=2025-06-01..2025-06-15 vs 2025-05-01..2025-05-15 | dthu từ đầu tháng này đến hết hnay hơn hay kém cùng kỳ tháng trước bao nhiêu phần trăm?
+correct w-mtd-growth   112 2025-08-11 pred=11.56 gold=11.56(percent) det=2025-08-01..2025-08-11 vs 2025-07-01..2025-07-11 | xem giúp dthu từ đầu tháng này đến hết hnay hơn hay kém cùng kỳ tháng rồi bn % vậy
+correct w-mtd-growth   117 2025-04-10 pred=-14.26 gold=-14.26(percent) det=2025-04-01..2025-04-10 vs 2025-03-01..2025-03-10 | so vs cùng kỳ th trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiu % hả
+correct w-mtd-growth   117 2025-06-03 pred=52.86 gold=52.86(percent) det=2025-06-01..2025-06-03 vs 2025-05-01..2025-05-03 | Từ đầu tháng này đến hết hôm nay, doanh thu thay đổi bao nhiêu % so với cùng kỳ tháng trước?
+correct w-mtd-growth   117 2025-07-20 pred=-32.31 gold=-32.31(percent) det=2025-07-01..2025-07-20 vs 2025-06-01..2025-06-20 | dthu tu dau thang nay den het hom nay tang hay giam bn % so voi cung ky thang trc
+correct w-mtd-growth   117 2026-02-21 pred=-16.75 gold=-16.75(percent) det=2026-02-01..2026-02-21 vs 2026-01-01..2026-01-21 | Từ đầu tháng này đến hết hôm nay, doanh thu hơn hay kém cùng kỳ tháng trước mấy % vậy?
+correct w-mtd-growth   117 2026-03-20 pred=14.4 gold=14.4(percent) det=2026-03-01..2026-03-20 vs 2026-02-01..2026-02-20 | doanh thu từ đầu tháng này đến hết bữa nay hơn hay kém cùng kỳ tháng rồi bnhiu %
+correct w-mtd-growth   117 2026-04-23 pred=19.85 gold=19.85(percent) det=2026-04-01..2026-04-23 vs 2026-03-01..2026-03-23 | từ đầu tháng này đến hết hôm nay, doanh thu thay đổi bnhiu % so vs cùng kỳ th trước
+correct w-mtd-growth   117 2026-05-07 pred=13.87 gold=13.87(percent) det=2026-05-01..2026-05-07 vs 2026-04-01..2026-04-07 | Từ đầu tháng này đến hết hnay, doanh thu hơn hay kém cùng kỳ tháng trước mấy %?
+correct w-mtd-growth   118 2025-08-17 pred=0.29 gold=0.29(percent) det=2025-08-01..2025-08-17 vs 2025-07-01..2025-07-17 | từ đầu tháng này đến hết bữa nay, doanh thu thay đổi bao nhiu % so vs cùng kỳ th trước
+correct w-mtd-growth   118 2025-09-16 pred=9.04 gold=9.04(percent) det=2025-09-01..2025-09-16 vs 2025-08-01..2025-08-16 | so vs cùng kỳ th trước, dthu từ đầu tháng này đến hết hôm nay tăng hay giảm bnhiu %
+correct w-mtd-growth   118 2025-10-08 pred=-17.39 gold=-17.39(percent) det=2025-10-01..2025-10-08 vs 2025-09-01..2025-09-08 | e dthu tu dau thang nay den het hnay hon hay kem cung ky thang trc bn phan tram
+correct w-mtd-growth   118 2025-10-22 pred=-23.95 gold=-23.95(percent) det=2025-10-01..2025-10-22 vs 2025-09-01..2025-09-22 | Doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu phần trăm so với cùng kỳ tháng trước?
+correct w-mtd-growth   118 2026-03-13 pred=23.42 gold=23.42(percent) det=2026-03-01..2026-03-13 vs 2026-02-01..2026-02-13 | Doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu phần trăm so với cùng kỳ tháng trước?
+correct w-mtd-growth   118 2026-07-20 pred=-0.37 gold=-0.37(percent) det=2026-07-01..2026-07-20 vs 2026-06-01..2026-06-20 | so vs cùng kỳ th trước, dthu từ đầu tháng này đến hết bữa nay tăng hay giảm bao nhiêu %
+correct w-mtd-growth   118 2026-09-07 pred=-1.42 gold=-1.42(percent) det=2026-09-01..2026-09-07 vs 2026-08-01..2026-08-07 | Từ đầu tháng này đến hết hôm nay, doanh thu hơn hay kém cùng kỳ tháng trước mấy %?
+correct w-mtd-growth   121 2025-07-15 pred=-0.41 gold=-0.41(percent) det=2025-07-01..2025-07-15 vs 2025-06-01..2025-06-15 | ê dthu từ đầu tháng này đến hết bữa nay tăng hay giảm bao nhiêu phần trăm so vs cùng kỳ th trước
+correct w-mtd-growth   121 2025-09-17 pred=-0.4 gold=-0.4(percent) det=2025-09-01..2025-09-17 vs 2025-08-01..2025-08-17 | dthu từ đầu tháng này đến hết hôm nay tăng hay giảm bn phần trăm so với cùng kỳ th trước
+correct w-mtd-growth   121 2025-10-16 pred=19.21 gold=19.21(percent) det=2025-10-01..2025-10-16 vs 2025-09-01..2025-09-16 | tu dau thang nay den het hom nay, doanh thu thay doi bao nhieu % so vs cung ky th truoc
+correct w-mtd-growth   121 2026-06-08 pred=22.11 gold=22.11(percent) det=2026-06-01..2026-06-08 vs 2026-05-01..2026-05-08 | dthu tu dau thang nay den het hnay tang hay giam bn phan tram so voi cung ky thang trc
+correct w-mtd-growth   122 2025-02-14 pred=8.87 gold=8.87(percent) det=2025-02-01..2025-02-14 vs 2025-01-01..2025-01-14 | doanh thu từ đầu tháng này đến hết hnay hơn hay kém cùng kỳ tháng trc nhiêu phần trăm
+correct w-mtd-growth   122 2025-03-09 pred=-3.76 gold=-3.76(percent) det=2025-03-01..2025-03-09 vs 2025-02-01..2025-02-09 | dthu tu dau thang nay den het bua nay tang hay giam bn phan tram so voi cung ky thang trc
+correct w-mtd-growth   122 2025-03-11 pred=-4.66 gold=-4.66(percent) det=2025-03-01..2025-03-11 vs 2025-02-01..2025-02-11 | coi gium so vs cung ky th truoc, dthu tu dau thang nay den het hom nay tang hay giam bnhiu %
+correct w-mtd-growth   122 2025-08-31 pred=-10.35 gold=-10.35(percent) det=2025-08-01..2025-08-31 vs 2025-07-01..2025-07-31 | doanh thu tu dau thang nay den het hom nay tang hay giam bn % so vs cung ky thang roi
+correct w-mtd-growth   122 2025-11-04 pred=-26.54 gold=-26.54(percent) det=2025-11-01..2025-11-04 vs 2025-10-01..2025-10-04 | Doanh thu từ đầu tháng này đến hết hôm nay hơn hay kém cùng kỳ tháng trước bao nhiêu phần trăm?
+correct w-mtd-growth   122 2025-11-27 pred=-2.17 gold=-2.17(percent) det=2025-11-01..2025-11-27 vs 2025-10-01..2025-10-27 | e doanh thu tu dau thang nay den het hom nay hon hay kem cung ky th truoc bn %
+correct w-mtd-growth   122 2026-03-21 pred=-6.77 gold=-6.77(percent) det=2026-03-01..2026-03-21 vs 2026-02-01..2026-02-21 | Doanh thu từ đầu tháng này đến hết hôm nay hơn hay kém cùng kỳ tháng trước bao nhiêu phần trăm?
+correct w-mtd-growth   122 2026-03-31 pred=4.8 gold=4.8(percent) det=2026-03-01..2026-03-31 vs 2026-02-01..2026-02-28 | So với cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu %?
+correct w-mtd-growth   122 2026-04-10 pred=10.86 gold=10.86(percent) det=2026-04-01..2026-04-10 vs 2026-03-01..2026-03-10 | từ đầu tháng này đến hết bữa nay, doanh thu hơn hay kém cùng kỳ tháng trc mấy %
+correct w-mtd-growth   130 2025-03-15 pred=38.88 gold=38.88(percent) det=2025-03-01..2025-03-15 vs 2025-02-01..2025-02-15 | tu dau thang nay den het hnay, dthu hon hay kem cung ky thang trc may %
+correct w-mtd-growth   130 2025-08-03 pred=-18.92 gold=-18.92(percent) det=2025-08-01..2025-08-03 vs 2025-07-01..2025-07-03 | So với cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu %?
+correct w-mtd-growth   130 2025-08-20 pred=-0.8 gold=-0.8(percent) det=2025-08-01..2025-08-20 vs 2025-07-01..2025-07-20 | từ đầu tháng này đến hết bữa nay, dthu hown hay kém cungf kỳ th trước mấy %
+correct w-mtd-growth   130 2025-11-26 pred=-3.22 gold=-3.22(percent) det=2025-11-01..2025-11-26 vs 2025-10-01..2025-10-26 | coi giùm từ đầu tháng này đến hết bữa nay, doanh thu hơn hay kém cùng kỳ tháng rồi mấy %
+correct w-mtd-growth   130 2026-05-19 pred=1.29 gold=1.29(percent) det=2026-05-01..2026-05-19 vs 2026-04-01..2026-04-19 | dthu tu dau thang nay den het hnay hon hay kem cung ky thang truoc bao nhieu phan tram
+correct w-shift-ord    105 2025-08-26 pred=605 gold=605(number) det=sang 2025-08-18..2025-08-24 | e dem so don ban trong ca sang tuan roi
+correct w-shift-ord    105 2026-02-12 pred=555 gold=555(number) det=chieu 2026-02-02..2026-02-08 | tuan roi ca chieu co bnhiu don hang
+correct w-shift-ord    105 2026-04-14 pred=541 gold=541(number) det=chieu 2026-04-06..2026-04-12 | tuan roi ca chieu co bao nhiu bill
+correct w-shift-ord    106 2025-08-25 pred=393 gold=393(number) det=chieu 2025-08-18..2025-08-24 | tuần trc ca chiều có bnhiu bill
+correct w-shift-ord    108 2025-01-21 pred=195 gold=195(number) det=chieu 2025-01-13..2025-01-19 | Ca chiều tuần trước có tổng cộng bao nhiêu đơn?
+correct w-shift-ord    109 2026-08-05 pred=638 gold=638(number) det=sang 2025-09-01..2025-09-30 | Đếm số đơn bán trong ca sáng tháng 9/2025.
+correct w-shift-ord    109 2026-08-05 pred=920 gold=920(number) det=chieu 2025-10-01..2025-10-31 | Ca chiều tháng 10/2025 có tổng cộng bao nhiêu đơn?
+correct w-shift-ord    117 2025-08-16 pred=137 gold=137(number) det=sang 2025-08-04..2025-08-10 | tuan roi ca sang ban duoc may don
+correct w-shift-ord    119 2026-07-13 pred=1072 gold=1072(number) det=chieu 2025-08-01..2025-08-31 | Giúp mình đếm số đơn bán trong ca chiều tháng 8/2025.
+correct w-shift-ord    120 2026-05-23 pred=268 gold=268(number) det=sang 2026-05-11..2026-05-17 | Cho mình hỏi tuần trước ca sáng có bao nhiêu đơn hàng?
+correct w-shift-ord    120 2026-06-12 pred=1183 gold=1183(number) det=sang 2025-11-01..2025-11-30 | tháng 11/2025 ca sáng bán được mấy đơn
+correct w-shift-ord    123 2025-06-23 pred=256 gold=256(number) det=chieu 2025-06-16..2025-06-22 | Tuần trước ca chiều bán được mấy đơn?
+correct w-shift-ord    128 2025-11-21 pred=215 gold=215(number) det=chieu 2025-11-10..2025-11-16 | Tuần trước ca chiều bán được mấy đơn?
+correct w-shift-ord    128 2026-09-07 pred=590 gold=590(number) det=sang 2025-08-01..2025-08-31 | đếm số đơn bán trong ca sáng tháng 8/2025
+correct w-shift-pct-ord 105 2026-06-24 pred=-20.72 gold=-20.72(percent) det=2025-12-01..2025-12-31 {'sang': (210845600.0, 2929 | Cho hỏi tháng 12/2025, số đơn ca chiều tăng hay giảm bao nhiêu % so với ca sáng?
+correct w-shift-pct-ord 106 2026-09-14 pred=-18.52 gold=-18.52(percent) det=2025-09-01..2025-09-30 {'sang': (149109500.0, 2117 | Tháng 9/2025 số đơn ca chiều chênh ca sáng bao nhiêu phần trăm?
+correct w-shift-pct-ord 106 2026-09-14 pred=-22.51 gold=-22.51(percent) det=2026-02-01..2026-02-28 {'sang': (110969500.0, 1595 | Xem giúp tháng 2/2026 ca chiều so với ca sáng thì số đơn chênh bao nhiêu %?
+correct w-shift-pct-ord 109 2026-04-02 pred=31.39 gold=31.39(percent) det=2026-03-23..2026-03-29 {'sang': (22514100.0, 137), | Tuần trước số đơn ca chiều chênh ca sáng bao nhiêu phần trăm?
+correct w-shift-pct-ord 117 2025-10-19 pred=-55.17 gold=-55.17(percent) det=2025-10-06..2025-10-12 {'sang': (176798200.0, 145) | xem giúp tuần rồi, số ddown ca chiều tăng hay giảm bao nhiu % so vs ca sáng
+correct w-shift-pct-ord 120 2026-06-12 pred=35.79 gold=35.79(percent) det=2025-05-01..2025-05-31 {'sang': (129082200.0, 1126 | trong thangs 5/2025, số đơn ca chiều hơn hay kém ca sáng bao nhiêu % vậy
+correct w-shift-pct-ord 120 2026-06-12 pred=47.54 gold=47.54(percent) det=2025-04-01..2025-04-30 {'sang': (117217600.0, 1016 | So với ca sáng, số đơn ca chiều tháng 4/2025 chênh bao nhiêu %?
+correct w-shift-pct-ord 128 2025-12-24 pred=42.86 gold=42.86(percent) det=2025-12-15..2025-12-21 {'sang': (62453000.0, 147), | Cho mình hỏi tuần trước số đơn ca chiều chênh ca sáng bao nhiêu phần trăm?
+correct w-shift-pct-ord 128 2026-06-09 pred=52.78 gold=52.78(percent) det=2026-06-01..2026-06-07 {'sang': (67958900.0, 144), | tuần rồi số đơn ca chiều chênh ca sáng bao nhiêu % đó
+correct w-shift-pct-rev 105 2025-09-06 pred=-16.12 gold=-16.12(percent) det=2025-08-25..2025-08-31 {'sang': (44649000.0, 632), | tuan truoc, dthu ca chieu tang hay giam bao nhiu % so vs ca sang
+correct w-shift-pct-rev 105 2026-03-12 pred=-16.41 gold=-16.41(percent) det=2026-03-02..2026-03-08 {'sang': (47858000.0, 666), | Tuần trước ca chiều so với ca sáng thì doanh thu chênh bao nhiêu %?
+correct w-shift-pct-rev 105 2026-06-24 pred=-20.88 gold=-20.88(percent) det=2025-12-01..2025-12-31 {'sang': (210845600.0, 2929 | Xem giúp tháng 12/2025, doanh thu ca chiều tăng hay giảm bao nhiêu % so với ca sáng?
+correct w-shift-pct-rev 106 2025-10-09 pred=-24.9 gold=-24.9(percent) det=2025-09-29..2025-10-05 {'sang': (39694500.0, 538), | ee tuần rồi dthu ca chiều chênh ca sangs nhiêu %
+correct w-shift-pct-rev 108 2025-05-22 pred=40.45 gold=40.45(percent) det=2025-05-12..2025-05-18 {'sang': (22360200.0, 137), | Tuần trước ca chiều so với ca sáng thì dthu chênh bao nhiêu %
+correct w-shift-pct-rev 108 2026-02-28 pred=30.79 gold=30.79(percent) det=2026-02-16..2026-02-22 {'sang': (64370600.0, 355), | Trong tuần trước, dthu ca chiều hơn hay kém ca sáng bao nhiêu phần trăm?
+correct w-shift-pct-rev 108 2026-05-18 pred=-5.36 gold=-5.36(percent) det=2026-05-11..2026-05-17 {'sang': (32161900.0, 194), | Cho mình hỏi tuần trước ca chiều so với ca sáng thì doanh thu chênh bao nhiêu %?
+correct w-shift-pct-rev 108 2026-05-29 pred=25.32 gold=25.32(percent) det=2025-08-01..2025-08-31 {'sang': (124430800.0, 738) | Tháng 8/2025, doanh thu ca chiều tăng hay giảm bao nhiêu % so với ca sáng vậy?
+correct w-shift-pct-rev 109 2026-08-05 pred=25.55 gold=25.55(percent) det=2025-05-01..2025-05-31 {'sang': (122356000.0, 718) | Trong tháng 5/2025, doanh thu ca chiều hơn hay kém ca sáng bao nhiêu phần trăm vậy?
+correct w-shift-pct-rev 117 2025-05-21 pred=-51.21 gold=-51.21(percent) det=2025-05-12..2025-05-18 {'sang': (163011000.0, 153) | coi gium tuan trc, doanh thu ca chieu tang hay giam bnhiu % so vs ca sang
+correct w-shift-pct-rev 117 2026-05-20 pred=-55.92 gold=-55.92(percent) det=2025-02-01..2025-02-28 {'sang': (622979900.0, 475) | Tháng 2/2025 dthu ca chiều chênh ca sáng bao nhiêu phần trăm
+correct w-shift-pct-rev 119 2026-07-13 pred=41.41 gold=41.41(percent) det=2026-04-01..2026-04-30 {'sang': (55581300.0, 714), | so vs ca sangs, doanh thu ca chiều tháng 4/2026 chênh bao nhiu % nhỉ
+correct w-shift-pct-rev 119 2026-07-13 pred=42.14 gold=42.14(percent) det=2026-01-01..2026-01-31 {'sang': (53045600.0, 717), | thang 1/2026 ca chieu so vs ca sang thi dthu chenh bao nhieu %
+correct w-shift-pct-rev 120 2025-05-20 pred=62.25 gold=62.25(percent) det=2025-05-12..2025-05-18 {'sang': (22275800.0, 237), | ê tuần trước dthu ca chiều chênh ca sáng bn phần trăm z
+correct w-shift-pct-rev 128 2025-07-11 pred=87.86 gold=87.86(percent) det=2025-06-30..2025-07-06 {'sang': (57160000.0, 113), | Cho mình hỏi so với ca sáng, doanh thu ca chiều tuần trước chênh bao nhiêu %?
+correct w-shift-rev    105 2026-04-05 pred=39265200 gold=39265200(number) det=chieu 2026-03-23..2026-03-29 | ca chieu tuan roi dthu duoc bao nhieu
+correct w-shift-rev    105 2026-06-24 pred=156698000 gold=156698000(number) det=chieu 2025-03-01..2025-03-31 | Tháng 3/2025 riêng ca chiều bán được tổng cộng bao nhiêu tiền?
+correct w-shift-rev    105 2026-06-24 pred=175175700 gold=175175700(number) det=chieu 2025-10-01..2025-10-31 | Tháng 10/2025 riêng ca chiều bán được tổng cộng bao nhiêu tiền?
+correct w-shift-rev    105 2026-06-24 pred=176282700 gold=176282700(number) det=chieu 2026-04-01..2026-04-30 | Tháng 4/2026 ca chiều bán được bao nhiêu tiền?
+correct w-shift-rev    105 2026-06-24 pred=204125100 gold=204125100(number) det=sang 2025-10-01..2025-10-31 | Tháng 10/2025 ca sáng bán được bao nhiêu tiền vậy?
+correct w-shift-rev    105 2026-06-24 pred=210845600 gold=210845600(number) det=sang 2025-12-01..2025-12-31 | Ca sáng tháng 12/2025 doanh thu được bao nhiêu?
+correct w-shift-rev    105 2026-06-24 pred=227610900 gold=227610900(number) det=sang 2026-05-01..2026-05-31 | Cho mình hỏi tháng 5/2026 riêng ca sáng bán được tổng cộng bao nhiêu tiền?
+correct w-shift-rev    106 2025-09-24 pred=27437500 gold=27437500(number) det=chieu 2025-09-15..2025-09-21 | Tuần trước riêng ca chiều bán được tổng cộng bao nhiêu tiền?
+correct w-shift-rev    106 2026-07-28 pred=37902000 gold=37902000(number) det=sang 2026-07-20..2026-07-26 | Tuần trước riêng ca sáng bán được tổng cộng bao nhiêu tiền?
+correct w-shift-rev    106 2026-09-14 pred=125457000 gold=125457000(number) det=chieu 2025-08-01..2025-08-31 | ca chieu thang 8/2025 doanh thu duoc bnhiu
+correct w-shift-rev    106 2026-09-14 pred=139965000 gold=139965000(number) det=chieu 2026-08-01..2026-08-31 | Cho hỏi tháng 8/2026 ca chiều bán được bao nhiêu tiền?
+correct w-shift-rev    108 2025-09-05 pred=25921800 gold=25921800(number) det=sang 2025-08-25..2025-08-31 | Tuần trước riêng ca sáng bán được tổng cộng bao nhiêu tiền?
+correct w-shift-rev    108 2025-09-28 pred=24851400 gold=24851400(number) det=sang 2025-09-15..2025-09-21 | Tổng tiền bán hàng của ca sáng tuần trước là bao nhiêu?
+correct w-shift-rev    108 2025-10-29 pred=31848600 gold=31848600(number) det=chieu 2025-10-20..2025-10-26 | dthu ca chieu tuan truoc la bao nhieu
+correct w-shift-rev    108 2026-05-16 pred=33898600 gold=33898600(number) det=chieu 2026-05-04..2026-05-10 | check gium doanh thu ca chieu tuan trc la bao nhiu
+correct w-shift-rev    108 2026-05-29 pred=104965300 gold=104965300(number) det=sang 2025-03-01..2025-03-31 | ca sang thang 3/2025 revenue duoc bao nhieu
+correct w-shift-rev    109 2025-01-28 pred=53831500 gold=53831500(number) det=sang 2025-01-20..2025-01-26 | Tổng tiền bán hàng của ca sáng tuần trước là bao nhiêu?
+correct w-shift-rev    109 2025-12-09 pred=32063600 gold=32063600(number) det=chieu 2025-12-01..2025-12-07 | Tuần trước riêng ca chiều bán được tổng cộng bao nhiêu tiền nhỉ?
+correct w-shift-rev    109 2026-08-05 pred=114807200 gold=114807200(number) det=sang 2026-05-01..2026-05-31 | Tháng 5/2026 riêng ca sáng bán được tổng cộng bao nhiêu tiền vậy?
+correct w-shift-rev    109 2026-08-05 pred=117243400 gold=117243400(number) det=sang 2025-12-01..2025-12-31 | dthu ca sáng tháng 12/2025 là bao nhiêu?
+correct w-shift-rev    117 2026-04-28 pred=78713200 gold=78713200(number) det=chieu 2026-04-20..2026-04-26 | check giùm tuần rồi ca chiều bán dc nhiêu tiền
+correct w-shift-rev    117 2026-05-20 pred=833310100 gold=833310100(number) det=sang 2025-05-01..2025-05-31 | Ca sáng tháng 5/2025 doanh thu được bao nhiêu vậy?
+correct w-shift-rev    119 2025-07-30 pred=16144700 gold=16144700(number) det=chieu 2025-07-21..2025-07-27 | Tuần trước riêng ca chiều bán đc tổng cộng bao nhiêu tiền?
+correct w-shift-rev    119 2026-07-13 pred=72603400 gold=72603400(number) det=chieu 2025-11-01..2025-11-30 | tháng 11/2025 ca chiều bán dc bnhiu tiền
+correct w-shift-rev    119 2026-07-13 pred=75399500 gold=75399500(number) det=chieu 2026-01-01..2026-01-31 | ca chieu thang 1/2026 dthu duoc bao nhieu ta
+correct w-shift-rev    119 2026-07-13 pred=83569100 gold=83569100(number) det=chieu 2026-05-01..2026-05-31 | ca chieu thang 5/2026 doanh thu duoc bnhiu
+correct w-shift-rev    119 2026-07-13 pred=88766800 gold=88766800(number) det=chieu 2025-09-01..2025-09-30 | dthu ca chieu thang 9/2025 la bn
+correct w-shift-rev    120 2026-06-12 pred=136749900 gold=136749900(number) det=sang 2025-12-01..2025-12-31 | Tháng 12/2025 riêng ca sáng bán được tổng cộng bao nhiêu tiền?
+correct w-shift-rev    120 2026-06-12 pred=186720900 gold=186720900(number) det=chieu 2025-08-01..2025-08-31 | thang 8/2025 ca chieu ban dc bao nhiu tien
+correct w-shift-rev    120 2026-06-12 pred=197610700 gold=197610700(number) det=chieu 2026-05-01..2026-05-31 | tháng 5/2026 riêng ca chiều bán được toongr coongj bao nhiêu tiền
+correct w-shift-rev    123 2026-06-28 pred=82768500 gold=82768500(number) det=sang 2026-05-01..2026-05-31 | Tổng tiền bán hàng của ca sáng tháng 5/2026 là bao nhiêu?
+correct w-shift-rev    128 2025-06-20 pred=109181000 gold=109181000(number) det=chieu 2025-06-09..2025-06-15 | Cho hỏi tuần trước riêng ca chiều bán được tổng cộng bao nhiêu tiền?
+correct w-shift-rev    128 2026-06-18 pred=112133300 gold=112133300(number) det=chieu 2026-06-08..2026-06-14 | Ca chiều tuần trước doanh thu được bao nhiêu?
+correct w-shift-rev    128 2026-09-07 pred=335837200 gold=335837200(number) det=sang 2026-05-01..2026-05-31 | dthu ca sáng tháng 5/2026 là bao nhiêu?
+correct w-shift-rev    128 2026-09-07 pred=343749000 gold=343749000(number) det=sang 2025-09-01..2025-09-30 | Tháng 9/2025 riêng ca sáng bán được tổng cộng bao nhiêu tiền?
+correct w-shift-rev    128 2026-09-07 pred=497099000 gold=497099000(number) det=chieu 2025-12-01..2025-12-31 | dthu ca chiều thangs 12/2025 laf nhiêu
+correct w-shift-rev    128 2026-09-07 pred=526389600 gold=526389600(number) det=chieu 2026-07-01..2026-07-31 | dthu ca chiều tháng 7/2026 là bao nhiêu?
+wrong   w-drug-active  121 2026-09-20 pred=3574600 gold=3625600(number) det=2025-04-01..2025-04-30 paracetamol | Tháng 4/2025 các thuốc có hoạt chất Paracetamol bán được bao nhiêu tiền?
+wrong   w-drug-otc     121 2026-09-20 pred=178810600 gold=179238000(number) det=2026-09-01..2026-09-20 False | Tháng này nhà thuốc bán hàng không kê đơn đc bao nhiêu tiền
+wrong   w-drug-otc     121 2026-09-20 pred=241994300 gold=242427700(number) det=2026-02-01..2026-02-28 False | thang 2/2026 dthu hang hok ke don la bn do
+wrong   w-drug-otc     121 2026-09-20 pred=251343400 gold=252133800(number) det=2026-03-01..2026-03-31 False | thang 3/2026 ban hang khong can don bac si duoc bao nhieu tien z
+wrong   w-drug-otc     121 2026-09-20 pred=268004300 gold=269053100(number) det=2026-08-01..2026-08-31 False | Trừ thuốc kê đơn ra, tháng 8/2026 các mặt hàng còn lại bán được bao nhiêu tiền?
+wrong   w-drug-rx      121 2026-09-20 pred=6754900 gold=6758400(number) det=2025-09-01..2025-09-30 True | Cho hỏi tháng 9/2025 thu được bao nhiêu tiền từ các thuốc phải kê đơn?
+wrong   w-drug-rx      122 2026-07-17 pred=8923600 gold=8954800(number) det=2025-05-01..2025-05-31 True | Tháng 5/2025 thu được bao nhiêu tiền từ các thuốc phải kê đơn?
+wrong   w-drug-rx-pct  122 2026-07-17 pred=4.74 gold=4.76(percent) det=2025-02-01..2025-02-28 True | Trong tổng dthu tháng 2/2025, phần của thuốc kê đơn là bao nhiêu phần trăm
+wrong   w-drug-rx-pct  122 2026-07-17 pred=5.36 gold=5.45(percent) det=2025-10-01..2025-10-31 True | tháng 10/2025 tiền bán thuốc kê đơn chiếm mấy % tổng doanh thu hả

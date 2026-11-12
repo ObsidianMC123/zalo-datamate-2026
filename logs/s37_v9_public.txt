@@ -1,0 +1,82 @@
+w-avg-order      {'public': 3}
+w-drug-active    {'public': 4}
+w-drug-otc       {'public': 3}
+w-drug-rx        {'public': 4}
+w-drug-rx-pct    {'public': 4}
+w-emp-revenue    {'public': 8}
+w-emp-top        {'public': 1}
+w-mtd-growth     {'public': 14}
+w-shift-ord      {'public': 3}
+w-shift-pct-ord  {'public': 6}
+w-shift-pct-rev  {'public': 5}
+w-shift-rev      {'public': 4}
+w-unanswerable   {'public': 8}
+TOTAL {'public': 67}
+public  w-avg-order    001 2026-05-19 pred=166285 gold=null(None) det=2026-05-11..2026-05-17 n=412 | Tuần rồi doanh thu trung bình một đơn là bao nhiêu vậy?
+public  w-avg-order    005 2025-03-04 pred=99192 gold=null(None) det=2025-02-24..2025-03-02 n=608 | Tuần rồi mỗi đơn trung bình mang về bnhiu dthu z?
+public  w-avg-order    006 2026-03-03 pred=102978 gold=null(None) det=2026-02-23..2026-03-01 n=563 | Dthu bq mỗi đơn tuần trc là bnhiu?
+public  w-drug-active  005 2026-05-10 pred=1461800 gold=null(None) det=2026-05-01..2026-05-10 paracetamol phenylephrin cl | Doanh thu thuốc hoạt chất Paracetamol + Phenylephrin + Clorpheniramin tháng này là bao nhiêu?
+public  w-drug-active  005 2026-05-10 pred=702100 gold=null(None) det=2026-05-01..2026-05-10 vitamin c | Tháng này các thuốc có hoạt chất Vitamin C bán được bnhiu tiền?
+public  w-drug-active  005 2026-05-10 pred=7255000 gold=null(None) det=2025-07-01..2025-07-31 povidon iod | Dthu các thuốc có hoạt chất Povidon iod tháng 7/25 bnhiu?
+public  w-drug-active  006 2026-08-08 pred=2036700 gold=null(None) det=2025-11-01..2025-11-30 loratadin | Tháng 11/25 thuốc có hoạt chất Loratadin bán được bnhiu tiền?
+public  w-drug-otc     005 2026-05-10 pred=264831100 gold=null(None) det=2025-06-01..2025-06-30 False | Th6/2025 hàng ko kê đơn bán đc bnhiu tiền ha?
+public  w-drug-otc     005 2026-05-10 pred=267653200 gold=null(None) det=2026-04-01..2026-04-30 False | 4/2026 tiệm bán hàng ko kê đơn được nhiêu tiền z?
+public  w-drug-otc     005 2026-05-10 pred=291328400 gold=null(None) det=2026-01-01..2026-01-31 False | Tháng 1/2026 tiền bán hàng không cần đơn bác sĩ được mấy đồng?
+public  w-drug-rx      005 2026-05-10 pred=7260700 gold=null(None) det=2025-06-01..2025-06-30 True | T6/2025 thuoc ke don ban duoc bao nhieu tien?
+public  w-drug-rx      005 2026-05-10 pred=7504200 gold=null(None) det=2025-11-01..2025-11-30 True | Tiền bán thuốc kê đơn th11/2025 là bnhiu?
+public  w-drug-rx      006 2026-08-08 pred=6952700 gold=null(None) det=2025-12-01..2025-12-31 True | Dthu thuốc kê đơn tháng 12 năm 2025 là bnhui?
+public  w-drug-rx      006 2026-08-08 pred=7409700 gold=null(None) det=2025-06-01..2025-06-30 True | 6/2025 thuốc kê đơn đem về bao nhiêu doanh thu?
+public  w-drug-rx-pct  005 2026-05-10 pred=2.43 gold=null(None) det=2025-07-01..2025-07-31 True | Tháng 7/2025 thuốc kê đơn chiếm bao nhiêu phần trăm doanh thu của nhà thuốc?
+public  w-drug-rx-pct  005 2026-05-10 pred=2.65 gold=null(None) det=2026-05-01..2026-05-10 True | thang nay thuoc ke don chiem bn % dthu kua shop mik
+public  w-drug-rx-pct  005 2026-05-10 pred=3.28 gold=null(None) det=2025-05-01..2025-05-31 True | Th5/2025 thuốc kê đơn chiếm bao nhiêu % tổng dthu?
+public  w-drug-rx-pct  006 2026-08-08 pred=3.02 gold=null(None) det=2026-08-01..2026-08-08 True | Thuốc kê đơn tháng ni, mấy % tổng doanh thu?
+public  w-emp-revenue  003 2026-08-21 pred=37010300 gold=null(None) det=NV004 2026-08-01..2026-08-21 | Doanh thu của nhân viên mã NV004 tháng này là bao nhiêu?
+public  w-emp-revenue  003 2026-08-21 pred=43662000 gold=null(None) det=NV001 2026-08-01..2026-08-21 | Nhân viên mã NV001 tháng này bán được tổng cộng bao nhiêu tiền?
+public  w-emp-revenue  003 2026-08-21 pred=53083800 gold=null(None) det=NV005 2026-03-01..2026-03-31 | Doanh thu của nhân viên mã NV005 tháng 3/2026 là bao nhiêu?
+public  w-emp-revenue  007 2026-09-19 pred=136837500 gold=null(None) det=NV001 2026-02-01..2026-02-28 | Th2/2026 nhân viên mã NV001 bán tổng cộng nhiêu tiền?
+public  w-emp-revenue  007 2026-09-19 pred=158517500 gold=null(None) det=NV004 2026-03-01..2026-03-31 | Dthu nhân viên mã NV004 th3/2026, bnhiu?
+public  w-emp-revenue  007 2026-09-19 pred=172224000 gold=null(None) det=NV005 2026-06-01..2026-06-30 | Nhân viên mã NV005 tháng 6/2026, tiền bán được nhiêu z?
+public  w-emp-revenue  008 2026-07-22 pred=217711900 gold=null(None) det=NV002 2025-08-01..2025-08-31 | Tiền bán hàng của nhân viên mã NV002 trong tháng 8 năm 2025 là bao nhiêu vậy?
+public  w-emp-revenue  008 2026-07-22 pred=265178000 gold=null(None) det=NV005 2026-05-01..2026-05-31 | 05/2026 nhan vien NV005 ban dc bnhiu tien?
+public  w-emp-top      008 2026-07-22 pred="NV005" gold=null(None) det=2025-11-01..2025-11-30 [('NV005', 260011900.0), (' | trog th11/2025 nv nào bán đc dthu cao nhứt nhỉ
+public  w-mtd-growth   001 2026-06-13 pred=-3.27 gold=null(None) det=2026-06-01..2026-06-13 vs 2026-05-01..2026-05-13 | Từ đầu tháng này đến hết hôm nay, doanh thu hơn hay kém cùng kỳ tháng rồi mấy %?
+public  w-mtd-growth   003 2025-08-08 pred=-5.61 gold=null(None) det=2025-08-01..2025-08-08 vs 2025-07-01..2025-07-08 | xem jup mik, dthu shop mk tu mung 1 toi het hom nay so vs cung ky thang trc cao hay thap hon bnhiu %
+public  w-mtd-growth   003 2025-12-09 pred=-7.74 gold=null(None) det=2025-12-01..2025-12-09 vs 2025-11-01..2025-11-09 | Từ đầu tháng này đến hết hôm nay, doanh thu thay đổi bao nhiêu % so với cùng kỳ tháng trước?
+public  w-mtd-growth   003 2025-12-19 pred=-1.04 gold=null(None) det=2025-12-01..2025-12-19 vs 2025-11-01..2025-11-19 | Từ đầu tháng này tới hết hôm nay, tiền bán so cùng kỳ tháng trước lên hay xuống mấy % z?
+public  w-mtd-growth   004 2025-08-14 pred=-8.31 gold=null(None) det=2025-08-01..2025-08-14 vs 2025-07-01..2025-07-14 | Doanh thu tu dau thang den het hom nay so voi cung ky thang truoc chenh bao nhieu phan tram, tang hay giam?
+public  w-mtd-growth   004 2025-10-29 pred=-5.38 gold=null(None) det=2025-10-01..2025-10-29 vs 2025-09-01..2025-09-29 | Dthu thang nay tinh toi hom nay so cung ky thang truoc hon kem may % z?
+public  w-mtd-growth   005 2025-03-18 pred=-2.94 gold=null(None) det=2025-03-01..2025-03-18 vs 2025-02-01..2025-02-18 | Từ đầu tháng này tới hết hnay, dthu cao hay thấp hơn cùng kỳ tháng trước mấy %?
+public  w-mtd-growth   008 2025-03-17 pred=23.76 gold=null(None) det=2025-03-01..2025-03-17 vs 2025-02-01..2025-02-17 | Doanh thu thang nay tinh den hom nay so voi cung ky thang truoc thi tang giam bao nhieu %?
+public  w-mtd-growth   008 2025-04-16 pred=-4.97 gold=null(None) det=2025-04-01..2025-04-16 vs 2025-03-01..2025-03-16 | Từ đầu tháng này tới hết hôm nay, doanh thu của quán hơn hay kém cùng kỳ tháng rồi mấy phần trăm?
+public  w-mtd-growth   008 2026-02-25 pred=-33.15 gold=null(None) det=2026-02-01..2026-02-25 vs 2026-01-01..2026-01-25 | Cho em hỏi doanh thu từ mùng 1 tháng này đến hết hôm nay so với cùng kỳ tháng trước tăng hay giảm bao nhiêu phần trăm ạ?
+public  w-mtd-growth   013 2025-11-23 pred=-0.06 gold=null(None) det=2025-11-01..2025-11-23 vs 2025-10-01..2025-10-23 | Doanh thu từ đầu tháng này đến hết hôm nay hơn hay kém cùng kỳ tháng trước bao nhiêu phần trăm?
+public  w-mtd-growth   013 2026-05-23 pred=4.27 gold=null(None) det=2026-05-01..2026-05-23 vs 2026-04-01..2026-04-23 | Tu dau thang nay toi het hom nay doanh thu tang hay giam bao nhieu % so voi cung ky thang truoc?
+public  w-mtd-growth   013 2026-06-30 pred=-8.24 gold=null(None) det=2026-06-01..2026-06-30 vs 2026-05-01..2026-05-30 | Tháng này tới hôm nay, doanh thu so với cùng kỳ tháng trước thay đổi bao nhiêu phần trăm?
+public  w-mtd-growth   014 2025-11-08 pred=-16.52 gold=null(None) det=2025-11-01..2025-11-08 vs 2025-10-01..2025-10-08 | So với cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu %?
+public  w-shift-ord    003 2026-08-21 pred=2141 gold=null(None) det=sang 2026-07-01..2026-07-31 | Th7/2026 ca sáng có tổng cộng mấy đơn?
+public  w-shift-ord    004 2026-06-10 pred=169 gold=null(None) det=chieu 2025-02-01..2025-02-28 | 02/2025 ca chieu len duoc bao nhieu don?
+public  w-shift-ord    007 2026-02-22 pred=116 gold=null(None) det=chieu 2026-02-09..2026-02-15 | tuần trc ca chiều dduowcj mí đơn tổg cộg zị ha
+public  w-shift-pct-ord 003 2026-08-21 pred=-19.73 gold=null(None) det=2026-01-01..2026-01-31 {'sang': (146646500.0, 2032 | Th1/2026 so don ca chieu cao hay thap hon ca sang bao nhieu %?
+public  w-shift-pct-ord 004 2025-02-11 pred=-86.79 gold=null(None) det=2025-02-03..2025-02-09 {'sang': (175823900.0, 106) | Tuan truoc so don ca chieu hon hay kem ca sang bnhiu %?
+public  w-shift-pct-ord 004 2025-05-18 pred=-53.1 gold=null(None) det=2025-05-05..2025-05-11 {'sang': (226392900.0, 145) | tuần trước số đơn ca chiều cao hay thấp hơn ca sáng bao nhiêu phần trăm?
+public  w-shift-pct-ord 007 2026-09-19 pred=48.92 gold=null(None) det=2026-06-01..2026-06-30 {'sang': (345866000.0, 601) | T6/2026 số đơn ca chiều chênh ca sáng bnhiu %?
+public  w-shift-pct-ord 008 2026-07-22 pred=46.28 gold=null(None) det=2025-04-01..2025-04-30 {'sang': (425360200.0, 793) | Số đh ca chiều th4/2025 nhiều hay ít hơn ca sáng mấy %?
+public  w-shift-pct-ord 008 2026-07-22 pred=57.7 gold=null(None) det=2025-10-01..2025-10-31 {'sang': (450008600.0, 844) | T10/2025 số đơn ca chiều chênh so với ca sáng mấy phần trăm vậy?
+public  w-shift-pct-rev 004 2026-06-10 pred=-51.33 gold=null(None) det=2026-01-01..2026-01-31 {'sang': (717368300.0, 563) | Tháng 1 năm 2026 dthu ca chiều so với ca sáng chênh bao nhiêu %?
+public  w-shift-pct-rev 006 2026-08-08 pred=36.68 gold=null(None) det=2026-06-01..2026-06-30 {'sang': (111784800.0, 961) | Th6/2026 dthu ca chiều so ca sáng chênh bnhiu %?
+public  w-shift-pct-rev 007 2026-08-30 pred=-1.58 gold=null(None) det=2026-08-17..2026-08-23 {'sang': (79179500.0, 158), | cko mik bít xíu, tuan trc dthu ca chieu cao hay thap hon ca sang bnhiu %
+public  w-shift-pct-rev 008 2025-09-29 pred=61.07 gold=null(None) det=2025-09-22..2025-09-28 {'sang': (99039500.0, 191), | Tuan truoc dthu ca chieu hon ca sang bnhiu % nhi?
+public  w-shift-pct-rev 008 2026-07-22 pred=48.09 gold=null(None) det=2025-05-01..2025-05-31 {'sang': (434858000.0, 797) | 5/2025 dthu ca chieu chenh ca sang may %?
+public  w-shift-rev    003 2026-08-21 pred=129564000 gold=null(None) det=sang 2025-03-01..2025-03-31 | Dthu ca sáng tháng 3 năm 2025 đc bnhiu z?
+public  w-shift-rev    003 2026-08-21 pred=97689000 gold=null(None) det=chieu 2025-04-01..2025-04-30 | Th4/2025 rieng ca chieu ban duoc tong bao nhieu tien vay?
+public  w-shift-rev    004 2026-06-10 pred=946996800 gold=null(None) det=sang 2025-05-01..2025-05-31 | Rieng ca sang th 5/25 ban duoc tong cong bao nhieu tien?
+public  w-shift-rev    007 2025-10-25 pred=72476500 gold=null(None) det=sang 2025-10-13..2025-10-19 | Tuần trước ca sáng bán được bao nhiêu tiền?
+public  w-unanswerable 001 2026-07-08 pred=null gold=null(None) det=subjective | Mặt hàng có chất lượng tốt nhất tháng 10/2025 là gì?
+public  w-unanswerable 003 2026-08-21 pred=null gold=null(None) det=subjective | Khách trung thực nhất tháng 10/2025 là ai?
+public  w-unanswerable 006 2026-08-08 pred=null gold=null(None) det=subjective | Xem giúp mình tháng 11/2025, nhà cung cấp uy tín của cửa hàng là ai?
+public  w-unanswerable 007 2026-09-19 pred=null gold=null(None) det=subjective | Trong tháng 11/2025, sản phẩm nào ngon nhất?
+public  w-unanswerable 008 2026-07-22 pred=null gold=null(None) det=subjective | Quán mình bạn nhân viên nào phục vụ khách thân thiện nhất nhỉ?
+public  w-unanswerable 008 2026-07-22 pred=null gold=null(None) det=subjective | Tháng 10/2025, trong các khách hàng, ai khó tính nhất?
+public  w-unanswerable 008 2026-07-22 pred=null gold=null(None) det=subjective | Trong quý 3/2025, ai là khách hay đổi ý nhất của cửa hàng?
+public  w-unanswerable 010 2026-09-06 pred=null gold=null(None) det=subjective | Khách thân thiện nhất tháng 12/2025 là ai?
+[DONE-MARKER] 

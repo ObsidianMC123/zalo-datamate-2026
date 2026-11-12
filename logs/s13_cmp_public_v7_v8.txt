@@ -1,0 +1,41 @@
+public_v7.jsonl -> public_v8.jsonl: answered 477 -> 514
+cau cu bi DOI dap an: 0 []
+cau cu bi BO: 0 []
+cau MOI tra loi: 37 {'y-group-revenue': 6, 'y-tet-vs-before-pct': 3, 'y-tet-top-product': 3, 'y-tet-revenue': 2, 'y-group-share': 9, 'y-orders-min-rev': 5, 'orders-count': 1, 'y-days-min-rev': 4, 'revenue': 2, 'top-customer': 1, 'cancel-count': 1}
+cancel-count       03 88                                                 | thang ba quan co tat ca bao nhieu don bi huy the
+orders-count       03 14170                                              | dau nam toi chu quan duoc tong cong may don roi
+revenue            11 29100500                                           | bua ni tiem ban duoc bao nhieu tien roi
+revenue            12 3294000                                            | doanh thu bua ni cua tiem duoc bao nhieu
+top-customer       05 "Phùng Thắng Bảo"                                  | tuan ni khach mo mua nhieu tien nhat
+y-days-min-rev     01 7                                                  | thang 8 2025 co may bua tiem ban duoc tu 10 cu tro len
+y-days-min-rev     05 10                                                 | thang 3 2025 co may ngay doanh thu dat 10 000 000 dong tro len
+y-days-min-rev     05 9                                                  | thang 3 2026 co bao nhieu bua doanh thu cua tiem dat tu 11 cu tro len
+y-days-min-rev     08 15                                                 | thang 7 2025 dem giup so ngay dthu tu 38 000 000 dong tro len
+y-group-revenue    01 9763000                                            | nhom thuc pham thang 2 25 ban duoc bao nhieu tien
+y-group-revenue    03 49215000                                           | 11 2025 nhom tra ban dc bnhiu tien
+y-group-revenue    11 1074473000                                         | 3 2026 nhom may moi ban duoc bnhiu tien the
+y-group-revenue    11 168700000                                          | 06 2025 nhom may cu ban duoc bnhiu tien
+y-group-revenue    13 16226000                                           | nhom do dung thang 6 2026 ban duoc bao nhieu tien
+y-group-revenue    13 33985000                                           | doanh thu nhom hang binh sua thang 6 nam 2026 la bao nhieu
+y-group-share      01 16.59                                              | 04 2025 nhom hoa pham chiem bnhiu dthu ca tiem
+y-group-share      03 6.08                                               | 7 25 nhom nuoc ep chiem may dthu ca quan
+y-group-share      03 4.19                                               | nhom da xay th5 2025 chiem bao nhieu phan tram doanh thu cua quan a
+y-group-share      05 24.91                                              | t11 2025 nhom thuc pham chuc nang chiem may dthu
+y-group-share      05 8.99                                               | trong dthu t11 2025 nhom ho cam cum duoc bao nhieu phan tram
+y-group-share      07 6.64                                               | t8 2025 ti trong nhom khai vi trong dthu la bnhiu
+y-group-share      07 8.21                                               | 05 2026 nhom hai san chiem may dthu ca quan
+y-group-share      08 4.14                                               | th5 2026 nhom bia dong gop bnhiu dthu
+y-group-share      13 44.41                                              | thang 6 2026 nhom sua bot chiem bao nhieu doanh thu
+y-orders-min-rev   04 85                                                 | ad oi th5 2026 shop mik bn don dthu dat tu 3tr7 tro len z ha
+y-orders-min-rev   05 1210                                               | 8 2025 co bnhiu don doanh thu tu 40 000 dong tro len
+y-orders-min-rev   05 631                                                | dem so don th12 2025 co tien hang dat 130 000 dong tro len
+y-orders-min-rev   08 846                                                | th1 2025 bao nhieu don co dthu tu 410 000 dong tro lne
+y-orders-min-rev   14 224                                                | trong thang 5 2026 bao nhieu don co tien hang dat 340 000 dong tro len
+y-tet-revenue      03 84509600                                           | dip tet 2026 quan co doanh thu bao nhieu the
+y-tet-revenue      14 1246308000                                         | dthu dip tet am lich 2026 bnhiu z
+y-tet-top-product  03 "Cà phê sữa (M)"                                   | dip tet 2026 hang ban nhieu nhat la hang chi
+y-tet-top-product  06 "Berberin 100mg Mekophar chai 100 viên"            | tet am lich 2026 sp nao ban chay nhat
+y-tet-top-product  14 "Kính cường lực 9D"                                | dip tet nguyen dan 2026 mat hang chi ban chay nhat rua
+y-tet-vs-before-pct 03 -43.66                                             | dip tet am lich 2026 so voi 17 ngay truoc tet dthu cao hay thap hon may
+y-tet-vs-before-pct 06 -16.02                                             | dip tet am lich 2026 co doanh thu hon hay kem 17 ngay truoc tet bao nhieu
+y-tet-vs-before-pct 14 41.14                                              | so voi 17 ngay ngay truoc tet doanh thu dip tet 2026 thay doi bao nhieu phan tram

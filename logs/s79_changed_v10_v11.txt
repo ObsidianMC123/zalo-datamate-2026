@@ -1,0 +1,64 @@
+dev_003 average-order q_01ac0fc9f2a2 71897 -> 71724 | Tuần rồi trung bình mổi đơn quán bán được nhiêu tiền vậy?
+dev_003 average-order q_09542f67d04a 71453 -> 71465 | Dthu bình quân mỗi đơn tuần trước là bnhiu z?
+dev_014 w-mtd-growth q_0d23cc65cc7a -16.52 -> -12.82 | So với cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao n
+dev_003 size-volume q_1602cfcc7d42 4266 -> 4233 | 3/2026 quán bán được mấy ly size M nè?
+dev_003 w-shift-ord q_16fc554b8db0 2141 -> 2130 | Th7/2026 ca sáng có tổng cộng mấy đơn?
+dev_003 orders-count q_188436bf8db3 9615 -> 9586 | Quý 2/2025 quán có tổng cộng bao nhiêu đơn hàng?
+dev_003 orders-count q_1a5c000274ee 809 -> 806 | Tuan nay quan ban duoc may don roi?
+dev_003 y-tet-revenue q_1c0ec38b3d82 84509600 -> 84059600 | Dịp Tết 2026 quán có doanh thu bao nhiêu thế?
+dev_003 w-emp-revenue q_28f2fdb96198 53083800 -> 52972800 | Doanh thu của nhân viên mã NV005 tháng 3/2026 là bao nhiêu?
+dev_003 y-tet-vs-before-pct q_2c8d4481ca57 -43.66 -> -43.65 | Dịp Tết âm lịch 2026 so với 17 ngày trước Tết, dthu cao hay thấp hơn mấy %?
+dev_014 revenue q_2f8852d2a6bc 4991361000 -> 4959714000 | Từ 1/1 đến hết hnay dthu năm nay đc bnhiu?
+dev_003 revenue q_30934dcc3831 384274000 -> 382563500 | Tu dau nam den hom nay quan ban duco bao nhieu tien roi z?
+dev_014 x-revenue q_31dad3219917 3148004000 -> 3116557000 | Năm nay tính tới hôm nay bán được tổng cộng bao nhiêu tiền?
+dev_003 orders-count q_31ee2863c718 9302 -> 9245 | Cho em hỏi từ đầu năm đến hết hôm nay quán đã có tổng cộng bao nhiêu đơn hàng ạ?
+dev_003 revenue q_32201ceda2ad 236545000 -> 235759000 | Tổng dthu th3/2025 của quán là nhiêu z?
+dev_011 orders-count q_358aa8d56087 772 -> 771 | Quý 4/2025 tiệm bán được bao nhiêu đơn vậy?
+dev_003 w-shift-rev q_36f612a6b301 97689000 -> 97280000 | Th4/2025 rieng ca chieu ban duoc tong bao nhieu tien vay?
+dev_011 orders-count q_3766bf6cf1c6 844 -> 842 | Q1/2026 tiem co tat ca bao nhieu don?
+dev_003 y-group-share q_38c42c83e2ff 4.19 -> 4.2 | Nhóm đá xay th5/2025 chiếm bao nhiêu phần trăm doanh thu của quán ạ?
+dev_003 size-volume q_39b7dafd15a3 1808 -> 1801 | 5-2025 quan ban ra bao nhieu ly size L, cong het cac mon?
+dev_003 growth-pct q_3d231754f550 -6.63 -> -6.29 | So với tháng ngay trước đó, dthu th4/2026 lên xuống mấy % vậy?
+dev_003 product-quantity q_4217e6c4305e 87 -> 84 | Th11/2025 Bánh tiramisu bán đc mấy cái?
+dev_003 w-shift-pct-ord q_42f82d1abde5 -19.73 -> -19.87 | Th1/2026 so don ca chieu cao hay thap hon ca sang bao nhieu %?
+dev_003 price-change-qty-pct q_45d6cbc135b3 -4.42 -> -3.6 | Từ hồi Trà vải (L) lên giá 47.000đ, so 30 ngày kể từ ngày đổi giá với 30 ngày trước đó, tr
+dev_003 days-min-revenue q_4809f845893d 6 -> 5 | Tháng 10/2025 có mấy bữa quán bán được từ 9.100.000 đồng trở lên?
+dev_003 revenue q_49286a4905a7 271015900 -> 269637400 | Dthu th 7/26 được nhiêu z?
+dev_003 revenue q_49f27251c376 268842600 -> 266992100 | 30 ngày gần nhất doanh thu được bao nhiêu?
+dev_003 average-order q_4b260819febf 70853 -> 70872 | Trong T5/2025, trung bình một đơn có doanh thu bao nhiêu?
+dev_003 x-cust-min-orders q_4c849b6df27d 103 -> 102 | Có bao nhiêu khách mua từ 9 đơn trở lên trong th12/2025 z?
+dev_011 revenue q_4e7e3bde5a15 3195832500 -> 3195242500 | Cho em xin tỗng doanh thu quý 3/2025 cũa cửa hàng ạ.
+dev_003 orders-count q_50152c2cebd6 14170 -> 14097 | Đầu năm tới chừ quán được tổng cộng mấy đơn rồi?
+dev_014 average-order q_5176249df658 3591550 -> 3624621 | Doanh thu trung bình trên một đơn tuần trước là bao nhiêu?
+dev_003 average-order q_51ba2dc4fd49 71391 -> 71510 | Tuần trước doanh thu bình quân mỗi đơn hàng là bao nhiêu?
+dev_003 w-mtd-growth q_5f2d481dc5d4 -7.74 -> -7.46 | Từ đầu tháng này đến hết hôm nay, doanh thu thay đổi bao nhiêu % so với cùng kỳ tháng trướ
+dev_003 m6-list q_6396e1b202a6 [233274500, 240009500, 244424500] -> [231948500, 239084500, 243796000] | Dthu th7, th8, th9/2025 lan luot moi thang bao nhieu?
+dev_014 growth-pct q_6a138cfe1257 36.52 -> 36.18 | Th8/2025 dthu tăng hay giãm mấy % so với tháng trước đó?
+dev_003 revenue q_6eb11974483f 822323400 -> 817879400 | Dthu năm nay tính từ ngày 1/1 đến hết hnay là bao nhiêu?
+dev_014 price-change-qty-pct q_733500e5c7a7 -50 -> 0 | Ngày 01/12/2025 Cáp Type-C sang Lightning 1m tăng giá từ 150.000đ lên 157.500đ. Số cái bán
+dev_003 average-order q_77ce65543f25 71736 -> 71760 | T12/2025 dthu trung bình mỗi đơn bnhiu?
+dev_003 w-mtd-growth q_78a7454fde5d -1.04 -> -0.9 | Từ đầu tháng này tới hết hôm nay, tiền bán so cùng kỳ tháng trước lên hay xuống mấy % z?
+dev_003 orders-count q_7d4d7cb3aa73 619 -> 617 | Tính luôn hnay thì 7 ngày gần nhất quán có bnhiu đơn z?
+dev_003 growth-pct q_8df7e247960b 20.41 -> 20.46 | Doanh thu tháng 4/2026 so với cùng kỳ năm ngoái thay đổi bao nhiêu phần trăm?
+dev_003 orders-min-revenue q_8ee6eb9187d0 1726 -> 1718 | Trong th8/2025, đơn có doanh thu từ 52.000đ trở lên đếm được mấy đơn vậy?
+dev_003 average-order q_900c545f4ed7 71735 -> 71731 | 07/2026 doanh thu binh quan 1 don dc bao nhieu
+dev_003 w-mtd-growth q_9142ba5ec94a -5.61 -> -4.82 | xem jup mik, dthu shop mk tu mung 1 toi het hom nay so vs cung ky thang trc cao hay thap h
+dev_003 w-shift-rev q_92353891a456 129564000 -> 129276000 | Dthu ca sáng tháng 3 năm 2025 đc bnhiu z?
+dev_003 growth-pct q_9956cc60cbb1 -3.76 -> -3.67 | Th 11/25 doanh thu tang hay giam bao nhieu % so voi thang truoc?
+dev_014 y-tet-vs-before-pct q_9c2c85d9330d 41.14 -> 46.33 | So với 17 ngày ngay trước Tết, doanh thu dịp Tết 2026 thay đổi bao nhiêu phần trăm?
+dev_003 revenue q_a420c0b8ca8a 343873000 -> 342232500 | Doanh thu từ đầu năm tới hết hôm nay là bao nhiêu?
+dev_003 revenue q_b0ce2336c79b 179247100 -> 178099600 | 2-2026 tong doanh thu duoc bao nheiu?
+dev_003 top-products q_b53e7cf12ac2 ["Cà phê sữa (M)", "Trà đào cam sả (M)", "Bạc xỉu  -> ["Cà phê sữa (M)", "Trà đào cam sả (M)", "Trà sữa  | Tháng 7/2025 top 5 hàng bán chạy nhất là gì?
+dev_014 m6-list q_b9aab5c81568 [1991699500, 1551893500, 1628303500] -> [1991699500, 1551523500, 1628303500] | Dthu th7, th8, th9/2026 lần lượt mỗi tháng bao nhiêu z?
+dev_011 revenue q_bae86e8e80f2 1062222500 -> 1061632500 | Tiền bán 06/2026, nhiêu z?
+dev_003 x-unit-qty q_c28a03d7a959 1288 -> 1285 | Tính luôn hôm nay thì 7 ngày gần nhất quán bán ra được bao nhiêu ly z?
+dev_003 price-change-qty-pct q_c810dcd56aa3 7.45 -> 8.6 | Sau lần tăng giá Topping Thạch cà phê lên 7.400 đồng, số phần bán ra trong 30 ngày kể từ n
+dev_003 payment-revenue q_cda272637d58 66580800 -> 66400800 | Tháng này doanh thu các đơn trả bằng chuyển khoản được bao nhiêu?
+dev_003 x-unit-qty q_ce16270f4c20 5880 -> 5868 | 30 ngay gan nhat quan ban duoc tat ca bao nheiu ly?
+dev_003 y-group-revenue q_d5d84e9e6570 49215000 -> 48971000 | 11-2025 nhóm trà bán đc bnhiu tiền?
+dev_003 revenue q_de25e5a7e1c6 44458000 -> 44290000 | Tuần này doanh thu được bao nhiêu?
+dev_014 y-tet-revenue q_de76013dcb99 1246308000 -> 1246188000 | Dthu dịp Tết âm lịch 2026 bnhiu z?
+dev_003 growth-pct q_e0e7974d6923 -9.51 -> -9.54 | Th4/2025 dthu hơn hay kém tháng trước mấy %?
+dev_011 revenue q_e9bb51886662 1025500500 -> 1024950500 | Th11/2025 tổng cộng bán đc bnhiu tiền?
+dev_003 w-emp-revenue q_f539cf51f360 37010300 -> 36767300 | Doanh thu của nhân viên mã NV004 tháng này là bao nhiêu?
+Counter({('dev_003', 'revenue'): 8, ('dev_003', 'average-order'): 6, ('dev_003', 'orders-count'): 5, ('dev_003', 'growth-pct'): 4, ('dev_011', 'revenue'): 3, ('dev_003', 'w-mtd-growth'): 3, ('dev_003', 'size-volume'): 2, ('dev_003', 'w-emp-revenue'): 2, ('dev_011', 'orders-count'): 2, ('dev_003', 'w-shift-rev'): 2, ('dev_003', 'price-change-qty-pct'): 2, ('dev_003', 'x-unit-qty'): 2, ('dev_014', 'w-mtd-growth'): 1, ('dev_003', 'w-shift-ord'): 1, ('dev_003', 'y-tet-revenue'): 1, ('dev_003', 'y-tet-vs-before-pct'): 1, ('dev_014', 'revenue'): 1, ('dev_014', 'x-revenue'): 1, ('dev_003', 'y-group-share'): 1, ('dev_003', 'product-quantity'): 1, ('dev_003', 'w-shift-pct-ord'): 1, ('dev_003', 'days-min-revenue'): 1, ('dev_003', 'x-cust-min-orders'): 1, ('dev_014', 'average-order'): 1, ('dev_003', 'm6-list'): 1, ('dev_014', 'growth-pct'): 1, ('dev_014', 'price-change-qty-pct'): 1, ('dev_003', 'orders-min-revenue'): 1, ('dev_014', 'y-tet-vs-before-pct'): 1, ('dev_003', 'top-products'): 1, ('dev_014', 'm6-list'): 1, ('dev_003', 'payment-revenue'): 1, ('dev_003', 'y-group-revenue'): 1, ('dev_014', 'y-tet-revenue'): 1})

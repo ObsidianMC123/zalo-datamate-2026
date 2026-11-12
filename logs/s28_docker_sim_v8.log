@@ -1,0 +1,66 @@
+===== A: 4 biz cu (nhu s15 v7), co calendar =====
+SIM D:\_dockersim_zalo_v8a questions 473 rename {'biz_104': 'store_x01', 'biz_118': 'store_x02', 'biz_124': 'store_x03', 'biz_128': 'store_x04'} calendar True files in /data 34
+exit 0 201.2s
+-revenue', 'group-share', 'growth-pct', 'item-unit-price', 'm6-best-month', 'm6-increasing', 'm6-list', 'multiple-payment-revenues', 'multiple-sales-channels', 'orders-count', 'orders-min-revenue', 'payment-revenue', 'price-change-qty-pct', 'product-quantity', 'product-revenue', 'revenue', 'size-volume', 'top-customer', 'top-customers', 'top-products', 'x-cust-min-orders', 'x-revenue', 'x-top-spender', 'x-top-spenders', 'x-unit-qty', 'y-days-min-rev', 'y-group-revenue', 'y-group-share', 'y-orders-min-rev', 'y-tet-orders', 'y-tet-revenue', 'y-tet-top-product', 'y-tet-vs-before-diff', 'y-tet-vs-before-pct', 'y-tet-yoy-pct']
+DB store_x04 orders=26505 lines=98507 44.3s
+store_x04: 118 questions done (52s)
+DB store_x03 orders=0 lines=0 74.4s
+store_x03: 118 questions done (147s)
+DB store_x01 orders=39006 lines=62451 22.0s
+store_x01: 119 questions done (175s)
+DB store_x02 orders=20869 lines=46001 19.2s
+store_x02: 118 questions done (200s)
+WROTE D:\_dockersim_zalo_v8a\result\submission.jsonl rows 473 types {'abstain': 205, 'number': 178, 'percent': 57, 'date': 14, 'string': 8, 'list': 11}
+answered 268 / 473 | gated/extra: {'gated:customer-repeat-rate': 4, 'gated:most-frequent-customer': 2}
+
+/data bi ghi/sua/xoa: 0 []
+Traceback trong log: 0
+rows 473 == questions 473 | unique ids True | ids khop True | types {'abstain': 205, 'number': 178, 'percent': 57, 'date': 14, 'string': 8, 'list': 11} | bad types []
+score {'abstain': 205, 'correct': 259, 'wrong': 9} PA +0.5285
+khac voi chay thuong (v8_train.jsonl): {'do gate': 6}
+===== B: 5 biz nhieu cau v8 (y-*), co calendar =====
+SIM D:\_dockersim_zalo_v8b questions 590 rename {'biz_112': 'store_x01', 'biz_116': 'store_x02', 'biz_109': 'store_x03', 'biz_122': 'store_x04', 'biz_130': 'store_x05'} calendar True files in /data 26
+exit 0 294.7s
+', 'orders-min-revenue', 'payment-revenue', 'price-change-qty-pct', 'product-quantity', 'product-revenue', 'revenue', 'size-volume', 'top-customer', 'top-customers', 'top-products', 'x-cust-min-orders', 'x-revenue', 'x-top-spender', 'x-top-spenders', 'x-unit-qty', 'y-days-min-rev', 'y-group-revenue', 'y-group-share', 'y-orders-min-rev', 'y-tet-orders', 'y-tet-revenue', 'y-tet-top-product', 'y-tet-vs-before-diff', 'y-tet-vs-before-pct', 'y-tet-yoy-pct']
+DB store_x01 orders=70778 lines=113325 42.7s
+store_x01: 118 questions done (60s)
+DB store_x03 orders=33065 lines=83284 67.0s
+store_x03: 118 questions done (138s)
+DB store_x05 orders=45878 lines=171936 59.7s
+store_x05: 118 questions done (212s)
+DB store_x02 orders=18099 lines=70480 27.4s
+store_x02: 118 questions done (246s)
+DB store_x04 orders=55079 lines=103663 35.0s
+store_x04: 118 questions done (294s)
+WROTE D:\_dockersim_zalo_v8b\result\submission.jsonl rows 590 types {'number': 266, 'abstain': 159, 'percent': 106, 'list': 26, 'date': 23, 'string': 3, 'boolean': 7}
+answered 431 / 590 | gated/extra: {'gated:products-min-orders': 2, 'gated:customer-repeat-rate': 1, 'gated:repeat-customer-count': 1, 'gated:most-frequent-customer': 1}
+
+/data bi ghi/sua/xoa: 0 []
+Traceback trong log: 0
+rows 590 == questions 590 | unique ids True | ids khop True | types {'number': 266, 'abstain': 159, 'percent': 106, 'list': 26, 'date': 23, 'string': 3, 'boolean': 7} | bad types []
+score {'wrong': 23, 'abstain': 159, 'correct': 408} PA +0.6525
+khac voi chay thuong (v8_train.jsonl): {'do gate': 5}
+===== C: nhu B nhung KHONG co calendar.csv =====
+SIM D:\_dockersim_zalo_v8c questions 590 rename {'biz_112': 'store_x01', 'biz_116': 'store_x02', 'biz_109': 'store_x03', 'biz_122': 'store_x04', 'biz_130': 'store_x05'} calendar False files in /data 25
+exit 0 293.9s
+', 'orders-min-revenue', 'payment-revenue', 'price-change-qty-pct', 'product-quantity', 'product-revenue', 'revenue', 'size-volume', 'top-customer', 'top-customers', 'top-products', 'x-cust-min-orders', 'x-revenue', 'x-top-spender', 'x-top-spenders', 'x-unit-qty', 'y-days-min-rev', 'y-group-revenue', 'y-group-share', 'y-orders-min-rev', 'y-tet-orders', 'y-tet-revenue', 'y-tet-top-product', 'y-tet-vs-before-diff', 'y-tet-vs-before-pct', 'y-tet-yoy-pct']
+DB store_x01 orders=70778 lines=113325 39.6s
+store_x01: 118 questions done (56s)
+DB store_x03 orders=33065 lines=83284 71.0s
+store_x03: 118 questions done (137s)
+DB store_x05 orders=45878 lines=171936 61.7s
+store_x05: 118 questions done (212s)
+DB store_x02 orders=18099 lines=70480 26.0s
+store_x02: 118 questions done (245s)
+DB store_x04 orders=55079 lines=103663 35.5s
+store_x04: 118 questions done (293s)
+WROTE D:\_dockersim_zalo_v8c\result\submission.jsonl rows 590 types {'number': 266, 'abstain': 160, 'percent': 105, 'list': 26, 'date': 23, 'string': 3, 'boolean': 7}
+answered 430 / 590 | gated/extra: {'gated:products-min-orders': 2, 'gated:customer-repeat-rate': 1, 'gated:repeat-customer-count': 1, 'gated:most-frequent-customer': 1}
+
+/data bi ghi/sua/xoa: 0 []
+Traceback trong log: 0
+rows 590 == questions 590 | unique ids True | ids khop True | types {'number': 266, 'abstain': 160, 'percent': 105, 'list': 26, 'date': 23, 'string': 3, 'boolean': 7} | bad types []
+score {'wrong': 23, 'abstain': 160, 'correct': 407} PA +0.6508
+khac voi chay thuong (v8_train.jsonl): {'do gate': 5, 'khac THAT': 1}
+  KHAC THAT ('q_f519b57113e1', 'y-tet-yoy-pct', {'id': 'q_f519b57113e1', 'type': 'percent', 'answer': -26.22}, {'type': 'abstain', 'answer': None})
+[DONE-MARKER]

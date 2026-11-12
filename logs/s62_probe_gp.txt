@@ -1,0 +1,85 @@
+== q_501e4b45bd00 biz_106 2026-09-14 | tinh lai gop thang 12 2025 | gold 215776976
+  src C:\Users\PC\Downloads\train\train\data\biz_106
+  tab BaoCaoTonKho.xlsx[Sheet1] 50 ['Mã hàng', 'Tên hàng', 'ĐVT', 'Tồn cuối kỳ']
+  tab DanhSachChiTietNhapHang.xlsx[Sheet1] 1562 ['Mã nhập hàng', 'STT', 'Mã hàng', 'ĐVT', 'Số lượng', 'Đơn giá']
+  tab DanhSachDonViTinh.xlsx[Sheet1] 2 ['Mã hàng', 'ĐVT', 'Quy đổi', 'Giá bán']
+  tab DanhSachHoaDon.xlsx[Sheet1] 78847 ['Mã hóa đơn', 'Thời gian', 'Mã KH', 'Khách hàng', 'Tổng tiền hàng', 'Giảm giá', 'Tổng sau giảm giá', 'Khách đã trả', 'Phương thức thanh toán', 'Trạng thái', 'Thời gian tạo', 'Ghi chú']
+  tab DanhSachHoaDonChiTiet_1.xlsx[Sheet1] 100000 ['Mã hóa đơn', 'STT', 'Mã hàng', 'Tên hàng', 'Đơn vị tính', 'Số lượng', 'Đơn giá', 'Giảm giá', 'Thành tiền', 'Số lượng quy đổi', 'Giá vốn']
+  tab DanhSachHoaDonChiTiet_2.xlsx[Sheet1] 29416 ['Mã hóa đơn', 'STT', 'Mã hàng', 'Tên hàng', 'Đơn vị tính', 'Số lượng', 'Đơn giá', 'Giảm giá', 'Thành tiền', 'Số lượng quy đổi', 'Giá vốn']
+  tab DanhSachKhachHang.xlsx[Sheet1] 240 ['Email', 'Mã khách hàng', 'Trạng thái', 'Tên công ty', 'Ngày sinh', 'Tổng điểm', 'Điểm tích lũy', 'Ghi chú', 'Số CMND/CCCD', 'Tên khách hàng', 'Mã số thuế', 'Người tạo', 'Điện thoại', 'Loại hình khách']
+  tab DanhSachNhapHang.xlsx[Sheet1] 513 ['Mã nhập hàng', 'Thời gian', 'Mã NCC', 'Cần trả NCC', 'Trạng thái', 'Ghi chú']
+  tab DanhSachSanPham.xlsx[Sheet1] 50 ['Hình ảnh (url1,url2...)', 'Vị trí kệ', 'Ghi chú', 'Được bán trực tiếp', 'Nhóm hàng(3 Cấp)', 'Mã barcode', 'Mã hàng', 'Thương hiệu', 'Tồn lớn nhất', 'Tên hàng', 'Mã HH Liên quan', 'Thuộc tính', 'Giá bán', 'Mô tả sản phẩm', 'Loại hàng hóa', 'Giá vốn', 'ĐVT', 'Bảo hành', 'Đang kinh doanh', 'Trọng lượng', 'Mẫu ghi chú', 'Định mức tồn tối thiểu', 'Thời gian tạo']
+  tab SoQuy.xlsx[Sheet1] 78673 ['Mã phiếu', 'Thời gian', 'Mã hóa đơn', 'Phương thức thanh toán', 'Giá trị']
+  lines None
+  build None
+== q_6f8eccba94c3 biz_123 2026-06-28 | xem giup hang nao co tong lai gop cao nhat thang 1 2026 | gold Costar Omega 3 1000mg lọ 100 viên
+  src C:\Users\PC\Downloads\train\train\data\biz_123
+  tab pos.sqlite:chi_nhanh 1 ['IDCuaHang', 'MaChiNhanh', 'TenGoi', 'DiaChiLienHe', 'NgayKhaiTruong']
+  tab pos.sqlite:nhan_vien 3 ['IDCuaHang', 'MaNhanVien', 'TenGoi', 'MaChiNhanh', 'ChucVu', 'NgayNhanViec', 'NgayThoiViec']
+  tab pos.sqlite:khach_hang 300 ['trang_thai_kh', 'cccd', 'IDCuaHang', 'diem_hien_tai', 'MaKhachHang', 'ghi_chu_kh', 'ngay_sinh', 'email', 'TenGoi', 'SoDienThoai', 'NamNu', 'nguoi_tao', 'LoaiKhachHang', 'cong_ty', 'tong_diem', 'TaoLuc', 'loai_hinh_kh', 'DiaChiLienHe']
+  tab pos.sqlite:nha_cung_cap 5 ['IDCuaHang', 'MaNhaCungCap', 'TenGoi', 'SoDienThoai', 'DiaChiLienHe']
+  tab pos.sqlite:san_pham 80 ['hinh_anh', 'ma_vach_ean', 'bao_hanh', 'ban_truc_tiep', 'IDCuaHang', 'MaHangHoa', 'ghi_chu_hh', 'vi_tri', 'TenGoi', 'DanhMuc', 'loai_hang_hoa', 'ton_nho_nhat', 'thuong_hieu', 'DonViCoSo', 'GiaBanLe', 'GiaVonHang', 'mau_ghi_chu', 'mo_ta', 'TyLeThue', 'ConKinhDoanh', 'TaoLuc', 'ton_lon_nhat']
+  tab pos.sqlite:don_vi_sp 83 ['IDCuaHang', 'MaHangHoa', 'DonViTinh', 'HeSoQuyDoi', 'GiaDonVi']
+  tab pos.sqlite:phieu_nhap 540 ['IDCuaHang', 'MaPhieuNhap', 'MaNhaCungCap', 'MaChiNhanh', 'NgayNhapKho', 'TinhTrang', 'TongGiaTriNhap', 'DienGiai']
+  tab pos.sqlite:chi_tiet_nhap 2953 ['IDCuaHang', 'MaPhieuNhap', 'SoThuTu', 'MaHangHoa', 'DonViTinh', 'SL', 'DonGiaNhap', 'MaLo', 'HanSuDung']
+  tab pos.sqlite:don_hang 33630 ['IDCuaHang', 'MaHoaDon', 'MaChiNhanh', 'MaKhachHang', 'MaNhanVien', 'MaCaLam', 'KenhBanHang', 'ThoiGianLap', 'NgayLap', 'TinhTrang', 'TongTienHang', 'ChietKhau', 'PhiVanChuyen', 'ThueGTGT', 'TongThanhToan', 'KhachDaTra', 'ConPhaiThu', 'PhuongThucTT', 'SoHoaDonDienTu', 'TinhTrangHDDT', 'MaKhuyenMai', 'DienGiai']
+  tab pos.sqlite:chi_tiet_don 64149 ['IDCuaHang', 'MaHoaDon', 'SoThuTu', 'MaHangHoa', 'DonViTinh', 'SL', 'SLQuyDoi', 'GiaDonVi', 'ChietKhau', 'TriGia', 'GiaVonLucBan']
+  tab pos.sqlite:thanh_toan 33816 ['IDCuaHang', 'MaPhieuThu', 'MaHoaDon', 'NgayGioThu', 'SoTienThu', 'PhuongThuc', 'DienGiai']
+  tab pos.sqlite:tra_hang 273 ['IDCuaHang', 'MaPhieuTra', 'MaHoaDon', 'NgayGioTra', 'NguyenNhan', 'TienHoanTra', 'CachHoanTien']
+  tab pos.sqlite:the_kho 65514 ['IDCuaHang', 'MaGiaoDichKho', 'MaHangHoa', 'MaChiNhanh', 'NgayGioPhatSinh', 'LoaiGiaoDich', 'SLQuyDoi', 'KieuChungTu', 'MaChungTu', 'TonCuoi']
+  tab pos.sqlite:lich_su_gia 109 ['IDCuaHang', 'MaHangHoa', 'NgayApDung', 'GiaBanLe']
+  tab pos.sqlite:lo_hang 2953 ['IDCuaHang', 'MaHangHoa', 'MaLo', 'MaPhieuNhap', 'HanSuDung', 'SLNhapQuyDoi', 'DonGiaNhap']
+  tab pos.sqlite:chi_tiet_don_lo 64422 ['IDCuaHang', 'MaHoaDon', 'SoThuTu', 'MaLo', 'SLQuyDoi', 'SLTraQuyDoi']
+  tab pos.sqlite:thong_tin_thuoc 80 ['IDCuaHang', 'MaHangHoa', 'ThanhPhanChinh', 'BanTheoDon']
+  lines 64149
+  build None
+== q_b0e965a3cb48 biz_109 2026-08-05 | thang 4 2025 lai gop cua cua hang la bao nhieu | gold 38056035
+  src C:\Users\PC\Downloads\train\train\data\biz_109
+  tab DanhSachHoaDonChiTiet.xlsx[Sheet1] 83284 ['Mã hóa đơn', 'STT', 'Mã hàng', 'Tên hàng', 'Đơn vị tính', 'Số lượng', 'Đơn giá', 'Giảm giá', 'Thành tiền', 'Số lượng quy đổi', 'Giá vốn']
+  tab DuLieuBanHang.xlsx[DanhSachHoaDon] 33065 ['Mã hóa đơn', 'Thời gian', 'Mã KH', 'Khách hàng', 'Tổng tiền hàng', 'Giảm giá', 'Tổng sau giảm giá', 'Khách đã trả', 'Phương thức thanh toán', 'Trạng thái', 'Thời gian tạo', 'Kênh bán', 'Người bán', 'Trạng thái HĐĐT']
+  tab DuLieuBanHang.xlsx[DanhSachSanPham] 60 ['Tồn lớn nhất', 'Nhóm hàng(3 Cấp)', 'Vị trí', 'Mã hàng', 'Trọng lượng', 'Thuộc tính', 'Tên hàng', 'Mẫu ghi chú', 'Giá bán', 'Hình ảnh (url1,url2...)', 'Bảo hành', 'Định mức tồn tối thiểu', 'Giá vốn', 'Thương hiệu', 'Được bán trực tiếp', 'ĐVT', 'Đang kinh doanh', 'Thời gian tạo']
+  tab DuLieuBanHang.xlsx[DanhSachKhachHang] 320 ['Mã khách hàng', 'Tổng điểm', 'Tên khách hàng', 'Điện thoại', 'MST', 'Trạng thái', 'Loại hình khách', 'Người tạo', 'Ghi chú KH', 'Tên công ty', 'Nhóm khách hàng', 'Ngày tạo', 'Sinh nhật']
+  tab DuLieuBanHang.xlsx[BaoCaoTonKho] 60 ['Mã hàng', 'Tên hàng', 'ĐVT', 'Tồn cuối kỳ']
+  tab DuLieuBanHang.xlsx[DanhSachNhapHang] 561 ['Mã nhập hàng', 'Thời gian', 'Mã NCC', 'Cần trả NCC', 'Trạng thái', 'Ghi chú']
+  tab DuLieuBanHang.xlsx[DanhSachChiTietNhapHang] 2225 ['Mã nhập hàng', 'STT', 'Mã hàng', 'ĐVT', 'Số lượng', 'Đơn giá']
+  tab DuLieuBanHang.xlsx[SoQuy] 36974 ['Mã phiếu', 'Thời gian', 'Mã hóa đơn', 'Phương thức thanh toán', 'Giá trị']
+  tab DuLieuBanHang.xlsx[DanhSachDonViTinh] 77 ['Mã hàng', 'ĐVT', 'Quy đổi', 'Giá bán']
+  lines None
+  build None
+== q_481f40acc2f3 dev_003 2026-08-21 | lai gop thang 6 2025 duoc bao nhieu | gold None
+  src C:\Users\PC\Downloads\public_test\public_test\data\dev_003
+  tab BanHang_PhieuThu.xlsx[Sheet1] 62580 ['PTTT', 'Mã thanh toán', 'Ngày TT', 'Ma don', 'Tiền thu']
+  tab BanHang_TongHop_2025.xlsx[BanHang] 56061 ['Đơn số', 'Phí ship', 'Công nợ', 'Tiền hàng trước giảm', 'Nguồn', 'Tiền giảm', 'Tổng thanh toán', 'Mã NV bán', 'Da tra', 'Ngày HĐ', 'Trạng thái giao', 'Giờ tạo đơn', 'Khách hàng (tên)', 'Mã khách', 'Hình thức thanh toán', 'SĐT', 'Dòng', 'ĐV', 'Hàng hóa', 'Giảm (đ)', 'Thành tiền (đ)', 'Giá 1 đv', 'Barcode', 'SL (ĐV cơ bản)', 'Giá vốn lúc bán']
+  tab BanHang_TongHop_2025.xlsx[BanHang_HangHoa] 50 ['Thuộc tính', 'Trọng lượng', 'Nhóm hàng', 'Giá lẻ', 'Mã H.hóa', 'Được bán trực tiếp', 'Giá vốn hiện tại', 'Hình ảnh (url1,url2...)', 'DVT', 'Bảo hành', 'Mô tả sản phẩm', 'Loại hàng hóa', 'Tồn lớn nhất', 'Định mức tồn tối thiểu', 'Vị trí kệ', 'Mã barcode', 'Mẫu ghi chú', 'Tên hàng hóa']
+  tab BanHang_TongHop_2025.xlsx[BanHang_KhachHang] 220 ['Người tạo', 'Email', 'SĐT', 'Địa chỉ', 'Khách hàng mua', 'Đối tượng KH', 'Ghi chú', 'Mã KH mua', 'MST', 'Kiểu khách', 'Tổng điểm', 'CCCD', 'Điểm hiện tại', 'Sinh nhật', 'Trạng thái', 'Công ty', 'Tra cứu thông tin bổ sung']
+  tab BanHang_TongHop_2025.xlsx[BanHang_DonViQuyDoi] 2 ['Giá bán theo đơn vị quy đổi', 'Mã vạch', 'Bằng', 'Quy cách']
+  tab BanHang_TongHop_2025.xlsx[BanHang_LichSuGia] 79 ['Giá cũ', 'Item', 'Mã H.hóa', 'Ngày áp dụng', 'Giá mới']
+  tab BanHang_TongHop_2026.xlsx[BanHang] 46143 ['Đơn số', 'Phí ship', 'Công nợ', 'Tiền hàng trước giảm', 'Nguồn', 'Tiền giảm', 'Tổng thanh toán', 'Mã NV bán', 'Da tra', 'Ngày HĐ', 'Trạng thái giao', 'Giờ tạo đơn', 'Khách hàng (tên)', 'Mã khách', 'Hình thức thanh toán', 'SĐT', 'Dòng', 'ĐV', 'Hàng hóa', 'Giảm (đ)', 'Thành tiền (đ)', 'Giá 1 đv', 'Barcode', 'SL (ĐV cơ bản)', 'Giá vốn lúc bán']
+  tab BaoCaoCa.xlsx[Sheet1] 1078 ['Ngày', 'Ca', 'Mã NV', 'Tiền mặt thu', 'Tiền mặt hoàn khách', 'Tiền mặt ròng của ca']
+  tab SoTay_ChiPhi.xlsx[Sheet1] 77 ['Ngày mua', 'Lưu ý', 'Tiền chi', 'Nhóm']
+  tab SoTay_NhapHang.xlsx[Sheet1] 1484 ['Số phiếu', 'Product', 'Nhà cung cấp', 'Thành tiền', 'Lưu ý', 'Giá nhập', 'SL nhập', 'ĐVT nhập', 'Ngày nhập']
+  tab ton_kho.csv 50 ['Ton kho', 'ma_sp', 'ten_hang', 'ĐVT']
+  lines None
+  build None
+== q_57028085023b dev_006 2026-08-08 | loi nhuan gop 2 2026 duoc bao nhieu | gold None
+  src C:\Users\PC\Downloads\public_test\public_test\data\dev_006
+  tab pos.sqlite:chi_nhanh 1 ['IDCuaHang', 'MaChiNhanh', 'TenGoi', 'DiaChiLienHe', 'NgayKhaiTruong']
+  tab pos.sqlite:nhan_vien 3 ['IDCuaHang', 'MaNhanVien', 'TenGoi', 'MaChiNhanh', 'ChucVu', 'NgayNhanViec', 'NgayThoiViec']
+  tab pos.sqlite:khach_hang 320 ['IDCuaHang', 'MaKhachHang', 'TenGoi', 'trang_thai_kh', 'tong_diem', 'diem_hien_tai', 'loai_hinh_kh', 'cccd', 'SoDienThoai', 'email', 'ghi_chu_kh', 'NamNu', 'LoaiKhachHang', 'cong_ty', 'TaoLuc', 'ma_so_thue', 'DiaChiLienHe', 'nguoi_tao']
+  tab pos.sqlite:nha_cung_cap 5 ['email', 'IDCuaHang', 'nhom_ncc', 'MaNhaCungCap', 'ma_so_thue', 'nguoi_tao', 'trang_thai_ncc', 'TenGoi', 'SoDienThoai', 'DiaChiLienHe']
+  tab pos.sqlite:san_pham 80 ['mo_ta', 'ghi_chu_hh', 'IDCuaHang', 'MaHangHoa', 'ma_hh_lien_quan', 'thuoc_tinh', 'ban_truc_tiep', 'mau_ghi_chu', 'vi_tri', 'trong_luong', 'ton_nho_nhat', 'TenGoi', 'ma_vach_ean', 'DanhMuc', 'DonViCoSo', 'GiaBanLe', 'hinh_anh', 'GiaVonHang', 'ton_lon_nhat', 'TyLeThue', 'bao_hanh', 'thuong_hieu', 'loai_hang_hoa', 'ConKinhDoanh', 'TaoLuc']
+  tab pos.sqlite:don_vi_sp 83 ['IDCuaHang', 'MaHangHoa', 'DonViTinh', 'HeSoQuyDoi', 'GiaDonVi']
+  tab pos.sqlite:phieu_nhap 494 ['IDCuaHang', 'MaPhieuNhap', 'MaNhaCungCap', 'MaChiNhanh', 'NgayNhapKho', 'TinhTrang', 'TongGiaTriNhap', 'DienGiai']
+  tab pos.sqlite:chi_tiet_nhap 3234 ['IDCuaHang', 'MaPhieuNhap', 'SoThuTu', 'MaHangHoa', 'DonViTinh', 'SL', 'DonGiaNhap', 'MaLo', 'HanSuDung']
+  tab pos.sqlite:don_hang 37833 ['IDCuaHang', 'MaHoaDon', 'MaChiNhanh', 'MaKhachHang', 'MaNhanVien', 'MaCaLam', 'KenhBanHang', 'ThoiGianLap', 'NgayLap', 'TinhTrang', 'TongTienHang', 'ChietKhau', 'PhiVanChuyen', 'ThueGTGT', 'TongThanhToan', 'KhachDaTra', 'ConPhaiThu', 'PhuongThucTT', 'SoHoaDonDienTu', 'TinhTrangHDDT', 'MaKhuyenMai', 'DienGiai']
+  tab pos.sqlite:chi_tiet_don 72411 ['IDCuaHang', 'MaHoaDon', 'SoThuTu', 'MaHangHoa', 'DonViTinh', 'SL', 'SLQuyDoi', 'GiaDonVi', 'ChietKhau', 'TriGia', 'GiaVonLucBan']
+  tab pos.sqlite:thanh_toan 37939 ['IDCuaHang', 'MaPhieuThu', 'MaHoaDon', 'NgayGioThu', 'SoTienThu', 'PhuongThuc', 'DienGiai']
+  tab pos.sqlite:tra_hang 352 ['IDCuaHang', 'MaPhieuTra', 'MaHoaDon', 'NgayGioTra', 'NguyenNhan', 'TienHoanTra', 'CachHoanTien']
+  tab pos.sqlite:the_kho 73901 ['IDCuaHang', 'MaGiaoDichKho', 'MaHangHoa', 'MaChiNhanh', 'NgayGioPhatSinh', 'LoaiGiaoDich', 'SLQuyDoi', 'KieuChungTu', 'MaChungTu', 'TonCuoi']
+  tab pos.sqlite:lich_su_gia 120 ['IDCuaHang', 'MaHangHoa', 'NgayApDung', 'GiaBanLe']
+  tab pos.sqlite:lo_hang 3234 ['IDCuaHang', 'MaHangHoa', 'MaLo', 'MaPhieuNhap', 'HanSuDung', 'SLNhapQuyDoi', 'DonGiaNhap']
+  tab pos.sqlite:chi_tiet_don_lo 72710 ['IDCuaHang', 'MaHoaDon', 'SoThuTu', 'MaLo', 'SLQuyDoi', 'SLTraQuyDoi']
+  tab pos.sqlite:thong_tin_thuoc 80 ['IDCuaHang', 'MaHangHoa', 'ThanhPhanChinh', 'BanTheoDon']
+  lines 72411
+  build None
+[DONE-MARKER]  

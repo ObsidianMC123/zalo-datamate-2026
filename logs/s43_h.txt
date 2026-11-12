@@ -1,0 +1,21 @@
+== biz_106
+  BaoCaoTonKho.xlsx [Sheet1] rows~None | Mã hàng ; Tên hàng ; ĐVT ; Tồn cuối kỳ
+  DanhSachChiTietNhapHang.xlsx [Sheet1] rows~None | Mã nhập hàng ; STT ; Mã hàng ; ĐVT ; Số lượng ; Đơn giá
+  DanhSachDonViTinh.xlsx [Sheet1] rows~None | Mã hàng ; ĐVT ; Quy đổi ; Giá bán
+  DanhSachHoaDon.xlsx [Sheet1] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Tổng sau giảm giá ; Khách đã trả ; Phương thức thanh toán ; Trạng thái ; Thời gian tạo ; Ghi chú
+  DanhSachHoaDonChiTiet_1.xlsx [Sheet1] rows~None | Mã hóa đơn ; STT ; Mã hàng ; Tên hàng ; Đơn vị tính ; Số lượng ; Đơn giá ; Giảm giá ; Thành tiền ; Số lượng quy đổi ; Giá vốn
+  DanhSachHoaDonChiTiet_2.xlsx [Sheet1] rows~None | Mã hóa đơn ; STT ; Mã hàng ; Tên hàng ; Đơn vị tính ; Số lượng ; Đơn giá ; Giảm giá ; Thành tiền ; Số lượng quy đổi ; Giá vốn
+  DanhSachKhachHang.xlsx [Sheet1] rows~None | Email ; Mã khách hàng ; Trạng thái ; Tên công ty ; Ngày sinh ; Tổng điểm ; Điểm tích lũy ; Ghi chú ; Số CMND/CCCD ; Tên khách hàng ; Mã số thuế ; Người tạo ; Điện thoại ; Loại hình khách
+  DanhSachNhapHang.xlsx [Sheet1] rows~None | Mã nhập hàng ; Thời gian ; Mã NCC ; Cần trả NCC ; Trạng thái ; Ghi chú
+  DanhSachSanPham.xlsx [Sheet1] rows~None | Hình ảnh (url1,url2...) ; Vị trí kệ ; Ghi chú ; Được bán trực tiếp ; Nhóm hàng(3 Cấp) ; Mã barcode ; Mã hàng ; Thương hiệu ; Tồn lớn nhất ; Tên hàng ; Mã HH Liên quan ; Thuộc tính ; Giá bán ; Mô tả sản phẩm ; Loại hàng hóa ; Giá vốn ; ĐVT ; Bảo hành ; Đang kinh doanh ; Trọng lượng ; Mẫu ghi chú ; Định mức tồn tối thiểu ; Thời gian tạo
+  SoQuy.xlsx [Sheet1] rows~None | Mã phiếu ; Thời gian ; Mã hóa đơn ; Phương thức thanh toán ; Giá trị
+== biz_109
+  DanhSachHoaDonChiTiet.xlsx [Sheet1] rows~None | Mã hóa đơn ; STT ; Mã hàng ; Tên hàng ; Đơn vị tính ; Số lượng ; Đơn giá ; Giảm giá ; Thành tiền ; Số lượng quy đổi ; Giá vốn
+  DuLieuBanHang.xlsx [DanhSachHoaDon] rows~None | Mã hóa đơn ; Thời gian ; Mã KH ; Khách hàng ; Tổng tiền hàng ; Giảm giá ; Tổng sau giảm giá ; Khách đã trả ; Phương thức thanh toán ; Trạng thái ; Thời gian tạo ; Kênh bán ; Người bán ; Trạng thái HĐĐT
+  DuLieuBanHang.xlsx [DanhSachSanPham] rows~None | Tồn lớn nhất ; Nhóm hàng(3 Cấp) ; Vị trí ; Mã hàng ; Trọng lượng ; Thuộc tính ; Tên hàng ; Mẫu ghi chú ; Giá bán ; Hình ảnh (url1,url2...) ; Bảo hành ; Định mức tồn tối thiểu ; Giá vốn ; Thương hiệu ; Được bán trực tiếp ; ĐVT ; Đang kinh doanh ; Thời gian tạo
+  DuLieuBanHang.xlsx [DanhSachKhachHang] rows~None | Mã khách hàng ; Tổng điểm ; Tên khách hàng ; Điện thoại ; MST ; Trạng thái ; Loại hình khách ; Người tạo ; Ghi chú KH ; Tên công ty ; Nhóm khách hàng ; Ngày tạo ; Sinh nhật
+  DuLieuBanHang.xlsx [BaoCaoTonKho] rows~None | Mã hàng ; Tên hàng ; ĐVT ; Tồn cuối kỳ
+  DuLieuBanHang.xlsx [DanhSachNhapHang] rows~None | Mã nhập hàng ; Thời gian ; Mã NCC ; Cần trả NCC ; Trạng thái ; Ghi chú
+  DuLieuBanHang.xlsx [DanhSachChiTietNhapHang] rows~None | Mã nhập hàng ; STT ; Mã hàng ; ĐVT ; Số lượng ; Đơn giá
+  DuLieuBanHang.xlsx [SoQuy] rows~None | Mã phiếu ; Thời gian ; Mã hóa đơn ; Phương thức thanh toán ; Giá trị
+  DuLieuBanHang.xlsx [DanhSachDonViTinh] rows~None | Mã hàng ; ĐVT ; Quy đổi ; Giá bán

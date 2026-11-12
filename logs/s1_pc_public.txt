@@ -1,0 +1,16 @@
+split public {'answered': 12}
+abstain reasons {'pc-no-product': 4}
+transitions {'v4 abstain -> pc': 12}
+q_0ea6fdb19b86 dev_005 -27.94 | pc key=efticol09loc10lox10ml n=30 d=2026-01-26 before=272 after=196 units={'lọ': 1.0, 'lốc': 10.0} | So số lọ Efticol 0,9% lốc 10 lọ x 10ml bán ra trong 30 ngày kể từ ngày 26/01/2026, ngày tă
+q_18d3b12b578f dev_005 -33.51 | pc key=tiffydeyhop25vix4vien n=14 d=2025-06-02 before=370 after=246 units={'vỉ': 4.0, 'viên': 1.0, 'hộp': 100.0} | Tiffy Dey hộp 25 vỉ x 4 viên lên giá 1.200đ từ ngày 02/06/2025; so 14 ngày kể từ ngày tăng
+q_1a312c2f71ac dev_004 33.33 | pc key=nuockiemionlife19l n=30 d=2025-10-18 before=57 after=76 units={'bình': 1.0} | Nước kiềm Ion Life 19L lên giá 79.500đ ngày 18/10/2025; lượng bình bán trong 30 ngày kể từ
+q_378a68e7ff82 dev_005 -5.4 | pc key=tiffydeyhop25vix4vien n=30 d=2025-10-16 before=1093 after=1034 units={'vỉ': 4.0, 'viên': 1.0, 'hộp': 100.0} | Tiffy Dey hộp 25 vỉ x 4 viên đổi giá từ 1.200đ lên 1.300đ vào ngày 16/10/2025. 30 ngày kể 
+q_45d6cbc135b3 dev_003 -4.42 | pc key=travail n=30 d=2026-04-06 before=113 after=108 units={'ly': 1.0} | Từ hồi Trà vải (L) lên giá 47.000đ, so 30 ngày kể từ ngày đổi giá với 30 ngày trước đó, tr
+q_501cc0b20b1b dev_006 -50.0 | pc key=acyclovirstellakem5tuyp5g n=30 d=2025-08-25 before=82 after=41 units={'tuýp': 1.0} | Kể từ ngày Acyclovir Stella kem 5% tuýp 5g tăng giá lên 18.000đ/tuýp, số tuýp bán trong 30
+q_5e7b3b2822b9 dev_006 -41.08 | pc key=hapacol250hop24goi n=7 d=2026-02-13 before=314 after=185 units={'gói': 1.0, 'hộp': 24.0} | Tu khi Hapacol 250 hop 24 goi tang gia len 2.100d/goi, so goi ban trong 7 ngay ke tu ngay 
+q_65162e8741f6 dev_008 -51.52 | pc key=boluclackhoaitay n=7 d=2025-11-14 before=66 after=32 units={'đĩa': 1.0} | chị ơi, bữa 14/11/2025 mik tăng giá bo luc lac khoai tay tu 119k len 125k á, mún bít 7 nga
+q_733500e5c7a7 dev_014 -50.0 | pc key=captypecsanglightning1m n=14 d=2025-12-01 before=2 after=1 units={'': 1.0} | Ngày 01/12/2025 Cáp Type-C sang Lightning 1m tăng giá từ 150.000đ lên 157.500đ. Số cái bán
+q_8c88fcb609eb dev_006 -41.61 | pc key=phosphalugelhop26goi n=30 d=2026-03-02 before=947 after=553 units={'hộp': 26.0, 'gói': 1.0} | Phosphalugel hộp 26 gói từ hồi lên giá 5.400 đồng/gói, 30 ngày đầu bán nhiều hay ít hơn 30
+q_c810dcd56aa3 dev_003 7.45 | pc key=toppingthachcaphe n=30 d=2026-02-22 before=94 after=101 units={'phần': 1.0} | Sau lần tăng giá Topping Thạch cà phê lên 7.400 đồng, số phần bán ra trong 30 ngày kể từ n
+q_e634d19ed4f2 dev_004 5.43 | pc key=gaspetrolimex12kg n=30 d=2025-10-31 before=92 after=97 units={'bình': 1.0} | Gas Petrolimex 12kg đổi giá từ 520.000đ lên 546.000đ vào ngày 31/10/2025. 30 ngày kể từ ng
+[DONE-MARKER]  
