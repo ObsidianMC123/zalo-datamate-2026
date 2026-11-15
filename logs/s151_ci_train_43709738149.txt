@@ -1,0 +1,81 @@
+file submissions\ci_train_43709738149.jsonl | 3000 dong | thieu 0
+TONG N=3000 dung=2584 sai=35 bo=381 PA=+0.8497
+
+theo biz:
+  biz_101 n= 40 dung= 39 sai=  0 bo=  1 PA=+0.975
+  biz_102 n=119 dung=112 sai=  6 bo=  1 PA=+0.891
+  biz_103 n=119 dung=103 sai=  2 bo= 14 PA=+0.849
+  biz_104 n=119 dung=118 sai=  1 bo=  0 PA=+0.983
+  biz_105 n=119 dung=111 sai=  0 bo=  8 PA=+0.933
+  biz_106 n=119 dung=104 sai=  2 bo= 13 PA=+0.857
+  biz_107 n= 40 dung= 40 sai=  0 bo=  0 PA=+1.000
+  biz_108 n=119 dung=103 sai=  2 bo= 14 PA=+0.849
+  biz_109 n=118 dung=100 sai=  0 bo= 18 PA=+0.847
+  biz_110 n= 40 dung= 40 sai=  0 bo=  0 PA=+1.000
+  biz_111 n=118 dung=116 sai=  1 bo=  1 PA=+0.975
+  biz_112 n=118 dung= 98 sai=  6 bo= 14 PA=+0.780
+  biz_113 n= 40 dung= 38 sai=  1 bo=  1 PA=+0.925
+  biz_114 n= 40 dung= 39 sai=  0 bo=  1 PA=+0.975
+  biz_115 n=118 dung=116 sai=  0 bo=  2 PA=+0.983
+  biz_116 n=118 dung=114 sai=  0 bo=  4 PA=+0.966
+  biz_117 n=118 dung= 88 sai=  5 bo= 25 PA=+0.703
+  biz_118 n=118 dung= 94 sai=  2 bo= 22 PA=+0.780
+  biz_119 n=118 dung=107 sai=  0 bo= 11 PA=+0.907
+  biz_120 n=118 dung= 98 sai=  0 bo= 20 PA=+0.831
+  biz_121 n=118 dung= 98 sai=  2 bo= 18 PA=+0.814
+  biz_122 n=118 dung=105 sai=  2 bo= 11 PA=+0.873
+  biz_123 n=118 dung=108 sai=  1 bo=  9 PA=+0.907
+  biz_124 n=118 dung=  9 sai=  0 bo=109 PA=+0.076
+  biz_125 n= 40 dung= 40 sai=  0 bo=  0 PA=+1.000
+  biz_126 n= 40 dung=  0 sai=  0 bo= 40 PA=+0.000
+  biz_127 n=118 dung=118 sai=  0 bo=  0 PA=+1.000
+  biz_128 n=118 dung=105 sai=  0 bo= 13 PA=+0.890
+  biz_129 n=118 dung=118 sai=  0 bo=  0 PA=+1.000
+  biz_130 n=118 dung=105 sai=  2 bo= 11 PA=+0.873
+
+theo type gold:
+  boolean {'abstain': 3, 'correct': 20} PA=+0.870
+  date {'correct': 132, 'abstain': 12, 'wrong': 1} PA=+0.903
+  list {'abstain': 42, 'correct': 140, 'wrong': 11} PA=+0.668
+  number {'correct': 1661, 'abstain': 209, 'wrong': 14} PA=+0.874
+  percent {'correct': 532, 'abstain': 43, 'wrong': 3} PA=+0.915
+  string {'correct': 63, 'abstain': 20, 'wrong': 5} PA=+0.659
+  table {'correct': 16, 'abstain': 3} PA=+0.842
+  unanswerable {'abstain': 49, 'correct': 20, 'wrong': 1} PA=+0.271
+
+35 cau sai:
+biz_112 q_006c26c65d50 | thang 7/2026 co bao nhiu don co dthu tu 55.000 dong tro len | pred={"id": "q_006c26c65d50", "type": "number", "answer": 2325} | gold={"id": "q_006c26c65d50", "type": "number", "answer": 2345, "alias": []}
+biz_102 q_0e8470f64962 | tháng 4/2026 bans Bột ngọt Ajinomoto 400g được bao nhiêu tieenf | pred={"id": "q_0e8470f64962", "type": "number", "answer": 160} | gold={"id": "q_0e8470f64962", "type": "number", "answer": 6075000, "alias": []}
+biz_112 q_0f4e7cdb3ce5 | Trong tháng này, tỉ lệ đơn huỷ là bao nhiêu phần trăm? | pred={"id": "q_0f4e7cdb3ce5", "type": "percent", "answer": 2.62} | gold={"id": "q_0f4e7cdb3ce5", "type": "percent", "answer": 1.91, "alias": []}
+biz_112 q_2087fd52f66d | Trong tháng này, số ly size L bán được là bao nhiêu, tính mọi loại đồ uống? | pred={"id": "q_2087fd52f66d", "type": "number", "answer": 2519} | gold={"id": "q_2087fd52f66d", "type": "number", "answer": 2535, "alias": []}
+biz_130 q_229c79268628 | trong thang 3 nam 2026, so ngay co dthu ≥ 53.000.000 dong la bn | pred={"id": "q_229c79268628", "type": "number", "answer": 1380462500} | gold={"id": "q_229c79268628", "type": "number", "answer": 5, "alias": []}
+biz_106 q_4bc3846b6f5b | Tháng này, doanh thu từ khách nhóm thân thiết chiếm bao nhiêu phần trăm tổng doanh thu của cửa hàng vậy? | pred={"id": "q_4bc3846b6f5b", "type": "percent", "answer": 18.19} | gold={"id": "q_4bc3846b6f5b", "type": "unanswerable", "answer": null, "alias": []}
+biz_121 q_4d62702edd62 | Cho mình 3 mặt hàng bán chạy nhất tuần rồi. | pred={"id": "q_4d62702edd62", "type": "list", "answer": ["Amoxicillin 500mg Domesco hộp 10 vỉ x 10 viên", "Smecta hộp 30 gói" | gold={"id": "q_4d62702edd62", "type": "list", "answer": ["Tiffy Dey hộp 25 vỉ x 4 viên", "Hapacol 250 hộp 24 gói", "Smecta hộ
+biz_122 q_4f5c7c1e024b | Tháng 1/2026 mặt hàng nào bán chạy nhất? | pred={"id": "q_4f5c7c1e024b", "type": "string", "answer": "Panadol Extra hộp 15 vỉ x 12 viên"} | gold={"id": "q_4f5c7c1e024b", "type": "string", "answer": "Berberin 100mg Mekophar chai 100 viên", "alias": ["SP0006"]}
+biz_102 q_5d9f6550bb9c | tháng 12/2025 top 5 hàng chạy nhất là chi | pred={"id": "q_5d9f6550bb9c", "type": "list", "answer": ["Mì Hảo Hảo tôm chua cay", "Trứng gà so", "Snack Oishi tôm cay 40g", | gold={"id": "q_5d9f6550bb9c", "type": "list", "answer": ["Mì Hảo Hảo tôm chua cay", "Snack Oishi tôm cay 40g", "Trứng gà so",
+biz_102 q_67a9df40be70 | coi gium top 5 san pham ban nhiu nhat thang 2 nam 2025 la nhung gi | pred={"id": "q_67a9df40be70", "type": "list", "answer": ["Mì Hảo Hảo tôm chua cay", "Sữa tươi Vinamilk 180ml", "Coca Cola 330 | gold={"id": "q_67a9df40be70", "type": "list", "answer": ["Mì Hảo Hảo tôm chua cay", "Snack Oishi tôm cay 40g", "Trứng gà so",
+biz_103 q_6e46ccad22e3 | coi giùm tuần rồi top 3 hàng hot nhất là j | pred={"id": "q_6e46ccad22e3", "type": "list", "answer": ["Mì Hảo Hảo tôm chua cay", "Coca Cola 330ml", "Gạo ST25"]} | gold={"id": "q_6e46ccad22e3", "type": "list", "answer": ["Mì Hảo Hảo tôm chua cay", "Gạo ST25", "Nước suối Aquafina 500ml"], 
+biz_117 q_7024d934baf7 | tuan roi top 5 hang ban chay nhat la gi | pred={"id": "q_7024d934baf7", "type": "list", "answer": ["Xi măng Hà Tiên PCB40 bao 50kg", "Cát bê tông", "Xi măng INSEE Powe | gold={"id": "q_7024d934baf7", "type": "list", "answer": ["Xi măng Hà Tiên PCB40 bao 50kg", "Xi măng INSEE Power-S bao 50kg", 
+biz_111 q_7366dcb457a5 | Xem giúp tỉ trọng doanh thu các đơn bán qua điện thoại trong tổng doanh thu tháng 2/2025 là bao nhiêu phần trăm? | pred={"id": "q_7366dcb457a5", "type": "percent", "answer": 18.92} | gold={"id": "q_7366dcb457a5", "type": "percent", "answer": 4.43, "alias": []}
+biz_122 q_739382e3c7b5 | liet ke 3 mat hang hot nhat tuan roi | pred={"id": "q_739382e3c7b5", "type": "list", "answer": ["Phosphalugel hộp 26 gói", "Decolgen Forte hộp 30 vỉ x 4 viên", "Sal | gold={"id": "q_739382e3c7b5", "type": "list", "answer": ["Tiffy Dey hộp 25 vỉ x 4 viên", "Decolgen Forte hộp 30 vỉ x 4 viên",
+biz_108 q_7804abc7e4f4 | check giùm toonf kho trà xanh 0 độ 455ml cuối ngày hôm nay là bao nhiêu chai | pred={"id": "q_7804abc7e4f4", "type": "number", "answer": 17} | gold={"id": "q_7804abc7e4f4", "type": "number", "answer": 102, "alias": []}
+biz_117 q_788ab61d79d1 | Liệt kê 5 mặt hàng bán chạy nhất tháng 9/2025. | pred={"id": "q_788ab61d79d1", "type": "list", "answer": ["Cát xây tô", "Đá 1x2", "Xi măng Hà Tiên PCB40 bao 50kg", "Cát bê tô | gold={"id": "q_788ab61d79d1", "type": "list", "answer": ["Xi măng Hà Tiên PCB40 bao 50kg", "Xi măng INSEE Power-S bao 50kg", 
+biz_102 q_7e2a021bc2fd | số đơn quys 3/2025 là nhiêu | pred={"id": "q_7e2a021bc2fd", "type": "number", "answer": 1794} | gold={"id": "q_7e2a021bc2fd", "type": "number", "answer": 5204, "alias": []}
+biz_103 q_845f5b9b9c82 | Hàng nào bán chạy nhất tuần rồi? | pred={"id": "q_845f5b9b9c82", "type": "string", "answer": "Nước suối Aquafina 500ml"} | gold={"id": "q_845f5b9b9c82", "type": "string", "answer": "Snack Oishi tôm cay 40g", "alias": []}
+biz_112 q_8df2a7aa2646 | tháng 6/2026 có nhiêu ngày đạt dthu từ 12.000.000 đồng trở leen | pred={"id": "q_8df2a7aa2646", "type": "number", "answer": 310926500} | gold={"id": "q_8df2a7aa2646", "type": "number", "answer": 7, "alias": []}
+biz_112 q_97102a98a977 | e dem so mat hang co mat o ≥ 187 don hang khac nhau trong thang 7/2026 | pred={"id": "q_97102a98a977", "type": "number", "answer": 4660} | gold={"id": "q_97102a98a977", "type": "number", "answer": 13, "alias": []}
+biz_102 q_9efed5e37825 | liet ke 5 mat hang ban chay nhat thang 5/2025 | pred={"id": "q_9efed5e37825", "type": "list", "answer": ["Mì Hảo Hảo tôm chua cay", "Coca Cola 330ml", "Trứng gà so", "Snack  | gold={"id": "q_9efed5e37825", "type": "list", "answer": ["Mì Hảo Hảo tôm chua cay", "Trứng gà so", "Mì Omachi sườn hầm", "Nướ
+biz_106 q_a965ab7a53ee | Đếm số mặt hàng có mặt ở ≥ 92 đơn hàng khác nhau trong tháng 2/2025. | pred={"id": "q_a965ab7a53ee", "type": "number", "answer": 3050} | gold={"id": "q_a965ab7a53ee", "type": "number", "answer": 24, "alias": []}
+biz_117 q_b331303a8b8c | Cho mình hỏi mặt hàng bán chạy nhất tuần rồi là mặt hàng nào? | pred={"id": "q_b331303a8b8c", "type": "string", "answer": "Cát bê tông"} | gold={"id": "q_b331303a8b8c", "type": "string", "answer": "Băng keo điện Nano 20 yard", "alias": []}
+biz_117 q_b71b56dffceb | top 3 sp bán nhiều nhất tháng 4 năm 2026 là những j | pred={"id": "q_b71b56dffceb", "type": "list", "answer": ["Cát bê tông", "Cát xây tô", "Đá mi bụi"]} | gold={"id": "q_b71b56dffceb", "type": "list", "answer": ["Xi măng Hà Tiên PCB40 bao 50kg", "Băng keo điện Nano 20 yard", "Xi 
+biz_118 q_bbd22de66e7e | Đếm số mặt hàng có mặt ở ≥ 42 đơn hàng khác nhau trong tháng 7/2025. | pred={"id": "q_bbd22de66e7e", "type": "number", "answer": 1111} | gold={"id": "q_bbd22de66e7e", "type": "number", "answer": 27, "alias": []}
+biz_123 q_bf4b4edb1f1f | ai là người bán có doanh thu cao nhaats tháng 1 năm 2025 | pred={"id": "q_bf4b4edb1f1f", "type": "number", "answer": 231295400} | gold={"id": "q_bf4b4edb1f1f", "type": "string", "answer": "NV002", "alias": ["Phùng Thu Trang"]}
+biz_118 q_bf768dfb33a0 | Cho mình hỏi so số m3 Cát san lấp bán ra trong 14 ngày kể từ ngày 19/05/2026, ngày tăng giá lên 291.500đ, với 14 ngày ngay trước ngày đó: tăng hay giảm bao nhiêu %? | pred={"id": "q_bf768dfb33a0", "type": "percent", "answer": -53.89} | gold={"id": "q_bf768dfb33a0", "type": "percent", "answer": -47.54, "alias": []}
+biz_130 q_bfacc66b0773 | trong thang 12 nam 2025, so ngay co dthu ≥ 44.000.000 dong la bao nhieu | pred={"id": "q_bfacc66b0773", "type": "number", "answer": 1332037000} | gold={"id": "q_bfacc66b0773", "type": "number", "answer": 15, "alias": []}
+biz_121 q_caee0d8a8de3 | Xem giúp hàng nào bán chạy nhất tháng 6/2025? | pred={"id": "q_caee0d8a8de3", "type": "string", "answer": "Băng cá nhân Urgo Transparent hộp 100 miếng"} | gold={"id": "q_caee0d8a8de3", "type": "string", "answer": "Khẩu trang y tế 4 lớp Khánh An hộp 50 cái", "alias": ["SP0011"]}
+biz_117 q_d42bb63de182 | liệt kê 3 mặt hàng hot nhất tháng 11/2025 | pred={"id": "q_d42bb63de182", "type": "list", "answer": ["Xi măng Hà Tiên PCB40 bao 50kg", "Cát bê tông", "Đá 1x2"]} | gold={"id": "q_d42bb63de182", "type": "list", "answer": ["Xi măng Hà Tiên PCB40 bao 50kg", "Xi măng INSEE Power-S bao 50kg", 
+biz_112 q_dc139d793da1 | tháng 7/2026 quán bán đươc nhiêu ly size m | pred={"id": "q_dc139d793da1", "type": "number", "answer": 5106} | gold={"id": "q_dc139d793da1", "type": "number", "answer": 5152, "alias": []}
+biz_102 q_dfe2b9e2e7b3 | thangs 2/2026 top 3 hàng chạy nhất laf gì ta | pred={"id": "q_dfe2b9e2e7b3", "type": "list", "answer": ["Mì Hảo Hảo tôm chua cay", "Trứng gà so", "Coca Cola 330ml"]} | gold={"id": "q_dfe2b9e2e7b3", "type": "list", "answer": ["Snack Oishi tôm cay 40g", "Mì Hảo Hảo tôm chua cay", "Trứng gà so"]
+biz_104 q_e16f85baa118 | ngayf nào trong tháng 10/2025 dthu cao nhaats | pred={"id": "q_e16f85baa118", "type": "number", "answer": 195454000} | gold={"id": "q_e16f85baa118", "type": "date", "answer": "2025-10-11", "alias": []}
+biz_108 q_e20aeef40c7f | tháng 11/2025 dthu bình quaan mỗi bill là bao nhiêu | pred={"id": "q_e20aeef40c7f", "type": "number", "answer": 270421600} | gold={"id": "q_e20aeef40c7f", "type": "number", "answer": 166209, "alias": []}
+biz_113 q_e24f4eb5442a | Doanh thu hôm qua của cửa hàng là bao nhiêu? | pred={"id": "q_e24f4eb5442a", "type": "number", "answer": 42473400} | gold={"id": "q_e24f4eb5442a", "type": "number", "answer": 45552900, "alias": []}

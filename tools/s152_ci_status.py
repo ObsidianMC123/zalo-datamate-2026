@@ -8,4 +8,9 @@ print('RUN', j['status'], j.get('conclusion'))
 for job in j['jobs']:
     cur = [s['name'][:40] for s in job['steps'] if s['status'] == 'in_progress']
     bad = [s['name'][:40] for s in job['steps'] if s.get('conclusion') == 'failure']
-    print(f"{job['name']:10s} {job['status']:11s} {job.get('conclusion') or '':8s} now={cur} fail={bad} id={job['databaseId']}")
+    dur = ''
+    if job.get('startedAt') and job.get('completedAt') and job['status'] == 'completed':
+        from datetime import datetime
+        f = lambda s: datetime.fromisoformat(s.replace('Z', '+00:00'))
+        dur = f"{(f(job['completedAt']) - f(job['startedAt'])).total_seconds() / 60:.1f}ph"
+    print(f"{job['name']:10s} {job['status']:11s} {job.get('conclusion') or '':8s} {dur:7s} now={cur} fail={bad} id={job['databaseId']}")

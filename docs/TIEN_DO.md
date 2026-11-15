@@ -55,7 +55,7 @@
 | 4 | Nhóm 63 câu luật không hiểu khoảng thời gian (time-period) | Không | ⬜ chưa làm |
 | 5 | 262 câu không có luật nào khớp (unhandled) — xem nhóm nào lớn nhất | Không | ⬜ chưa làm |
 | 6 | Tự kiểm dữ liệu sau khi đọc file, bỏ qua cửa hàng số liệu lệch (12/14 biz customers=0, dev_009/dev_012 lines=0, dev_014 chỉ 4/63) | Không | ⬜ chưa làm |
-| 7 | Build Docker lần đầu + chạy thử trên biz lạ (chuẩn bị 16/11) | Không | ⬜ chưa làm |
+| 7 | Build Docker lần đầu + chạy thử trên biz lạ (chuẩn bị 16/11) | Không | ✅ 15/11: build + chạy trên máy GitHub (public 742/742 khớp v22; train 3000 câu PA +0.8497, run 43709738149) + xuất image kiểu BTC (release docker-image-43710279558). Xem mục 24 |
 | 8 | Nộp `public_v5.jsonl` (hoặc bản tốt hơn đã qua bước 1–2) | Có | ⬜ chờ lượt ngày 02/11 |
 
 ## 6. Kế hoạch dùng 5 lượt nộp/ngày
@@ -402,3 +402,33 @@ Ban cu: `pipeline\common.py.bak_v21`, `pipeline\predict.py.bak_v21`, `config\gat
 
 Bai hoc: cau "Thang X ban <mon> duoc bao nhieu tien" ma mon KHONG co trong du lieu (Dau phu ran gion, Canh chua ca trau,
 Coc sac...) - train khong co mau nao -> khong biet gold la 0 hay unanswerable -> de bo trong.
+
+## 24. 15/11/2026 tối - public v22 = +0.59000, cách nộp Docker của BTC, chạy train trên GitHub, xuất image
+
+**Điểm public (anh báo):** `submissions\public_v22.jsonl` (742 trả lời / 258 bỏ trống) = **+0.59000** -> BÀI TỐT NHẤT (v21 +0.58300).
+
+**Cách nộp Docker (tab Submission Guidance + PDF BTC, lưu ở `docs\btc\zac2026_DataMate_docker_guideline_final.pdf`, text `docs\btc\docker_guideline.txt`):**
+- Hạn **16/11/2026 23:59 (GMT+7)**, nộp qua form "Solution Submission" trên portal, tối đa 2 lần, BTC chỉ chấm lần cuối.
+- Gửi: link **Google Drive công khai** tới `zaic2026_datamate_<team>.tar.gz` (= `docker save <image> | gzip`), file `.md5` (hoặc 1 dòng md5), số byte của .tar chưa nén (≤ 100 GB). Không đổi tên file sau khi tạo md5.
+- Image `zaic2026_datamate_<team>:final`, linux/amd64. BTC chạy:
+  `docker run --rm --gpus '"device=0,1"' --network none --shm-size=16g --entrypoint bash -v test:/data:ro -v out:/result <image> /code/predict.sh`
+- Bắt buộc trong image: /code/predict.sh, /code/README.md (cách làm; model: tên, nguồn, revision, ngày phát hành, license, số tham số), /code/training_code/ (+ data_manifest.json có sha256; ghi rõ nếu không train).
+- Log TỪNG CÂU trong /result/logs/: id, answer, **elapsed_ms**, thinking (null nếu không sinh), code/output nếu chạy code.
+- Private test: 20/11 9:00 phát đề, nộp jsonl tới 23:59 23/11. Sau hạn 16/11 KHÔNG được đổi image.
+
+**Đã làm (commit 0f1df3f + 2c5c709, đã push):**
+- `docker\Dockerfile.llm`: thêm `ln -s /app /code` -> có /code/predict.sh đúng lệnh BTC.
+- `.github\workflows\docker-llm.yml`: input `split` (public|train), `export` (0|1), `team`; job run chạy đúng lệnh BTC (`--entrypoint bash ... /code/predict.sh`, `--shm-size=16g`); job export: build tên BTC -> docker save | gzip -> md5 -> số byte .tar -> cắt part 1900 MiB -> release `docker-image-<run_id>`.
+- Release `data-train`: train.tgz 126.827.792 B (3000 câu / 30 biz, ĐÃ BỎ answers.jsonl).
+- `tools\s151_eval_ci_train.py` (chấm train, kiểm khớp logs\v16_train.jsonl 2509/38/453), `tools\s152_ci_status.py` (xem run).
+
+**Kết quả:**
+| ngày | việc | số |
+|------|------|-----|
+| 2026-11-15 | CI run 43709738149 train 3000 câu, 14 shard, AI bật | 2584 đúng / 35 sai / 381 bỏ, **PA +0.8497** (local v16 train +0.8237); 14/14 shard xanh; 11:36:21 -> 11:48:54 UTC (~12,5 phút); tổng thời gian các shard ~95,5 phút; log `logs\s151_ci_train_43709738149.txt` |
+| 2026-11-15 | export lần 1 (cùng run 43709738149) | ĐỎ ở bước release: `gh` chạy ngoài thư mục git -> sửa `-R/--target` |
+| 2026-11-15 | export lần 2, run 43710279558 (commit 2c5c709) | XANH; .tar.gz 3.302.343.441 B (part00 1.992.294.400 + part01 1.310.049.041), md5 `b6e65c60f434d34172b92e94a406123a`, .tar chưa nén 3.842.328.576 B |
+
+Lưu ý: train là đề đã dùng để chỉnh luật/gate -> +0.8497 KHÔNG phải điểm cửa hàng lạ thật; nó chứng minh Docker chạy hết đề, không sập, đúng lệnh BTC. Điểm cửa hàng lạ thật = public (+0.59000).
+
+**CÒN THIẾU trước khi nộp Docker 16/11:** (1) log từng câu chưa có `elapsed_ms`/`thinking` (hiện chỉ có data_checkpoint.json: pred/kind/info); (2) /code/README.md + /code/training_code/ + data_manifest.json chưa vào image; (3) tên đội thật (đang để `teamname`); (4) chưa thử với GPU (máy GitHub không có GPU).
