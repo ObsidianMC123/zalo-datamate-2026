@@ -1,0 +1,22 @@
+=== train: 9 cau bi anh huong ===
+  abstain->abstain empty-business-data q_0d3c74a07021 biz_124 pred=None gold=391.3 info= | Acemuc Kids 200mg hộp 30 gói tăng giá lên 3.200đ: so 7 ngày kể từ ngày tăng với 7 ngày ngay trước thì số gói bán ra tăng hay giảm bao nhiêu % nhỉ?
+  abstain->abstain empty-business-data q_d99a85034d64 biz_124 pred=None gold=41 info= | Chênh lệch nhập trừ bán của Smecta hộp 30 gói trong tháng 4 năm 2026 là bao nhiêu gói?
+  abstain->abstain product-quantity q_3aae102f4eb2 biz_122 pred=None gold=[4, 15] info=deny-unsupported-domain | cuoi ngay hom nay salonpas cao dan hop 24 goi x 10 mieng trong kho con bao nhieu hop chan, le bao nhieu goi
+  abstain->correct base-unit-quantity q_5412252566a0 biz_120 pred=327 gold=327 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Số gói bán được hqua là bao nhiêu, cộng mọi mặt hàng tính theo gói?
+  abstain->abstain time-period-not-understood q_66380f9d73b9 biz_103 pred=None gold=-7.14 info= | Từ ngày 25/12/2025, Xúc xích Vissan 5 cây tăng giá lên 26.000đ. So 7 ngày kể từ ngày 25/12/2025 với 7 ngày ngay trước đó, số gói bán ra thay đổi bao nhiêu phần trăm ạ?
+  correct->correct price-change-qty-pct q_e69dcf0740d1 biz_103 pred=26.39 gold=26.39 info=pc key=snacklaysvitunhien56g n=30 d=2025-12-18 before=72 aft | check gium so so goi snack lay's vi tu nhien 56g ban ra trong 30 ngay ke tu ngay 18/12/2025, ngay tang gia len 13.500đ, vs 30 ngay ngay truoc ngay do: tang hay giam bao nhieu %
+  abstain->abstain unsupported-accounting q_6765e6abcc6b biz_109 pred=None gold=50 info= | ton kho banh oreo 133g cuoi ngay hom nay la bao nhieu goi
+  abstain->abstain product-quantity q_e07c3a1669e0 biz_123 pred=None gold=162 info=deny-stock | cuoi ngay hom nay Yumangel hop 20 goi con bao nhieu goi
+  abstain->correct base-unit-quantity q_ff2b80a25b4e biz_119 pred=220 gold=220 info=v16r2|Số gói bán được hôm qua là bao nhiêu, cộng mọi mặt hàn | hqua cửa hàng bán ra tổng cộng mấy gói?
+{('abstain', 'abstain'): 6, ('abstain', 'correct'): 2, ('correct', 'correct'): 1}
+=== public_test: 8 cau bi anh huong ===
+  NEW base-unit-quantity q_033e37dde4d5 006 old=ABSTAIN new=959 | Tuần này bán được tổng cộng bao nhiêu gói rồi ha?
+  same price-change-qty-pct q_5e7b3b2822b9 006 old=-41.08 new=-41.08 | Tu khi Hapacol 250 hop 24 goi tang gia len 2.100d/goi, so goi ban trong 7 ngay ke tu ngay tang so voi 7 ngay lien truoc nhieu hay it hon bao nhieu %?
+  same price-change-qty-pct q_8c88fcb609eb 006 old=-41.61 new=-41.61 | Phosphalugel hộp 26 gói từ hồi lên giá 5.400 đồng/gói, 30 ngày đầu bán nhiều hay ít hơn 30 ngày liền trước bao nhiêu %, tính theo số gói?
+  same x-unit-qty q_1f7113a48e4b 010 old=20 new=20 | Hom qua ban duoc bao nhieu goi, tinh tat ca mat hang ban theo goi?
+  same x-unit-qty q_d1c95d7db2ae 010 old=38 new=38 | Hqua bán đc mấy gói?
+  same price-change-qty-pct q_3b20bc6d6427 001 old=32.35 new=32.35 | Lạc rang muối 200g lên giá 21.000đ từ ngày 01/09/2025; so 30 ngày kể từ ngày tăng giá với 30 ngày ngay trước, số gói bán ra tăng hay giảm bao nhiêu phần trăm?
+  same unhandled q_95427850405e 001 old=ABSTAIN new=ABSTAIN | 30 ngày gần nhất tiệm bán tổng cộng mấy gói z?
+  same unhandled q_c6bfd1c2506f 001 old=ABSTAIN new=ABSTAIN | Tat ca mat hang tinh theo goi, tuan truoc ban ra duoc may goi?
+{'NEW': 1, 'same': 7}
+[DONE-MARKER]

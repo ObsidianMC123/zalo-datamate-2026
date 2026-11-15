@@ -1,0 +1,545 @@
+=== train: 424 cau bi anh huong ===
+  abstain->abstain empty-business-data q_00195e1e4049 biz_124 pred=None gold=2954200 | Thuốc có hoạt chất Natri clorid tháng này bán được tổng cộng bao nhiêu tiền?
+  abstain->abstain empty-business-data q_026fa17395ed biz_124 pred=None gold=948973 | Tính đến hết ngày 25/05/2026, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền?
+  abstain->abstain empty-business-data q_07430abba07b biz_124 pred=None gold=389 | Tháng 10/2025 cửa hàng bán được tổng cộng bao nhiêu viên Zyrtec 10mg hộp 1 vỉ x 10 viên?
+  abstain->abstain empty-business-data q_13abc6cf460f biz_124 pred=None gold=7510800 | Thuốc có hoạt chất Paracetamol tháng 7/2025 bán được tổng cộng bao nhiêu tiền?
+  abstain->abstain empty-business-data q_33a2f625cc8c biz_124 pred=None gold=346554700 | tổng doanh thu tháng 5 năm 2025 là bao nhiêu
+  abstain->abstain empty-business-data q_3c3a0109c0b5 biz_124 pred=None gold=Costar Omega 3 1000mg lọ 100 viên | Hàng nào có tổng lãi gộp cao nhất tháng 4/2025 vậy?
+  abstain->abstain empty-business-data q_42b56ae572e0 biz_124 pred=None gold=314535600 | Tháng 1/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+  abstain->abstain empty-business-data q_4d188c72f1f5 biz_124 pred=None gold=15.49 | Tháng 3/2026, doanh thu từ khách nhóm thân thiết chiếm bao nhiêu phần trăm tổng doanh thu của cửa hàng?
+  correct->correct v-import-top-ncc q_4e360649b9fc biz_124 pred=Cty Ông Hải gold=Cty Ông Hải | coi giumf nhà cung cấp nào có tổng tiền nhaapj hàng lớn nhất tháng 4/2025
+  abstain->abstain empty-business-data q_68baa146bf59 biz_124 pred=None gold=2.85 | Tỉ lệ doanh thu thuốc kê đơn trên tổng doanh thu tháng 5/2025 là bao nhiêu %?
+  abstain->abstain empty-business-data q_7292dd37232d biz_124 pred=None gold=131825900 | xem giup tong tien ban hang cua ca sang thang 1/2025 la bao nhiu
+  abstain->abstain empty-business-data q_7bc2fd7c15a3 biz_124 pred=None gold=3.61 | coi gium dthu nhom hang di ung chiem bao nhiu phan tram tong doanh thu thang 5 nam 2025
+  abstain->abstain empty-business-data q_9e90e058913b biz_124 pred=None gold=2.71 | Doanh thu thuốc kê đơn tháng này bằng bao nhiêu phần trăm tổng doanh thu?
+  abstain->abstain empty-business-data q_9f9f075f0959 biz_124 pred=None gold=287435200 | Tháng 4/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+  abstain->abstain empty-business-data q_a527a825bbcb biz_124 pred=None gold=3175400 | thuốc có hoạt chất loratadin thangs 6/2025 bán được tổng cộng bnhiu tiền
+  abstain->abstain empty-business-data q_bdd9937828c1 biz_124 pred=None gold=328957800 | coi gium tong dthu thang 7 nam 2025 la bn
+  abstain->abstain empty-business-data q_ee0f5dce73bd biz_124 pred=None gold=14.37 | cho hoi thang 6/2025, dthu tu khach nhom than thiet chiem bao nhiu phan tram tong doanh thu cua cua hang
+  abstain->abstain empty-business-data q_ee9d6f998de7 biz_124 pred=None gold=None | e thang 1/2026 khach nu mua tong cong bao nhieu tien
+  correct->correct revenue q_002d03ebbded biz_120 pred=10309400 gold=10309400 | Tổng doanh thu trong ngày hôm nay là bao nhiêu?
+  correct->correct revenue q_287ada14fabf biz_120 pred=321252600 gold=321252600 | Tổng dthu tháng 10 năm 2025 là bao nhiêu?
+  correct->correct w-drug-active q_2dad0faf7600 biz_120 pred=10351400 gold=10351400 | Thuốc có hoạt chất Ibuprofen tháng 9/2025 bán được tổng cộng bao nhiêu tiền?
+  correct->correct channel-share q_3e8bb94b9cf9 biz_120 pred=6.59 gold=6.59 | Tỉ trọng doanh thu các đơn bán qua Zalo OA trong tổng doanh thu tháng này là bao nhiêu phần trăm ạ?
+  correct->correct revenue q_50bfb5e8bd36 biz_120 pred=297454900 gold=297454900 | tổng doanh thu tháng 9 năm 2025 là bao nhiêu
+  abstain->correct product-quantity q_52f2fe6eb997 biz_120 pred=73 gold=73 | Số hộp Pharmaton Essential hộp 30 viên bán được trong tháng 7/2025 là bao nhiêu?
+  abstain->abstain revenue q_755195b2eb71 biz_120 pred=None gold=2.75 | ti le doanh thu thuoc ke don tren tong doanh thu thang 1/2026 la bao nhieu %
+  correct->correct w-drug-otc q_822c779f4e4d biz_120 pred=310192800 gold=310192800 | Cho hỏi tổng tiền bán các mặt hàng không kê đơn tháng 10/2025 là bao nhiêu?
+  correct->correct w-shift-rev q_8e964a047186 biz_120 pred=136749900 gold=136749900 | Tháng 12/2025 riêng ca sáng bán được tổng cộng bao nhiêu tiền?
+  correct->correct channel-share q_9a42bbd5ca19 biz_120 pred=88.83 gold=88.83 | ti trong doanh thu cac don ban tai quay trong tong doanh thu thang nay la bao nhieu phan tram
+  correct->correct channel-share q_a13ada2f56f5 biz_120 pred=4.85 gold=4.85 | Tỉ trọng dthu các đơn bán qua điện thoại trong tổng doanh thu tháng 2/2026 là bao nhiêu phần trăm?
+  correct->correct revenue q_c12eeec12682 biz_120 pred=280998600 gold=280998600 | tong dthu thang 6 nam 2025 la bnhiu z
+  correct->correct w-drug-active q_cf68489f0692 biz_120 pred=2089900 gold=2089900 | Thuốc có hoạt chất Loratadin tháng 9/2025 bán được tổng cộng bao nhiêu tiền?
+  abstain->abstain revenue q_d4cbe9dbe3d0 biz_120 pred=None gold=2.8 | Xem giúp tỉ lệ doanh thu thuốc kê đơn trên tổng doanh thu tháng 12/2025 là bao nhiêu %?
+  abstain->abstain product-quantity q_0088f7a0afc5 biz_119 pred=None gold=77 | Tháng 7/2025 mặt hàng Otrivin 0,1% xịt mũi chai 10ml bán được tổng cộng bao nhiêu chai?
+  correct->correct revenue q_0fdc6b9fe092 biz_119 pred=141335800 gold=141335800 | tổng doanh thu tháng 6 năm 2025 là bao nhiêu
+  correct->correct w-drug-rx-pct q_33dcc7d5b828 biz_119 pred=2.78 gold=2.78 | dthu thuoc ke don thang 9/2025 bang bn % tong doanh thu
+  correct->correct w-drug-rx-pct q_3b5bfbfb6938 biz_119 pred=2.64 gold=2.64 | tháng 3/2025 tiền bán thuốc kê đơn chiếm mấy % tổng doanh thu
+  correct->correct revenue q_4552845e1b31 biz_119 pred=134177600 gold=134177600 | tổng dthu tháng 4 năm 2026 là bao nhiêu
+  correct->correct revenue q_8d2f278b9ac9 biz_119 pred=3462700 gold=3462700 | tổng dthu hqua là nhiêu
+  correct->correct w-drug-rx-pct q_98483986096b biz_119 pred=2.49 gold=2.49 | Trong tổng doanh thu tháng 5/2025, phần của thuốc kê đơn là bao nhiêu phần trăm ạ?
+  correct->correct w-drug-active q_ad5955091414 biz_119 pred=4670900 gold=4670900 | thuoc co hoat chat ibuprofen thang nay ban duoc tong cong bao nhiu tien
+  correct->correct w-drug-otc q_b3e5c2fb4852 biz_119 pred=129523500 gold=129523500 | xem giúp tổng tiền bán các mặt hàng k kê đơn tháng 4/2026 là nhiêu
+  correct->correct group-revenue q_b7728178ae59 biz_119 pred=19371700 gold=19371700 | Tháng 9/2025 các mặt hàng nhóm vitamin khoáng chất thu đc tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_eee4a64d6b3c biz_119 pred=129527900 gold=129527900 | Tổng dthu tháng 2 năm 2025 là bao nhiêu?
+  correct->correct w-drug-active q_ef1a03f3f07b biz_119 pred=812300 gold=812300 | thuoc co hoat chat loratadin thang nay ban duoc tong cong bao nhieu tien ta
+  correct->correct revenue q_f64985ccd4b9 biz_119 pred=134143300 gold=134143300 | Tổng doanh thu tháng 5 năm 2026 là bao nhiêu?
+  correct->correct x-revenue q_f7728d131abb biz_119 pred=436963100 gold=436963100 | Quý 1 năm 2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct w-shift-rev q_fe2ff88fa4ea biz_119 pred=16144700 gold=16144700 | Tuần trước riêng ca chiều bán đc tổng cộng bao nhiêu tiền?
+  abstain->abstain unhandled q_ff2b80a25b4e biz_119 pred=None gold=220 | hqua cửa hàng bán ra tổng cộng mấy gói?
+  correct->correct w-drug-rx-pct q_00bb4edee433 biz_121 pred=2.27 gold=2.27 | trong tổng doanh thu tháng 7/2025, phần của thuốc kê đơn là bao nhiêu phần trăm
+  correct->correct w-drug-active q_08403edda3c7 biz_121 pred=1694000 gold=1694000 | coi gium thuoc co hoat chat Vitamin C thang 8/2026 ban duoc tong cong bao nhieu tien
+  correct->correct w-drug-rx-pct q_1c8ebf49a78b biz_121 pred=2.95 gold=2.95 | Tháng 3/2025 tiền bán thuốc kê đơn chiếm mấy % tổng doanh thu?
+  correct->correct orders-count q_1d614f702a45 biz_121 pred=211 gold=211 | Tuần này có tổng cộng bao nhiêu đơn vậy?
+  correct->correct revenue q_260318057077 biz_121 pred=797461200 gold=797461200 | xem giúp tổng dthu quý 2/2026 là bn hả
+  correct->correct w-drug-active q_27e70e72d2dc biz_121 pred=3708700 gold=3708700 | Thuốc có hoạt chất Paracetamol + Phenylephrin + Clorpheniramin tháng 4/2025 bán đc tổng cộng bao nhiêu tiền?
+  abstain->correct product-quantity q_39b8453cb109 biz_121 pred=25 gold=25 | Xem giúp tháng 8/2025 mặt hàng Blackmores Bio C 1000mg hộp 31 viên bán được tổng cộng bao nhiêu hộp?
+  correct->correct revenue q_3fb8f1a66d86 biz_121 pred=259231600 gold=259231600 | tong dthu thang 4 nam 2026 la bao nhieu ha
+  abstain->abstain unhandled q_63fc164a2376 biz_121 pred=None gold=11971200 | coi giùm tháng 6/2025 các mặt hàng nhóm dụng cụ y tế thu được tổng cộng bn tiền
+  abstain->abstain revenue q_9c81a130f93c biz_121 pred=None gold=2.4 | ti le doanh thu thuoc ke don tren tong doanh thu thang 8/2026 la bao nhieu % vay
+  abstain->abstain channel-share q_a812b5173a24 biz_121 pred=None gold=None | Tháng này, doanh thu các đơn bán qua điện thoại chiếm bao nhiêu phần trăm tổng doanh thu?
+  correct->correct revenue q_a84e3f5561ab biz_121 pred=10590900 gold=10590900 | tong doanh thu trong ngay hom nay la bao nhieu do
+  abstain->correct product-quantity q_b0826e78f894 biz_121 pred=96 gold=96 | thang 3/2026 hang Siro ho cam Ich Nhi chai 90ml ban dc tong cong bao nhieu chai do
+  correct->correct revenue q_d81abc9c0964 biz_121 pred=26015700 gold=26015700 | Tổng dthu tuần này là bao nhiêu?
+  correct->correct price-change-qty-pct q_e6dd8fd4a42a biz_121 pred=13.95 gold=13.95 | ê pharmaton essential hộp 30 viên lên giá 231.500đ từ ngày 20/05/2025; so 30 ngày kể từ ngày tăng giá với 30 ngày ngay trc, lượng bán tính theo hộp tăng hay giảm bao nhiu %
+  abstain->abstain unhandled q_e9455734edd3 biz_121 pred=None gold=None | Xem giúp tháng 4/2026 khách ở đường Nguyễn Văn Linh mua tổng cộng bao nhiêu tiền?
+  correct->correct x-revenue q_00c4e64fe706 biz_106 pred=271866000 gold=271866000 | Tháng 5/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+  correct->correct v-debt-total q_073aee886aef biz_106 pred=1877506 gold=1877506 | Xem giúp khách còn nợ cửa hàng tổng cộng bao nhiêu tính đến hết ngày 20/09/2025?
+  correct->correct revenue q_09ae9e282fd3 biz_106 pred=216045000 gold=216045000 | Tổng dthu tháng 2 năm 2025 là bao nhiêu?
+  correct->correct w-shift-rev q_166ae673a2b0 biz_106 pred=27437500 gold=27437500 | Tuần trước riêng ca chiều bán được tổng cộng bao nhiêu tiền?
+  correct->correct v-debt-older q_23cea7790c35 biz_106 pred=650836 gold=650836 | Tính đến hết ngày 05/04/2025, tổng số tiền khách còn nợ ở các đơn đã đặt quá 7 ngày là bao nhiêu?
+  correct->correct x-revenue q_2bf6b2b1b7b7 biz_106 pred=296157500 gold=296157500 | Tháng 10/2025 cửa hàng bán được tổng cộng bao nhiêu tiền vậy?
+  correct->correct v-debt-total q_32a692d7807b biz_106 pred=1005670 gold=1005670 | Tính đến hết ngày 16/12/2025, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền?
+  correct->correct x-unit-qty q_465a4bdab726 biz_106 pred=2015 gold=2015 | thang 4/2025 quan ban ra tong cong may ly size l, cong tat ca cac mon
+  wrong->wrong group-share q_4bc3846b6f5b biz_106 pred=18.19 gold=None | Tháng này, doanh thu từ khách nhóm thân thiết chiếm bao nhiêu phần trăm tổng doanh thu của cửa hàng vậy?
+  correct->correct x-unit-qty q_6142648cb6c8 biz_106 pred=4158 gold=4158 | thang 8/2025 quan ban ra tong cong may ly size m, cong tat ca cac mon
+  abstain->abstain revenue q_853bb1d1a1db biz_106 pred=None gold=None | tổng dthu tháng 1 năm 2025 là bao nhiu
+  correct->correct x-unit-qty q_8848e665f8d1 biz_106 pred=1521 gold=1521 | Tuần trước tổng cộng bán được bao nhiêu ly?
+  correct->correct v-debt-total q_8ff6713cd1b9 biz_106 pred=873502 gold=873502 | Tính đến hết ngày 23/03/2026, khách còn nợ cửa hàng tổng cộng bao nhiêu tiền?
+  correct->correct group-share q_94ec5f7f1c70 biz_106 pred=3.19 gold=3.19 | check giùm dthu nhoms hàng bánh chiếm bnhiu % tổng doanh thu thangs 1 năm 2026
+  correct->correct payment-share q_a0b2d8694b3d biz_106 pred=20.42 gold=20.42 | Tháng 2/2025, doanh thu các đơn trả bằng ví điện tử chiếm bao nhiêu phần trăm tổng doanh thu?
+  correct->correct v-debt-older q_ca29c57994d9 biz_106 pred=290169 gold=290169 | den het ngay 30/10/2025, nhung don dat cach do hon 15 ngay ma chua tra het con no tong cong bn
+  correct->correct x-revenue q_dedf1e05d641 biz_106 pred=326237500 gold=326237500 | Tháng 7/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct w-shift-rev q_df06bb859b32 biz_106 pred=37902000 gold=37902000 | Tuần trước riêng ca sáng bán được tổng cộng bao nhiêu tiền?
+  abstain->correct product-quantity q_f76e9f531b6c biz_106 pred=124 gold=124 | Tháng 3/2026 cửa hàng bán đc tổng cộng bao nhiêu cái Bánh tiramisu?
+  correct->correct revenue q_fc7ccf7590eb biz_106 pred=199205500 gold=199205500 | tong dthu thang 2 nam 2026 la bao nhieu do
+  abstain->abstain revenue q_00e9f0bed567 biz_109 pred=None gold=5.27 | dthu các đơn bán qua ddieenj thoại tháng 1/2025 bằng bnhiu % tổng doanh thu tháng 1/2025
+  abstain->abstain product-quantity q_09fe8610d418 biz_109 pred=None gold=273 | Tổng số lon Bia Tiger 330ml bán trong tháng 4/2026 là bao nhiêu?
+  correct->correct w-shift-rev q_36e95d0049de biz_109 pred=32063600 gold=32063600 | Tuần trước riêng ca chiều bán được tổng cộng bao nhiêu tiền nhỉ?
+  correct->correct orders-count q_55e037221ed7 biz_109 pred=10030 gold=10030 | Tính từ đầu năm đến hết hnay, cửa hàng đã có tổng cộng bao nhiêu đơn?
+  correct->correct y-group-share q_583e4896e764 biz_109 pred=5.79 gold=5.79 | dthu nhóm hangf sữa chiếm bao nhiêu phần trăm tổng revenue tháng 6 năm 2025
+  correct->correct w-shift-ord q_745a5b81c65b biz_109 pred=920 gold=920 | Ca chiều tháng 10/2025 có tổng cộng bao nhiêu đơn?
+  correct->correct w-shift-rev q_89444ae7458f biz_109 pred=53831500 gold=53831500 | Tổng tiền bán hàng của ca sáng tuần trước là bao nhiêu?
+  abstain->correct product-quantity q_9265fdb4154b biz_109 pred=41 gold=41 | thang 4/2026 hang nep cai hoa vang ban duoc tong cong bn kg
+  correct->correct x-top-spenders q_a7fe3e9336ec biz_109 pred=['Lê Dương Ngân', 'Hồ Dũng Thảo', 'Triệu Cường Huy', 'Lưu Anh Trung', 'Lưu Châu Hiếu'] gold=['Lê Dương Ngân', 'Hồ Dũng Thảo', 'Triệu Cường Huy', 'Lưu Anh Trung', 'Lưu Châu Hiếu'] | 5 khách hàng có tổng tiền mua cao nhất tháng 1/2025 là ai?
+  correct->correct y-group-share q_b946dc6e9f2d biz_109 pred=26.48 gold=26.48 | dthu nhom hang gia vi chiem bao nhiu phan tram tong doanh thu thang 3 nam 2026
+  correct->correct w-shift-rev q_bea7897a0242 biz_109 pred=114807200 gold=114807200 | Tháng 5/2026 riêng ca sáng bán được tổng cộng bao nhiêu tiền vậy?
+  correct->correct revenue q_c46ca1c8f9f4 biz_109 pred=73648800 gold=73648800 | tổng dthu 7 ngày gần nhất là bao nhiêu
+  correct->correct x-revenue q_efdde9b52ec3 biz_109 pred=265861700 gold=265861700 | tháng 10/2025 cửa hàng bán dc tổng cộng bnhiu tiền
+  correct->correct revenue q_f5c395d7ac02 biz_109 pred=270375400 gold=270375400 | tong doanh thu thang 8 nam 2025 la bao nhiu
+  correct->correct revenue q_01a47607f90c biz_128 pred=39793500 gold=39793500 | tổng dthu trong ngày hôm nay là bao nhiêu vaayj
+  correct->correct w-shift-rev q_0283688e44df biz_128 pred=109181000 gold=109181000 | Cho hỏi tuần trước riêng ca chiều bán được tổng cộng bao nhiêu tiền?
+  abstain->abstain revenue q_049799837470 biz_128 pred=None gold=16.76 | trong tong doanh thu thang nay, phan cua khach nhom than thiet la may %
+  abstain->correct product-quantity q_181cc188c78a biz_128 pred=58 gold=58 | thang 5/2025 mat hang ma heo nuong nuoc mam ban duoc tong cong bao nhieu dia
+  correct->correct orders-count q_1f89d8d8fb78 biz_128 pred=45 gold=45 | hqua có tổng cộng bao nhiêu đơn?
+  correct->correct x-revenue q_3163962d5127 biz_128 pred=2174852500 gold=2174852500 | Quý 1 năm 2026 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_34997f47db48 biz_128 pred=843275000 gold=843275000 | Tổng doanh thu tháng 4 năm 2026 là bao nhiêu?
+  correct->correct x-revenue q_3dbf22046dcb biz_128 pred=804404000 gold=804404000 | thang 12/2025 cua hang ban dc tong cong bao nhiu tien do
+  correct->correct orders-count q_4379ec5b27a2 biz_128 pred=56 gold=56 | Hôm qua có tổng cộng bao nhiêu đơn?
+  correct->correct revenue q_6257a245a516 biz_128 pred=2377375000 gold=2377375000 | Tổng doanh thu quý 3/2025 là bao nhiêu?
+  correct->correct orders-count q_af3626a4166e biz_128 pred=48 gold=48 | bua qua co tong cong bnhiu don
+  abstain->correct product-quantity q_b0687f344c46 biz_128 pred=77 gold=77 | thang 11/2025 mat hang goi khoai mon hai san ban duoc tong cong bao nhieu dia
+  abstain->abstain revenue q_bd2d824bb0a9 biz_128 pred=None gold=19.13 | thang 7/2025, doanh thu tu khach nhom than thiet chiem bao nhieu phan tram tong doanh thu cua cua hang nhi
+  abstain->abstain revenue q_beb4b5d17be0 biz_128 pred=None gold=20.34 | Tỉ trọng doanh thu của khách nhóm thân thiết trong tổng doanh thu tháng 12/2025 là bao nhiêu phần trăm ạ?
+  correct->correct group-share q_c521172503eb biz_128 pred=5.99 gold=5.99 | Doanh thu nhóm hàng khai vị chiếm bao nhiêu phần trăm tổng doanh thu tháng 7 năm 2026?
+  abstain->abstain revenue q_d4f8f031e663 biz_128 pred=None gold=17.19 | khach nhom than thiet dong gop bn % tong dthu thang 8/2025
+  correct->correct w-shift-rev q_ff15a54587af biz_128 pred=343749000 gold=343749000 | Tháng 9/2025 riêng ca sáng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_026fabde15fc biz_103 pred=518445500 gold=518445500 | Cho hỏi tổng doanh thu quý 2/2026 là bao nhiêu?
+  abstain->correct product-quantity q_226d3b203118 biz_103 pred=22 gold=22 | Tháng 5/2025 mặt hàng Nếp cái hoa vàng bán đc tổng cộng bao nhiêu kg?
+  abstain->abstain time-period-not-understood q_238225519d3a biz_103 pred=None gold=1 | giai đoạn từ 25/06/2026 đến heets 01/07/2026 có tổng cộng mấy mặt hàng ees, bán ko dc món nào hả
+  abstain->abstain unsupported-accounting q_24ed0fa1deca biz_103 pred=None gold=None | Cuối ngày 09/07/2026, tổng giá trị hàng còn trong kho tính theo giá vốn là bao nhiêu tiền?
+  correct->correct orders-count q_304558b5623d biz_103 pred=1056 gold=1056 | 30 ngày gần nhất có tổng cộng bao nhiêu đơn?
+  abstain->correct product-quantity q_3e3c35cd87c6 biz_103 pred=30 gold=30 | thang 10/2025 mat hang Nep cai hoa vang ban dc tong cong bnhiu kg
+  abstain->abstain unhandled q_4f742bfda263 biz_103 pred=None gold=['Thái Sơn Sơn', 'Đỗ Bảo Long', 'Đỗ Duy Khánh', 'Tống Hùng Minh', 'Phan Hải Phúc'] | 5 khach co tong tien mua cao nhat tuan roi la ai
+  abstain->abstain unhandled q_5e75fcb3f8ce biz_103 pred=None gold=None | thang 3/2025 cua hang ban duoc tong cong bnhiu tien
+  correct->correct revenue q_82a99cde65bd biz_103 pred=170676100 gold=170676100 | tong dthu thang 5 nam 2025 la bn
+  correct->correct x-revenue q_9acd34278834 biz_103 pred=162682100 gold=162682100 | thang 7/2025 cua hang ban duoc tong cong bnhiu tien
+  abstain->correct product-quantity q_ada0c8273f7d biz_103 pred=40 gold=40 | Tháng 8/2025 mặt hàng Nếp cái hoa vàng bán đc tổng cộng bao nhiêu kg
+  correct->correct revenue q_cdb8ae3b395e biz_103 pred=169432400 gold=169432400 | tong dthu 30 ngay gan nhat la bn
+  correct->correct x-revenue q_ce2b80dc7df5 biz_103 pred=281466500 gold=281466500 | Tháng 2/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct x-revenue q_e5ab8342f3b4 biz_103 pred=158205600 gold=158205600 | thang 12/2025 cua hang ban duoc tong cong bao nhieu tien
+  correct->correct revenue q_f1ca854ea471 biz_103 pred=6718200 gold=6718200 | Tổng dthu trong ngày hôm nay là bao nhiêu?
+  correct->correct orders-count q_fcaf0f38deaa biz_103 pred=3308 gold=3308 | Giúp mình tính từ đầu năm đến hết hôm nay, cửa hàng đã có tổng cộng bao nhiêu đơn hàng?
+  correct->correct customer-group-revenue q_0279f675859e biz_111 pred=46871000 gold=46871000 | thang 7/2025, cac khach thuoc nhom than thiet mua tong cong bao nhiu tien hang
+  correct->correct group-share q_1c41ad190bbd biz_111 pred=6.35 gold=6.35 | ê doanh thu nhoms hàng sinh tố chiếm bao nhiêu % tổng doanh thu thangs 9 năm 2025
+  correct->correct group-share q_3692d7766dba biz_111 pred=6.19 gold=6.19 | dthu nhóm hàng sinh tố chiếm bao nhiêu % tổng doanh thu tháng 6 năm 2025
+  correct->correct x-revenue q_3f0d3cd3c585 biz_111 pred=229934500 gold=229934500 | Tháng 9/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct v-debt-total q_4d7fc53fcc41 biz_111 pred=1828785 gold=1828785 | tính đến hết ngày 19/08/2026, khách hàng còn nowj cửa hàng tổng cộng bao nhiêu tiền
+  correct->correct revenue q_4fc9e1ac67a8 biz_111 pred=251060500 gold=251060500 | check giùm tổng dthu tháng 3 năm 2026 là bn
+  correct->correct x-revenue q_524ddde4b889 biz_111 pred=201634000 gold=201634000 | Tháng 1/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct x-unit-qty q_5df5d47f81d7 biz_111 pred=2013 gold=2013 | coi giùm tháng 6/2026 quán bán ra tổng cộng mấy ly size L, cộng tất cả các món z
+  correct->correct group-share q_6212770ec09e biz_111 pred=6.35 gold=6.35 | Xem giúp doanh thu nhóm hàng nước ép chiếm bao nhiêu phần trăm tổng doanh thu tháng 1 năm 2026?
+  correct->correct revenue q_69a890ba4423 biz_111 pred=226550000 gold=226550000 | Cho hỏi tổng doanh thu tháng 3 năm 2025 là bao nhiêu?
+  correct->correct customer-group-share q_720eeed8ec53 biz_111 pred=19.59 gold=19.59 | thang nay, dthu tu khach nhom than thiet chiem bao nhiu % tong doanh thu cua cua hang vay
+  wrong->wrong group-share q_7366dcb457a5 biz_111 pred=18.92 gold=4.43 | Xem giúp tỉ trọng doanh thu các đơn bán qua điện thoại trong tổng doanh thu tháng 2/2025 là bao nhiêu phần trăm?
+  correct->correct customer-group-revenue q_895207cf1d60 biz_111 pred=53938000 gold=53938000 | Tháng 5/2026, các khách thuộc nhóm thân thiết mua tổng cộng bao nhiêu tiền hàng?
+  correct->correct customer-group-share q_8a08a59c83a2 biz_111 pred=20.16 gold=20.16 | Tỉ trọng doanh thu của khách nhóm thân thiết trong tổng doanh thu tháng 1/2026 là bao nhiêu phần trăm?
+  correct->correct debt-repayment q_912a0c4e5b70 biz_111 pred=2711832 gold=2711832 | Cho mình hỏi tháng 7/2025 khách trả nợ cho các đơn đã mua chịu tổng cộng bao nhiêu tiền?
+  correct->correct orders-count q_92ec4186a398 biz_111 pred=10251 gold=10251 | Trong quý 4 năm 2025 có tổng cộng bao nhiêu đơn?
+  abstain->correct product-quantity q_9f32cd979c54 biz_111 pred=63 gold=63 | Tháng 2/2025 mặt hàng Cà phê muối (L) bán được tổng cộng bao nhiêu ly?
+  correct->correct debt-repayment q_9f908a9cf5e8 biz_111 pred=2504000 gold=2504000 | thang 12/2025 khach tra no cho cac don da mua chiu tong cong bao nhiu tien z
+  correct->correct orders-count q_ace184f51d99 biz_111 pred=143 gold=143 | Xem giúp hôm qua có tổng cộng bao nhiêu đơn?
+  abstain->correct product-quantity q_b6bb52ac15af biz_111 pred=60 gold=60 | thang 6/2025 mat hang Espresso (double) ban duoc tong cong bao nhieu ly
+  correct->correct revenue q_b99a2910839c biz_111 pred=8426000 gold=8426000 | check giùm tổng dthu hqua là nhiêu
+  correct->correct orders-count q_c06b32744104 biz_111 pred=112 gold=112 | bữa qua có tổng coongj bao nhiu đơn
+  correct->correct customer-group-share q_ca4df5a1d579 biz_111 pred=21.26 gold=21.26 | trong tong doanh thu thang 10/2025, phan cua khach nhom than thiet la may phan tram
+  correct->correct group-share q_dbb72e9c73f1 biz_111 pred=18.92 gold=18.92 | doanh thu nhom hang tra chiem bao nhiu phan tram tong doanh thu thang 2 nam 2025 z
+  correct->correct customer-group-share q_e4af6840f35a biz_111 pred=19.76 gold=19.76 | Khách nhóm thân thiết đóng góp bao nhiêu % tổng doanh thu tháng 6/2026 nhỉ?
+  correct->correct x-unit-qty q_f0adbb2db8ff biz_111 pred=3584 gold=3584 | Tháng 7/2025 quán bán ra tổng cộng mấy ly size M, cộng tất cả các món ạ?
+  correct->correct payment-share q_fee5b1d42b55 biz_111 pred=40.3 gold=40.3 | thang 7/2026, dthu cac don tra bang tm chiem bao nhieu phan tram tong doanh thu
+  correct->correct revenue q_04f72e9f3a9e biz_113 pred=30226400 gold=30226400 | tong revenue trong ngay hom nay la bao nhiu
+  correct->correct x-revenue q_4100ffcaa83c biz_113 pred=1204545000 gold=1204545000 | tháng 5/2026 cửa hàng bán đươc tổng cộng bn tiền
+  correct->correct revenue q_9e6051c0fdfd biz_113 pred=26905700 gold=26905700 | tổng doanh thu trong ngày hôm nay là nhiêu
+  abstain->correct product-quantity q_a72313208f3d biz_113 pred=145 gold=145 | Tháng 3/2026 mặt hàng Thép Pomina D10 cây 11.7m bán đc tổng cộng bao nhiêu cây
+  correct->correct x-revenue q_f0c071b28ce8 biz_113 pred=985630700 gold=985630700 | Cho hỏi tháng 4/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_f5fd1585c5c6 biz_113 pred=910179600 gold=910179600 | Tổng doanh thu tháng 6 năm 2025 là bao nhiêu?
+  correct->correct revenue q_06389f3583c9 biz_115 pred=1087422200 gold=1087422200 | tong dthu thang 8 nam 2025 la bao nhieu
+  correct->correct revenue q_13bc9963d9e4 biz_115 pred=31173200 gold=31173200 | e tong dthu trong ngay hom nay la bao nhieu
+  correct->correct revenue q_229136869fd0 biz_115 pred=28213100 gold=28213100 | Tổng doanh thu hôm qua là bao nhiêu ạ?
+  correct->correct x-revenue q_22f18e5bda36 biz_115 pred=2849091700 gold=2849091700 | quý 1 năm 2026 cửa hàng bán được tổng cộng bnhiu tiền
+  abstain->correct product-quantity q_302994e7fe0a biz_115 pred=58 gold=58 | Cho hỏi tháng 4/2026 mặt hàng Dây điện Cadivi CV 2.5 cuộn 100m bán được tổng cộng bao nhiêu cuộn?
+  correct->correct revenue q_674d53d4124d biz_115 pred=60819200 gold=60819200 | Tổng doanh thu trong ngày hôm nay là bao nhiêu?
+  correct->correct x-unit-qty q_7931f49fa47c biz_115 pred=23 gold=23 | hqua tổng cộng bán được bao nhiêu cái
+  abstain->correct product-quantity q_9b9f190953d7 biz_115 pred=20 gold=20 | Xem giúp tháng 1/2026 mặt hàng Chống thấm Kova CT-11A tường 20kg bán được tổng cộng bao nhiêu thùng?
+  abstain->correct product-quantity q_aa09c3f0f44d biz_115 pred=115 gold=115 | tháng 5/2025 hàng nước khoáng lavie 19L bán được tổng cộng nhiêu bình
+  correct->correct revenue q_b3037b3e6129 biz_115 pred=1141157100 gold=1141157100 | Cho mình hỏi tổng doanh thu tháng 3 năm 2025 là bao nhiêu?
+  correct->correct y-group-share q_baa0ec03e542 biz_115 pred=26.03 gold=26.03 | check gium doanh thu nhom hang dien chiem bao nhieu % tong doanh thu thang 7 nam 2025
+  correct->correct x-revenue q_c38b94c20695 biz_115 pred=1179496000 gold=1179496000 | tháng 9/2025 cuwar hàng bán được tổng coongj nhiêu tiền
+  correct->correct x-revenue q_ce459ec8c1a1 biz_115 pred=1113099800 gold=1113099800 | Tháng 12/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct x-revenue q_076499936842 biz_110 pred=153539000 gold=153539000 | Tháng 9/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_0ddb6dcd7d01 biz_110 pred=6030000 gold=6030000 | tong dthu trong ngay hom nay la bn
+  correct->correct revenue q_18e16f9f9f85 biz_110 pred=148634000 gold=148634000 | tổng doanh thu tháng 5 năm 2025 là bn
+  correct->correct x-revenue q_1ba969686341 biz_110 pred=136163500 gold=136163500 | Tháng 4/2026 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_38f93b35964e biz_110 pred=6116000 gold=6116000 | Tổng doanh thu trong ngày hôm nay là bao nhiêu?
+  correct->correct revenue q_72c84fa63b2a biz_110 pred=5002000 gold=5002000 | Tổng dthu trong ngày hôm nay là bao nhiêu?
+  correct->correct revenue q_b3b45f9adceb biz_110 pred=456544000 gold=456544000 | Tổng doanh thu quý 3/2025 là bao nhiêu?
+  correct->correct revenue q_d96f45ce61be biz_110 pred=5670500 gold=5670500 | Tổng doanh thu hôm qua là bao nhiêu?
+  abstain->abstain unhandled q_087a4081a1a9 biz_118 pred=None gold=946 | Tháng 4/2026 xe đã giao tổng cộng mấy đợt hàng?
+  abstain->abstain group-share q_23cc3324f032 biz_118 pred=None gold=12.26 | ê dthu nhóm hàng gas & nước chiếm bao nhiêu phần trăm tổng doanh thu tháng 4 năm 2026
+  abstain->abstain unhandled q_2646a315a83f biz_118 pred=None gold=121 | Cho mình hỏi 7 ngày gần nhất cửa hàng bán ra tổng cộng mấy m3?
+  abstain->abstain time-period-not-understood q_2b49741de9fa biz_118 pred=None gold=2 | giai đoạn từ 13/03/2026 đến hết 19/03/2026 có tổng cộng mấy mặt hàng ế, bán không đc cái nào
+  abstain->abstain unhandled q_440545f5b178 biz_118 pred=None gold=983 | cho hỏi tháng 7/2025 có tổng cộng bao nhiu đợt giao hàng z
+  abstain->abstain unhandled q_69c1fb01fb60 biz_118 pred=None gold=3 | 7 ngày gần nhất có tổng cộng mấy mặt hàng ế, bán không được cái nào?
+  abstain->abstain product-quantity q_88f914de4454 biz_118 pred=None gold=None | hết hôm nay, gạch thẻ đặc 4x8x18 còn laij mấy viên trong kho
+  correct->correct y-group-share q_9cdc5b4ca39f biz_118 pred=22.23 gold=22.23 | doanh thu nhom hang dien chiem bao nhieu phan tram tong doanh thu thang 6 nam 2025
+  correct->correct x-revenue q_a34bafa0ccd7 biz_118 pred=1405533500 gold=1405533500 | Tháng 5/2026 cửa hàng bán đc tổng cộng bao nhiêu tiền
+  abstain->abstain group-revenue q_a9090ef32085 biz_118 pred=None gold=98784000 | Tháng 7/2025 các mặt hàng nhóm xi măng thu được tổng cộng bao nhiêu tiền?
+  abstain->abstain group-revenue q_d489092b6730 biz_118 pred=None gold=106735000 | Tháng 5/2026 các mặt hàng nhóm xi măng thu được tổng cộng bao nhiêu tiền?
+  abstain->abstain unhandled q_e51a6496ab23 biz_118 pred=None gold=248 | 7 ngay gan nhat cua hang ban ra tong cong may cay
+  correct->correct revenue q_ea71163260ae biz_118 pred=32604100 gold=32604100 | Tổng doanh thu trong ngày hôm nay là bao nhiêu?
+  correct->correct orders-count q_08b2b7708de5 biz_116 pred=44 gold=44 | hom qua co tong cong bao nhiu don
+  correct->correct orders-count q_1039f11f81d8 biz_116 pred=3078 gold=3078 | Trong quý 1 năm 2026 có tổng cộng bao nhiêu đơn ạ?
+  correct->correct orders-count q_13cac41b4c0a biz_116 pred=57 gold=57 | hqua có tổng cộng bao nhiêu đơn?
+  abstain->abstain unhandled q_1fafcda3bc1d biz_116 pred=None gold=112575000 | thang 7/2025 cac mat hang nhom xi mang thu duoc tong cong bao nhieu tien
+  correct->correct x-top-spenders q_31c024e7b485 biz_116 pred=['Tăng Lan Hạnh', 'Đoàn Cường Thắng', 'Hứa Bảo Hùng'] gold=['Tăng Lan Hạnh', 'Đoàn Cường Thắng', 'Hứa Bảo Hùng'] | 3 khách hàng có tổng tiền mua cao nhất tháng 3/2026 là ai?
+  correct->correct x-revenue q_48e1142db79b biz_116 pred=1588804700 gold=1588804700 | tháng 8/2026 cửa hàng bán được tổng cộng bn tiền z
+  correct->correct revenue q_544b2af36e67 biz_116 pred=49841200 gold=49841200 | tổng dthu hqua là bao nhiêu
+  abstain->abstain time-period-not-understood q_60bb26040492 biz_116 pred=None gold=1 | Giai đoạn từ 29/11/2025 đến hết 05/12/2025 có tổng cộng mấy mặt hàng ế, bán ko được cái nào?
+  correct->correct orders-count q_656d2c874794 biz_116 pred=31 gold=31 | bua qua co tong cong bn don ha
+  correct->correct x-revenue q_87e32bb779c7 biz_116 pred=1677825700 gold=1677825700 | tháng 3/2026 cuwar hàng bán được tổng cộng bao nhiêu tiền
+  abstain->abstain time-period-not-understood q_8aa3aaf65ac7 biz_116 pred=None gold=0 | giai đoạn từ 12/08/2025 đến hết 10/09/2025 có tổng cộng mấy mặt hàng ế, bán ko được cái nào
+  correct->correct x-revenue q_c0bce6d2640a biz_116 pred=1565438800 gold=1565438800 | Tháng 1/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct x-revenue q_db7482372998 biz_116 pred=1510997000 gold=1510997000 | Tháng 6/2026 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_091e0b747980 biz_127 pred=3267042000 gold=3267042000 | Xem giúp tổng doanh thu quý 2/2026 là bao nhiêu?
+  correct->correct payment-share q_0fadd3291fbe biz_127 pred=44.5 gold=44.5 | Doanh thu các đơn trả bằng tiền mặt tháng này bằng bao nhiêu % tổng doanh thu tháng này?
+  correct->correct debt-repayment q_30b0438e60ab biz_127 pred=3878164 gold=3878164 | Tháng 12/2025 khách trả nợ cho các đơn đã mua chịu tổng cộng bao nhiêu tiền?
+  correct->correct x-revenue q_34b623c642d7 biz_127 pred=1045637500 gold=1045637500 | Tháng 12/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền
+  correct->correct channel-share q_3c98a8824458 biz_127 pred=6.67 gold=6.67 | Tháng 2/2026, doanh thu các đơn bán qua điện thoại chiếm bao nhiêu phần trăm tổng doanh thu?
+  correct->correct x-revenue q_5285ebdeb1bf biz_127 pred=1080551000 gold=1080551000 | Tháng 6/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct x-unit-qty q_6df1acd987f0 biz_127 pred=25 gold=25 | Hôm qua tổng cộng bán được bao nhiêu nồi?
+  correct->correct orders-count q_7404fd9ff636 biz_127 pred=52 gold=52 | check giùm hqua có tổng cộng bao nhiêu đơn
+  correct->correct orders-count q_a216b24ccdfd biz_127 pred=56 gold=56 | cho hỏi bữa qua có tổng cộng bao nhiêu đơn nhỉ
+  correct->correct x-revenue q_a82b7d1477f8 biz_127 pred=641972000 gold=641972000 | Tháng 2/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_aad69a2295fc biz_127 pred=1052284500 gold=1052284500 | tong dthu thang 4 nam 2026 la bao nhieu
+  correct->correct orders-count q_c4f2107b911d biz_127 pred=5904 gold=5904 | trong quy 3 nam 2025 co tong cong bao nhieu don
+  correct->correct revenue q_c58562169cf0 biz_127 pred=1055674500 gold=1055674500 | Tổng doanh thu tháng 10 năm 2025 là bao nhiêu?
+  correct->correct payment-share q_cd5692898ae3 biz_127 pred=41.43 gold=41.43 | cho hoi thang 10/2025, dthu cac don tra bang ck chiem bao nhieu phan tram tong doanh thu ha
+  correct->correct x-revenue q_d69e9bae8064 biz_127 pred=3017838500 gold=3017838500 | Quý 2 năm 2025 cửa hàng bán được tổng cộng bao nhiêu tiền nhỉ?
+  correct->correct group-share q_e4bb495a8c6b biz_127 pred=11.43 gold=11.43 | doanh thu nhom hang com mi chao chiem bao nhiu phan tram tong doanh thu thang 1 nam 2026
+  correct->correct v-debt-total q_f30519d574c5 biz_127 pred=2525501 gold=2525501 | Khách còn nợ cửa hàng tổng cộng bao nhiêu tính đến hết ngày 28/07/2026?
+  correct->correct revenue q_fa7a082fc6b6 biz_127 pred=21884000 gold=21884000 | xem giúp tổng dthu trong ngày hôm nay là bn
+  correct->correct orders-count q_09840cd43a2c biz_112 pred=13535 gold=13535 | trong quy 2 nam 2026 co tong cong bnhiu don
+  correct->correct x-unit-qty q_4ccbb48dfae2 biz_112 pred=4379 gold=4379 | Tháng 4/2025 quán bán ra tổng cộng mấy ly size M, cộng tất cả các món vậy?
+  correct->correct x-revenue q_636eafd783aa biz_112 pred=281036000 gold=281036000 | tháng 4/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền
+  correct->correct x-revenue q_65910a3f8224 biz_112 pred=329254000 gold=329254000 | thang 1/2026 cua hang ban duoc tong cong bn tien
+  abstain->abstain revenue q_732831f68f60 biz_112 pred=None gold=None | thang 3/2025 cua hang ban duoc tong cong bao nhieu tien ha
+  correct->correct orders-count q_7689df0a8440 biz_112 pred=27071 gold=27071 | tinh tu dau nam den het hnay, cua hang da co tong cong bao nhieu don
+  correct->correct x-revenue q_9a12437c0eaf biz_112 pred=298780500 gold=298780500 | tháng 9/2025 cửa hàng bán dc tổng cộng bn tiền
+  abstain->abstain group-revenue q_9d3c67eadb66 biz_112 pred=None gold=65734000 | thang 7/2025 cac mat hang nhom tra sua thu duoc tong cong bao nhieu tien
+  correct->correct x-revenue q_9d97b6713f45 biz_112 pred=310926500 gold=310926500 | thang 6/2026 cua hang ban duoc tong cong bao nhieu tien
+  correct->correct x-revenue q_a00adf125b16 biz_112 pred=338062000 gold=338062000 | e thang 5/2026 cua hang ban duoc tong cong bao nhieu tien
+  correct->correct revenue q_a4b8a0ab2b34 biz_112 pred=298394000 gold=298394000 | Tổng doanh thu tháng 6 năm 2025 là bao nhiêu?
+  correct->correct x-unit-qty q_ab5bf0b270f3 biz_112 pred=1751 gold=1751 | Tuần trước cửa hàng bán ra tổng cộng mấy ly?
+  abstain->abstain group-share q_cdd972dc8286 biz_112 pred=None gold=None | check gium dthu nhom hang sinh to chiem bnhiu % tong doanh thu thang 3 nam 2025
+  correct->correct y-group-share q_e4f212c5a50f biz_112 pred=3.99 gold=3.99 | Doanh thu nhóm hàng đá xay chiếm bao nhiêu phần trăm tổng doanh thu tháng 2 năm 2026?
+  correct->correct x-unit-qty q_ec4f8e3b7b41 biz_112 pred=4844 gold=4844 | Cho hỏi tháng 8/2025 quán bán ra tổng cộng mấy ly size M, cộng tất cả các món?
+  correct->correct y-group-share q_ee530fc682e1 biz_112 pred=3.23 gold=3.23 | dthu nhóm hàng bánh chiếm bao nhiêu phần trăm tổng doanh thu tháng 2 năm 2026?
+  correct->correct v-debt-total q_0bf0638eaa4d biz_123 pred=1271554 gold=1271554 | khach con no cua hang tong cong bao nhieu tinh den het ngay 15/05/2026
+  abstain->correct product-quantity q_0bfcbccec99e biz_123 pred=588 gold=588 | Tháng 1/2025 cửa hàng bán được tổng cộng bao nhiêu viên Gofen 400 hộp 5 vỉ x 10 viên nang?
+  abstain->abstain revenue q_12bcf28ac9f0 biz_123 pred=None gold=66148900 | nhan vien Bui Dung Lan thang 1/2026 ban duoc tong cong bao nhieu tien ha
+  correct->correct v-debt-older q_18e8c7f00fce biz_123 pred=51036 gold=51036 | Tính đến hết ngày 08/10/2025, tổng số tiền khách còn nợ ở các đơn đã đặt quá 15 ngày là bao nhiêu?
+  correct->correct customer-group-revenue q_257bf10688b9 biz_123 pred=15773200 gold=15773200 | e thang 12/2025, cac khach thuoc nhom si mua tong cong bao nhiu tien hang
+  correct->correct revenue q_2bd1825f38c7 biz_123 pred=616402300 gold=616402300 | Tổng doanh thu quý 3/2025 là bao nhiêu?
+  abstain->abstain unhandled q_2ea34572153a biz_123 pred=None gold=['Vương Khoa Quang', 'Tô Đức Mai', 'Diệp Hiếu Khánh'] | Xem giúp 3 khách hàng có tổng tiền mua cao nhất tuần rồi là ai?
+  abstain->abstain revenue q_2f3f5b43bb5d biz_123 pred=None gold=3.05 | Tỉ lệ dthu thuốc kê đơn trên tổng doanh thu tháng này là bao nhiêu %?
+  correct->correct channel-share q_3382028a8e59 biz_123 pred=5.28 gold=5.28 | tháng 11/2025, dthu các đơn bán qua điện thoaij chiếm bao nhiêu % tổng doanh thu
+  correct->correct w-drug-rx-pct q_4ae38cbb16eb biz_123 pred=3.26 gold=3.26 | doanh thu thuoc ke don thang 4/2025 bang bao nhieu % tong doanh thu
+  correct->correct group-revenue q_4db85350a07d biz_123 pred=44825900 gold=44825900 | Tháng 6/2025 các mặt hàng nhóm vitamin khoáng chất thu đc tổng cộng bao nhiêu tiền?
+  correct->correct x-revenue q_5555b4641883 biz_123 pred=222778900 gold=222778900 | thang 6/2025 cua hang ban duoc tong cong bnhiu tien
+  correct->correct v-debt-total q_5a06c0d6b43f biz_123 pred=1616036 gold=1616036 | tính đến hết ngày 29/03/2026, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền
+  correct->correct customer-group-share q_60cf9bf3b9b5 biz_123 pred=11.09 gold=11.09 | Trong tổng dthu tháng 6/2025, phần của khách nhóm sỉ là mấy phần trăm
+  correct->correct g-gp-top q_6f8eccba94c3 biz_123 pred=Costar Omega 3 1000mg lọ 100 viên gold=Costar Omega 3 1000mg lọ 100 viên | Xem giúp hàng nào có tổng lãi gộp cao nhất tháng 1/2026?
+  correct->correct x-revenue q_73343681bcbb biz_123 pred=231295400 gold=231295400 | Xem giúp tháng 1/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct w-shift-rev q_74aff62b9ef4 biz_123 pred=82768500 gold=82768500 | Tổng tiền bán hàng của ca sáng tháng 5/2026 là bao nhiêu?
+  correct->correct v-debt-older q_8efba6cd610e biz_123 pred=229268 gold=229268 | xem giúp tính đến hết ngày 27/02/2026, tổng số tiền khách còn nợ ở các đơn đã đặt quá 15 ngày là bao nhiêu
+  correct->correct revenue q_acb083a1be85 biz_123 pred=202163300 gold=202163300 | tổng dthu tháng 11 năm 2025 là bn
+  correct->correct customer-group-share q_b4ddb4062285 biz_123 pred=15.12 gold=15.12 | Trong tổng doanh thu tháng 5/2026, phần của khách nhóm thân thiết là mấy phần trăm?
+  correct->correct debt-repayment q_c42e3f58a010 biz_123 pred=2602264 gold=2602264 | thang 3/2026 khach tra no cho cac don da mua chiu tong cong bnhiu tien do
+  correct->correct w-drug-rx-pct q_cdaab312370d biz_123 pred=3.7 gold=3.7 | Tháng 9/2025 tiền bán thuốc kê đơn chiếm mấy % tổng dthu?
+  correct->correct v-debt-total q_cf239556b57d biz_123 pred=828084 gold=828084 | Tính đến hết ngày 28/06/2026, khách còn nợ cửa hàng tổng cộng bao nhiêu tiền
+  correct->correct w-drug-active q_d70531d80ed2 biz_123 pred=6720000 gold=6720000 | thuoc co hoat chat ibuprofen thang 12/2025 ban dc tong cong bn tien
+  correct->correct customer-group-share q_ec7f47250481 biz_123 pred=7.47 gold=7.47 | tháng này, dthu từ khách nhóm sỉ chiếm bn % tổng doanh thu của cửa hàng
+  correct->correct v-debt-total q_f0ba4122749b biz_123 pred=1240050 gold=1240050 | tong cong no khach hang chua thu den het ngay 24/08/2025 la bao nhieu
+  abstain->correct product-quantity q_0c3c29045c1e biz_108 pred=37 gold=37 | Tháng 4/2026 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg?
+  correct->correct w-emp-revenue q_1c39f9ff5e6a biz_108 pred=101404200 gold=101404200 | nhân viên mã NV003 tháng 12/2025 bán dc tổng cộng bao nhiu tiền nhỉ
+  correct->correct group-share q_23f99ee972ab biz_108 pred=3.53 gold=3.53 | Cho hỏi doanh thu nhóm hàng mì gói chiếm bao nhiêu phần trăm tổng doanh thu tháng 1 năm 2025?
+  correct->correct w-emp-revenue q_3de8d66158dc biz_108 pred=90577800 gold=90577800 | check giùm nhân viên mã NV003 tháng 9/2025 bán được tổng cộng bn tiền
+  correct->correct w-emp-revenue q_433b302bf6a8 biz_108 pred=99411700 gold=99411700 | Nhân viên mã NV002 tháng 9/2025 bán được tổng cộng bao nhiêu tiền nhỉ?
+  abstain->abstain revenue q_4afebc6d1d4b biz_108 pred=None gold=16.99 | ti trong dthu cua khach nhom si trong tong doanh thu thang nay la bao nhieu phan tram
+  correct->correct channel-share q_5c9cf907f474 biz_108 pred=6.24 gold=6.24 | doanh thu các đơn bán qua zalo oa chiếm mấy % tổng doanh thu tháng nayf đó
+  correct->correct w-shift-rev q_66f5440df47e biz_108 pred=25921800 gold=25921800 | Tuần trước riêng ca sáng bán được tổng cộng bao nhiêu tiền?
+  correct->correct w-shift-rev q_7091ad8af1ba biz_108 pred=24851400 gold=24851400 | Tổng tiền bán hàng của ca sáng tuần trước là bao nhiêu?
+  abstain->abstain revenue q_7b171247d1cc biz_108 pred=None gold=13.77 | trong tổng doanh thu tháng này, phaanf của khachs nhóm thân thiết là mấy %
+  abstain->abstain revenue q_8537fb573ddc biz_108 pred=None gold=14.48 | trong tổng dthu tháng 4/2026, phần của khachs nhoms thân thiết là mấy %
+  correct->correct group-share q_8710e092dd39 biz_108 pred=18.61 gold=18.61 | Doanh thu nhóm hàng hoá phẩm chiếm bao nhiêu phần trăm tổng doanh thu tháng 6 năm 2025?
+  abstain->abstain revenue q_aea078d285c2 biz_108 pred=None gold=18.41 | Trong tổng dthu tháng 3/2025, phần của khách nhóm thân thiết là mấy phần trăm
+  correct->correct channel-share q_b5413adfa5e3 biz_108 pred=3.84 gold=3.84 | tháng này, dthu các đơn bán qua điện thoại chiếm bao nhiêu % tổng doanh thu ta
+  abstain->correct product-quantity q_c4eee7e4ca8d biz_108 pred=32 gold=32 | Tháng 5/2025 mặt hàng Nếp cái hoa vàng bán đc tổng cộng bao nhiêu kg?
+  correct->correct x-revenue q_e5e5db2bef00 biz_108 pred=270421600 gold=270421600 | Tháng 11/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct w-shift-ord q_e71cb5b46cb7 biz_108 pred=195 gold=195 | Ca chiều tuần trước có tổng cộng bao nhiêu đơn?
+  correct->correct channel-share q_f1bfb1c1ea00 biz_108 pred=4.23 gold=4.23 | trong tong dthu thang 12/2025, doanh thu cac don ban qua Zalo OA chiem bn phan tram
+  correct->correct revenue q_0eebfe5b43c4 biz_129 pred=3028063000 gold=3028063000 | Tổng doanh thu quý 1/2025 là bao nhiêu?
+  correct->correct group-share q_1c9d18cad635 biz_129 pred=6.55 gold=6.55 | dthu nhoms hàng khai vị chiếm bnhiu phần trăm tổng doanh thu tháng 5 năm 2026
+  correct->correct x-revenue q_2415771378b9 biz_129 pred=1007842500 gold=1007842500 | check gium thang 12/2025 cua hang ban dc tong cong bn tien
+  correct->correct customer-group-share q_264a7294b457 biz_129 pred=20.31 gold=20.31 | Trong tổng doanh thu tháng 10/2025, phần của khách nhóm thân thiết là mấy phần trăm?
+  correct->correct debt-repayment q_42f415d692be biz_129 pred=2358332 gold=2358332 | Tháng 6/2026 khách trả nợ cho các đơn đã mua chịu tổng cộng bao nhiêu tiền?
+  abstain->correct product-quantity q_4bbd72655e8e biz_129 pred=182 gold=182 | thang 9/2025 mat hang Chan ga ngam sa tac ban duoc tong cong bao nhiu dia
+  correct->correct payment-share q_4cbb6b73939c biz_129 pred=39.21 gold=39.21 | trong tong dthu thang 4/2025, doanh thu cac don tra bang ck chiem bnhiu %
+  correct->correct customer-group-share q_6ee842fa8f92 biz_129 pred=19.79 gold=19.79 | Tỉ trọng doanh thu của khách nhóm thân thiết trong tổng doanh thu tháng 6/2025 là bao nhiêu phần trăm?
+  correct->correct revenue q_7428165a9e0a biz_129 pred=22740500 gold=22740500 | tong dthu hom qua la bao nhieu
+  correct->correct x-revenue q_8baf445f3784 biz_129 pred=1080078000 gold=1080078000 | Tháng 6/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_92d3d19aeafa biz_129 pred=37969000 gold=37969000 | Tổng doanh thu hôm qua là bao nhiêu?
+  correct->correct group-share q_b0a25a04e976 biz_129 pred=7.95 gold=7.95 | Doanh thu nhóm hàng hải sản chiếm bao nhiêu phần trăm tổng doanh thu tháng 3 năm 2025?
+  correct->correct x-revenue q_d2e70de5d8c1 biz_129 pred=1079614500 gold=1079614500 | cho hỏi tháng 11/2025 cửa hàng bán được tổng cộng bao nhiêu tiền
+  correct->correct revenue q_d83d7d5fc1e1 biz_129 pred=1065326000 gold=1065326000 | tổng doanh thu tháng 1 năm 2026 là bnhiu
+  correct->correct v-debt-total q_ecf144db70a1 biz_129 pred=2854584 gold=2854584 | Tính đến hết ngày 14/08/2026, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền?
+  correct->correct orders-count q_137ebe6e6af4 biz_130 pred=4636 gold=4636 | Tính từ đầu năm đến hết hôm nay, cửa hàng đã có tổng cộng bao nhiêu đơn hàng?
+  correct->correct revenue q_387c0c5b5e48 biz_130 pred=235265000 gold=235265000 | Tổng dthu tuần này là bao nhiêu
+  correct->correct revenue q_6e15d25c8e48 biz_130 pred=1303510500 gold=1303510500 | tong dthu thang 7 nam 2025 la bnhiu
+  correct->correct orders-count q_6ed818cecedd biz_130 pred=2334 gold=2334 | 30 ngày gần nhất có tổng cộng bao nhiêu đơn?
+  abstain->correct product-quantity q_73c8a2181513 biz_130 pred=215 gold=215 | Xem giúp tháng 9/2025 mặt hàng Đậu que xào tỏi bán được tổng cộng bao nhiêu đĩa?
+  abstain->abstain group-revenue q_96a0e6654b16 biz_130 pred=None gold=144889000 | Tháng 6/2026 các mặt hàng nhóm cơm mì cháo thu được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_aae0b8869b67 biz_130 pred=271247000 gold=271247000 | Tổng doanh thu 7 ngày gần nhất là bao nhiêu?
+  abstain->abstain group-revenue q_badeb517259d biz_130 pred=None gold=272663000 | tháng 9/2025 các mặt hàng nhóm lẩu thu đc tổng cộng bao nhiêu tiền
+  correct->correct revenue q_e516237d5157 biz_130 pred=1266210000 gold=1266210000 | Tổng doanh thu tháng 4 năm 2025 là bao nhiêu vậy?
+  correct->correct w-drug-active q_16cc3fc77158 biz_122 pred=2930900 gold=2930900 | Thuốc có hoạt chất Loratadin tháng 5/2025 bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_1a5bcf04fe57 biz_122 pred=773229200 gold=773229200 | Cho hỏi tổng doanh thu quý 1/2026 là bao nhiêu?
+  correct->correct w-drug-active q_2f435bf23bae biz_122 pred=1730000 gold=1730000 | Xem giúp thuốc có hoạt chất Vitamin C tháng 2/2025 bán được tổng cộng bao nhiêu tiền?
+  correct->correct x-revenue q_31d37a6704f7 biz_122 pred=252225000 gold=252225000 | Tháng 7/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_36c25eae8535 biz_122 pred=264400000 gold=264400000 | Tổng doanh thu tháng 3 năm 2026 là bao nhiêu ạ?
+  correct->correct w-drug-rx-pct q_3efec8fce698 biz_122 pred=5.45 gold=5.45 | tháng 10/2025 tiền bán thuốc kê đơn chiếm mấy % tổng doanh thu hả
+  correct->correct w-drug-active q_44edb3d764e9 biz_122 pred=6600000 gold=6600000 | Thuốc có hoạt chất Povidon iod tháng này bán đc tổng cộng bao nhiêu tiền
+  correct->correct y-group-share q_505b6e15b440 biz_122 pred=13.56 gold=13.56 | Xem giúp doanh thu nhóm hàng dùng ngoài chiếm bao nhiêu phần trăm tổng doanh thu tháng 7 năm 2025?
+  correct->correct orders-count q_512c57b3c93d biz_122 pred=5004 gold=5004 | tinh tu dau nam den het hom nay, cua hang da co tong cong bn don hang do
+  correct->correct x-revenue q_541fec2aac74 biz_122 pred=247096800 gold=247096800 | Tháng 10/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  abstain->correct product-quantity q_7c955f4e323d biz_122 pred=158 gold=158 | tháng 1/2025 mặt hàng Nurofen for Children hỗn dịch chai 60ml bán đươc tổng cộng bao nhiêu chai nhỉ
+  correct->correct x-revenue q_8533f77c912f biz_122 pred=239008800 gold=239008800 | ê tháng 11/2025 cửa hàng bán được tổng cộng nhiêu tiền
+  correct->correct y-group-share q_8af350dfb3b7 biz_122 pred=11.49 gold=11.49 | Doanh thu nhóm hàng ho cảm cúm chiếm bao nhiêu phần trăm tổng doanh thu tháng 9 năm 2025?
+  abstain->abstain unhandled q_9386eb272802 biz_122 pred=None gold=29033500 | Tháng 1/2025 các mặt hàng nhóm dùng ngoài thu được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_b58ebcb9f34c biz_122 pred=63472800 gold=63472800 | coi gium tong dthu tuan roi la bao nhieu
+  correct->correct y-group-share q_df9676287589 biz_122 pred=7.1 gold=7.1 | dthu nhoms hàng thực phẩm chức năng chiếm nhiêu % tổng revenue tháng 11 năm 2025 hả
+  correct->correct revenue q_e7837d5638fb biz_122 pred=248572900 gold=248572900 | Tổng doanh thu tháng 9 năm 2025 là bao nhiêu?
+  abstain->abstain unhandled q_ea69ed45df1c biz_122 pred=None gold=None | Tháng 11/2025 khách nam mua tổng cộng bao nhiêu tiền?
+  correct->correct w-drug-active q_ea7762397a2d biz_122 pred=3091500 gold=3091500 | Thuốc có hoạt chất Loratadin tháng 6/2025 bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_f073ab4b809f biz_122 pred=56984400 gold=56984400 | Tổng doanh thu tuần trước là bao nhiêu?
+  correct->correct w-drug-active q_fbb2dfbdae61 biz_122 pred=2281500 gold=2281500 | thuốc có hoạt chất vitamin c tháng 10/2025 bán được tổng cộng bao nhiêu tiền
+  correct->correct w-drug-rx-pct q_fefc6fe34685 biz_122 pred=4.76 gold=4.76 | Trong tổng dthu tháng 2/2025, phần của thuốc kê đơn là bao nhiêu phần trăm
+  correct->correct revenue q_1f8c7dce062c biz_102 pred=9078100 gold=9078100 | Tổng doanh thu trong ngày hôm nay là bao nhiêu nhỉ?
+  correct->correct revenue q_32f4156a5c8f biz_102 pred=282293200 gold=282293200 | tong doanh thu thang 9 nam 2025 la bao nhiu
+  correct->correct revenue q_491041bd1d39 biz_102 pred=8680000 gold=8680000 | Tổng doanh thu hôm qua là bao nhiêu?
+  abstain->correct product-quantity q_74a52160b888 biz_102 pred=40 gold=40 | tháng 9/2025 món nếp cái hoa vàng bán đươc tổng cộng bnhiu kg
+  correct->correct revenue q_78103119cef8 biz_102 pred=321145500 gold=321145500 | Tổng doanh thu tháng 1 năm 2026 là bao nhiêu?
+  correct->correct revenue q_79dbf0f33660 biz_102 pred=435803500 gold=435803500 | xem giup tong dthu thang 1 nam 2025 la bao nhieu
+  correct->correct x-revenue q_7c73a9e48848 biz_102 pred=842388000 gold=842388000 | Quý 3 năm 2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_8af3c7185506 biz_102 pred=8134000 gold=8134000 | tong dthu trong ngay hom nay la bao nhiu z
+  correct->correct x-revenue q_abd1513faa27 biz_102 pred=281381900 gold=281381900 | Tháng 3/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_af2916afaf8e biz_102 pred=5822500 gold=5822500 | cho hoi tong doanh thu trong ngay hom nay la bao nhiu
+  correct->correct x-revenue q_c6e8039ae2c4 biz_102 pred=287270000 gold=287270000 | Tháng 3/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct x-revenue q_d95cb7a34344 biz_102 pred=275687800 gold=275687800 | Tháng 5/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct x-top-spenders q_f14c7c3cd8ad biz_102 pred=['Giang Hải Linh', 'Quách An Ngân', 'Trịnh Khoa An'] gold=['Giang Hải Linh', 'Quách An Ngân', 'Trịnh Khoa An'] | 3 khach co tong tien mua cao nhat thang 4/2025 la ai ha
+  abstain->abstain unhandled q_2225d390b8bb biz_117 pred=None gold=['Kiều Bảo Khoa', 'Huỳnh Phúc Huy', 'Phan Hạnh Khoa'] | 3 khách hàng có tổng tiền mua cao nhất tuần rồi là ai nhỉ?
+  abstain->abstain unhandled q_5d5a5ffd5606 biz_117 pred=None gold=602 | tháng này xe đã giao tổng cộng mấy đợt hàng
+  correct->correct x-revenue q_647f9a1e1d5a biz_117 pred=887617800 gold=887617800 | Tháng 1/2025 cửa hàng bán được tổng cộng bao nhiêu tiền nhỉ?
+  abstain->abstain unhandled q_72df5c2143bd biz_117 pred=None gold=549 | thang 2/2025 xe da giao tong cong may dot hang
+  abstain->abstain unhandled q_b317bf80d30f biz_117 pred=None gold=729 | check gium thang 8/2025 xe da giao tong cong may dot hang
+  abstain->correct product-quantity q_c4dadd843270 biz_117 pred=17 gold=17 | Tháng 4/2026 mặt hàng Máy bơm nước Panasonic GP-129JXK 125W bán được tổng cộng bao nhiêu cái?
+  correct->correct x-revenue q_d61bfdeb85ef biz_117 pred=3034594900 gold=3034594900 | Quý 1 năm 2025 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+  abstain->abstain empty-business-data q_222e5130802b biz_126 pred=None gold=435686000 | Tổng doanh thu tháng 2 năm 2025 là bao nhiêu vậy?
+  abstain->abstain empty-business-data q_2e1db198f5e4 biz_126 pred=None gold=10889000 | Tổng dthu hôm qua là bao nhiêu?
+  abstain->abstain empty-business-data q_3f4652018f1e biz_126 pred=None gold=11615500 | Xem giúp tổng doanh thu hôm qua là bao nhiêu?
+  abstain->abstain empty-business-data q_5950425c2059 biz_126 pred=None gold=528715000 | Tháng 11/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền?
+  abstain->abstain empty-business-data q_678e3a10c525 biz_126 pred=None gold=9784000 | tong dthu bua qua la bao nhiu nhi
+  abstain->abstain empty-business-data q_82a889ab0af6 biz_126 pred=None gold=545592500 | thang 6/2025 cua hang ban duoc tong cong bao nhieu tien
+  abstain->abstain empty-business-data q_af1ea83ef086 biz_126 pred=None gold=571124700 | Cho hỏi tháng 1/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  abstain->abstain empty-business-data q_b4e634ae09b1 biz_126 pred=None gold=1678470000 | quý 2 năm 2025 cửa hàng bán đc tổng cộng bao nhiêu tiền
+  abstain->abstain empty-business-data q_b57ac2eb26e0 biz_126 pred=None gold=1616422300 | Tổng doanh thu quý 4/2025 là bao nhiêu?
+  abstain->abstain empty-business-data q_eff8c82894a7 biz_126 pred=None gold=566827500 | Tổng doanh thu tháng 7 năm 2025 là bao nhiêu?
+  abstain->abstain empty-business-data q_faf8a2678559 biz_126 pred=None gold=562140000 | Tổng doanh thu tháng 3 năm 2025 là bao nhiêu vậy?
+  correct->correct orders-count q_2343648504ca biz_104 pred=93 gold=93 | bữa qua có tổng cộng bao nhiu ddown
+  correct->correct x-revenue q_2f8b07fd6521 biz_104 pred=194246000 gold=194246000 | Tháng 6/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct x-top-spenders q_37177a05844b biz_104 pred=['Thân Anh An', 'Tăng Đức Hải', 'Lý Khánh Đức', 'Bùi Thanh Duy', 'Đào Ngọc Lan'] gold=['Thân Anh An', 'Tăng Đức Hải', 'Lý Khánh Đức', 'Bùi Thanh Duy', 'Đào Ngọc Lan'] | 5 khách hàng có tổng tiền mua cao nhất tháng 9/2025 là ai?
+  correct->correct x-unit-qty q_3fc9d7922b49 biz_104 pred=3046 gold=3046 | thang 6/2025 quan ban ra tong cong may ly size m, cong tat ca cac mon
+  correct->correct x-revenue q_5c86ecb0ed9a biz_104 pred=198458500 gold=198458500 | Tháng 11/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_668ce996c69e biz_104 pred=210130500 gold=210130500 | Tổng doanh thu tháng 7 năm 2025 là bao nhiêu?
+  correct->correct x-unit-qty q_7ece825e10a9 biz_104 pred=2811 gold=2811 | thang 4/2026 quan ban ra tong cong may ly size M, cong tat ca cac mon ha
+  correct->correct x-unit-qty q_a8008950c40b biz_104 pred=2934 gold=2934 | Tháng 11/2025 quán bán ra tổng cộng mấy ly size M, cộng tất cả các món nhỉ?
+  correct->correct orders-count q_fecb9f3bc765 biz_104 pred=8375 gold=8375 | trong quý 2 năm 2025 có tổng cộng bao nhiêu đơn
+  abstain->correct product-quantity q_2d2b39ab0b27 biz_107 pred=31 gold=31 | Tháng 1/2026 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg?
+  correct->correct revenue q_3550133aec06 biz_107 pred=406883600 gold=406883600 | tong doanh thu quy 4/2025 la bao nhieu
+  correct->correct revenue q_3f43a03d2d37 biz_107 pred=526232100 gold=526232100 | Tổng doanh thu quý 1/2026 là bao nhiêu?
+  correct->correct revenue q_472c2aa8e370 biz_107 pred=150871500 gold=150871500 | Tổng dthu tháng 7 năm 2025 là bao nhiêu
+  correct->correct x-revenue q_7940a4484419 biz_107 pred=424548600 gold=424548600 | Quý 2 năm 2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_a28c02a0caa6 biz_107 pred=146388700 gold=146388700 | Tổng doanh thu tháng 6 năm 2026 là bao nhiêu?
+  correct->correct x-revenue q_d915d5dbd1d0 biz_107 pred=135090600 gold=135090600 | Tháng 6/2025 cửa hàng bán được tổng cộng bao nhiêu tiền nhỉ?
+  abstain->correct product-quantity q_f2822f734cac biz_107 pred=27 gold=27 | Tháng 5/2025 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg?
+  correct->correct revenue q_fafdfdfdd927 biz_107 pred=4517500 gold=4517500 | tổng dthu hôm qua là bao nhiêu
+  abstain->correct product-quantity q_2e6c7ad83383 biz_114 pred=61 gold=61 | Tháng 2/2025 mặt hàng Keo dán ống PVC Bình Minh 200g bán được tổng cộng bao nhiêu lon?
+  correct->correct revenue q_3848d4161b32 biz_114 pred=621732100 gold=621732100 | tong doanh thu thang 2 nam 2026 la bnhiu z
+  correct->correct orders-count q_489bb0e084b6 biz_114 pred=2071 gold=2071 | trong quy 3 nam 2025 co tong cong bnhiu don
+  correct->correct x-revenue q_4a434843d4e6 biz_114 pred=1187328400 gold=1187328400 | Tháng 1/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  abstain->abstain unhandled q_4f3e9153b2b0 biz_114 pred=None gold=26 | hqua cos tổng cộng nhiêu ddown
+  correct->correct revenue q_7134a3112fb4 biz_114 pred=976694200 gold=976694200 | Tổng doanh thu tháng 4 năm 2026 là bao nhiêu?
+  correct->correct revenue q_7d6fb7dc61e6 biz_114 pred=1089671800 gold=1089671800 | Tổng doanh thu tháng 11 năm 2025 là bao nhiêu?
+  correct->correct orders-count q_93e78b3a3a98 biz_114 pred=2101 gold=2101 | Trong quý 4 năm 2025 có tổng cộng bao nhiêu đơn ạ?
+  correct->correct orders-count q_9a9d18b10b6e biz_114 pred=21 gold=21 | Hôm qua có tổng cộng bao nhiêu đơn?
+  correct->correct orders-count q_af9cb03d602c biz_114 pred=2011 gold=2011 | Trong quý 2 năm 2025 có tổng cộng bao nhiêu đơn nhỉ?
+  correct->correct revenue q_b859c282077b biz_114 pred=42779400 gold=42779400 | tổng doanh thu trong ngày hôm nay là bao nhiu
+  correct->correct revenue q_dcf142759a5a biz_114 pred=38995100 gold=38995100 | tong doanh thu bua qua la bao nhieu
+  correct->correct w-shift-rev q_4239d9d46ec8 biz_105 pred=227610900 gold=227610900 | Cho mình hỏi tháng 5/2026 riêng ca sáng bán được tổng cộng bao nhiêu tiền?
+  correct->correct w-shift-rev q_576da3a138ac biz_105 pred=175175700 gold=175175700 | Tháng 10/2025 riêng ca chiều bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_827672805082 biz_105 pred=11370500 gold=11370500 | Tổng doanh thu trong ngày hôm nay là bao nhiêu?
+  correct->correct x-top-spenders q_85d5016966f2 biz_105 pred=['Thái Ngọc Hoàng', 'Phan Chi Anh', 'Đặng Loan Phong'] gold=['Thái Ngọc Hoàng', 'Phan Chi Anh', 'Đặng Loan Phong'] | 3 khach co tong tien mua cao nhat tuan nay la ai
+  correct->correct w-shift-rev q_8d5736c69340 biz_105 pred=156698000 gold=156698000 | Tháng 3/2025 riêng ca chiều bán được tổng cộng bao nhiêu tiền?
+  correct->correct x-unit-qty q_ab910254f626 biz_105 pred=2943 gold=2943 | Tháng 12/2025 quán bán ra tổng cộng mấy ly size L, cộng tất cả các món?
+  correct->correct x-revenue q_ea0e86f37bab biz_105 pred=384850400 gold=384850400 | tháng 4/2026 cửa hàng bán dduwowcj tổng cộng bao nhieeu tiền
+  correct->correct revenue q_ea9608e77cc1 biz_105 pred=81885000 gold=81885000 | Tổng doanh thu 7 ngày gần nhất là bao nhiêu vậy?
+  correct->correct revenue q_eba1987c1f68 biz_105 pred=397679600 gold=397679600 | tổng dthu 30 ngày gần nhất là bao nhiêu
+  correct->correct orders-count q_f6e455c13726 biz_105 pred=5122 gold=5122 | 30 ngày gần nhất có tổng cộng bao nhiêu đơn?
+  correct->correct x-revenue q_5ec2b15d103c biz_125 pred=688156000 gold=688156000 | Tháng 11/2025 cửa hàng bán được tổng cộng bao nhiêu tiền nhỉ?
+  correct->correct x-revenue q_68300c86af26 biz_125 pred=629820000 gold=629820000 | thang 4/2025 cua hang ban dc tong cong bn tien
+  correct->correct x-revenue q_81cf7ce7dabc biz_125 pred=1993253000 gold=1993253000 | quý 2 năm 2025 cửa hàng bán dc tổng cộng bnhiu tiền
+  correct->correct revenue q_88206fe54899 biz_125 pred=711799000 gold=711799000 | Tổng doanh thu tháng 1 năm 2026 là bao nhiêu?
+  correct->correct x-revenue q_8de2cbc8727d biz_125 pred=725786500 gold=725786500 | cho hỏi tháng 10/2025 cửa hàng bán được tổng cộng bnhiu tieenf
+  correct->correct revenue q_93df63dc4a7b biz_125 pred=17327500 gold=17327500 | Tổng dthu trong ngày hôm nay là bao nhiêu
+  correct->correct orders-count q_a9305e207d35 biz_125 pred=3879 gold=3879 | trong quy 3 nam 2025 co tong cong bao nhiu don
+  correct->correct revenue q_acb4ea37b9d0 biz_125 pred=14005000 gold=14005000 | tong dthu hom qua la bnhiu
+  correct->correct x-revenue q_e70b94b4c13d biz_125 pred=2099412000 gold=2099412000 | Xem giúp quý 4 năm 2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_79b47679f41f biz_101 pred=202856500 gold=202856500 | tong dthu thang 6 nam 2025 la bn
+  abstain->correct product-quantity q_7c8afb8a81e9 biz_101 pred=45 gold=45 | Tháng 7/2025 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg?
+  correct->correct x-revenue q_91eac74caf39 biz_101 pred=204564500 gold=204564500 | thang 8/2025 cua hang ban duoc tong cong bao nhieu tien
+  correct->correct x-revenue q_a0172ef25cac biz_101 pred=202934300 gold=202934300 | Tháng 12/2025 cửa hàng bán được tổng cộng bao nhiêu tiền nhỉ?
+  correct->correct x-revenue q_b947f70a7818 biz_101 pred=204477500 gold=204477500 | Tháng 10/2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  correct->correct revenue q_c893acce3ef3 biz_101 pred=236132200 gold=236132200 | Xem giúp tổng doanh thu tháng 7 năm 2026 là bao nhiêu?
+  correct->correct revenue q_cdd4459daa4e biz_101 pred=233605800 gold=233605800 | check giùm tổng dthu tháng 11 năm 2025 là bao nhiêu
+  correct->correct orders-count q_ed0ee9de2492 biz_101 pred=41 gold=41 | Hôm qua có tổng cộng bao nhiêu đơn nhỉ?
+  correct->correct revenue q_ff3228d2c270 biz_101 pred=5151900 gold=5151900 | Tổng dthu hqua là bao nhiêu?
+{('abstain', 'abstain'): 79, ('correct', 'correct'): 315, ('abstain', 'correct'): 28, ('wrong', 'wrong'): 2}
+=== public_test: 116 cau bi anh huong ===
+  same unhandled q_033e37dde4d5 006 old=ABSTAIN new=ABSTAIN | Tuần này bán được tổng cộng bao nhiêu gói rồi ha?
+  same revenue q_29efb04a938b 006 old=ABSTAIN new=ABSTAIN | Khach nu 5-2025 dong gop may phan tram tong doanh thu?
+  same unhandled q_3b70619cf8cc 006 old=ABSTAIN new=ABSTAIN | cko e coi tổng tiền hàng kác đơn nv Từ Hùng Hằng bán trog th4/2025 jùm mik nha 🙏
+  same customer-group-revenue q_468d8ef6f198 006 old=9794300 new=9794300 | Th nay nhom khach si mua tong bnhiu dthu?
+  same channel-share q_4e3c77d294d3 006 old=89.26 new=89.26 | hoi nhanh, th5/2026 dthu don ban tai quay chiem bn % tong dthu kua shop mik luon
+  NEW product-quantity q_6dc8a5070da6 006 old=ABSTAIN new=167 | Zyrtec 10mg hộp 1 vỉ x 10 viên th7/2026 bán được tổng bn viên?
+  same w-drug-rx-pct q_78569aa4cbd0 006 old=3.02 new=3.02 | Thuốc kê đơn tháng ni, mấy % tổng doanh thu?
+  same unhandled q_7b45716b3dda 006 old=ABSTAIN new=ABSTAIN | Tháng 6/2025 tiệm cất hàng hết tổng cộng bao nhiêu tiền?
+  same orders-count q_95a45f58351b 006 old=55 new=55 | Hnay tổng bnhiu đh z?
+  same v-debt-older q_d721d81da2d5 006 old=2078600 new=2078600 | Tới hết ngày 28/12/2025, anh xem giúp em tổng tiền khách còn nợ ở các đơn đã đặt quá 7 ngày là bao nhiêu ạ?
+  same group-share q_e97f2c304dc0 006 old=9.44 new=9.44 | 3-2026 nhom ho cam cum chiem may phan tram tong doanh thu?
+  same customer-group-share q_ff354156a3c4 006 old=13.72 new=13.72 | Dthu nhóm khách sỉ chiếm mấy % tổng dthu tháng 6/26?
+  same customer-repeat-rate q_03622bae312b 004 old=25.71 new=25.71 | Th6/2025 khách có từ 4 đơn trở lên chiếm mấy % tổng số khách mua?
+  same product-quantity q_59f27903845e 004 old=ABSTAIN new=ABSTAIN | Tới hôm nay, xe đã giao tổng cộng mấy cuộn Dây điện Cadivi VCmd 2x2.5 cuộn 100m cho khách đặt tháng 4/2025?
+  same orders-count q_71ead7c337f8 004 old=3631 new=3631 | Từ đầu năm đến hết hnay tổng cộng mấy đh rồi?
+  same orders-count q_a05a32f136e4 004 old=3545 new=3545 | Từ đầu năm tới bây chừ cửa hàng lên được tổng cộng bao nhiêu đơn?
+  same unhandled q_ae7e44a0dc30 004 old=ABSTAIN new=ABSTAIN | Thang nay tiem giao hang tong cong may dot?
+  same revenue q_c03e79a805ac 004 old=1117983600 new=1117983600 | Th9/2025 tiem tong doanh thu duoc bao nhieu vay?
+  same w-shift-rev q_d3390eedd851 004 old=946996800 new=946996800 | Rieng ca sang th 5/25 ban duoc tong cong bao nhieu tien?
+  same orders-count q_f156d23d04fe 004 old=139 new=139 | Tuần này tổng cộng mấy đơn rồi z?
+  same revenue q_03bee605bf7f 005 old=281304400 new=281304400 | Tổng tiền bán tháng 10/25?
+  same w-drug-rx-pct q_0da15db21978 005 old=3.28 new=3.28 | Th5/2025 thuốc kê đơn chiếm bao nhiêu % tổng dthu?
+  same orders-count q_9a905959d8ff 005 old=14263 new=14263 | tu dau nam den het hom nay cua hang co tong cong bao nhieu don hang
+  same orders-count q_b3c75e9f2c97 005 old=520 new=520 | Tuần trước tổng bnhiu đh z?
+  NEW product-revenue q_da623a004480 005 old=ABSTAIN new=55000 | Tháng 3/2025 bán Prednisolon 5mg Boston chai 500 viên được bao nhiêu tiền?
+  same r-worker-money q_06b7f437fcc4 012 old=ABSTAIN new=ABSTAIN | Tho Dam Lan An thang nay lam duoc tong bao nhieu tien roi?
+  same revenue q_2536e243a16c 012 old=284964500 new=284964500 | Quý 2/2026 tổng dthu bnhiu rứa?
+  same revenue q_31cad30c7e96 012 old=103895500 new=103895500 | Tổng dthu tháng 2/26 là bnhiu hè?
+  same revenue q_40a6843b2c37 012 old=4038000 new=4038000 | Tong tien ban hang hom qua?
+  same r-worker-money q_b127103da0d2 012 old=ABSTAIN new=ABSTAIN | Luong Chi Duc thang 4/26 ban tong cong bnhiu tien?
+  same x-revenue q_f9c80cc2d330 012 old=91808000 new=91808000 | Tháng 11/25 tiệm bán tổng cộng đươcj bnhiu tiền?
+  same orders-count q_08f075b54698 001 old=14783 new=14783 | Từ đầu năm tới hết hnay tiệm có tổng cộng bnhiu đh rồi?
+  same unhandled q_5aef26f2ebb6 001 old=ABSTAIN new=ABSTAIN | Th4/2026 khách nữ mua tổng cộng bnhiu tiền z?
+  same revenue q_8426163ea7bd 001 old=67776600 new=67776600 | Tuan truoc tong doanh thu duoc bao nhieu?
+  same unhandled q_95427850405e 001 old=ABSTAIN new=ABSTAIN | 30 ngày gần nhất tiệm bán tổng cộng mấy gói z?
+  same unhandled q_b9de131bae7d 001 old=ABSTAIN new=ABSTAIN | chị ơi mik mún bít xíu, trog th8/2025 khach nao tong tien mua hang cao nhut, thanks e nha
+  same unhandled q_c0a590d269df 001 old=ABSTAIN new=ABSTAIN | Tuần trước bán đc tổng mấy chai, tính hết các mặt hàng bán theo chai?
+  same x-revenue q_c3652d93727e 001 old=282622500 new=282622500 | Th12/2025 tiệm bán đc tổng cộng bnhiu tiền z?
+  same p-trade-sum q_1019063a351e 014 old=ABSTAIN new=ABSTAIN | Tổng tiền thu máy cũ của khách 02/2026?
+  same x-revenue q_31dad3219917 014 old=3116557000 new=3116557000 | Năm nay tính tới hôm nay bán được tổng cộng bao nhiêu tiền?
+  same p-trade-pct q_3a9665052018 014 old=ABSTAIN new=ABSTAIN | Đơn có thu lại máy cũ 4-2026 chiếm mấy % tổng đơn?
+  same revenue q_4b82c6814a0d 014 old=ABSTAIN new=ABSTAIN | Bỏ phụ kiện ra thì dthu máy mới th này chiếm bnhiu % tổng dthu máy?
+  same p-inst-rem q_51b4d4e4e063 014 old=ABSTAIN new=ABSTAIN | Hết ngày hôm nay, tổng số tiền góp khách chưa trả, kể cả các kỳ chưa tới hạn, là bao nhiêu?
+  same unhandled q_792e1070baaf 014 old=ABSTAIN new=ABSTAIN | T10/2025 máy Samsung chiếm bnhiu % tổng số máy bán ra?
+  same p-inst-overdue-amt q_a8d7ce013c6d 014 old=ABSTAIN new=ABSTAIN | Hết ngày 26/11/2025 tiền chậm góp của khách trả góp tổng cộng bnhiu?
+  NEW product-quantity q_b6abccb6b3cb 014 old=ABSTAIN new=20 | Th1/2026 Ốp lưng silicon iPhone bán roa tổng cộng bnhiu cái?
+  same unhandled q_e2ad9e83d06a 014 old=ABSTAIN new=ABSTAIN | chị ơi, tih toi het ngay 27/9/2026 tong tien khach kòn nợ shop mik bnhiu đó ha chị
+  same revenue q_fd38dda74f47 014 old=1823098500 new=1823098500 | Tổng dthu T1/2026 đc bnhiu?
+  same orders-count q_128fd07d838e 009 old=44 new=44 | Tổng cộng hôm qua được mấy đơn?
+  same revenue q_5cb9576befc6 009 old=500782000 new=500782000 | Tong cong thang 5 nam 2025 tiem ban duoc bao nhieu tien?
+  same orders-count q_7dbd343490cd 009 old=4205 new=4205 | Quy 1/2026 tong cong co bao nhieu don?
+  same revenue q_88aeb2f7b1a7 009 old=17912000 new=17912000 | Hqua có dthu tổng bnhiu?
+  same revenue q_a13017cca903 009 old=2007153000 new=2007153000 | Quý 1/2026 tiệm có tổng doanh thu bao nhiêu?
+  same revenue q_c4b294bc0479 009 old=1480662000 new=1480662000 | Tong tien ban quy 2/2025 la bao nhieu?
+  same debt-repayment q_16e72d67a5f4 010 old=28915589 new=28915589 | Tổng tiền khách trả nợ 12-2025?
+  same payment-share q_5ac3fc3e264c 010 old=39.36 new=39.36 | Đơn chuyển khoản 7/25: dthu chiếm bnhiu % tổng dthu 7/25?
+  same debt-repayment q_6cb10c20f215 010 old=27994658 new=27994658 | Thang 7/25 khach tra no mua chiu tong bnhiu tien?
+  same x-revenue q_7f7b0eab2ab3 010 old=20023000 new=20023000 | Hnay tiệm bán đc tổng nhiêu tiền z?
+  same customer-group-share q_84ccc0e4f51d 010 old=21.15 new=21.15 | Khach nhom than thiet 08/2026 mang ve may % tong doanh thu cua hang?
+  same group-revenue q_85b3a96e689b 010 old=63664000 new=63664000 | 5/2025 nhom binh sua ban duoc tong cong bao nhieu tien?
+  same revenue q_e2bedb87cc3d 010 old=2509876000 new=2509876000 | Tổng dthu quý 1/2026, bnhiu?
+  same customer-group-share q_fc4223c66403 010 old=8.26 new=8.26 | Anh xem giúp em, tháng 12/2025 khách nhóm sỉ chiếm bao nhiêu phần trăm tổng doanh thu ạ?
+  same orders-count q_16ec75d6c8a4 008 old=10864 new=10864 | Từ đầu năm ni đến hết hôm nay, quán có tổng cộng bao nhiêu đơn?
+  same revenue q_1e1b499d3c87 008 old=1132207500 new=1132207500 | T7/2025 tong dthu cua quan duoc bnhiu?
+  same revenue q_2302c71da33e 008 old=ABSTAIN new=ABSTAIN | bé ơi th10/2025 nhóm cơm mì cháo chiếm bnhiu % tổng dthu kả wán mik, thanks e
+  same base-unit-quantity q_2bd15109007c 008 old=ABSTAIN new=ABSTAIN | 30 ngày gần nhất quán bán đc tổng bnhiu lon vậy?
+  same revenue q_37305e6af527 008 old=259604500 new=259604500 | Tong tien ban hang tuan truoc?
+  same revenue q_5f750197dcc0 008 old=ABSTAIN new=ABSTAIN | Cho mình hỏi tháng này khách nhóm thân thiết đóng góp bao nhiêu phần trăm trên tổng doanh thu của quán?
+  same channel-share q_6bf3c6b59786 008 old=89.94 new=89.94 | Thang 1 nam 2026 don ban tai quay chiem may % tong dthu?
+  same orders-count q_856d8521b9ea 008 old=9641 new=9641 | Dau nam den hnay tong so dh bnhiu?
+  same orders-count q_c76ae61c6092 008 old=2002 new=2002 | Tong so dh trong 30 ngay gan nhat la bnhiu?
+  same unhandled q_ec17ef854d8a 008 old=ABSTAIN new=ABSTAIN | Khach nhom than thiet 3/26 mua tong cong bnhiu tien hang?
+  same x-revenue q_f56bee880344 008 old=1186091500 new=1186091500 | Ca th8/2025 quan ban duoc tong cong bao nhieu tien vay?
+  same total-debt-snapshot q_fbf739189e42 008 old=ABSTAIN new=ABSTAIN | Tính đến hết ngày 22/07/2026, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền?
+  same w-shift-ord q_16fc554b8db0 003 old=2130 new=2130 | Th7/2026 ca sáng có tổng cộng mấy đơn?
+  same orders-count q_188436bf8db3 003 old=9586 new=9586 | Quý 2/2025 quán có tổng cộng bao nhiêu đơn hàng?
+  same orders-count q_31ee2863c718 003 old=9245 new=9245 | Cho em hỏi từ đầu năm đến hết hôm nay quán đã có tổng cộng bao nhiêu đơn hàng ạ?
+  same revenue q_32201ceda2ad 003 old=235759000 new=235759000 | Tổng dthu th3/2025 của quán là nhiêu z?
+  same w-shift-rev q_36f612a6b301 003 old=97280000 new=97280000 | Th4/2025 rieng ca chieu ban duoc tong bao nhieu tien vay?
+  same v-debt-older q_44f5bc574708 003 old=1134302 new=1134302 | Tinh den het ngay 22/04/2026, khach con no o cac don dat qua 7 ngay tong bao nhieu tien?
+  same orders-count q_50152c2cebd6 003 old=14097 new=14097 | Đầu năm tới chừ quán được tổng cộng mấy đơn rồi?
+  same w-emp-revenue q_82bbd52c42dc 003 old=43662000 new=43662000 | Nhân viên mã NV001 tháng này bán được tổng cộng bao nhiêu tiền?
+  same unhandled q_929a9dcb0a38 003 old=ABSTAIN new=ABSTAIN | Trong tháng 9 năm 2025, các mặt hàng nhóm trà sữa bán ra tổng cộng bao nhiêu ly?
+  same revenue q_b0ce2336c79b 003 old=178099600 new=178099600 | 2-2026 tong doanh thu duoc bao nheiu?
+  NEW product-quantity q_b4ad3b8d023f 003 old=ABSTAIN new=114 | Tháng 9/2025 mặt hàng Topping Thạch cà phê bán được tổng cộng bao nhiêu phần?
+  same revenue q_f98cecea1595 003 old=ABSTAIN new=ABSTAIN | Khach nhom than thiet th 1/26 dong gop bao nhieu % tong doanh thu nhi?
+  same x-revenue q_20fc83f06434 007 old=2568866500 new=2568866500 | Quý 3 năm 2025 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  same revenue q_3a7a64626d2d 007 old=ABSTAIN new=ABSTAIN | Dthu từ khách nhóm thân thiết th này chiếm mấy % tổng dthu?
+  same unhandled q_3f807c338eb9 007 old=ABSTAIN new=ABSTAIN | Nhóm gỏi T12/2025 bán được tổng cộng bnhiu tiền?
+  same revenue q_4ad0311ba5f9 007 old=25753000 new=25753000 | Tien ban hom qua, tong bao nhieu nhi?
+  same w-emp-revenue q_699d8e8772a3 007 old=136837500 new=136837500 | Th2/2026 nhân viên mã NV001 bán tổng cộng nhiêu tiền?
+  same revenue q_a2ed59a92ab8 007 old=38584000 new=38584000 | Tong tien ban hom nay?
+  same unhandled q_a6a66b57f28c 007 old=ABSTAIN new=ABSTAIN | Hqua bán được tổng cộng mấy lon?
+  same unhandled q_a9f96bee3fa4 007 old=ABSTAIN new=ABSTAIN | Tháng 6/26 khách nhóm thân thiết mua tổng cộng bnhiu tiền hàng?
+  same unhandled q_d0c41c37777e 007 old=ABSTAIN new=ABSTAIN | Tổng số đĩa nhóm chiên xào bán được trong tháng 1/2026 là bao nhiêu?
+  same x-revenue q_2767f0fad8f7 013 old=429012000 new=429012000 | Tháng 6/2026 cửa hàng bán được tổng cộng bao nhiêu tiền?
+  same unhandled q_49a2ce6052b9 013 old=ABSTAIN new=ABSTAIN | Trong tháng 5/2026, bỉm size XL của mọi hãng bán được tổng cộng mấy bịch?
+  same product-quantity q_5355ac6722f8 013 old=ABSTAIN new=ABSTAIN | Tháng 6/2026 tổng tiền phí ship là bao nhiêu?
+  same revenue q_5599ff7c9e28 013 old=2721799000 new=2721799000 | Từ đầu năm nay đến hôm nay, tổng doanh thu cửa hàng là bao nhiêu?
+  same unhandled q_5cd8a3c09d08 013 old=ABSTAIN new=ABSTAIN | Tháng 12/2025 vâu chơ giảm cho khách tổng bao nhiêu?
+  same revenue q_6d9ad1c46242 013 old=121917500 new=121917500 | Tuần trước tổng doanh thu được bao nhiêu nhỉ?
+  same unhandled q_7d236c308111 013 old=ABSTAIN new=ABSTAIN | Bỉm Bobby tháng này chiếm bao nhiêu phần trăm tổng số bịch bỉm bán ra, gộp mọi size?
+  same unhandled q_95f39e8f5fd0 013 old=ABSTAIN new=ABSTAIN | 01/2026 tính tất cả các hãng, bỉm size NB được mấy % tổng số bịch bỉm bán ra nhỉ?
+  same channel-share q_ba2c318fc2be 013 old=ABSTAIN new=ABSTAIN | 11/2025 tien cac don ban tai quay chiem may % tong doanh thu ca thang vay?
+  same unhandled q_dae1955698d3 013 old=ABSTAIN new=ABSTAIN | Th này phí ship tổng cộng bnhiu?
+  same size-volume q_ed68b2a7cb63 013 old=ABSTAIN new=ABSTAIN | Trong tổng số bịch bỉm bán tháng này, bỉm size M chiếm bao nhiêu %?
+  same revenue q_f83c96ab5362 013 old=ABSTAIN new=ABSTAIN | Thang nay don ban tren san thuong mai dien tu dong gop may phan tram tong doanh thu?
+  same revenue q_4e7e3bde5a15 011 old=3195242500 new=3195242500 | Cho em xin tỗng doanh thu quý 3/2025 cũa cửa hàng ạ.
+  same p-pay-total q_5bfa542cd172 011 old=ABSTAIN new=ABSTAIN | 6-2025 tổng tiền khách phải trả là bnhiu nhỉ?
+  same p-trade-sum q_650a53225054 011 old=ABSTAIN new=ABSTAIN | Tổng tiền thu mua máy cũ của khách 6-2025 là bao nhiêu?
+  same p-pay-total q_8db0ee0aa5d1 011 old=ABSTAIN new=ABSTAIN | Tháng ni khách phãi trả tổng bao nhiêu?
+  same x-revenue q_e53ff8441ef1 011 old=897850000 new=897850000 | Tiem ban th7/2025 duoc tong cong bao nhieu tien nhi?
+  same revenue q_e9bb51886662 011 old=1024950500 new=1024950500 | Th11/2025 tổng cộng bán đc bnhiu tiền?
+  same revenue q_61cfc26159fa 002 old=8999000 new=8999000 | Doanh thu bữa qua của quán tổng cộng được bao nhiêu?
+  same revenue q_c120861e5dd1 002 old=5851000 new=5851000 | Tổng doanh thu hôm qua quán được bao nhiêu?
+  same unhandled q_c64c6d29f583 002 old=ABSTAIN new=ABSTAIN | Tháng này quán bán ra tổng cộng mấy ly size M, cộng tất cả các món?
+{'same': 112, 'NEW': 4}
+[DONE-MARKER]

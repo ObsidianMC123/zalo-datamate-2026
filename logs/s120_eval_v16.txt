@@ -1,0 +1,73 @@
+=== train: 46 cau bi anh huong ===
+  correct->correct size-volume q_02ed16421456 biz_105 pred=5604 gold=5604 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | tháng 8/2025 quán bán đc bn ly size m
+  correct->correct x-unit-qty q_ab910254f626 biz_105 pred=2943 gold=2943 info=x|ly size l | Tháng 12/2025 quán bán ra tổng cộng mấy ly size L, cộng tất cả các món?
+  correct->correct x-unit-qty q_0cbadf876dcd biz_111 pred=201 gold=201 info=x|ly | Hôm qua bán được bao nhiêu ly?
+  correct->correct x-unit-qty q_0e81c97f3e09 biz_111 pred=3756 gold=3756 info=x|ly size m | check gium thang 11/2025 quan ban ra total may ly size m, cong tat ca cac mon
+  correct->correct size-volume q_2915e15dff0b biz_111 pred=1402 gold=1402 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Cho mình hỏi tháng 2/2025 quán bán được bao nhiêu ly size L?
+  correct->correct x-unit-qty q_56927a1f062a biz_111 pred=173 gold=173 info=x|ly | cong moi mat hang tinh theo ly, hom qua ban ra dc may ly
+  correct->correct x-unit-qty q_5df5d47f81d7 biz_111 pred=2013 gold=2013 info=x|ly size l | coi giùm tháng 6/2026 quán bán ra tổng cộng mấy ly size L, cộng tất cả các món z
+  correct->correct size-volume q_bc9c524d61dc biz_111 pred=3677 gold=3677 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | quan ban dc bnhiu ly size m trong thang 10/2025, cong moi mon z
+  correct->correct size-volume q_d1afd5b54439 biz_111 pred=2687 gold=2687 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Quán bán đc bao nhiêu ly size M trong tháng 2/2026, cộng mọi món
+  correct->correct x-unit-qty q_d28ba56752c1 biz_111 pred=180 gold=180 info=x|ly | Hôm qua bán được bao nhiêu ly?
+  correct->correct size-volume q_d41265f537b7 biz_111 pred=3662 gold=3662 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Quán bán được bao nhiêu ly size M trong tháng 6/2025, cộng mọi món?
+  correct->correct size-volume q_dea8cc5d0d50 biz_111 pred=1225 gold=1225 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Tháng này quán bán được bao nhiêu ly size L?
+  correct->correct x-unit-qty q_f0adbb2db8ff biz_111 pred=3584 gold=3584 info=x|ly size m | Tháng 7/2025 quán bán ra tổng cộng mấy ly size M, cộng tất cả các món ạ?
+  correct->correct most-frequent-customer q_210839280113 biz_118 pred=Mai Bích Dũng gold=Mai Bích Dũng info=SELECT COALESCE(c.name,o.customer) FROM orders o LEFT JOIN c | thang 8/2026 khach nao mua nhieu don nhat
+  abstain->correct most-frequent-customer q_bd457fe4921c biz_118 pred=Mai Bích Dũng gold=Mai Bích Dũng info=v16r1|tháng 4/2025 khách nào mua nhiều đơn nhất|SELECT COALE | Cho mình hỏi tháng 4/2025 khách hàng nào mua nhiều đơn nhất?
+  correct->correct most-frequent-customer q_2528eab85436 biz_117 pred=Đinh Bảo Châu gold=Đinh Bảo Châu info=SELECT COALESCE(c.name,o.customer) FROM orders o LEFT JOIN c | khach nao mua nhieu don nhat thang 12/2025 ha
+  correct->correct size-volume q_25e68617a9f7 biz_106 pred=1088 gold=1088 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Quán bán được bao nhiêu ly size L trong tháng này, cộng mọi món?
+  correct->correct x-unit-qty q_42157bbc3125 biz_106 pred=4665 gold=4665 info=x|ly size m | tháng 5/2026 quán bán ra total mấy ly size M, cộng tất cả các món
+  correct->correct x-unit-qty q_465a4bdab726 biz_106 pred=2015 gold=2015 info=x|ly size l | thang 4/2025 quan ban ra tong cong may ly size l, cong tat ca cac mon
+  correct->correct x-unit-qty q_6142648cb6c8 biz_106 pred=4158 gold=4158 info=x|ly size m | thang 8/2025 quan ban ra tong cong may ly size m, cong tat ca cac mon
+  correct->correct x-unit-qty q_8848e665f8d1 biz_106 pred=1521 gold=1521 info=x|ly | Tuần trước tổng cộng bán được bao nhiêu ly?
+  correct->correct size-volume q_a16dfe4b7804 biz_106 pred=4151 gold=4151 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | tháng 4/2025 quán bán được bn ly size m ta
+  correct->correct size-volume q_30d1e8c6c19d biz_112 pred=4686 gold=4686 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Xem giúp quán bán được bao nhiêu ly size M trong tháng 6/2025, cộng mọi món?
+  correct->correct size-volume q_4336aa159e7c biz_112 pred=2152 gold=2152 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | quan ban duoc bn ly size l trong thang 4/2025, cong moi mon nhi
+  correct->correct x-unit-qty q_4ccbb48dfae2 biz_112 pred=4379 gold=4379 info=x|ly size m | Tháng 4/2025 quán bán ra tổng cộng mấy ly size M, cộng tất cả các món vậy?
+  correct->correct size-volume q_65c45c449b96 biz_112 pred=2481 gold=2481 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Quán bán đc bao nhiêu ly size L trong tháng 8/2025, cộng mọi món?
+  correct->correct size-volume q_97b86931a635 biz_112 pred=2502 gold=2502 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | tháng 4/2026 quán bán được bnhiu ly size l
+  correct->correct x-unit-qty q_ab5bf0b270f3 biz_112 pred=1751 gold=1751 info=x|ly | Tuần trước cửa hàng bán ra tổng cộng mấy ly?
+  correct->correct x-unit-qty q_b0ff97ca1db9 biz_112 pred=771 gold=771 info=x|ly | tuan nay ban duoc bn ly ha
+  wrong->wrong size-volume q_dc139d793da1 biz_112 pred=5106 gold=5152 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | tháng 7/2026 quán bán đươc nhiêu ly size m
+  correct->correct x-unit-qty q_ec4f8e3b7b41 biz_112 pred=4844 gold=4844 info=x|ly size m | Cho hỏi tháng 8/2025 quán bán ra tổng cộng mấy ly size M, cộng tất cả các món?
+  correct->correct x-unit-qty q_3fc9d7922b49 biz_104 pred=3046 gold=3046 info=x|ly size m | thang 6/2025 quan ban ra tong cong may ly size m, cong tat ca cac mon
+  correct->correct size-volume q_41c360c34398 biz_104 pred=3030 gold=3030 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Tháng 4/2025 quán bán được bao nhiêu ly size M?
+  correct->correct size-volume q_4bfce7dd9238 biz_104 pred=1492 gold=1492 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Tháng 12/2025 quán bán được bao nhiêu ly size L?
+  correct->correct x-unit-qty q_7ece825e10a9 biz_104 pred=2811 gold=2811 info=x|ly size m | thang 4/2026 quan ban ra tong cong may ly size M, cong tat ca cac mon ha
+  correct->correct size-volume q_a01143657c29 biz_104 pred=3170 gold=3170 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Quán bán được bao nhiêu ly size M trong tháng 7/2025, cộng mọi món?
+  correct->correct size-volume q_a45a7606894a biz_104 pred=1468 gold=1468 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | e quan ban dc bao nhieu ly size l trong thang 6/2025, cong moi mon
+  correct->correct x-unit-qty q_a8008950c40b biz_104 pred=2934 gold=2934 info=x|ly size m | Tháng 11/2025 quán bán ra tổng cộng mấy ly size M, cộng tất cả các món nhỉ?
+  correct->correct size-volume q_c881d843a8fb biz_104 pred=926 gold=926 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Quán bán được bao nhiêu ly size L trong tháng này, cộng mọi món nhỉ?
+  correct->correct size-volume q_df6286b91dc9 biz_104 pred=2965 gold=2965 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Tháng 10/2025 quán bán đc bao nhiêu ly size M
+  correct->correct size-volume q_f6833cf228b3 biz_104 pred=1543 gold=1543 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Tháng 5/2025 quán bán đc bao nhiêu ly size L?
+  correct->correct size-volume q_f7704077f58b biz_104 pred=2900 gold=2900 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Xem giúp quán bán được bao nhiêu ly size M trong tháng 9/2025, cộng mọi món?
+  correct->correct most-frequent-customer q_4b2450e3eaed biz_103 pred=Mai Dương Hoa gold=Mai Dương Hoa info=SELECT COALESCE(c.name,o.customer) FROM orders o LEFT JOIN c | Tháng 1/2026 ai là khách mua nhiều lần nhất, tính theo số đơn?
+  abstain->correct base-unit-quantity q_6cb66fd47ab6 biz_127 pred=140 gold=140 info=v16r2|Số lon bán được hôm qua là bao nhiêu, cộng mọi mặt hàn | cộng mọi mặt hàng tính theo lon, bữa qua bán ra được mấy lon
+  abstain->abstain empty-business-data q_c94db87bb51b biz_124 pred=None gold=Nghiêm Dương Khoa info= | Tháng 6/2025 ai là khách mua nhiều lần nhất, tính theo số đơn?
+  abstain->abstain unhandled q_ff2b80a25b4e biz_119 pred=None gold=220 info= | hqua cửa hàng bán ra tổng cộng mấy gói?
+{('correct', 'correct'): 41, ('abstain', 'correct'): 2, ('wrong', 'wrong'): 1, ('abstain', 'abstain'): 2}
+=== public_test: 22 cau bi anh huong ===
+  same unhandled q_033e37dde4d5 006 old=ABSTAIN new=ABSTAIN | Tuần này bán được tổng cộng bao nhiêu gói rồi ha?
+  NEW most-frequent-customer q_0cb6a1a6f1ef 003 old=ABSTAIN new=Diệp Linh Dũng | Th6/2025 ai là khách mua nhiềuđơn nhất quán z?
+  same size-volume q_1602cfcc7d42 003 old=4233 new=4233 | 3/2026 quán bán được mấy ly size M nè?
+  same size-volume q_39b7dafd15a3 003 old=1801 new=1801 | 5-2025 quan ban ra bao nhieu ly size L, cong het cac mon?
+  same x-unit-qty q_1f7113a48e4b 010 old=20 new=20 | Hom qua ban duoc bao nhieu goi, tinh tat ca mat hang ban theo goi?
+  same x-unit-qty q_d1c95d7db2ae 010 old=38 new=38 | Hqua bán đc mấy gói?
+  same base-unit-quantity q_2bd15109007c 008 old=ABSTAIN new=ABSTAIN | 30 ngày gần nhất quán bán đc tổng bnhiu lon vậy?
+  same most-frequent-customer q_8d52a75f3314 008 old=Bùi Ngân Cường new=Bùi Ngân Cường | Tháng 1/2026 khách nào mua nhiều lần nhất nhỉ, đếm theo xố đơn ấy?
+  NEW most-frequent-customer q_b0bffe2031c5 008 old=ABSTAIN new=Lâm Nam Trang | Th 9/25 khách mô mua nhiều đơn nhất rứa?
+  same most-frequent-customer q_382bb57c049d 005 old=Đoàn Bình Huy new=Đoàn Bình Huy | Th3/2025 khách nào mua nhiều đơn nhất ha?
+  NEW most-frequent-customer q_f18a6235b749 005 old=ABSTAIN new=Phùng Ngọc Thu | Th 4/25 ai mua nhieu don nhat?
+  same unhandled q_393d0d4ee0e2 007 old=ABSTAIN new=ABSTAIN | Bữa qua bán ra được nhiêu lon vậy?
+  same unhandled q_a6a66b57f28c 007 old=ABSTAIN new=ABSTAIN | Hqua bán được tổng cộng mấy lon?
+  same most-frequent-customer q_69dbf1d3cdc5 004 old=Mai Hoa Anh new=Mai Hoa Anh | 5-2026 khách nào mua nhiều đơn nhất hả?
+  NEW most-frequent-customer q_d6ff23824813 004 old=ABSTAIN new=Thân Khánh Hoàng | 08/2025 ai mua nhieu don nhat?
+  NEW most-frequent-customer q_72e220b80878 001 old=ABSTAIN new=Đoàn Bảo Thu | Th 9/25 ai là khách mua nhiêuf lần nhất, đếm theo số đơn?
+  same unhandled q_95427850405e 001 old=ABSTAIN new=ABSTAIN | 30 ngày gần nhất tiệm bán tổng cộng mấy gói z?
+  same most-frequent-customer q_9e82414141dd 001 old=Tô Giang Hồng new=Tô Giang Hồng | Th1/2025 khách nào mua nhiều đơn nhất z?
+  same unhandled q_c0a590d269df 001 old=ABSTAIN new=ABSTAIN | Tuần trước bán đc tổng mấy chai, tính hết các mặt hàng bán theo chai?
+  same unhandled q_c6bfd1c2506f 001 old=ABSTAIN new=ABSTAIN | Tat ca mat hang tinh theo goi, tuan truoc ban ra duoc may goi?
+  NEW size-volume q_c64c6d29f583 002 old=ABSTAIN new=2547 | Tháng này quán bán ra tổng cộng mấy ly size M, cộng tất cả các món?
+  same size-volume q_cfcb5f8a241f 002 old=1327 new=1327 | Thang ni quan ban duoc may ly size L, tinh tat ca do uong?
+{'same': 16, 'NEW': 6}
+[DONE-MARKER]

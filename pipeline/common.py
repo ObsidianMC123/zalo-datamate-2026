@@ -53,6 +53,34 @@ def write_jsonl(path, rows):
     tmp.replace(path)
 
 
+PNAME_CANON = _os.environ.get("DATAMATE_PNAME", "1") != "0"
+
+
+def _canon_pnames(db):
+    """v14 (12/11/2026): gop ten mat hang chi khac hoa/thuong/dau/khoang trang/ky tu ('SINH TO XOAI (L)' =
+    'Sinh to xoai (L)', 'Mi Hao Hao tom chua cay' = 'Mi Hao Hao Tom Chua Cay'). Train: 5/5 cau product-revenue sai
+    khop gold dung khi gop (tools\\s105_prodrev_key.py). Ten giu lai: ten co trong danh muc products, neu khong thi
+    ten xuat hien nhieu dong nhat. Tat: set DATAMATE_PNAME=0 (can cache moi)."""
+    import collections as _c
+    rows = db.execute("SELECT product, COUNT(*) FROM order_lines WHERE product IS NOT NULL AND product<>'' "
+                      "GROUP BY product").fetchall()
+    cat = {r[0] for r in db.execute("SELECT name FROM products WHERE name IS NOT NULL")}
+    groups = _c.defaultdict(list)
+    for p, n in rows:
+        groups[re.sub(r"[^a-z0-9]", "", norm(str(p)))].append((p, n))
+    merged = 0
+    for k, v in groups.items():
+        if len(v) < 2 or len(k) < 3:
+            continue
+        inc = [p for p, n in v if p in cat]
+        keep = inc[0] if len(inc) == 1 else max(v, key=lambda x: (x[1], str(x[0])))[0]
+        for p, n in v:
+            if p != keep:
+                db.execute("UPDATE order_lines SET product=? WHERE product=?", (keep, p))
+                merged += 1
+    return merged
+
+
 def db_for(split_dir: pathlib.Path, biz: str, cache_dir: pathlib.Path):
     """Normalize one business into a cached SQLite file and open it read-only."""
     cache_dir.mkdir(parents=True, exist_ok=True)
@@ -79,6 +107,8 @@ def db_for(split_dir: pathlib.Path, biz: str, cache_dir: pathlib.Path):
             db.executemany("INSERT INTO payments VALUES(?,?,?)", [
                 (x["oid"], x["date"].isoformat(), x["amount"]) for x in store.payments])
             msg = f"orders={len(store.orders)} lines={len(store.lines)}"
+            if PNAME_CANON:
+                msg += f" pname_merged={_canon_pnames(db)}"
         except Exception as ex:  # unknown schema -> empty DB -> every question abstains
             msg = f"NORMALIZE_FAILED {type(ex).__name__}: {str(ex)[:120]}"
         db.commit()
@@ -121,6 +151,8 @@ DENY_ALL = ("nhap hang", "gia nhap", "tien nhap", "phieu nhap", "nha cung cap", 
             "giao hang", "giao duoc", "tai xe", "bao hanh", "tra gop", "lo hang", "so lo", "ca sang", "ca chieu",
             "ca toi", "khung gio", "gio cao diem", "voucher", "phi ship", "khach trung thanh", "khach sop",
             "trong kho", "kho con", "con lai trong")
+_DENYWB = _os.environ.get("DATAMATE_DENYWB", "1") != "0"
+_DENY_RE = re.compile(r"\b(?:" + "|".join(re.escape(x) for x in DENY_ALL) + r")\b")
 DENY_SIMPLE = ("tung ngay", "tung thang", "moi ngay", "moi thang", "3 thang lien", "nhieu thang",
                "toan bo cac thang", "theo thu tu", "so voi ca", "so don ca", "thoi diem", "mua chiu",
                "thu no", "no them", "tu ngay", "thang truoc va", "cao hon")
@@ -133,7 +165,8 @@ SIMPLE_KINDS = {"revenue", "orders-count", "cancel-count", "cancel-rate", "avera
 
 def intent_guard(question, kind):
     s = norm(question)
-    if any(x in s for x in DENY_ALL):
+    # v16 (13/11/2026): khop NGUYEN TU ("so lon" chua "so lo", ...). Tat: DATAMATE_DENYWB=0
+    if (_DENY_RE.search(s) if _DENYWB else any(x in s for x in DENY_ALL)):
         return "deny-unsupported-domain"
     if re.search(r"(cuoi ngay|den het ngay|tinh den).*\bcon\b", s):  # hoi so ton/con lai -> khong co trong schema
         return "deny-stock"
@@ -180,6 +213,15 @@ _EXTRA_GUARD = re.compile(r"\b(?:khach|nhom|ca sang|ca chieu|nhan vien|nv\s?\d+|
 def predict_one(q, db):
     """v11 (02/11/2026): sau v10, cau con abstain HOAC kind bi config/gate.json chan -> thu pipeline/v11.py
     (gp11 lai gop, repair so sua xe, phone cua hang dien thoai). Tat: set DATAMATE_V11=0."""
+    # v22 (15/11/2026): cau khong tra loi duoc tu du lieu (gioi tinh/dia chi khach, thang ngoai du lieu)
+    # -> "unanswerable" (pipeline/v22.py, train 14/14). Tat: DATAMATE_V22=0
+    try:
+        why22 = check_unanswerable(q["question"], db, norm)
+    except Exception:
+        why22 = None
+    if why22:
+        return {"id": q["id"], "type": "unanswerable", "reason": "du lieu khong ghi (" + why22 + ")"}, \
+            "u22-unanswerable", "u22|" + why22
     pred, kind, info = _predict_v10(q, db)
     if V11_OFF:
         return pred, kind, info
@@ -192,6 +234,55 @@ def predict_one(q, db):
     if r11:
         t, ans, k, det = r11
         return {"id": q["id"], "type": t, "answer": ans}, k, "u|" + str(det)
+    # v14 (12/11/2026): doanh thu nhieu thang viet la (pipeline/v14.py). Tat: DATAMATE_V14=0
+    try:
+        r14 = build_v14(q["question"], q["as_of_date"], db, canon)
+    except Exception:
+        r14 = None
+    if r14:
+        t, ans, k, det = r14
+        return {"id": q["id"], "type": t, "answer": ans}, k, "k14|" + str(det)
+    # v15 (13/11/2026): so don nhom hang / so don tien hang tu N / TB moi don khach nhom (pipeline/v15.py). Tat: DATAMATE_V15=0
+    try:
+        r15 = build_v15(q["question"], q["as_of_date"], db, canon)
+    except Exception:
+        r15 = None
+    if r15:
+        t, ans, k, det = r15
+        return {"id": q["id"], "type": t, "answer": ans}, k, "k15|" + str(det)
+    # v16 (13/11/2026): viet lai cau le ve cau mau train roi chay lai (pipeline/v16.py). Tat: DATAMATE_V16=0
+    try:
+        for nq, kinds, tag in v16_rewrites(q["question"]):
+            p2, k2, i2 = _predict_v10(dict(q, question=nq), db)
+            if k2 in kinds and p2.get("type") not in ("abstain", "unanswerable") \
+                    and p2.get("answer") not in (0, 0.0, None, "", []):
+                return p2, k2, f"v16{tag}|{nq}|{i2}"
+    except Exception:
+        pass
+    # v18 (13/11/2026): mat hang e trong ky (pipeline/v18.py). Tat: DATAMATE_V18=0
+    try:
+        r18 = build_v18(q["question"], q["as_of_date"], db)
+    except Exception:
+        r18 = None
+    if r18:
+        t, ans, k, det = r18
+        return {"id": q["id"], "type": t, "answer": ans}, k, "k18|" + str(det)
+    # v19 (13/11/2026): lo / han dung tren pos.sqlite (pipeline/v19.py). Tat: DATAMATE_V19=0
+    try:
+        r19 = build_v19(q["question"], q["as_of_date"], db)
+    except Exception:
+        r19 = None
+    if r19:
+        t, ans, k, det = r19
+        return {"id": q["id"], "type": t, "answer": ans}, k, "k19|" + str(det)
+    # v20 (13/11/2026): mat hang dung dau trong nhom hang (pipeline/v20.py). Tat: DATAMATE_V20=0
+    try:
+        r20 = build_v20(q["question"], q["as_of_date"], db, canon)
+    except Exception:
+        r20 = None
+    if r20:
+        t, ans, k, det = r20
+        return {"id": q["id"], "type": t, "answer": ans}, k, "k20|" + str(det)
     return pred, kind, info
 
 
@@ -434,6 +525,13 @@ HEALTH_OFF = _os.environ.get("DATAMATE_HEALTH", "1") == "0"
 from extra3 import build_v9, V9_OFF  # noqa: E402  (v9)
 from v10 import build_v10, V10_OFF  # noqa: E402  (v10)
 from v11 import build_v11, V11_OFF  # noqa: E402  (v11)
+from v14 import build_v14  # noqa: E402  (v14, 12/11/2026)
+from v15 import build_v15  # noqa: E402  (v15, 13/11/2026)
+from v16 import rewrites as v16_rewrites  # noqa: E402  (v16, 13/11/2026)
+from v18 import build_v18  # noqa: E402  (v18, 13/11/2026)
+from v19 import build_v19  # noqa: E402  (v19, 13/11/2026)
+from v20 import build_v20  # noqa: E402  (v20, 13/11/2026)
+from v22 import check_unanswerable  # noqa: E402  (v22, 15/11/2026)
 try:
     _GATE_BASE = json.loads((pathlib.Path(__file__).resolve().parents[1] / "config" / "gate.json").read_text(encoding="utf-8"))["kinds"]
 except Exception:

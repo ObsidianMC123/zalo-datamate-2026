@@ -228,7 +228,8 @@ def build(question,as_of_date,db):
     wanted_unit=None
     for phrase,unit in [('so lon','lon'),('bao nhieu lon','lon'),('bnhiu lon','lon'),
                         ('so dia','đĩa'),('bao nhieu dia','đĩa'),('so chai','chai'),
-                        ('so ly','ly'),('bao nhieu ly','ly'),('bao nhiu lon','lon')]:
+                        ('so ly','ly'),('bao nhieu ly','ly'),('bao nhiu lon','lon')]+(
+                        [('so goi','gói'),('bao nhieu goi','gói')] if __import__('os').environ.get('DATAMATE_GOI','1')!='0' else []):  # v16 13/11/2026
         if phrase in q:wanted_unit=unit;break
     if wanted_unit and not re.search(r'\bsize\s*[ml]\b',q) and not match_name(question,_fetch_names(db,'products','name')+_fetch_names(db,'order_lines','product')) and not any(t in q for t in ('gia','doanh thu','dthu','nhom')):
         return ("SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l "

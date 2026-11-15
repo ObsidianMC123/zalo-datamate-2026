@@ -1,0 +1,31 @@
+gate: allowed kinds = ['average-order', 'best-revenue-day', 'cancel-count', 'cancel-rate', 'channel-share', 'customer-group-revenue', 'customer-group-share', 'days-min-revenue', 'debt-repayment', 'g-gp-top', 'g-gp-total', 'group-revenue', 'group-share', 'growth-pct', 'item-unit-price', 'm6-best-month', 'm6-increasing', 'm6-list', 'multiple-payment-revenues', 'multiple-sales-channels', 'orders-count', 'orders-min-revenue', 'payment-revenue', 'price-change-qty-pct', 'product-quantity', 'product-revenue', 'revenue', 'size-volume', 'top-customer', 'top-customers', 'top-products', 'v-debt-aging', 'v-debt-count', 'v-debt-flow2', 'v-debt-older', 'v-debt-repay', 'v-debt-top', 'v-debt-total', 'v-import-avgprice', 'v-import-top-ncc', 'v-import-total', 'w-avg-order', 'w-drug-active', 'w-drug-otc', 'w-drug-rx', 'w-drug-rx-pct', 'w-emp-revenue', 'w-emp-top', 'w-mtd-growth', 'w-shift-ord', 'w-shift-pct-ord', 'w-shift-pct-rev', 'w-shift-rev', 'w-unanswerable', 'x-cust-min-orders', 'x-revenue', 'x-top-spender', 'x-top-spenders', 'x-unit-qty', 'y-days-min-rev', 'y-group-revenue', 'y-group-share', 'y-orders-min-rev', 'y-tet-orders', 'y-tet-revenue', 'y-tet-top-product', 'y-tet-vs-before-diff', 'y-tet-vs-before-pct', 'y-tet-yoy-pct']
+DB dev_002 orders=53164 lines=84146 26.1s
+dev_002: 41 questions done (34s)
+DB dev_004 orders=14681 lines=32869 10.7s
+dev_004: 96 questions done (74s)
+DB dev_013 orders=11834 lines=31987 8.9s
+dev_013: 57 questions done (88s)
+DB dev_007 orders=32022 lines=119070 17.2s
+dev_007: 60 questions done (108s)
+DB dev_003 orders=62839 lines=100210 83.7s
+dev_003: 129 questions done (1809s)
+DB dev_008 orders=40154 lines=151392 111.0s
+dev_008: 99 questions done (2087s)
+DB dev_005 orders=40330 lines=75970 23.6s
+dev_005: 87 questions done (2127s)
+DB dev_001 orders=35564 lines=90297 32.6s
+dev_001: 87 questions done (2174s)
+DB dev_012 orders=6060 lines=0 1.0s
+dev_012: 50 questions done (2177s)
+DB dev_009 orders=22490 lines=0 1.7s
+dev_009: 21 questions done (2179s)
+DB dev_006 orders=37833 lines=71061 5.2s
+dev_006: 111 questions done (2200s)
+DB dev_014 orders=6334 lines=10107 3.5s
+dev_014: 63 questions done (2209s)
+DB dev_010 orders=25191 lines=43935 6.3s
+dev_010: 59 questions done (2219s)
+DB dev_011 orders=3819 lines=6043 2.5s
+dev_011: 40 questions done (2223s)
+WROTE submissions\public_v12.jsonl rows 1000 types {'abstain': 379, 'number': 387, 'percent': 131, 'list': 40, 'string': 15, 'unanswerable': 8, 'date': 31, 'table': 4, 'boolean': 5}
+answered 621 / 1000 | gated/extra: {'gated:r-worker-comm': 1, 'gated:customer-repeat-rate': 17, 'gated:p-inst-rem': 2, 'gated:most-frequent-customer': 7, 'gated:r-avg-paid': 3, 'gated:r-worker-money': 3, 'gated:products-min-orders': 6, 'gated:r-distinct-model': 3, 'gated:m6-growth': 7, 'gated:p-trade-sum': 6, 'gated:p-inst-cust-due-n': 2, 'gated:p-inst-overdue-cust': 3, 'gated:r-comm-table': 3, 'gated:p-warr-pct': 1, 'gated:r-tickets': 2, 'gated:r-top-model': 1, 'gated:p-used-count': 2, 'gated:r-worker-tickets': 3, 'gated:r-top-worker-tickets': 2, 'gated:p-trade-pct': 2, 'gated:r-top-worker-comm': 1, 'gated:p-phone-count': 2, 'gated:p-inst-cust-rem': 3, 'gated:p-pay-total': 6, 'gated:r-job-dien': 1, 'gated:r-weekday-avg': 2, 'gated:p-warr-count': 2, 'gated:payment-share': 1, 'gated:repeat-customer-count': 4, 'gated:sales-channel-revenue': 1, 'gated:r-warranty-pct': 1, 'gated:p-inst-overdue-amt': 3, 'gated:p-warr-sold-month': 2, 'gated:r-job-lap': 1, 'gated:r-repeat-cars': 2, 'gated:p-warr-top-model': 1, 'gated:p-pay-avg': 3, 'gated:r-top-worker-days': 1, 'gated:r-top-worker-money': 2, 'gated:r-job-va': 1, 'gated:r-warranty-tickets': 2, 'gated:p-phone-avgprice': 1}

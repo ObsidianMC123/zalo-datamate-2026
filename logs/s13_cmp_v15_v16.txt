@@ -1,0 +1,15 @@
+public_v15.jsonl -> public_v16.jsonl: answered 684 -> 695
+cau cu bi DOI dap an: 0 []
+cau cu bi BO: 0 []
+cau MOI tra loi: 11 {'base-unit-quantity': 1, 'most-frequent-customer': 5, 'product-quantity': 3, 'size-volume': 1, 'product-revenue': 1}
+base-unit-quantity 06 959                                                | tuan nay ban duoc tong cong bao nhieu goi roi ha
+most-frequent-customer 01 "Đoàn Bảo Thu"                                     | th 9 25 ai la khach mua nhieuf lan nhat dem theo so don
+most-frequent-customer 03 "Diệp Linh Dũng"                                   | th6 2025 ai la khach mua nhieudon nhat quan z
+most-frequent-customer 04 "Thân Khánh Hoàng"                                 | 08 2025 ai mua nhieu don nhat
+most-frequent-customer 05 "Phùng Ngọc Thu"                                   | th 4 25 ai mua nhieu don nhat
+most-frequent-customer 08 "Lâm Nam Trang"                                    | th 9 25 khach mo mua nhieu don nhat rua
+product-quantity   03 114                                                | thang 9 2025 mat hang topping thach ca phe ban duoc tong cong bao nhieu phan
+product-quantity   06 167                                                | zyrtec 10mg hop 1 vi x 10 vien th7 2026 ban duoc tong bn vien
+product-quantity   14 20                                                 | th1 2026 op lung silicon iphone ban roa tong cong bnhiu cai
+product-revenue    05 55000                                              | thang 3 2025 ban prednisolon 5mg boston chai 500 vien duoc bao nhieu tien
+size-volume        02 2547                                               | thang nay quan ban ra tong cong may ly size m cong tat ca cac mon

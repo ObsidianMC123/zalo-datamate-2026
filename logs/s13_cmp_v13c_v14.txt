@@ -1,0 +1,23 @@
+public_v13c.jsonl -> public_v14.jsonl: answered 657 -> 676
+cau cu bi DOI dap an: 12 ['q_0ef28ee17f12', 'q_54bbf080f0cd', 'q_596f5cfa121c', 'q_5b50ea8b0bae', 'q_6a52cddced60', 'q_6b6025944b9d', 'q_8ef70e6d70f8', 'q_b2bbe9c1e9fc', 'q_b53e7cf12ac2', 'q_cd3203f2d813']
+cau cu bi BO: 0 []
+cau MOI tra loi: 19 {'k14-best': 3, 'k14-increase': 4, 'k14-list': 6, 'price-change-qty-pct': 4, 'k14-chain': 2}
+k14-best           01 "2025-05"                                          | so sanh 3 25 4 25 va 5 25 xem thang nao cua hang ban dc nhieu tien nhat
+k14-best           04 "2025-07"                                          | minh dang xem lai mua he giua thang 6 2025 7 2025 va 8 2025 thi thang nao doanh thu cao nhat
+k14-best           08 "2026-03"                                          | thang nao dthu cao nhat trong 3 thang 2 2026 3 2026 4 2026 ha
+k14-chain          04 false                                              | dthu thang 3 26 cao hon thang 2 26 va thang 4 26 cung cao hon thang 3 26 phai ko
+k14-chain          08 true                                               | dthu t7 2025 cao hon t6 2025 roi t8 2025 lai cao hon t7 2025 dung vay khong
+k14-increase       01 true                                               | doanh thu tu 12 25 den 2 26 co thang sau luon cao hon thang truoc khong
+k14-increase       03 false                                              | tu th5 2025 den th7 2025 dthu thang sau co luon hon thang truoc hong
+k14-increase       05 false                                              | tu th 1 25 toi th 3 25 dthu thang sau deu cao hon thang truoc ha
+k14-increase       08 true                                               | dthu th9 2025 wa th10 2025 rui th11 2025 co tang lien tuc khoong
+k14-list           01 [300865900, 277772000, 285872900]                  | cko xin dthu th7 2025 th8 2025 th9 2025 nhe
+k14-list           01 [319121500, 273997500, 253600200]                  | dthu tung thang tu 02 2025 toi 04 2025 lan luot bnhiu gium
+k14-list           03 [256904000, 276590900, 263459400]                  | dthu th4 th5 th6 moi thang duoc nhieu z
+k14-list           05 [276978800, 280423600, 301403900]                  | doanh thu t11 2025 t12 2025 t1 2026 ghi theo dung thu tu do giup minh
+k14-list           06 [242091500, 234440500, 258096500]                  | doanh thu 3 thang lien nhau tinh toi 3 2026 tung thang bao nhieu xep tu thang cu toi thang gan nhat
+k14-list           13 [430290500, 509525500, 438746500]                  | doanh thu tung thang cua 3 thang 1 2026 2 2026 3 2026 lan luot la bao nhieu
+price-change-qty-pct 01 32.35                                              | lac rang muoi 200g len gia 21 000d tu ngay 01 09 2025 so 30 ngay ke tu ngay tang gia voi 30 ngay ngay truoc so goi ban ra tang hay giam bao nhieu phan tram
+price-change-qty-pct 04 88.57                                              | cat xay trat len 315 000d tu ngay 22 06 2025 so m3 ban trong 14 ngay ke tu hom do tang hay giam may so voi 14 ngay truoc do
+price-change-qty-pct 08 9.21                                               | ma lon nuong nuoc mam doi gia tu 99 000d len 104 000d vao ngay 15 04 2026 30 ngay ke tu ngay do ban duoc nhieu hay it hon 30 ngay lien truoc bao nhieu tinh theo dia
+price-change-qty-pct 08 6.43                                               | muc ran nuoc mam len gia 146 000d ngay 29 05 2025 so dia ban trong 14 ngay ke tu 29 05 2025 cao hay thap hon 14 ngay lien truoc bao nhieu

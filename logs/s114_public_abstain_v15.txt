@@ -1,0 +1,302 @@
+PUBLIC public_v17.jsonl abstain 299
+topic: {'ton': 39, 'doanhthu': 31, 'khac': 31, 'tragop': 29, 'suaxe': 28, 'sanpham': 27, 'khach': 27, 'maycu': 20, 'don': 14, 'no': 14, 'baohanh': 10, 'nhap': 10, 'nhanvien': 7, 'loi': 7, 'huy': 3, 'giao': 2}
+kind: {'unhandled': 100, 'revenue': 26, 'time-period-not-understood': 14, 'orders-count': 14, 'unsupported-accounting': 12, 'product-quantity': 8, 'p-trade-sum': 6, 'p-pay-total': 6, 'top-products': 5, 'sales-channel-revenue': 4, 'repeat-customer-count': 4, 'total-debt-snapshot': 4, 'r-avg-paid': 3, 'r-worker-money': 3, 'r-distinct-model': 3, 'p-inst-overdue-cust': 3, 'r-comm-table': 3, 'r-worker-tickets': 3, 'comparison-other-metric': 3, 'p-inst-cust-rem': 3, 'product-revenue': 3, 'unsupported-debt-snapshot': 3, 'payment-revenue': 3, 'p-inst-overdue-amt': 3, 'size-volume': 3, 'p-pay-avg': 3, 'group-revenue': 3, 'p-inst-rem': 2, 'p-inst-cust-due-n': 2, 'base-unit-quantity': 2, 'cancel-count': 2, 'r-tickets': 2, 'p-used-count': 2, 'r-top-worker-tickets': 2, 'p-trade-pct': 2, 'debt-repayment': 2, 'best-revenue-day': 2, 'p-phone-count': 2, 'r-weekday-avg': 2, 'p-warr-count': 2, 'multiple-sales-channels': 2, 'top-customers': 2, 'p-warr-sold-month': 2, 'r-repeat-cars': 2, 'r-top-worker-money': 2, 'r-warranty-tickets': 2, 'r-worker-comm': 1, 'growth-pct': 1, 'p-warr-pct': 1, 'r-top-model': 1, 'r-top-worker-comm': 1, 'r-job-dien': 1, 'r-warranty-pct': 1, 'r-job-lap': 1, 'p-warr-top-model': 1, 'r-top-worker-days': 1, 'channel-share': 1, 'r-job-va': 1, 'p-phone-avgprice': 1}
+baohanh   p-warr-count             014 q_5a9e0b8dce13 2026-09-30 | Quý 1/2026 tiệm nhận bảo hành bnhiu lượt máy hả? || u|2026-01-01..2026-03-31
+baohanh   p-warr-count             014 q_a883b37bc197 2026-09-30 | Quý 4/2025 có mấy lượt khách đem máy tới bảo hành z? || u|2025-10-01..2025-12-31
+baohanh   p-warr-pct               014 q_25af2ef67065 2026-09-30 | Quý 3/2026 lượt bảo hành so với số máy bán đc chiếm bnhiu %? || u|2026-07-01..2026-09-30
+baohanh   p-warr-sold-month        014 q_7c8c12f20aa2 2025-10-01 | Máy bán ra tháng 8/2025, tới hnay có bao nhiêu máy đã mang lại bảo hành rồi? || u|2025-08-01..2025-08-31
+baohanh   p-warr-sold-month        014 q_b2eb16844a32 2026-09-09 | Tính đến hôm nay, bao nhiêu máy bán tháng 7/2026 đã được mang tới bảo hành ít nhất một lần? || u|2026-07-01..2026-07-31
+baohanh   p-warr-top-model         014 q_917d6af4418e 2026-09-30 | e ơi check jùm, quý 2/2026 bên mik dòng máy nào kó nhìu lượt bảo hành nhứt á 🤔 || u|2026-04-01..2026-06-30
+baohanh   r-avg-paid               012 q_05cde771f4c3 2026-08-31 | Th2/2026 không tính xe quay lại bảo hành, bình quân 1 phiếu sửa hết bnhiu tiền? || u|2026-02-01..2026-02-28
+baohanh   r-warranty-pct           012 q_6b5bd6d88cc7 2026-08-31 | Quý 4/2025 phiếu bảo hành chiếm bnhiu % số phiếu thu tiền rứa? || u|2025-10-01..2025-12-31
+baohanh   r-warranty-tickets       012 q_c803650fe803 2026-08-31 | Quý 2/2026 bnhiu nượt xe quay lại bảo hành? || u|2026-04-01..2026-06-30
+baohanh   r-warranty-tickets       012 q_eb606434a18e 2026-08-31 | 08/2026 tiệm nhận mấy phiếu bảo hành rứa? || u|2026-08-01..2026-08-31
+doanhthu  group-revenue            001 q_bf314c953c1e 2026-07-08 | Nhóm bánh kẹo tháng 10 năm 2025 dthu nhiêu? || uncorroborated-zero
+doanhthu  orders-count             003 q_27b5996a5f4c 2025-10-09 | 7 ngay qua tinh ca hom nay ban duoc may don? || strict:fragile-time-expr
+doanhthu  p-phone-count            014 q_3fb7bbc8ec8a 2026-09-30 | Th8/2025 bán được bao nhiêu máy không tính phụ kiện? || u|2025-08-01..2025-08-31
+doanhthu  payment-revenue          003 q_fe36c469e9f8 2026-08-21 | Th7/2025 dthu đơn trả bằng ví điện tử với đơn trả bằng tiền mặt lần nượt bnhiu? || strict:multi-answer
+doanhthu  payment-revenue          006 q_51f4751e4eb3 2026-08-08 | Th3/2026, dthu các đơn trả xi ô đi và các đơn trả ví điện tử lần lượt là bnhiu? || strict:multi-answer
+doanhthu  payment-revenue          010 q_605c59254c52 2026-09-06 | cho mik hoi xiu, thang nay don tra tien mat voi don tra vi dien tu, tung ben dthu bnhiu || strict:multi-answer
+doanhthu  r-avg-paid               012 q_34a5b4766a27 2026-08-31 | Phiếu có thu tiền tháng 8 năm 2025 trung bình 1 phiếu bao nhiêu tiền hè? || u|2025-08-01..2025-08-31
+doanhthu  revenue                  001 q_4f77d67fdf9c 2026-07-08 | T11/2025 bao nhieu ngay doanh thu tu 9.500.000d tro lne? || strict:revenue-qualified
+doanhthu  revenue                  002 q_459109bda652 2026-05-24 | Tháng 10/2025 nhóm cà phê chiếm bao nhiêu % doanh thu? || qualified-revenue
+doanhthu  revenue                  003 q_a57177cbc6da 2026-03-20 | 30 ngày qua kể cả hôm nay dthu đc bnhiu? || strict:fragile-time-expr
+doanhthu  revenue                  004 q_ef77106ccec0 2026-06-10 | Tỉ trọng của nhóm điện trong doanh thu tháng 11/2025 là bao nhiêu %? || qualified-revenue
+doanhthu  revenue                  008 q_b696d918fcc6 2026-07-22 | Nhóm chiên xào 11/25 bán được bao nhiêu tiền vậy? || qualified-revenue
+doanhthu  revenue                  008 q_f9c2f8a2a73e 2026-07-22 | Tháng 10/2025 bán Canh chua cá tràu được bao nhiêu tiền? || unclear-revenue
+doanhthu  revenue                  010 q_2f1be262f623 2026-09-06 | Tháng 1/2026 bán Găng tay tất chân sơ sinh set 3 đôi được bao nhiêu tiền? || unclear-revenue
+doanhthu  revenue                  010 q_d27e2e7a44a6 2026-09-06 | Tháng 1/2026 bán Hoa quả nghiền HiPPiS Organic 100g được bao nhiêu tiền? || unclear-revenue
+doanhthu  revenue                  011 q_83e204622a9f 2026-07-31 | Tháng 7/2026 bán Cốc sạc nhanh 20W Type-C được bao nhiêu tiền? || unclear-revenue
+doanhthu  sales-channel-revenue    011 q_9ee4a6de0ca1 2026-07-31 | Tháng 1/2026 tiệm bán Kệ điện thoại để bàn được bao nhiêu tiền? || uncorroborated-zero
+doanhthu  time-period-not-understood 001 q_1e3b66ee62f2 2026-07-08 | Thang ni doanh thu ban tai quay voi ban qua dien thoai lan luot la bao nhieu dong vay? || 
+doanhthu  time-period-not-understood 008 q_7260611e1637 2026-07-22 | Thangs nay NV001 ban duoc bao nhieeu tien roi? || 
+doanhthu  unhandled                002 q_ae10c252dc7a 2026-05-24 | Tháng 9/2025 nhóm trà sữa bán được bao nhiêu ly? || 
+doanhthu  unhandled                003 q_54e2a0754e8b 2026-08-21 | Tháng 1/2026 nhóm cà phê bán được bao nhiêu ly? || 
+doanhthu  unhandled                005 q_05421814d0e3 2026-05-10 | Thuốc kê đơn th này bán được bnhiu tiền gồi? || 
+doanhthu  unhandled                005 q_83107c3303b5 2025-05-04 | Tuần trước bán được bao nhiêu tền ha? || 
+doanhthu  unhandled                007 q_859861209455 2026-09-19 | Tháng 8/2026 quán cất hàng hết bao nhiêu tiền? || 
+doanhthu  unhandled                008 q_5971d8343cc7 2026-07-22 | Tháng 9/2025 Cháo ngao bán được mấy nồi? || 
+doanhthu  unhandled                011 q_12712b3cc328 2026-07-31 | Xiaomi Redmi Note 14 th này bán được bnhiu chiếc? || 
+doanhthu  unhandled                011 q_d622b78573c8 2026-07-31 | Tháng này bán được bao nhiêu chiếc iPhone 16 Pro Max? || 
+doanhthu  unhandled                011 q_f1772e835811 2026-07-31 | Nhóm phụ kiện 9/2025 bán được nhiêu tiền rứa? || 
+doanhthu  unhandled                013 q_24a84f354ed0 2026-06-30 | Thang nay tiem ban duoc may lon sua bot so 2, tat ca cac hang? || 
+doanhthu  unhandled                014 q_473593cb045c 2026-09-30 | Quy 1/2026, 3 dong may nao ban duoc nhieu may nhat, xep tu nhieu den it? || 
+doanhthu  unhandled                014 q_e4fc0d18d409 2026-09-30 | 1-2026 bán được bao nhiêu chiếc Xiaomi Redmi Note 14? || 
+don       orders-count             003 q_848a1bcdb5f9 2026-08-21 | Tháng 9/2025 số đơn có mua hàng nhóm trà là bao nhiêu? || strict:orders-qualified
+don       orders-count             004 q_10831a6f3a2b 2025-12-10 | Tới hnay, mấy đơn bán chịu ghi ngày phải trả còn sau hôm nay vậy? || strict:orders-qualified
+don       orders-count             004 q_1adddf599009 2025-03-02 | Tới hôm nay, có mấy đơn bán chịu ghi ngày phải trả muộn hơn hôm nay (hạn đúng hôm nay không tính)? || deny-unsupported-domain
+don       orders-count             004 q_5c681795e6a0 2025-12-01 | Trong các đơn đặt tháng 11/2025, tính tới hôm nay có bao nhiêu đơn đã được giao từ 2 đợt trở lên? || order-count-with-condition
+don       orders-count             004 q_7305db18bf51 2026-03-02 | Tính đến hôm nay, trong mọi đơn bán chịu, có mấy đơn ghi ngày phải trả trong tháng 4/2026? || strict:orders-qualified
+don       orders-count             004 q_7be6937cf882 2025-06-30 | Tới hôm nay, mấy đơn đặt tháng 6/2025 đã được chở thành 2 đợt trở lên? || order-count-with-condition
+don       orders-count             004 q_936c6ef612b2 2026-03-31 | Tới hnay, đơn đặt th3/2026 có mấy đơn đã giao từ 2 đợt trở lên? || order-count-with-condition
+don       orders-count             004 q_9eddae22a244 2025-04-15 | Tính đến hôm nay, trong mọi đơn bán chịu, có bao nhiêu đơn có ngày phải trả ghi trên sổ muộn hơn hôm nay? || strict:orders-qualified
+don       orders-count             004 q_a18fefbb07ad 2025-10-02 | Tính tới hôm nay, có bao nhiêu đơn bán chịu có ngày phải trả ghi trên sổ rơi vào tháng 11/2025? || strict:orders-qualified
+don       orders-count             004 q_af96aaf1f4e2 2026-01-05 | Tính tới hnay, có mấy đơn bán chịu ghi ngày phải trả trong th2/2026? || strict:orders-qualified
+don       orders-count             004 q_fcc5aeef7f8d 2026-06-10 | Tháng 9/2025 có bao nhiêu đơn mua hàng nhóm điện? || strict:orders-qualified
+don       product-quantity         004 q_76edb5c73d98 2026-04-01 | Các đơn đặt tháng 3/2026, tới hôm nay đã chở đi bao nhiêu thùng Sơn Dulux Weathershield Powerflexx 5L? || product-metric-qualified
+don       product-quantity         004 q_cf2c969d8471 2025-06-01 | Các đơn đặt tháng 5/2025, tới hôm nay đã chở đi bao nhiêu thùng Gạch ốp tường Viglacera 30x60 thùng 8 viên? || product-metric-qualified
+don       top-products             014 q_7826ef06d11c 2026-09-30 | Top 3 dòng máy bán nhiều máy nhất th1/2026, xếp từ cao xuống thấp giúp mình? || strict:rank-qualified
+giao      product-revenue          013 q_4497ce0830d8 2026-06-30 | 5/26 tiem thu phi ship duoc bao nhieu tien? || deny-unsupported-domain
+giao      unhandled                004 q_c8fde55544b6 2026-06-10 | Có mấy đợt giao hàng trong 11/2025? || 
+huy       cancel-count             003 q_b5e65648c9dc 2026-08-21 | Th5/2026 khách huỷ đơn chủ yếu vì sao z? || strict:reason-question
+huy       cancel-count             004 q_20221903b95b 2026-06-10 | Th3/2025 có mấy đơn bị huỷ vì giao trễ z? || strict:reason-question
+huy       unhandled                005 q_1fafcc702c72 2026-05-10 | Tháng 2 năm 2026, nhóm vitamin khoáng chất thì mặt hàng nào thu về nhiều tiền nhất? || 
+khac      p-used-count             011 q_df258c67efec 2026-07-31 | Th4/2026 ban ra may chiec dien thoai cu? || u|2026-04-01..2026-04-30
+khac      product-quantity         011 q_c9afaa1f4f9e 2026-07-31 | Tháng 10 năm 2025 Thẻ nhớ microSD 64GB bán ra mấy cái? || uncorroborated-zero
+khac      r-avg-paid               012 q_ec8d9cfa0f6b 2026-08-31 | Tính bình quân 1 phiếu thu tiền th1/2026 được nhiêu rứa? || u|2026-01-01..2026-01-31
+khac      r-distinct-model         012 q_07e2508ad671 2026-08-31 | check jum, shop mik thang nay bn chiec SH Mode khac nhau zo sua hen || u|2026-08-01..2026-08-31
+khac      r-job-lap                012 q_7de8d58e315c 2026-08-31 | Tháng 9/2025 tiệm thay dầu láp cho bao nhiêu lượt xe? || u|2025-09-01..2025-09-30
+khac      r-weekday-avg            012 q_569dcd86abb4 2026-08-31 | Th3/2026 trung bình mỗi thứ Tư tiệm xửa mấy nượt xe? || u|2026-03-01..2026-03-31 n=4 c=54
+khac      revenue                  007 q_588a7c489b8e 2026-09-19 | Tien ban th8/2026 so th8/2025, cao hay thap hon bnhiu %? || qualified-revenue
+khac      revenue                  008 q_5160c511711f 2026-07-22 | Tiền bán Đậu phụ rán giòn tháng 10/2025 là bao nhiêu? || strict:revenue-of-item
+khac      revenue                  014 q_220b5f8bc174 2026-09-30 | ad oi th3/2026 tien ban shop mik cao hay thap hon thang trc do bnhiu % || qualified-revenue
+khac      revenue                  014 q_3ac94b30991c 2026-09-30 | Th4/2026 máy mới chiếm mấy % tiền bán máy? || qualified-revenue
+khac      time-period-not-understood 006 q_6c4f54f5fb85 2026-08-08 | Nhung sp nao con hang trong kho co hsd tu 08/08/2026 toi het 05/01/2027 vay? || 
+khac      time-period-not-understood 006 q_fa1084dc1d3f 2026-08-08 | Bà bầu dùng Acemuc Kids 200mg hộp 30 gói được không? || 
+khac      time-period-not-understood 013 q_51b767a7dd05 2026-06-30 | Từ ngày 07/06/2025, Pho mát Con Bò Cười hộp 8 miếng tăng giá lên 38.000đ. So 30 ngày kể từ ngày 07/06/2025 với 30 ngày ngay trước đó, số hộp bán ra thay đổi bao nhiêu phần trăm? || 
+khac      top-products             009 q_dfe6c970b819 2026-06-24 | T1/2025 ngày bán nhiều tiền nhất là ngày mô? || zero-rows
+khac      unhandled                002 q_4847f9b75280 2026-05-24 | Tháng 11/25 ngày mô quán bná nhiều tiền nhất? || 
+khac      unhandled                004 q_203767dd52af 2026-06-10 | Trong tháng 3/2026, giờ cao điểm trong ngày của cửa hàng là mấy giờ? || 
+khac      unhandled                004 q_c78fdf218577 2026-06-10 | T7/2025 tiem giao duoc bao nhieu dot hang? || 
+khac      unhandled                005 q_d5157cc4acfe 2026-05-10 | Tháng 10/25 nhóm mắt mũi họng thu được bnhiu tiền? || 
+khac      unhandled                007 q_393d0d4ee0e2 2026-04-16 | Bữa qua bán ra được nhiêu lon vậy? || 
+khac      unhandled                007 q_791de98789d5 2026-09-19 | Th7/2026 nhân diên nào bán giỏi nhất? || 
+khac      unhandled                009 q_37a4aca072a6 2026-06-24 | Quý 4 năm 2025 tiệm chốt được bao nhiêu o đờ hả? || 
+khac      unhandled                010 q_427b79554ed7 2026-09-06 | Nước giặt xả D-nee 3000ml tháng 9/2025, tiềng báng nhiêu z? || 
+khac      unhandled                011 q_8a1878ffe6e6 2026-07-31 | 06/2026 ban dc bnhiu may Samsung Galaxy A56 5G? || 
+khac      unhandled                011 q_8cb214a6bdcd 2026-07-31 | Tháng 5/2026 báng đượt mấy máy, không kể phụ kiện nha? || 
+khac      unhandled                011 q_a652f5fcb0fe 2026-07-31 | Điện thoại cũ tháng 6/26 bán ra mấy máy thế? || 
+khac      unhandled                013 q_14a10f251fd0 2026-06-30 | cko mik bít xíu, trog th3/2026 sữa bột số 2 kủa hãng nào bán đc nhìu lon nhứt jùm nha || 
+khac      unhandled                013 q_dcd34fbf05f0 2026-06-30 | T2/2026, tính theo số bịch, bỉm Huggies chiếm bao nhiêu % lượng bỉm tiệm bán? || 
+khac      unhandled                014 q_4162fa76a222 2026-09-30 | iPhone 13 th này bán đc mấy chiếc rồi? || 
+khac      unhandled                014 q_8e50e264d157 2026-09-30 | Th này ko tính phụ kiện, trung bình 1 máy đt bán đc bnhiu tiền? || 
+khac      unsupported-accounting   003 q_06dfe652d857 2026-08-21 | Lãi ròng của quán trong 10/2025 là bao nhiêu? || 
+khac      unsupported-accounting   003 q_6022f2c64913 2026-08-21 | Tháng 7/26 trừ hết chi phí quán còn lãi ròng bnhiu? || 
+khach     best-revenue-day         010 q_3f61cde37841 2026-09-06 | Tháng 8/2025 ngày nào cửa hàng đắt khách nhất? || strict:best-day-by-orders
+khach     orders-count             003 q_a897b21c864d 2026-08-21 | T9/2025 có mấy đơn khách trả lại vì gọi nhầm món? || order-count-with-condition
+khach     p-pay-avg                014 q_e0ac213834f6 2026-09-30 | Cho tôi hỏi 6-2026 trung bình mỗi đơn khách phải trả bao nhiêu? || u|2026-06-01..2026-06-30
+khach     p-pay-total              011 q_edce3c50d4f7 2026-07-31 | Khách phải trả hết bao nhiêu tiền trong 12-2025 vậy? || u|2025-12-01..2025-12-31
+khach     product-revenue          013 q_77c3255f0d26 2026-06-15 | Thang nay voucher giam cho khach het bao nhieu tien vay? || deny-unsupported-domain
+khach     repeat-customer-count    003 q_656e9a89ca5d 2026-08-21 | Khach mua tu 12 don tro len trong thang 12 nam 2025, dem duoc bao nhieu nguoi? || SELECT COUNT(*) FROM (SELECT o.customer FROM orders o WHERE o.status='valid' AND
+khach     repeat-customer-count    004 q_621a456cc773 2026-06-10 | T1/2026 khách mua từ 2 đơn trở lên là mấy người z? || SELECT COUNT(*) FROM (SELECT o.customer FROM orders o WHERE o.status='valid' AND
+khach     repeat-customer-count    005 q_ca85266e5cfa 2026-05-10 | Minh muon tang qua khach quen, dem giup so khach mua tu 6 don tro len trong th3/2026. || SELECT COUNT(*) FROM (SELECT o.customer FROM orders o WHERE o.status='valid' AND
+khach     repeat-customer-count    008 q_6bf3b5bc42fc 2026-07-22 | Th5 đếm giùm có mấy khách mua từ 9 đơn trở lên? || canon|SELECT COUNT(*) FROM (SELECT o.customer FROM orders o WHERE o.status='vali
+khach     revenue                  003 q_ba2fc11fac40 2026-08-21 | Dthu khách nhóm thân thiết 08/2025, nhiêu z? || qualified-revenue
+khach     time-period-not-understood 005 q_1bd68f25b288 2026-05-10 | Tiệm mình thường đông khách nhất dào mấy giờ z? || 
+khach     time-period-not-understood 014 q_7c6452fd1c4b 2026-09-30 | Tiem co bao nhieu khach o duong Nguyen Van Linh? || 
+khach     top-customers            008 q_693e2a329c10 2025-07-29 | Top 5 khach chi nhieu tien nhat tuan roi la ai vay? || strict:customer-name-with-phone
+khach     unhandled                001 q_0ed1ebc4fe4d 2026-07-08 | Khách mua ít nhất 4 đơng trong tháng 11/2025 có mấy người? || 
+khach     unhandled                001 q_6ed01172bd03 2026-07-08 | 3/26 khách đường Lý Thường Kiệt với khách đường Nguyễn Văn Nghi, bên nào mua nhiều tiền hơn z? || 
+khach     unhandled                002 q_735ea0888aab 2026-05-24 | Tháng 3/2025, trong các khách hàng, ai trung thành nhất? || 
+khach     unhandled                003 q_12d78074f059 2026-08-21 | Khách nhóm thân thiết tháng 12/2025 mua trung bình bao nhiêu tiền hàng mỗi đơn? || 
+khach     unhandled                005 q_576830198619 2026-05-10 | 5-2025 khách nữ mua bnhiu tiền? || 
+khach     unhandled                006 q_41a1d3818421 2026-08-08 | Khách mua từ 6 đh trở lên chiếm bnhiu % số khách đã mua 08/2025 z? || 
+khach     unhandled                006 q_9d8949165b5e 2026-08-08 | Khách sộp nhất tháng 5/2026 là ai? || 
+khach     unhandled                007 q_a7dd46bc4b38 2026-09-19 | Xem giúp mình tháng 7/2025, hàng nào được khách ưa chuộng nhất? || 
+khach     unhandled                008 q_26212108a6e6 2026-07-22 | Tháng này dá trị trung bình 1 đơn của khách nhóm thân thiết là bnhiu? || 
+khach     unhandled                010 q_6b3e51830db0 2026-09-06 | Đến hết ngày 06/09/2026 đếm khách còn thiếu tiền tiệm được nhiêu người z? || 
+khach     unhandled                013 q_1c7bef344864 2026-06-30 | th6/2026 shop mik giam voucher cko khach het bnhiu tieenf? || 
+khach     unhandled                013 q_1d7f8fb3a5df 2026-06-30 | Tháng 8/2025 khách ở Trường Chinh mua nhiều tiềng hơn hay khách ở Lạc Long Quân? || 
+khach     unhandled                013 q_dbb9f4aff4c3 2026-06-30 | 06/2026 khach dung diem tru duoc bao nhieu tien? || 
+khach     unhandled                013 q_e36c0b269181 2026-06-30 | Số khách thành viên đăng ký mới th 5/26? || 
+loi       unhandled                003 q_383e2d2f282a 2026-08-21 | T6/2025 mặt hàng mô cho lời nhiều nhất? || 
+loi       unhandled                003 q_f9fee7c180b4 2026-08-21 | 1-2026 tru chi phi xong quan loi that duoc bao nhieu? || 
+loi       unhandled                008 q_baa735ba5e5f 2026-07-22 | 6-2025 khách trả món vì món bị lỗi nhiều hơn hay vì gọi nhầm nhiều hơn hả? || 
+loi       unhandled                014 q_408c2137f088 2026-09-30 | 02/2026 mặt hàng nào lời nhiều nhất z? || 
+loi       unsupported-accounting   006 q_f1c0ff1d2330 2026-08-08 | Hết ngày 08/08/2026, hàng tồn trong kho tính giá vốn là bao nhiêu tiền? || 
+loi       unsupported-accounting   007 q_77085d36e011 2026-09-19 | Cuối ngày 19/09/2026, hàng còn dư trong kho tính theo giá vốn đáng bao nhiêu tiền? || 
+loi       unsupported-accounting   008 q_78b932b4a560 2026-07-22 | Hết ngày 22/07/2026, hàng còn dư trong kho của quán tính theo giá vốn là bao nhiêu tiền? || 
+maycu     comparison-other-metric  008 q_429155557e11 2026-07-22 | Tiền bán 6/2026 so tháng liền trước thay đổi mấy phần trawm? || 
+maycu     p-pay-avg                014 q_94f634ace6b1 2026-09-30 | 08/2025 tinh tien khach phai tra sau khi tru bot va tien may cu thu lai, binh quan mot don la may dong? || u|2025-08-01..2025-08-31
+maycu     p-pay-avg                014 q_f30748b72898 2026-09-30 | 8-2026 mỗi đơn khách phải trả trung bình bnhiu, đã trừ bớt và máy cũ thu lại? || u|2026-08-01..2026-08-31
+maycu     p-pay-total              014 q_4c24acd737a8 2026-09-30 | Đơn bán 02/2026, trừ tiền bớt với tiền máy cũ thu lại rồi, khách phải trả tổng cộng bao nhiêu vậy? || u|2026-02-01..2026-02-28
+maycu     p-pay-total              014 q_763243ad81fd 2026-09-30 | thang 12/25 cac don ban ra tru tien bot va tien may cu thu lai thi khach phai tra tong cong bao nhieu || u|2025-12-01..2025-12-31
+maycu     p-pay-total              014 q_78b9ca050ca1 2026-09-30 | Th này khách phải trả tiệm tổng cộng bnhiu, xau khi trừ tiền bớt và tiền thu máy cũ? || u|2026-09-01..2026-09-30
+maycu     p-phone-avgprice         014 q_d08785ea5577 2026-09-30 | 12-2025 tiem ban dien thoai, tinh ca may moi lan may cu, trung binh moi may gia bao nhieu vay? || u|2025-12-01..2025-12-31
+maycu     p-phone-count            011 q_d99e832f3190 2026-07-31 | Th7/2025 ban ra tat ca bao nhieu chiec dien thoai, ca may moi lan may cu? || u|2025-07-01..2025-07-31
+maycu     p-trade-pct              014 q_3a9665052018 2026-09-30 | Đơn có thu lại máy cũ 4-2026 chiếm mấy % tổng đơn? || u|2026-04-01..2026-04-30
+maycu     p-trade-pct              014 q_603c21ebef86 2026-09-30 | Th này bnhiu % đh có thu máy cũ của khách z? || u|2026-09-01..2026-09-30
+maycu     p-trade-sum              011 q_1040545087b6 2026-07-31 | Thang nay tien thu may cu tru vao don cong lai la bao nhieu? || u|2026-07-01..2026-07-31
+maycu     p-trade-sum              011 q_650a53225054 2026-07-31 | Tổng tiền thu mua máy cũ của khách 6-2025 là bao nhiêu? || u|2025-06-01..2025-06-30
+maycu     p-trade-sum              011 q_701bf339bd9e 2026-07-31 | Tháng 11 năm 2025 tiền thu máy cũ đã trừ vào các đơn cộng lại được bnhiu? || u|2025-11-01..2025-11-30
+maycu     p-trade-sum              014 q_0b854610073b 2026-09-30 | 9/2025 cộng các khoản tiền thu máy cũ trừ vào đơn, hết nhiêu tiền z? || u|2025-09-01..2025-09-30
+maycu     p-trade-sum              014 q_1019063a351e 2026-09-30 | Tổng tiền thu máy cũ của khách 02/2026? || u|2026-02-01..2026-02-28
+maycu     p-trade-sum              014 q_86a32a09633a 2026-09-30 | 8-2025 cộng tiền thu máy cũ của khách được bnhiu? || u|2025-08-01..2025-08-31
+maycu     p-used-count             014 q_32b653051a42 2026-09-30 | Máy cũ 8/25 bán đc mấy chiếc vậy? || u|2025-08-01..2025-08-31
+maycu     product-quantity         004 q_59f27903845e 2025-05-01 | Tới hôm nay, xe đã giao tổng cộng mấy cuộn Dây điện Cadivi VCmd 2x2.5 cuộn 100m cho khách đặt tháng 4/2025? || product-metric-qualified
+maycu     sales-channel-revenue    007 q_520e8c3f5c02 2026-09-10 | dthu cua don ban qua Zalo OA thang nay bnhiu? || uncorroborated-zero
+maycu     sales-channel-revenue    011 q_97a88c5a5568 2026-07-31 | Mình đang tính nhập thêm máy cũ, tháng này bán ra được bao nhiêu điện thoại cũ gồi? || uncorroborated-zero
+nhanvien  growth-pct               006 q_052834325528 2026-08-08 | 10/25 doanh thu ca chieu hon hay kem ca sang may %? || deny-unsupported-domain
+nhanvien  revenue                  003 q_5d05956fc827 2026-08-21 | Dthu ca chiều 3-2026 cao hay thấp hơn ca sáng bnhiu %? || deny-unsupported-domain
+nhanvien  revenue                  007 q_014cdcc1da6e 2026-09-19 | 8/26 tiền bán ca chiều là bnhiu? || deny-unsupported-domain
+nhanvien  revenue                  008 q_9aa0981148ef 2026-07-22 | 1/26 ca sang doanh thu duoc bao nhieu? || deny-unsupported-domain
+nhanvien  unhandled                006 q_647711394825 2026-08-08 | 10-2025 nhân viên Đinh Đạt Đức bán được bnhiu tiền vậy? || 
+nhanvien  unhandled                006 q_f9912ee059c9 2026-08-08 | Th6/2026 các đơn nhân viên Võ Trung Hoa bán cộng lại được bnhiu tiền hàng? || 
+nhanvien  unhandled                007 q_d547526c4d5d 2026-09-19 | Thang 1 nam 2026 nhan vien nao ban dc nhieu tien nhat z? || 
+nhap      comparison-other-metric  003 q_ce8675d1ef06 2026-08-21 | Chênh lệch nhập trừ bán Bánh tiramisu T10/2025 là bao nhiêu cái? || 
+nhap      comparison-other-metric  006 q_c788ebe0ce0b 2026-08-08 | Th9/2025 Hagifen 400mg DHG hộp 10 vỉ x 10 viên, số viên nhập trừ số viên bán ra chênh bnhiu? || 
+nhap      product-quantity         003 q_b4171cc74531 2026-08-21 | nhờ xíu nha, trog th3/2026 shop mik banh croissant nhập zìa tru so ban ra thi dc bnhiu cai luôn đi e || strict:product-inventory
+nhap      product-quantity         006 q_60022421ae73 2026-08-08 | Vitamin C 500mg Quapharco hop 10 vi x 10 vien thang 9 nam 2025: lay so vien nhap vo tru so vien ban ra thi duoc bao nhieu? || strict:product-inventory
+nhap      unhandled                003 q_08b923f3c5c5 2026-08-21 | Xem giúp mình tháng 12/2025, nhà cung cấp chính của cửa hàng là ai? || 
+nhap      unhandled                006 q_d770b2c75598 2026-08-08 | Biosubtyl-II hộp 25 gói T11/2025: tổng gói nhập trừ tổng gói bán? || 
+nhap      unhandled                006 q_fbaf2023cfb6 2026-08-08 | Thang 6 nam 2025 nhap ve bnhiu vien Tiffy Dey hop 25 vi x 4 vien? || 
+nhap      unhandled                008 q_7e5199bfe720 2026-07-22 | Thang nay nhap hagn het bnhiu tien roi? || 
+nhap      unhandled                013 q_6830bf77b8c5 2026-06-30 | Trong tháng 11/2025, ai là nhà cung cấp đáng tin cậy của cửa hàng? || 
+nhap      unsupported-accounting   006 q_6f0c8057ccdb 2026-08-08 | Nhập hàng T8/2025 tốn nhiêu tiền z? || 
+no        debt-repayment           003 q_3f0d7d1b1eb1 2026-08-21 | 9/2025 khach Ha Duy Trung no them bao nhieu tien, tra bot duoc bao nhieu? || missing-payment-history
+no        debt-repayment           006 q_48b77f4a1b30 2026-08-08 | 11/2025 khách Vương Chi Hà nợ thêm bnhiu tiền, trả bớt nợ được bnhiu? || strict:debt-two-part
+no        time-period-not-understood 010 q_d2c646bb39ec 2026-09-06 | Tiền khách còn nợ đến hết 06/09/2026, nhiêu z? || 
+no        top-customers            010 q_bc879c2a6de5 2026-09-06 | tíh tới ngày 6/9/2026, 3 khách nào đag nợ nhìu nhứt, mỗi ngừi kòn nợ bnhiu đó nghen || strict:multi-answer
+no        total-debt-snapshot      008 q_67412073e116 2026-07-22 | Tính đến hết ngày 22/07/2026, 5 khách nào đang nợ nhiều nhất, mỗi người còn nợ bao nhiêu? || deny-stock
+no        total-debt-snapshot      008 q_db00aee1a23d 2026-07-22 | Đến hết ngày 22/07/2026, số khách còn công nợ với cửa hàng là bao nhiêu? || deny-stock
+no        total-debt-snapshot      008 q_fbf739189e42 2026-07-22 | Tính đến hết ngày 22/07/2026, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền? || deny-stock
+no        total-debt-snapshot      010 q_9e6f314a5bd8 2026-07-31 | 5 khach no nhieu nhat tinh den het ngay 31/07/2026 la ai, tung nguoi con no bao nhieu? || deny-stock
+no        unhandled                008 q_8a85aa9be5ef 2026-07-22 | Đến hết ngày 22/07/2026, nợ còn lại chia theo tuổi nợ: nhóm 0–7 ngày, 8–15 ngày, trên 15 ngày mỗi nhóm bao nhiêu? || 
+no        unhandled                008 q_f9a0fa4ed236 2026-07-22 | Đến hết ngày 22/07/2026, các khoản nợ có tuổi quá 10 ngày còn bao nhiêu tiền? || 
+no        unhandled                014 q_e2ad9e83d06a 2026-09-27 | chị ơi, tih toi het ngay 27/9/2026 tong tien khach kòn nợ shop mik bnhiu đó ha chị || 
+no        unsupported-debt-snapshot 006 q_4c8fda6cf0df 2026-05-11 | Tại ngày 11/05/2026 ai đang nợ tiệm nhiều nhất, cho top 3 kèm số nợ từng người nha. || 
+no        unsupported-debt-snapshot 014 q_f37ffc2cfd0c 2026-09-23 | Đến ngày 23/09/2026 tiền khách còn nợ chia theo tuổi nợ 0–7, 8–15 và trên 15 ngày, mỗi nhóm bnhiu? || 
+no        unsupported-debt-snapshot 014 q_ff9f21f3aa6c 2026-06-02 | Chéc giùm tại ngày 02/06/2026 tiệm còn mấy khách có công nợ? || 
+sanpham   group-revenue            001 q_c33e026f59e7 2026-07-08 | Trong nhóm gia vị, mặt hàng nào có doanh thu cao nhất tháng 11/2025? || uncorroborated-zero
+sanpham   group-revenue            001 q_cc893126c047 2026-07-08 | Tháng 11 năm 2025, nhóm chăm sóc cá nhân thì mặt hàng nào thu về nhiều tiền nhất? || uncorroborated-zero
+sanpham   orders-count             005 q_8ef1f824e97e 2026-05-10 | Trong tháng 1 năm 2026, bao nhiêu đơn có ít nhất một mặt hàng nhóm dùng ngoài? || order-count-with-condition
+sanpham   revenue                  004 q_ed4d0362d039 2026-06-10 | Mặt hàng có doanh thu cao nhất của nhóm sơn trong tháng 11/2025 là mặt hàng nào? || qualified-revenue
+sanpham   size-volume              013 q_78f694893432 2026-06-30 | Thang nay bim size L, tinh tat ca cac hang, ban duoc bao nhieu bich? || uncorroborated-zero
+sanpham   time-period-not-understood 004 q_ce3bd6c20b25 2026-06-10 | Tu 15/02/2026 den het 21/02/2026 co bnhiu mat hang e han, khong ai mua cai nao? || 
+sanpham   top-products             003 q_e47610290a38 2026-05-16 | Top năm món bán chayj nhất tuần này là những món nào? || strict:list-length-mismatch
+sanpham   top-products             007 q_8103cddd9040 2026-09-19 | 3 món bán chạy nhất tháng 8 năm 2026 là món nào? || strict:list-length-mismatch
+sanpham   top-products             008 q_01ba91ff94c6 2025-11-10 | Tuần rồi 5 món bán chạy nhất là những món nàoo? || strict:list-length-mismatch
+sanpham   unhandled                001 q_a6cf2d550014 2026-07-08 | Tháng 11 năm 2025, nhóm gạo có mặt hàng nào bán được nhiều kg nhất? || 
+sanpham   unhandled                001 q_c6bfd1c2506f 2026-03-10 | Tat ca mat hang tinh theo goi, tuan truoc ban ra duoc may goi? || 
+sanpham   unhandled                002 q_008fdebb6ec9 2026-05-24 | Tháng 11 năm 2025, nhóm trà có mặt hàng nào bán được nhiều ly nhất? || 
+sanpham   unhandled                003 q_63cf15f33b1c 2026-08-21 | Tháng 11 năm 2025, nhóm sinh tố có mặt hàng nào bán được nhiều ly nhất? || 
+sanpham   unhandled                003 q_6a752a1d37b5 2026-08-21 | Tháng 2/2026 trong nhóm bánh, mặt hàng nào bán được nhiều tiền nhất? || 
+sanpham   unhandled                003 q_b88ec465ade3 2026-08-21 | Th7/2025 có mấy món có mặt trong ít nhất 128 đơn vậy? || 
+sanpham   unhandled                004 q_334da0ba920d 2026-02-15 | 7 ngày gần nhất có mấy mặt hàng ế, không bán được cái nào? || 
+sanpham   unhandled                004 q_6f1b365ba206 2025-10-28 | Sản phẩm bán được nhiều nhất tuần rồi là gì? || 
+sanpham   unhandled                004 q_ab952d97e345 2026-02-17 | Trong 7 ngày gần nhất có bao nhiêu mặt hàng không bán được cái nào? || 
+sanpham   unhandled                005 q_47d9c87fa49d 2026-05-10 | Tháng 2/2026 trong nhóm mắt mũi họng, mặt hàng nào bán được nhiều tiền nhất? || 
+sanpham   unhandled                006 q_4d20e306e0bc 2026-06-07 | Cuoi ngay hom nay co may mat hang dang chay hang? || 
+sanpham   unhandled                006 q_b01bee67cde2 2025-10-25 | Hết ngày hôm nay tiệm đang đứt hàng mấy mặt hàng? || 
+sanpham   unhandled                008 q_e18836a94216 2026-07-22 | 4-2025 có mấy mặt hangf được mua ở từ 157 đơn khác nhau trở lên? || 
+sanpham   unhandled                013 q_5fcac0749f24 2025-09-27 | 7 ngày gần nhất shop mik kó bnhiu món hok bán ra đc cái nào zị, coi nha e || 
+sanpham   unhandled                013 q_94a2e7ebecc0 2026-06-30 | Thang nay bim size XL chiem bao nhieu % so bich bim ban ra? || 
+sanpham   unhandled                013 q_ab0d1507c71c 2026-06-30 | Th này bỉm Moony chiếm mấy % số bịch bỉm bán ra, tính hết các size? || 
+sanpham   unhandled                014 q_2710e38fa0d6 2026-09-30 | Tháng 2/2026 mặt hàng Cốc sạc nhanh 25W Samsung thu về bao nhiêu tiền? || 
+sanpham   unhandled                014 q_c4da058cd902 2026-09-30 | Tháng 2/2026 trong nhóm máy mới, mặt hàng nào bán được nhiều máy nhất? || 
+suaxe     product-revenue          001 q_d95266d008e5 2026-07-08 | Tiền bán Sữa đặc Ông Thọ 380g tháng 5/2025 là bao nhiêu? || strict:staff-question
+suaxe     r-comm-table             012 q_1c0046277ff9 2026-08-31 | Bảng hoa hồng thợ th7/2026, ai nhiều tiền thì xếp lên trên nghe. || u|2026-07-01..2026-07-31
+suaxe     r-comm-table             012 q_20b7bbf203c7 2026-08-31 | Hoa hồng từng thợ th 3/26, cho bảng xếp tiền giảm dần nghe? || u|2026-03-01..2026-03-31
+suaxe     r-comm-table             012 q_c69505022fd3 2026-08-31 | e ơi cko a xin cái bảng tien hoa hồng kua mọi thợ th11/2025 nha, xep tu cao xuong thap || u|2025-11-01..2025-11-30
+suaxe     r-distinct-model         012 q_5ec7806c7f29 2026-08-31 | Trong tháng 1/2026, bao nhiêu xe Air Blade khác nhau vào tiệm? || u|2026-01-01..2026-01-31
+suaxe     r-distinct-model         012 q_b6d750b9ba50 2026-08-31 | Có bao nhiêu chiếc xe Wave Alpha được mang tới sửa tháng 12/2025, mỗi xe tính một lần? || u|2025-12-01..2025-12-31
+suaxe     r-job-dien               012 q_4e280a1755de 2026-08-31 | Lượt xe sửa điện tháng 8/25 bnhiu? || u|2025-08-01..2025-08-31
+suaxe     r-job-va                 012 q_c38425d8aec8 2026-08-31 | Tháng ni bnhiu phiếu sửa có vá ruột xe rứa? || u|2026-08-01..2026-08-31
+suaxe     r-repeat-cars            012 q_7f91e434b0fc 2026-08-31 | Tháng 10 năm 2025 có mấy chiếc xe vô sửa từ 2 lần trở lênn? || u|2025-10-01..2025-10-31
+suaxe     r-repeat-cars            012 q_c3158f13ca1c 2026-08-31 | Th9/2025 đến hết th11/2025 tiệm có bnhiu xe khách quen, tức xe vô sửa từ 2 lần trở lên z? || u|2025-09-01..2025-11-30
+suaxe     r-tickets                012 q_2e00e336cad2 2026-08-31 | Tháng ni đếm phiếu sửa xe được mấy phiếu? || u|2026-08-01..2026-08-31
+suaxe     r-tickets                012 q_4067c5f50ef7 2026-08-31 | Th2/2026 tiệm lên bnhiu phiếu sửa xe? || u|2026-02-01..2026-02-28
+suaxe     r-top-model              012 q_32733a8ce625 2026-08-31 | 10/2025 dòng xe mô đem lại nhiều tiền sửa nhất? || u|2025-10-01..2025-10-31
+suaxe     r-top-worker-comm        012 q_3da612131082 2026-08-31 | Th2/2026 thợ mô hoa hồng cao nhất? || u|2026-02-01..2026-02-28
+suaxe     r-top-worker-days        012 q_a225dc12182c 2026-08-31 | Trong tháng 9/2025, ai là thợ chăm chỉ nhất? || u|2025-09-01..2025-09-30
+suaxe     r-top-worker-money       012 q_ad512cd0cb75 2026-08-31 | 3/26 thợ mô làm ra nhiều tiền nhất rứa? || u|2026-03-01..2026-03-31
+suaxe     r-top-worker-money       012 q_b342fe1e1211 2026-08-31 | Th4/2026 thợ nào làm ra dthu cao nhất? || u|2026-04-01..2026-04-30
+suaxe     r-top-worker-tickets     012 q_36edc7d2e347 2026-08-31 | Th3/2026 thợ mô làm nhiều lựơt xe nhất? || u|2026-03-01..2026-03-31
+suaxe     r-top-worker-tickets     012 q_b3059f66db30 2026-08-31 | Thợ nhận nhiều phiếu sửa nhất tháng ni là ai rứa? || u|2026-08-01..2026-08-31
+suaxe     r-weekday-avg            012 q_8ce765944937 2026-08-31 | ê, kac ngay thứ 3 thang nay trung binh 1 ngay kó bnhiu luot xe zô shop mik z nè 📊 || u|2026-08-01..2026-08-31 n=4 c=56
+suaxe     r-worker-comm            012 q_027f5441831d 2026-08-31 | Tháng 8/2025 thợ Đoàn Bảo Phúc lãnh bao nhiêu tiền huê hồng? || u|2025-08-01..2025-08-31
+suaxe     r-worker-money           012 q_06b7f437fcc4 2026-08-31 | Tho Dam Lan An thang nay lam duoc tong bao nhieu tien roi? || u|2026-08-01..2026-08-31
+suaxe     r-worker-money           012 q_f3a93a869037 2026-08-31 | 7-2026 tien hang cac phieu tho Ha Loan Dat lam cong lai bnhiu? || u|2026-07-01..2026-07-31
+suaxe     r-worker-tickets         012 q_33cb3a334a80 2026-08-31 | Tháng 8/2025 thợ Hà Loan Đạt mần được bao nhiêu lượt xe? || u|2025-08-01..2025-08-31
+suaxe     r-worker-tickets         012 q_82711851c76a 2026-08-31 | Tháng 5 năm 2026 thợ Đoàn Bảo Phúc sửa được nhiêu lượt xe hè? || u|2026-05-01..2026-05-31
+suaxe     r-worker-tickets         012 q_9f2824253517 2026-08-31 | xem júp mik nha, tháng này thợ Đàm Lan An làm đc mí phiếu sửa xe hen || u|2026-08-01..2026-08-31
+suaxe     unhandled                004 q_36182821dc30 2026-06-10 | 03/2026 khach o duong Mai Chi Tho mua het bao nhieu tien? || 
+suaxe     unhandled                012 q_35b891c4eebe 2026-08-31 | Trong tháng 3/2026, ai là thợ nhiệt tình nhất? || 
+ton       base-unit-quantity       008 q_2bd15109007c 2026-02-17 | 30 ngày gần nhất quán bán đc tổng bnhiu lon vậy? || uncorroborated-zero
+ton       best-revenue-day         006 q_481401f5b908 2026-08-08 | Tính tại ngày 08/08/2026, lô Augmentin 625mg hộp 2 vỉ x 7 viên cận date nhứt hết hạn ngày nào? || deny-unsupported-domain
+ton       channel-share            013 q_ba2c318fc2be 2026-06-30 | 11/2025 tien cac don ban tai quay chiem may % tong doanh thu ca thang vay? || uncorroborated-zero
+ton       multiple-sales-channels  007 q_6172ede181a5 2026-09-19 | Dthu tháng 3 năm 2026 của đơn bán qua Zalo OA và của đơn bán qua điện thoại, mỗi kênh bnhiu? || strict:duplicate-items
+ton       multiple-sales-channels  007 q_8818447349a6 2026-09-19 | Th này đơn bán qua Zalo OA dthu bnhiu, còn đơn bán tại quầy bnhiu? || strict:duplicate-items
+ton       p-pay-total              011 q_5bfa542cd172 2026-07-31 | 6-2025 tổng tiền khách phải trả là bnhiu nhỉ? || u|2025-06-01..2025-06-30
+ton       p-pay-total              011 q_8db0ee0aa5d1 2026-07-31 | Tháng ni khách phãi trả tổng bao nhiêu? || u|2026-07-01..2026-07-31
+ton       product-quantity         006 q_210d0cfc81e5 2026-08-08 | Tinh tai ngay 08/08/2026, Berocca Performance vien sui tuyp 10 vien con lo gan het han nhat la het han ngay may? || deny-unsupported-domain
+ton       product-quantity         013 q_5355ac6722f8 2026-06-30 | Tháng 6/2026 tổng tiền phí ship là bao nhiêu? || deny-unsupported-domain
+ton       r-worker-money           012 q_b127103da0d2 2026-08-31 | Luong Chi Duc thang 4/26 ban tong cong bnhiu tien? || u|2026-04-01..2026-04-30
+ton       revenue                  007 q_3a7a64626d2d 2026-09-19 | Dthu từ khách nhóm thân thiết th này chiếm mấy % tổng dthu? || qualified-revenue
+ton       revenue                  008 q_2302c71da33e 2026-07-22 | bé ơi th10/2025 nhóm cơm mì cháo chiếm bnhiu % tổng dthu kả wán mik, thanks e || qualified-revenue
+ton       revenue                  014 q_4b82c6814a0d 2026-09-30 | Bỏ phụ kiện ra thì dthu máy mới th này chiếm bnhiu % tổng dthu máy? || qualified-revenue
+ton       sales-channel-revenue    013 q_aea7033d3c8c 2026-06-30 | alo, th5/2026 đơn bán trên sàn thương mại điện tử với đơn bán wa Zalo OA, tung ben dthu bnhiu || uncorroborated-zero
+ton       size-volume              013 q_ed68b2a7cb63 2026-06-30 | Trong tổng số bịch bỉm bán tháng này, bỉm size M chiếm bao nhiêu %? || uncorroborated-zero
+ton       time-period-not-understood 006 q_0ca19cd317cb 2026-08-08 | Kể giúp các sp còn lô tồn hết hạn trong 90 ngày tới. || 
+ton       time-period-not-understood 006 q_393267cfdee1 2026-08-08 | Mấy lô còn tồn có hạn dùng từ 08/08/2026 tới hết 06/12/2026 đang đọng bnhiu tiền vốn ha? || 
+ton       time-period-not-understood 006 q_411cb8ae0f94 2026-08-08 | Lô Oresol 245 DHG hộp 20 gói gần hết hạn nhất, hsd là ngày mấy z? || 
+ton       time-period-not-understood 006 q_c3439f11c9b0 2026-08-08 | Hàng sẽ hết hạn trong 180 ngày tới còn tồn bao nhiêu tiền vốn? || 
+ton       time-period-not-understood 006 q_fb409424a396 2026-08-08 | nè mik hỏi xíu, hiện kòn bn lô chua ban het mà hạn dùng rơi zô 120 ngay toi || 
+ton       unhandled                001 q_5aef26f2ebb6 2026-07-08 | Th4/2026 khách nữ mua tổng cộng bnhiu tiền z? || 
+ton       unhandled                001 q_95427850405e 2026-05-15 | 30 ngày gần nhất tiệm bán tổng cộng mấy gói z? || 
+ton       unhandled                001 q_b9de131bae7d 2026-07-08 | chị ơi mik mún bít xíu, trog th8/2025 khach nao tong tien mua hang cao nhut, thanks e nha || 
+ton       unhandled                001 q_c0a590d269df 2026-04-02 | Tuần trước bán đc tổng mấy chai, tính hết các mặt hàng bán theo chai? || 
+ton       unhandled                003 q_929a9dcb0a38 2026-08-21 | Trong tháng 9 năm 2025, các mặt hàng nhóm trà sữa bán ra tổng cộng bao nhiêu ly? || 
+ton       unhandled                004 q_ae7e44a0dc30 2026-06-10 | Thang nay tiem giao hang tong cong may dot? || 
+ton       unhandled                006 q_3b70619cf8cc 2026-08-08 | cko e coi tổng tiền hàng kác đơn nv Từ Hùng Hằng bán trog th4/2025 jùm mik nha 🙏 || 
+ton       unhandled                006 q_7b45716b3dda 2026-08-08 | Tháng 6/2025 tiệm cất hàng hết tổng cộng bao nhiêu tiền? || 
+ton       unhandled                007 q_3f807c338eb9 2026-09-19 | Nhóm gỏi T12/2025 bán được tổng cộng bnhiu tiền? || 
+ton       unhandled                007 q_a6a66b57f28c 2026-07-12 | Hqua bán được tổng cộng mấy lon? || 
+ton       unhandled                007 q_a9f96bee3fa4 2026-09-19 | Tháng 6/26 khách nhóm thân thiết mua tổng cộng bnhiu tiền hàng? || 
+ton       unhandled                007 q_d0c41c37777e 2026-09-19 | Tổng số đĩa nhóm chiên xào bán được trong tháng 1/2026 là bao nhiêu? || 
+ton       unhandled                008 q_ec17ef854d8a 2026-07-22 | Khach nhom than thiet 3/26 mua tong cong bnhiu tien hang? || 
+ton       unhandled                013 q_49a2ce6052b9 2026-06-30 | Trong tháng 5/2026, bỉm size XL của mọi hãng bán được tổng cộng mấy bịch? || 
+ton       unhandled                013 q_5cd8a3c09d08 2026-06-30 | Tháng 12/2025 vâu chơ giảm cho khách tổng bao nhiêu? || 
+ton       unhandled                013 q_95f39e8f5fd0 2026-06-30 | 01/2026 tính tất cả các hãng, bỉm size NB được mấy % tổng số bịch bỉm bán ra nhỉ? || 
+ton       unhandled                013 q_dae1955698d3 2026-06-15 | Th này phí ship tổng cộng bnhiu? || 
+ton       unhandled                014 q_792e1070baaf 2026-09-30 | T10/2025 máy Samsung chiếm bnhiu % tổng số máy bán ra? || 
+ton       unsupported-accounting   006 q_c1a3be0d7376 2025-06-01 | Cuoi ngay 01/06/2025 tiem co may mat hang het hang? || 
+tragop    base-unit-quantity       013 q_1fc8004b6900 2026-06-30 | Th này sốp bán ra bnhiu lon sữa bột số 4 z, gộp hết mọi hãng? || uncorroborated-zero
+tragop    p-inst-cust-due-n        014 q_101a2b744e56 2026-09-19 | Hết hnay, khách Tạ Dũng Long góp tới hạn mấy kỳ rồi, tính luôn kỳ hạn hôm nay nha? || u|D=2026-09-19 n=228
+tragop    p-inst-cust-due-n        014 q_8e44f654589f 2026-08-03 | Tới bữa ni khách Triệu Thu Trang tới hạn mấy kỳ góp rồi, tính cả kỳ hạn đúng bữa ni? || u|D=2026-08-03 n=207
+tragop    p-inst-cust-rem          014 q_435a38fb843b 2026-03-13 | Đến hết hôm nay, khách Ông Hiếu Anh còn thiếu bao nhiêu tiền góp, tính cả kỳ chưa tới hạn? || u|D=2026-03-13 n=126
+tragop    p-inst-cust-rem          014 q_5c0acaa8786b 2026-08-01 | Đến hết hôm nay, khách Ngô Nam Ngân còn thiếu bao nhiêu tiền góp, tính cả kỳ chưa tới hạn? || u|D=2026-08-01 n=207
+tragop    p-inst-cust-rem          014 q_e734e6e62c7c 2026-04-23 | Tới hôm nay, khoản trả góp của khách Lương Khoa Hoàng còn lại bao nhiêu tiền chưa góp, kể cả kỳ chưa tới hạn? || u|D=2026-04-23 n=151
+tragop    p-inst-overdue-amt       014 q_6d42e3d7b79b 2026-06-01 | Den het ngay 01/06/2026, khach con chua dong bao nhieu tien thuoc cac ky gop da qua han? || u|D=2026-06-01 n=170
+tragop    p-inst-overdue-amt       014 q_a8d7ce013c6d 2025-11-26 | Hết ngày 26/11/2025 tiền chậm góp của khách trả góp tổng cộng bnhiu? || u|D=2025-11-26 n=70
+tragop    p-inst-overdue-amt       014 q_b33016c0dd71 2025-12-15 | Tính tới hôm nay, tiền góp quá hạn khách chưa trả là bao nhiêu? || u|D=2025-12-15 n=76
+tragop    p-inst-overdue-cust      014 q_16852a1ac5f7 2026-03-13 | Den ngay 13/03/2026 co may khach tra gop con no ky gop qua han? || u|D=2026-03-13 n=126
+tragop    p-inst-overdue-cust      014 q_338d0179f66d 2026-02-08 | nè, hết ngày 8/2/2026 shop mik kó mí ngừi trả góp kòn kỳ quá hạn chưa đóng || u|D=2026-02-08 n=103
+tragop    p-inst-overdue-cust      014 q_527c4e439966 2026-09-02 | Tại ngày 02/09/2026 có bnhiu khách quá hạn góp z? || u|D=2026-09-02 n=220
+tragop    p-inst-rem               014 q_0594583b3d46 2025-10-18 | Đến hết hôm nay, các hợp đồng trả góp còn lại bao nhiêu tiền chưa góp, tính cả kỳ chưa tới hạn? || u|D=2025-10-18 n=51
+tragop    p-inst-rem               014 q_51b4d4e4e063 2025-09-30 | Hết ngày hôm nay, tổng số tiền góp khách chưa trả, kể cả các kỳ chưa tới hạn, là bao nhiêu? || u|D=2025-09-30 n=42
+tragop    revenue                  003 q_f98cecea1595 2026-08-21 | Khach nhom than thiet th 1/26 dong gop bao nhieu % tong doanh thu nhi? || qualified-revenue
+tragop    revenue                  006 q_29efb04a938b 2026-08-08 | Khach nu 5-2025 dong gop may phan tram tong doanh thu? || qualified-revenue
+tragop    revenue                  008 q_5f750197dcc0 2026-07-22 | Cho mình hỏi tháng này khách nhóm thân thiết đóng góp bao nhiêu phần trăm trên tổng doanh thu của quán? || qualified-revenue
+tragop    revenue                  013 q_d0fb06a1ebb2 2026-06-30 | 11-2025 khách nam đóng góp bao nhiêu phần trăm doanh thu? || qualified-revenue
+tragop    revenue                  013 q_f83c96ab5362 2026-06-30 | Thang nay don ban tren san thuong mai dien tu dong gop may phan tram tong doanh thu? || qualified-revenue
+tragop    size-volume              013 q_b362a46fa102 2026-06-30 | Thang 5/2026 bim size M ban duoc may bich nhi, gop tat ca cac hang? || uncorroborated-zero
+tragop    unhandled                003 q_65b2eba9c91c 2026-08-21 | Laix gộp 5/2025 bnhiu? || 
+tragop    unhandled                003 q_94cca7f32768 2026-08-21 | Th5/2026 có bnhiu món góp mặt trong ít nhất 152 đơn? || 
+tragop    unhandled                011 q_a29355405c06 2026-07-31 | 6-2025 tiệm bán được mấy chiếc điện thoại, gộp cả máy mới với máy cũ nhé? || 
+tragop    unhandled                013 q_7d236c308111 2026-06-30 | Bỉm Bobby tháng này chiếm bao nhiêu phần trăm tổng số bịch bỉm bán ra, gộp mọi size? || 
+tragop    unsupported-accounting   003 q_07ceefc30333 2026-08-21 | T4/2026 tính cả tháng thì sp nào lãi gộp nhiều nhất? || 
+tragop    unsupported-accounting   003 q_101e84f9b702 2026-08-21 | trog tháng 6 wán mik lãi gộp đc bnhiu dzạ 🤔 || 
+tragop    unsupported-accounting   003 q_481f40acc2f3 2026-08-21 | Lai gop th6/2025 duoc bao nhieu z? || 
+tragop    unsupported-accounting   003 q_c4eef10ab4ae 2026-08-21 | 1-2026 món nào đem về lãi gộp cao nhất? || 
+tragop    unsupported-accounting   006 q_39abf982c56e 2026-08-08 | th7/2025 sp nao lãi gộp cao nhut z ta || 

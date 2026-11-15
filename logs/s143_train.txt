@@ -1,0 +1,14 @@
+B-gender biz_103 gold unanswerable None | rule abstain | trong thang 5/2026, khach nu chiem bnhiu % doanh thu | []
+C-street biz_105 gold unanswerable None | rule abstain | So tiền mua hàng tháng 11/2025 của khách ở đường Nguyễn Tất Thành với khách ở đường Bạch Đằng: bên nào nhiều hơn? | []
+B-gender biz_109 gold unanswerable None | rule abstain | cho hỏi trong tháng 12/2025, khách nữ chiếm bao nhiu % doanh thu | []
+C-street biz_109 gold unanswerable None | rule wrong | Tháng 2/2025, khách đường Lê Trọng Tấn và khách đường Trần Não, bên nào mua nhiều tiền hơn nhỉ? | []
+C-street biz_117 gold unanswerable None | rule abstain | Có bao nhiêu khách hàng ở đường Trần Não? | []
+C-street biz_118 gold unanswerable None | rule abstain | cửa hàng có mấy khách nhà ở đường Hai Bà Trưng | []
+C-street biz_121 gold unanswerable None | rule abstain | Xem giúp tháng 4/2026 khách ở đường Nguyễn Văn Linh mua tổng cộng bao nhiêu tiền? | []
+B-gender biz_122 gold unanswerable None | rule abstain | Tháng 11/2025 khách nam mua tổng cộng bao nhiêu tiền? | []
+C-street biz_122 gold unanswerable None | rule abstain | có bnhiu khách hàng ở đường hậu giang | []
+B-gender biz_124 gold unanswerable None | rule abstain | e thang 1/2026 khach nu mua tong cong bao nhieu tien | []
+3 ('A-month-no-data', 'gold=unans', 'rule=abstain')
+4 ('B-gender', 'gold=unans', 'rule=abstain')
+5 ('C-street', 'gold=unans', 'rule=abstain')
+1 ('C-street', 'gold=unans', 'rule=wrong')

@@ -1,0 +1,61 @@
+DB biz_101 orders=22428 lines=56501 5.6s
+biz_101: n=40 correct=38 wrong=0 abstain=2 PA=+0.9500
+DB biz_102 orders=34165 lines=86029 41.1s
+biz_102: n=119 correct=111 wrong=6 abstain=2 PA=+0.8824
+DB biz_103 orders=18133 lines=45534 14.0s
+biz_103: n=119 correct=91 wrong=2 abstain=26 PA=+0.7479
+DB biz_104 orders=39006 lines=62451 22.5s
+biz_104: n=119 correct=114 wrong=5 abstain=0 PA=+0.9160
+DB biz_105 orders=86142 lines=137983 52.6s
+biz_105: n=119 correct=108 wrong=0 abstain=11 PA=+0.9076
+DB biz_106 orders=78847 lines=126186 67.0s
+biz_106: n=119 correct=97 wrong=4 abstain=18 PA=+0.7815
+DB biz_107 orders=43079 lines=43079 9.9s
+biz_107: n=40 correct=38 wrong=0 abstain=2 PA=+0.9500
+DB biz_108 orders=31501 lines=78983 30.3s
+biz_108: n=119 correct=96 wrong=7 abstain=16 PA=+0.7479
+DB biz_109 orders=33065 lines=83284 35.0s
+biz_109: n=118 correct=93 wrong=3 abstain=22 PA=+0.7627
+DB biz_110 orders=28888 lines=0 1.5s
+biz_110: n=40 correct=39 wrong=0 abstain=1 PA=+0.9750
+DB biz_111 orders=66469 lines=106585 8.7s
+biz_111: n=118 correct=114 wrong=1 abstain=3 PA=+0.9576
+DB biz_112 orders=70778 lines=113325 27.8s
+biz_112: n=118 correct=88 wrong=12 abstain=18 PA=+0.6441
+DB biz_113 orders=32994 lines=32994 11.0s
+biz_113: n=40 correct=35 wrong=3 abstain=2 PA=+0.8000
+DB biz_114 orders=11875 lines=26119 2.6s
+biz_114: n=40 correct=35 wrong=1 abstain=4 PA=+0.8500
+DB biz_115 orders=13009 lines=28721 11.9s
+biz_115: n=118 correct=102 wrong=0 abstain=16 PA=+0.8644
+DB biz_116 orders=18099 lines=70480 24.5s
+biz_116: n=118 correct=102 wrong=4 abstain=12 PA=+0.8305
+DB biz_117 orders=14992 lines=33332 12.8s
+biz_117: n=118 correct=81 wrong=5 abstain=32 PA=+0.6441
+DB biz_118 orders=20869 lines=46001 16.2s
+biz_118: n=118 correct=84 wrong=2 abstain=32 PA=+0.6949
+DB biz_119 orders=34047 lines=63823 41.7s
+biz_119: n=118 correct=101 wrong=5 abstain=12 PA=+0.8136
+DB biz_120 orders=48389 lines=90706 55.7s
+biz_120: n=118 correct=93 wrong=2 abstain=23 PA=+0.7712
+DB biz_121 orders=44042 lines=82920 52.6s
+biz_121: n=118 correct=93 wrong=2 abstain=23 PA=+0.7712
+DB biz_122 orders=55079 lines=103663 35.2s
+biz_122: n=118 correct=101 wrong=3 abstain=14 PA=+0.8305
+DB biz_123 orders=33630 lines=62941 4.5s
+biz_123: n=118 correct=100 wrong=1 abstain=17 PA=+0.8390
+DB biz_124 orders=0 lines=0 69.9s
+biz_124: n=118 correct=8 wrong=0 abstain=110 PA=+0.0678
+DB biz_125 orders=20977 lines=79052 8.5s
+biz_125: n=40 correct=40 wrong=0 abstain=0 PA=+1.0000
+DB biz_126 orders=0 lines=0 16.0s
+biz_126: n=40 correct=0 wrong=0 abstain=40 PA=+0.0000
+DB biz_127 orders=33874 lines=128293 12.5s
+biz_127: n=118 correct=116 wrong=0 abstain=2 PA=+0.9831
+DB biz_128 orders=26505 lines=98507 40.9s
+biz_128: n=118 correct=99 wrong=2 abstain=17 PA=+0.8220
+DB biz_129 orders=38499 lines=145479 14.7s
+biz_129: n=118 correct=116 wrong=0 abstain=2 PA=+0.9831
+DB biz_130 orders=45878 lines=171936 56.5s
+biz_130: n=118 correct=100 wrong=3 abstain=15 PA=+0.8220
+TOTAL n=3000 correct=2433 wrong=73 abstain=494 PA=+0.7867

@@ -1,0 +1,11 @@
+public_v21.jsonl -> public_v22.jsonl: answered 735 -> 742
+cau cu bi DOI dap an: 0 []
+cau cu bi BO: 0 []
+cau MOI tra loi: 7 {'u22-unanswerable': 7}
+u22-unanswerable   01 null                                               | th4 2026 khach nu mua tong cong bnhiu tien z
+u22-unanswerable   01 null                                               | 3 26 khach duong ly thuong kiet voi khach duong nguyen van nghi ben nao mua nhieu tien hon z
+u22-unanswerable   04 null                                               | 03 2026 khach o duong mai chi tho mua het bao nhieu tien
+u22-unanswerable   05 null                                               | 5 2025 khach nu mua bnhiu tien
+u22-unanswerable   06 null                                               | khach nu 5 2025 dong gop may phan tram tong doanh thu
+u22-unanswerable   13 null                                               | 11 2025 khach nam dong gop bao nhieu phan tram doanh thu
+u22-unanswerable   14 null                                               | tiem co bao nhieu khach o duong nguyen van linh

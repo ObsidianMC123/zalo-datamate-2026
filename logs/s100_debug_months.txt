@@ -1,0 +1,57 @@
+q_10a0c4fec3d2 003 asof=2026-08-21
+   Q : Từ th5/2025 đến th7/2025 dthu tháng sau có luôn hơn tháng trước hông?
+   C : tu thang 5 2025 den thang 7 2025 doanh thu thang sau co luon hon thang truoc hong
+   ms=[(2025, 5), (2025, 6), (2025, 7)] -> None
+q_3af7b33f08a6 005 asof=2026-05-10
+   Q : Doanh thu T11/2025, T12/2025, T1/2026, ghi theo dung thu tu do giup minh
+   C : doanh thu thang 11 2025 thang 12 2025 thang 1 2026 ghi theo dung thu tu do giup
+   ms=[(2025, 11), (2025, 12), (2026, 1)] -> None
+q_588a7c489b8e 007 asof=2026-09-19
+   Q : Tien ban th8/2026 so th8/2025, cao hay thap hon bnhiu %?
+   C : tien ban thang 8 2026 so thang 8 2025 cao hay thap hon bao nhieu phan tram
+   ms=[(2026, 8), (2025, 8)] -> None
+q_62010007db00 003 asof=2026-08-21
+   Q : Dthu th4, th5, th6 mỗi tháng được nhiêu z?
+   C : doanh thu thang 4 thang 5 thang 6 moi thang duoc nhieu
+   ms=None -> None
+q_682e548226be 006 asof=2026-08-08
+   Q : Doanh thu 3 thang lien nhau tinh toi 3-2026, tung thang bao nhieu, xep tu thang cu toi thang gan nhat?
+   C : doanh thu 3 thang lien nhau tinh toi 3 2026 tung thang bao nhieu xep tu thang cu toi thang gan nhat
+   ms=None -> None
+q_91a333e16eae 004 asof=2026-06-10
+   Q : Dthu tháng 3/26 cao hơn tháng 2/26 và tháng 4/26 cũng cao hơn tháng 3/26, phải ko?
+   C : doanh thu thang 3 2026 cao hon thang 2 2026 va thang 4 2026 cung cao hon thang 3 2026 phai ko
+   ms=None -> None
+q_9d4a0d4b4bcd 001 asof=2026-07-08
+   Q : cko xin dthu th7/2025, th8/2025, th9/2025 nhé 🙏
+   C : xin doanh thu thang 7 2025 thang 8 2025 thang 9 2025
+   ms=[(2025, 7), (2025, 8), (2025, 9)] -> None
+q_9f57a164d2b7 013 asof=2026-06-30
+   Q : Doanh thu từng tháng của 3 tháng 1/2026, 2/2026, 3/2026 lần lượt là bao nhiêu?
+   C : doanh thu tung thang cua 3 thang 1 2026 2 2026 3 2026 lan luot la bao nhieu
+   ms=None -> None
+q_c6940f281136 008 asof=2026-07-22
+   Q : Dthu T7/2025 cao hơn T6/2025, rồi T8/2025 lại cao hơn T7/2025, đúng vậy không?
+   C : doanh thu thang 7 2025 cao hon thang 6 2025 thang 8 2025 lai cao hon thang 7 2025 dung khong
+   ms=None -> None
+q_caba1ee84f03 001 asof=2026-07-08
+   Q : Dthu từng tháng từ 02/2025 tới 04/2025 lần lượt bnhiu giùm?
+   C : doanh thu tung thang tu 02 2025 toi 04 2025 lan luot bao nhieu gium
+   ms=None -> None
+q_d62edb3b5bc6 004 asof=2026-06-10
+   Q : Mình đang xem lại mùa hè, giựa tháng 6/2025, 7/2025 và 8/2025 thì tháng nào doanh thu cao nhất?
+   C : dang xem lai mua he giua thang 6 2025 7 2025 va 8 2025 thi thang nao doanh thu cao nhat
+   ms=[(2025, 6), (2025, 7), (2025, 8)] -> None
+q_f09bd63b0751 001 asof=2026-07-08
+   Q : Doanh thu tu 12/25 den 2/26 co thang sau luon cao hon thang truoc khong?
+   C : doanh thu tu 12 25 den 2 26 co thang sau luon cao hon thang truoc khong
+   ms=None -> None
+q_f4a5eee7f524 005 asof=2026-05-10
+   Q : Từ th 1/25 tới th 3/25, dthu tháng sau đều cao hơn tháng trước hả?
+   C : tu thang 1 2025 toi thang 3 2025 doanh thu thang sau deu cao hon thang truoc
+   ms=[(2025, 1), (2025, 2), (2025, 3)] -> None
+q_fb4bf09137a7 008 asof=2026-07-22
+   Q : dthu th9/2025 wa th10/2025 rui th11/2025 co tang lien tuc khoong??
+   C : doanh thu thang 9 2025 wa thang 10 2025 rui thang 11 2025 co tang lien tuc khoong
+   ms=[(2025, 9), (2025, 10), (2025, 11)] -> None
+tong 14

@@ -1,0 +1,13 @@
+OK   train/biz_104 off=('8bdea7886ceb', 39006, 62451) on=('8bdea7886ceb', 39006, 62451)
+OK   train/biz_108 off=('37a4653756fe', 31501, 78983) on=('37a4653756fe', 31501, 78983)
+OK   train/biz_112 off=('3040dcbff72c', 70778, 113325) on=('3040dcbff72c', 70778, 113325)
+OK   train/biz_116 off=('edf54a0dc3c3', 18099, 70480) on=('edf54a0dc3c3', 18099, 70480)
+OK   train/biz_120 off=('9564f9a84504', 48389, 90706) on=('9564f9a84504', 48389, 90706)
+OK   train/biz_124 off=('871d01b18b74', 0, 0) on=('871d01b18b74', 0, 0)
+OK   train/biz_128 off=('e274465e4548', 26505, 98507) on=('e274465e4548', 26505, 98507)
+OK   public_test/dev_002 off=('abbbb7ad6f65', 53164, 84146) on=('abbbb7ad6f65', 53164, 84146)
+OK   public_test/dev_006 off=('7e509d385f7e', 37833, 71061) on=('7e509d385f7e', 37833, 71061)
+OK   public_test/dev_010 off=('e1d8d98e1f25', 25191, 43935) on=('e1d8d98e1f25', 25191, 43935)
+OK   public_test/dev_014 off=('f9cb32df7678', 6334, 10107) on=('f9cb32df7678', 6334, 10107)
+TONG 11 biz, khac 0, 772.5s
+[DONE-MARKER]

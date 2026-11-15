@@ -1,4 +1,2 @@
-hdr_en      exit=0 tb=0 build=200.7s run=60.3s touched={'store_x01': 13, 'store_x02': 67, 'store_x03': 102, 'store_x04': 263} {'correct': 77, 'abstain': 394, 'wrong': 2} PA=+0.1586
-            doi so voi none: {'correct->abstain': 222, 'wrong->abstain': 7} | SAI MOI theo biz: {} | delta PA=-0.4545
-date_us     exit=0 tb=0 build=197.7s run=197.3s touched={'store_x01': 0, 'store_x02': 0, 'store_x03': 106339, 'store_x04': 26561} {'correct': 299, 'abstain': 165, 'wrong': 9} PA=+0.6131
-            doi so voi none: {} | SAI MOI theo biz: {} | delta PA=+0.0000
+hdr_en      exit=0 tb=0 build=196.4s run=179.5s touched={'store_x01': 13, 'store_x02': 67, 'store_x03': 102, 'store_x04': 263} {'correct': 270, 'abstain': 194, 'wrong': 9} PA=+0.5518
+            doi so voi none: {'correct->abstain': 29} | SAI MOI theo biz: {} | delta PA=-0.0613

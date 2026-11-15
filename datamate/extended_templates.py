@@ -2,7 +2,9 @@
 No ID-dependent logic or hidden/public test labels.
 """
 from __future__ import annotations
-import re
+import os, re
+# v17 (13/11/2026): rulebook s3 - dong "Phi phuc vu" khong phai mat hang, khong dem (products-min-orders dem du 1). Tat: DATAMATE_NOFEE=0
+_NO_FEE = " AND LOWER(TRIM(l.product))!='phí phục vụ'" if os.environ.get("DATAMATE_NOFEE", "1") != "0" else ""
 def find_min_amount(original,normal):
     """Parse an explicitly stated Vietnamese 'from N VND or more' threshold."""
     s=original.lower()
@@ -72,5 +74,5 @@ def build_extra(question,q,a,b,wc,db,quote):
         if m and any(t in q for t in ('bao nhieu','co may','may mat hang','may san pham')):
             n=int(m[1])
             return ("SELECT COUNT(*) FROM (SELECT l.product FROM order_lines l JOIN orders o ON o.id=l.order_id "
-                "WHERE "+simple_valid()+" GROUP BY l.product HAVING COUNT(DISTINCT o.id)>="+str(n)+")"),'products-min-orders'
+                "WHERE "+simple_valid()+_NO_FEE+" GROUP BY l.product HAVING COUNT(DISTINCT o.id)>="+str(n)+")"),'products-min-orders'
     return(None,None)

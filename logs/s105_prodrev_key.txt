@@ -1,0 +1,30 @@
+biz_104 sinh to xoai (l) 2026-03 gold 1822000
+    'SINH TỐ XOÀI (L)' valid 288000.0 6.0
+    'Sinh tố xoài (L)' cancel 48000.0 1.0
+    'Sinh tố xoài (L)' valid 1534000.0 32.0
+   tong theo status {'valid': 1822000.0, 'cancel': 48000.0}
+biz_108 dau an simply 2l 2026-02 gold 26531000
+    'Dầu Ăn Simply 2l' cancel 460000.0 4.0
+    'Dầu Ăn Simply 2l' return 230000.0 2.0
+    'Dầu Ăn Simply 2l' valid 6555000.0 47.0
+    'Dầu ăn Simply 2L' cancel 1035000.0 9.0
+    'Dầu ăn Simply 2L' return 115000.0 1.0
+    'Dầu ăn Simply 2L' valid 19976000.0 109.0
+   tong theo status {'cancel': 1495000.0, 'return': 345000.0, 'valid': 26531000.0}
+biz_116 kem buoc 1mm 2026-06 gold 2298000
+    'KẼM BUỘC 1MM' valid 480000.0 24.0
+    'Kẽm buộc 1mm' cancel 20000.0 1.0
+    'Kẽm buộc 1mm' valid 1818000.0 91.0
+   tong theo status {'valid': 2298000.0, 'cancel': 20000.0}
+biz_119 berocca performance 2025-02 gold 1192000
+    'Berocca Performance vien sui tuyp 10 vien' valid 202500.0 18.0
+    'Berocca Performance viên sủi tuýp 10 viên' cancel 15000.0 2.0
+    'Berocca Performance viên sủi tuýp 10 viên' valid 989500.0 52.0
+   tong theo status {'valid': 1192000.0, 'cancel': 15000.0}
+biz_109 mi hao hao tom chua cay 2026-05 gold 2896400
+    'Mi Hao Hao tom chua cay' valid 241800.0 23.0
+    'Mì Hảo Hảo Tôm Chua Cay' valid 132700.0 29.0
+    'Mì Hảo Hảo tôm chua cay' cancel 32500.0 7.0
+    'Mì Hảo Hảo tôm chua cay' return 46400.0 10.0
+    'Mì Hảo Hảo tôm chua cay' valid 2521900.0 228.0
+   tong theo status {'valid': 2896400.0, 'cancel': 32500.0, 'return': 46400.0}

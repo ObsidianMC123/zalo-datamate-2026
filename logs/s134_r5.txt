@@ -1,0 +1,76 @@
+=== train: 53 cau bi anh huong ===
+  correct->correct best-revenue-day q_0c20dcf7fc9f biz_127 pred=2025-12-07 gold=2025-12-07 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 12/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct best-revenue-day q_1dbb93afc51e biz_127 pred=2026-04-25 gold=2026-04-25 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Cho mình hỏi tháng 4/2026 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct best-revenue-day q_a4f18c88e91e biz_127 pred=2026-02-08 gold=2026-02-08 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | tháng 2/2026 ngày nào cửa hàng bán dc nhiều tiền nhất
+  correct->correct best-revenue-day q_0c81523c1028 biz_111 pred=2025-02-23 gold=2025-02-23 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | thang 2/2025 ngay nao cua hang ban dc nhieu tien nhat
+  correct->correct best-revenue-day q_5979da21cf4f biz_111 pred=2026-05-03 gold=2026-05-03 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | tháng 5/2026 ngày nào cửa hàng bán được nhiều tiền nhất
+  correct->correct group-revenue q_dc07e7478d91 biz_111 pred=8173000 gold=8173000 info=SELECT COALESCE(SUM(l.amount),0) FROM order_lines l JOIN ord | nhóm đá xay tháng 2/2025 bán được bao nhiêu tiền
+  correct->correct y-group-revenue q_0fe7c0c36f42 biz_116 pred=151230800 gold=151230800 info=y|sắt thép | cho hỏi tháng 8/2026 nhóm sắt thép bán đc bao nhiêu tiền
+  correct->correct best-revenue-day q_213dda30eab4 biz_116 pred=2026-04-29 gold=2026-04-29 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 4/2026 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct y-group-revenue q_51963984e8da biz_116 pred=131458000 gold=131458000 info=y|sắt thép | thang 11/2025 nhom sat thep ban dc bnhiu tien vay
+  correct->correct best-revenue-day q_72ecafb4520a biz_116 pred=2025-11-03 gold=2025-11-03 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | thang 11/2025 ngay nao cua hang ban dc nhieu tien nhat ha
+  abstain->abstain revenue q_8b1ebf37838d biz_116 pred=None gold=158609000 info=qualified-revenue | nhom gas & nuoc thang 9/2025 ban duoc bao nhieu tien z
+  correct->correct group-revenue q_13fc08e94004 biz_108 pred=8257000 gold=8257000 info=SELECT COALESCE(SUM(l.amount),0) FROM order_lines l JOIN ord | nhom thuc pham thang 7/2025 ban duoc bao nhieu tien
+  correct->correct best-revenue-day q_69bba357a993 biz_108 pred=2025-12-20 gold=2025-12-20 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 12/2025 ngày nào cửa hàng bán đc nhiều tiền nhất?
+  abstain->abstain group-revenue q_1c7f07d0f4bc biz_115 pred=None gold=130638500 info=uncorroborated-zero | Tháng 9/2025 nhóm gas & nước bán được bao nhiêu tiền?
+  correct->correct y-group-revenue q_36003fd74fae biz_115 pred=192068000 gold=192068000 info=y|cát đá | Nhóm cát đá tháng 3/2025 bán đc bao nhiêu tiền
+  correct->correct best-revenue-day q_a693ee2c9664 biz_115 pred=2026-03-02 gold=2026-03-02 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 3/2026 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct best-revenue-day q_d4c964d47eaf biz_115 pred=2025-07-19 gold=2025-07-19 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 7/2025 ngày nào cửa hàng bán đc nhiều tiền nhất?
+  correct->correct best-revenue-day q_e9559c100321 biz_115 pred=2025-02-03 gold=2025-02-03 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 2/2025 ngày nào cửa hàng bán đc nhiều tiền nhất?
+  correct->correct y-group-revenue q_1f28c36b7194 biz_122 pred=20252600 gold=20252600 info=y|thực phẩm chức năng | Tháng 10/2025 nhóm thực phẩm chức năng bán được bao nhiêu tiền?
+  correct->correct y-group-revenue q_746608294b35 biz_122 pred=14669800 gold=14669800 info=y|dụng cụ y tế | Tháng 1/2026 nhóm dụng cụ y tế bán được bao nhiêu tiền?
+  abstain->abstain revenue q_d4b5c60c1305 biz_122 pred=None gold=19264600 info=qualified-revenue | Tháng 2/2026 nhóm giảm đau hạ sốt bán được bao nhiêu tiền?
+  correct->correct best-revenue-day q_20aa992c0d3f biz_101 pred=2026-05-09 gold=2026-05-09 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | thang 5/2026 ngay nao cua hang ban dc nhieu tien nhat
+  correct->correct best-revenue-day q_36e497167542 biz_101 pred=2025-10-04 gold=2025-10-04 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 10/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct y-group-revenue q_3455f22dc8c4 biz_118 pred=233792500 gold=233792500 info=y|điện | Tháng 2/2026 nhóm điện bán được bao nhiêu tiền?
+  correct->correct best-revenue-day q_c52fce755343 biz_118 pred=2025-02-14 gold=2025-02-14 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Cho mình hỏi tháng 2/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+  abstain->abstain empty-business-data q_38472348f446 biz_124 pred=None gold=23444700 info= | Tháng 3/2025 nhóm mắt mũi họng bán được bao nhiêu tiền?
+  correct->correct group-revenue q_38f97c85110d biz_128 pred=52465000 gold=52465000 info=SELECT COALESCE(SUM(l.amount),0) FROM order_lines l JOIN ord | Nhóm khai vị tháng 7/2026 bán được bao nhiêu tiền?
+  correct->correct best-revenue-day q_3a28ee2a98fd biz_107 pred=2025-09-05 gold=2025-09-05 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 9/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct best-revenue-day q_a98ebd61ce5e biz_107 pred=2025-12-05 gold=2025-12-05 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 12/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct best-revenue-day q_4353623b712f biz_112 pred=2026-03-29 gold=2026-03-29 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 3/2026 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct y-group-revenue q_53a9f8d7a09b biz_112 pred=14748000 gold=14748000 info=y|đá xay | Tháng 6/2026 nhóm đá xay bán đc bao nhiêu tiền?
+  correct->correct y-group-revenue q_e509b3da3105 biz_112 pred=19069000 gold=19069000 info=y|nước ép | Cho hỏi nhóm nước ép tháng 6/2026 bán được bao nhiêu tiền?
+  correct->correct best-revenue-day q_533a10584189 biz_129 pred=2026-06-07 gold=2026-06-07 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 6/2026 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct group-revenue q_ff04cc0fa5a6 biz_129 pred=159004500 gold=159004500 info=SELECT COALESCE(SUM(l.amount),0) FROM order_lines l JOIN ord | thang 2/2025 nhom chien xao ban dc bn tien
+  correct->correct best-revenue-day q_59fe1e80340f biz_102 pred=2026-04-01 gold=2026-04-01 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | tháng 4/2026 ngày nào cửa hàng bán được nhiều tiền nhất
+  correct->correct group-revenue q_5ec9e9d3a54d biz_106 pred=56845000 gold=56845000 info=SELECT COALESCE(SUM(l.amount),0) FROM order_lines l JOIN ord | Tháng 9/2025 nhóm trà sữa bán được bao nhiêu tiền?
+  correct->correct best-revenue-day q_75fef9f7f9c5 biz_130 pred=2026-05-06 gold=2026-05-06 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Xem giúp tháng 5/2026 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct best-revenue-day q_b05208add754 biz_130 pred=2025-12-02 gold=2025-12-02 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 12/2025 ngày nào cửa hàng bán được nhiều tiền nhất ạ?
+  correct->correct y-group-revenue q_b3db0afa5989 biz_130 pred=230612500 gold=230612500 info=y|chiên xào | nhom chien xao thang 3/2025 ban duoc bnhiu tien nhi
+  correct->correct best-revenue-day q_81d7cbe97bd2 biz_123 pred=2025-06-30 gold=2025-06-30 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 6/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct group-revenue q_95d57f989168 biz_123 pred=39177600 gold=39177600 info=SELECT COALESCE(SUM(l.amount),0) FROM order_lines l JOIN ord | Nhóm vitamin khoáng chất tháng 4/2025 bán được bao nhiêu tiền?
+  correct->correct group-revenue q_a302479ed1e5 biz_123 pred=19741500 gold=19741500 info=SELECT COALESCE(SUM(l.amount),0) FROM order_lines l JOIN ord | nhom tieu hoa thang 2/2025 ban dc bao nhieu tien vay
+  abstain->abstain best-revenue-day q_91043b6a4de6 biz_121 pred=None gold=None info=zero-rows | tháng 2/2025 ngày nào cửa hàng bán đươc nhiều tiền nhất vaayj
+  correct->correct best-revenue-day q_954ab36d643c biz_114 pred=2026-01-29 gold=2026-01-29 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 1/2026 ngày nào cửa hàng bán được nhiều tiền nhất nhỉ?
+  correct->correct best-revenue-day q_aea3341ad75c biz_114 pred=2025-06-07 gold=2025-06-07 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | thang 6/2025 ngay nao cua hang ban duoc nhieu tien nhat
+  correct->correct best-revenue-day q_d3d8857e8542 biz_114 pred=2025-09-01 gold=2025-09-01 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | check giùm tháng 9/2025 ngày nào cửa hàng bán dc nhiều tiền nhất
+  correct->correct best-revenue-day q_dcf310850fd9 biz_105 pred=2026-04-26 gold=2026-04-26 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 4/2026 ngày nào cửa hàng bán đc nhiều tiền nhất?
+  abstain->abstain empty-business-data q_ddf91a8fe7e2 biz_126 pred=None gold=2025-12-27 info= | Tháng 12/2025 ngày nào cửa hàng bán đc nhiều tiền nhất?
+  abstain->abstain empty-business-data q_eff13b7a16ef biz_126 pred=None gold=2025-03-28 info= | Tháng 3/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct best-revenue-day q_e658a5d9646a biz_104 pred=2026-04-25 gold=2026-04-25 info=SELECT o.order_date FROM orders o WHERE o.status='valid' AND | Tháng 4/2026 ngày nào cửa hàng bán được nhiều tiền nhất?
+  correct->correct group-revenue q_ecd3c08dfb4d biz_120 pred=25368400 gold=25368400 info=SELECT COALESCE(SUM(l.amount),0) FROM order_lines l JOIN ord | Tháng 5/2025 nhóm ho cảm cúm bán đc bao nhiêu tiền?
+  correct->correct y-group-revenue q_ee7479a659e6 biz_109 pred=17358000 gold=17358000 info=y|thuốc lá | thang 2/2026 nhom thuoc la ban dc bn tien
+  abstain->abstain best-revenue-day q_f403991d1218 biz_103 pred=None gold=None info=zero-rows | Xem giúp tháng 3/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+{('correct', 'correct'): 45, ('abstain', 'abstain'): 8}
+=== public_test: 18 cau bi anh huong ===
+  same y-group-revenue q_00c4e24fa228 013 old=16226000 new=16226000 | Nhóm đồ dùng tháng 6/2026 bán được bao nhiêu tiền?
+  same best-revenue-day q_3e6a7564332d 012 old=2025-10-04 new=2025-10-04 | Ngày nào trong tháng 10 năm 2025 tiệm bán được nhiều tiền nhất?
+  same best-revenue-day q_4d15340145ad 012 old=2026-08-30 new=2026-08-30 | T8/2026 ngay nao ban duoc nhieu tien nhat?
+  NEW y-group-revenue q_3f807c338eb9 007 old=ABSTAIN new=80336000 | Nhóm gỏi T12/2025 bán được tổng cộng bnhiu tiền?
+  same unhandled q_a9f96bee3fa4 007 old=ABSTAIN new=ABSTAIN | Tháng 6/26 khách nhóm thân thiết mua tổng cộng bnhiu tiền hàng?
+  NEW best-revenue-day q_4847f9b75280 002 old=ABSTAIN new=2025-11-02 | Tháng 11/25 ngày mô quán bná nhiều tiền nhất?
+  same y-group-revenue q_51621c1657c5 011 old=1074473000 new=1074473000 | 3-2026 nhom may moi ban duoc bnhiu tien the?
+  same y-group-revenue q_9f4af1e4fecd 011 old=168700000 new=168700000 | 06/2025 nhóm máy cũ bán được bnhiu tiền?
+  NEW y-group-revenue q_f1772e835811 011 old=ABSTAIN new=65110500 | Nhóm phụ kiện 9/2025 bán được nhiêu tiền rứa?
+  same best-revenue-day q_55e2e56d2787 001 old=2026-05-30 new=2026-05-30 | Thang 5 nam 2026 ngay nao tiem ban duoc nhieu tien nhat vay?
+  same y-group-revenue q_7dff48b107f0 001 old=9763000 new=9763000 | Nhom thuc pham thang 2/25 ban duoc bao nhieu tien?
+  same group-revenue q_85b3a96e689b 010 old=63664000 new=63664000 | 5/2025 nhom binh sua ban duoc tong cong bao nhieu tien?
+  NEW y-group-revenue q_b696d918fcc6 008 old=ABSTAIN new=212292500 | Nhóm chiên xào 11/25 bán được bao nhiêu tiền vậy?
+  same unhandled q_ec17ef854d8a 008 old=ABSTAIN new=ABSTAIN | Khach nhom than thiet 3/26 mua tong cong bnhiu tien hang?
+  NEW y-group-revenue q_d5157cc4acfe 005 old=ABSTAIN new=19008100 | Tháng 10/25 nhóm mắt mũi họng thu được bnhiu tiền?
+  same y-group-revenue q_d5d84e9e6570 003 old=48971000 new=48971000 | 11-2025 nhóm trà bán đc bnhiu tiền?
+  NEW best-revenue-day q_dfe6c970b819 009 old=ABSTAIN new=2025-01-29 | T1/2025 ngày bán nhiều tiền nhất là ngày mô?
+  same best-revenue-day q_eb7f3881e7e9 009 old=2025-06-28 new=2025-06-28 | Trong tháng 6 năm 2025, tiệm bán được nhiều tiền nhất vào ngày nào?
+{'same': 12, 'NEW': 6}
+[DONE-MARKER]

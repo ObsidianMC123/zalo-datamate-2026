@@ -96,6 +96,35 @@ def is_subtotal_row(row):
     # Dong tong phu: co o chu kieu 'TỔNG NGÀY 29/04' VA dong thua (it o co gia tri) -> khong nham ten 'Tống Nam Minh'.
     vals=[x for x in row if x not in (None,'')]
     return len(vals)*2<=len(row)+1 and any(isinstance(x,str) and SUBTOTAL_RE.match(norm(x)) for x in vals)
+# v12 (12/11/2026): ten cot tieng Anh (s83 hdr_en: 222 cau dung -> abstain). Chi THEM khoa tieng Viet
+# tuong ung (giu nguyen khoa goc) va chi khi file chua co cot tieng Viet do. Tat: DATAMATE_ENHDR=0
+_ENHDR_ON=__import__('os').environ.get('DATAMATE_ENHDR','1')!='0'
+EN_HEADER={
+    'qty':'Số lượng','quantity':'Số lượng','qnty':'Số lượng',
+    'amount':'Thành tiền','line amount':'Thành tiền','line total':'Thành tiền',
+    'unit price':'Đơn giá','price':'Đơn giá',
+    'status':'Trạng thái','order status':'Trạng thái',
+    'invoice no':'Mã hóa đơn','invoice id':'Mã hóa đơn','invoice number':'Mã hóa đơn','invoice':'Mã hóa đơn',
+    'order id':'Mã đơn hàng','order no':'Mã đơn hàng','order number':'Mã đơn hàng',
+    'item name':'Tên hàng','product name':'Tên hàng','item':'Tên hàng',
+    'customer':'Khách hàng','customer name':'Tên khách hàng','customer id':'Mã KH',
+    'date':'Ngày','order date':'Ngày','sale date':'Ngày','invoice date':'Ngày',
+    'money':'Tiền','total':'Tổng','total amount':'Tổng tiền',
+    'sku':'Mã hàng','item code':'Mã hàng','product code':'Mã hàng',
+    'uom':'Đơn vị tính','channel':'Kênh bán','sales channel':'Kênh bán',
+    'payment method':'Phương thức thanh toán',
+}
+EN_WORDS={'qty','quantity','date','amount','status','invoice','order','item','customer','price','sku','product','total','money'}
+def en_aliases(header):
+    """[(chi so cot, ten cot tieng Viet)] cho cac cot tieng Anh ma file chua co ban tieng Viet."""
+    if not _ENHDR_ON:return []
+    have={norm(h) for h in header if h}
+    out=[]
+    for i,h in enumerate(header):
+        vi=EN_HEADER.get(norm(h)) if h else None
+        if vi and norm(vi) not in have:
+            out.append((i,vi));have.add(norm(vi))
+    return out
 def from_excel(path):
     wb=load_workbook(path,data_only=True,read_only=True)
     try:
@@ -110,12 +139,18 @@ def from_excel(path):
                 names=norm(' '.join(values))
                 if meaningful>=4 and any(x in names for x in ('so luong','trang thai','ma hoa don','ma don','ngay','ten hang','tien','he so','dv goc')):
                     header=values;break
+                if _ENHDR_ON and meaningful>=4 and len(EN_WORDS & set(names.split()))>=2:
+                    header=values;break
             if header is None:continue
+            extra=en_aliases(header)
             for row in rows:
                 if not any(x is not None for x in row):continue
                 # Dong tong phu ('TỔNG NGÀY 29/04', 'Tổng tháng 4/2026', 'Cộng', 'Total') khong phai dong hang.
                 if is_subtotal_row(row):continue
-                yield {'_source_sheet':ws.title,**{k:v for k,v in zip(header,row) if k}}
+                rec={'_source_sheet':ws.title,**{k:v for k,v in zip(header,row) if k}}
+                for i,vi in extra:
+                    if i<len(row):rec[vi]=row[i]
+                yield rec
     finally:wb.close()
 
 def field(row,*keys):
@@ -161,6 +196,11 @@ class Store:
         self.data_dates=[]
         self.readme=(p/'README.md').read_text(encoding='utf-8',errors='ignore') if (p/'README.md').exists() else ''
         self._load()
+        # v12 (12/11/2026): doc duoc don nhung KHONG don nao co tien (doanh thu dong hang = 0 va tong don = 0)
+        # = doc lech cot (s83 hdr_en: 51095 don, doanh thu 0 -> 9 cau sai). Bo het, coi nhu khong doc duoc,
+        # de cac luat doc file goc (v9/v10/v11) va abstain lo nhu truoc.
+        if _ENHDR_ON and self.orders and not any(o['rev'] or o['total'] for o in self.orders.values()):
+            self.orders={};self.lines=[];self.data_dates=[]
         self.orders_by_date=collections.defaultdict(list)
         self.lines_by_date=collections.defaultdict(list)
         for o in self.orders.values():self.orders_by_date[o['date']].append(o)

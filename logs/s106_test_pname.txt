@@ -1,0 +1,16 @@
+norm test: dau an sinh to
+DB biz_104 orders=39006 lines=62451 pname_merged=6 19.7s
+  wrong->correct product-revenue pred=5073000 gold=5073000 | Doanh thu của Cold brew (M) trong tháng 9 năm 2025 là bao nhiêu?
+  wrong->correct product-revenue pred=1822000 gold=1822000 | Doanh thu của Sinh tố xoài (L) trong tháng 3 năm 2026 là bao nhiêu?
+  wrong->correct product-revenue pred=1968000 gold=1968000 | Cho mình hỏi doanh thu của Sinh tố xoài (L) trong tháng 12 năm 2025 là bao nhiêu?
+  wrong->correct product-revenue pred=2640000 gold=2640000 | doanh thu cua Sinh to xoai (L) trong thang 11 nam 2025 la bao nhieu
+DB biz_109 orders=33065 lines=83284 pname_merged=50 55.7s
+  wrong->correct product-quantity pred=230 gold=230 | coi gium thang 7 nam 2026 ban ra bao nhiu cuc xa bong lifebuoy 90g vay
+  wrong->correct product-revenue pred=2896400 gold=2896400 | thang 5/2026 ban mi hao hao tom chua cay dc bn tien
+DB biz_116 orders=18099 lines=70480 pname_merged=13 22.9s
+  wrong->correct product-revenue pred=24920000 gold=24920000 | xem giup doanh thu cua Thep Pomina D10 cay 11.7m trong thang 12 nam 2025 la bao nhieu
+  wrong->correct product-revenue pred=12710000 gold=12710000 | tháng 2/2026 bán thép hộp 40x80 dày 1.4mm cây 6m dc bao nhiêu tiền
+  wrong->correct product-revenue pred=2298000 gold=2298000 | Tiền bán Kẽm buộc 1mm tháng 6/2026 là bao nhiêu vậy?
+  wrong->correct product-revenue pred=25665000 gold=25665000 | Cho hỏi tháng 9/2025 mặt hàng Thép Pomina D16 cây 11.7m thu về bao nhiêu tiền?
+thay doi (cu->moi, da gate): {('wrong', 'correct'): 10}
+[DONE-MARKER]  

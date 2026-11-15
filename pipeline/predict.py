@@ -51,6 +51,61 @@ for biz, bq in bybiz.items():
     ckpt_path.write_text(json.dumps(ckpt, ensure_ascii=False), encoding="utf-8")
     print(f"{biz}: {len(bq)} questions done ({time.monotonic() - t0:.0f}s)", flush=True)
 
+# ---- 15/11/2026: buoc SLM (Qwen3-4B qua llama.cpp) viet lai cau dang abstain/gate chan -> chay luat lai ----
+# Tat: DATAMATE_LLM=0. Khong co model/binary (vd tren Windows) -> tu bo qua. Xem pipeline/llm_rewrite.py
+import os  # noqa: E402
+llm_gate_path = ROOT / "config" / "llm_gate.json"
+llm_kinds = None
+if llm_gate_path.exists():
+    llm_kinds = set(json.loads(llm_gate_path.read_text(encoding="utf-8")).get("allowed_kinds", []))
+
+
+def _blocked(c):
+    p = c["pred"]
+    return c["kind"] != "empty-business-data" and (p["type"] == "abstain" or (gate and not gate.get(c["kind"], {}).get("allowed")))
+
+
+if os.environ.get("DATAMATE_LLM", "1") != "0":
+    # v22: ban ghi llm cu (truoc cross_guard) -> lam lai
+    need = [q for q in qs if _blocked(ckpt[q["id"]]) and (ckpt[q["id"]].get("llm") or {}).get("v") != 22]
+    print("llm: cau can viet lai", len(need), flush=True)
+    if need:
+        try:
+            from llm_rewrite import LlamaRewriter, CachedRewriter, llm_guard, cross_guard
+            # DATAMATE_LLM_CACHE=<jsonl {id,p1,p2}>: dung cau viet lai da chay san tren Kaggle (Windows khong chay model)
+            cpath = os.environ.get("DATAMATE_LLM_CACHE", "")
+            if cpath:
+                rw = CachedRewriter(cpath, os.environ.get("DATAMATE_LLM_PROMPT", "p1"))
+                rw.rewrite = None
+            else:
+                rw = LlamaRewriter()
+            if rw.ok:
+                nb = collections.defaultdict(list)
+                for q in need:
+                    nb[q["business_id"]].append(q)
+                t1 = time.monotonic()
+                for biz, bq in nb.items():
+                    db = db_for(split, biz, cache)
+                    for q in bq:
+                        new = rw.rewrite_id(q["id"]) if cpath else rw.rewrite(q["question"])
+                        good, why = llm_guard(q["question"], new)
+                        rec = {"rewrite": new, "why": why, "v": 22}
+                        if good:
+                            try:
+                                pred, kind, info = predict_one(dict(q, question=new), db)
+                                rec.update(pred=pred, kind=kind, info=str(info)[:300])
+                                rec["xguard"] = cross_guard(q["question"], kind, db)
+                            except Exception as e:
+                                rec["why"] = "predict-error " + repr(e)[:100]
+                                rec["xguard"] = "error"
+                        ckpt[q["id"]]["llm"] = rec
+                    db.close()
+                    ckpt_path.write_text(json.dumps(ckpt, ensure_ascii=False), encoding="utf-8")
+                    print(f"llm {biz}: {len(bq)} cau ({time.monotonic() - t1:.0f}s)", flush=True)
+            rw.close()
+        except Exception as e:
+            print("llm: LOI, bo qua buoc model:", repr(e)[:300], flush=True)
+
 extra = {}
 if a.extra:
     extra = {r["id"]: r for r in read_jsonl(a.extra) if r.get("type") not in (None, "abstain")}
@@ -62,6 +117,12 @@ for q in qs:
     if p["type"] != "abstain" and gate and not gate.get(c["kind"], {}).get("allowed"):
         p = {"id": q["id"], "type": "abstain"}
         why["gated:" + c["kind"]] += 1
+    lr = c.get("llm") or {}
+    if p["type"] == "abstain" and c["kind"] != "empty-business-data" and lr.get("pred") and lr["pred"].get("type") != "abstain" \
+            and gate.get(lr.get("kind"), {}).get("allowed") and (llm_kinds is None or lr.get("kind") in llm_kinds) \
+            and not lr.get("xguard"):
+        p = dict(lr["pred"], id=q["id"])
+        why["llm:" + lr["kind"]] += 1
     if p["type"] == "abstain" and q["id"] in extra:
         p = {"id": q["id"], "type": extra[q["id"]]["type"], "answer": extra[q["id"]].get("answer")}
         why["extra"] += 1

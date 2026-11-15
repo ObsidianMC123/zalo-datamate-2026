@@ -1,0 +1,2 @@
+logs\v14_train.jsonl {'correct': 2470, 'abstain': 494, 'wrong': 36} PA(gated) +0.8113
+bi gate chan: {('products-min-orders', 'correct'): 3, ('repeat-customer-count', 'wrong'): 1, ('products-min-orders', 'wrong'): 1}

@@ -1,0 +1,12 @@
+public_v14.jsonl -> public_v15_run.jsonl: answered 676 -> 684
+cau cu bi DOI dap an: 0 []
+cau cu bi BO: 0 []
+cau MOI tra loi: 8 {'k15-minrev': 3, 'k15-cgrp-avg': 2, 'k15-grp-orders': 3}
+k15-cgrp-avg       06 237009                                             | th9 2025 khach nhom si trung binh moi don bao nhieu tien hang
+k15-cgrp-avg       06 102408                                             | khach nhom than thiet thang ni bin quan moi don mua bao nhieu tien rua
+k15-grp-orders     01 265                                                | thang 1 2026 co bao nhieu don mua hang nhom bia
+k15-grp-orders     01 229                                                | thang 9 2025 so don co mua hang nhom banh keo la bao nhieu
+k15-grp-orders     01 263                                                | trong thang 9 nam 2025 bao nhieu don co it nhat mot mat hang nhom do an vat
+k15-minrev         03 325                                                | th5 2025 co bnhiu don tien hang tu 130 000d tro len
+k15-minrev         03 1740                                               | dem giup minh so don t9 2025 co tien hang tu 55 000d tro len nhe
+k15-minrev         13 203                                                | dem gium t5 2025 co may dong tien hang tu 760 000d tro len nha

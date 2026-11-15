@@ -1,0 +1,63 @@
+q_0ae9b7cf7003 dev_010 2026-09-06 number | Cho tôi biết doanh thu các đơn của khách nhóm sỉ tháng 4/2026. 
+    C: cho toi biet doanh thu cac don cua khach nhom si thang 4 2026
+q_12d78074f059 dev_003 2026-08-21 abstain | Khách nhóm thân thiết tháng 12/2025 mua trung bình bao nhiêu tiền hàng mỗi đơn? 
+    C: khach nhom than thiet thang 12 2025 mua trung binh bao nhieu tien hang moi don
+q_1af400957d96 dev_013 2026-06-30 abstain | Đếm giùm t5/2025 có mấy đơng tiền hàng từ 760.000đ trở lên nha 
+    C: dem gium thang 5 2025 co may dong tien hang tu 760 000d tro len
+q_26212108a6e6 dev_008 2026-07-22 abstain | Tháng này dá trị trung bình 1 đơn của khách nhóm thân thiết là bnhiu? 
+    C: thang nay da tri trung binh moi don cua khach nhom than thiet la bao nhieu
+q_35c586d5d831 dev_006 2026-08-08 abstain | Th9/2025 khách nhóm sỉ trung bình mỗi đơn bao nhiêu tiền hàng? 
+    C: thang 9 2025 khach nhom si trung binh moi don bao nhieu tien hang
+q_3751b6361499 dev_014 2026-09-30 number | Trong tháng 5/2026, bao nhiêu đơn có tiền hàng đạt 340.000 đồng trở lên? 
+    C: trong thang 5 2026 bao nhieu don co tien hang dat 340 000 dong tro len
+q_3b70619cf8cc dev_006 2026-08-08 abstain | cko e coi tổng tiền hàng kác đơn nv Từ Hùng Hằng bán trog th4/2025 jùm mik nha 🙏 
+    C: coi tong tien hang kac don nv tu hung hang ban trog thang 4 2025 jum
+q_55929bed8ced dev_001 2026-07-08 number | mk tinh set nguog tang qa ne, th2/2025 bn don tien hang tu 190k tro len gium mik nha 
+    C: tinh set nguog tang qa thang 2 2025 bao nhieu don tien hang tu 190k tro len gium
+q_583a942f4d85 dev_006 2026-08-08 abstain | Khách nhóm thân thiết tháng ni bìn quân mỗi đơn mua bao nhiêu tiền rứa? 
+    C: khach nhom than thiet thang nay trung binh moi don mua bao nhieu tien
+q_5f750197dcc0 dev_008 2026-07-22 abstain | Cho mình hỏi tháng này khách nhóm thân thiết đóng góp bao nhiêu phần trăm trên tổng doanh thu của quán? 
+    C: cho hoi thang nay khach nhom than thiet dong gop bao nhieu phan tram tren tong doanh thu cua cua hang
+q_6c89c24d2349 dev_013 2026-06-30 number | Tháng 7/2025 có mấy đơn tiền hàng từ 780.000đ trở lên? 
+    C: thang 7 2025 co may don tien hang tu 780 000d tro len
+q_848a1bcdb5f9 dev_003 2026-08-21 abstain | Tháng 9/2025 số đơn có mua hàng nhóm trà là bao nhiêu? 
+    C: thang 9 2025 so don co mua hang nhom tra la bao nhieu
+q_8694ac4443ef dev_001 2026-07-08 abstain | Tháng 1/2026 có bao nhiêu đơn mua hàng nhóm bia? 
+    C: thang 1 2026 co bao nhieu don mua hang nhom bia
+q_8ef1f824e97e dev_005 2026-05-10 abstain | Trong tháng 1 năm 2026, bao nhiêu đơn có ít nhất một mặt hàng nhóm dùng ngoài? 
+    C: trong thang 1 2026 bao nhieu don co it nhat mot mat hang nhom dung ngoai
+q_9ff971a2b435 dev_003 2026-08-21 abstain | Th5/2025 có bnhiu đơn tiền hàng từ 130.000đ trở lên? 
+    C: thang 5 2025 co bao nhieu don tien hang tu 130 000d tro len
+q_a1deeb0f213d dev_005 2026-05-10 number | Dem so don th12/2025 co tien hang dat 130.000 dong tro len 
+    C: dem so don thang 12 2025 co tien hang dat 130 000 dong tro len
+q_a5c0d50944b4 dev_001 2026-07-08 abstain | Tháng 9/2025 số đơn có mua hàng nhóm bánh kẹo là bao nhiêu? 
+    C: thang 9 2025 so don co mua hang nhom banh keo la bao nhieu
+q_b61b5951799d dev_010 2026-09-06 percent | Trong th5/2026, nhóm ăn dặm đóng góp bao nhiêu phần trăm doanh thu cả cửa hàng? 
+    C: trong thang 5 2026 nhom an dam dong gop bao nhieu phan tram doanh thu ca cua hang
+q_b7ad6a55cf62 dev_001 2026-07-08 abstain | Trong tháng 9 năm 2025, bao nhiêu đơn có ít nhất một mặt hàng nhóm đồ ăn vặt? 
+    C: trong thang 9 2025 bao nhieu don co it nhat mot mat hang nhom do an vat
+q_c8c553b90c18 dev_005 2026-05-10 number | T3/2026 có mấy đơn tiền hàng từ 42.000 đồng trở lên z? 
+    C: thang 3 2026 co may don tien hang tu 42 000 dong tro len
+q_d2f89e3c815d dev_008 2026-07-22 percent | Th5/2026 nhom bia dong gop bnhiu % dthu? 
+    C: thang 5 2026 nhom bia dong gop bao nhieu doanh thu phan tram
+q_d4d9ce010db3 dev_013 2026-06-30 number | Tháng 6/2026 có mấy đơn có tiền hàng từ 450.000 đồng trở lên? 
+    C: thang 6 2026 co may don co tien hang tu 450 000 dong tro len
+q_effb17cba303 dev_003 2026-08-21 abstain | Dem giup minh so don T9/2025 co tien hang tu 55.000d tro len nhe 
+    C: dem giup so don thang 9 2025 co tien hang tu 55 000d tro len
+q_f98cecea1595 dev_003 2026-08-21 abstain | Khach nhom than thiet th 1/26 dong gop bao nhieu % tong doanh thu nhi? 
+    C: khach nhom than thiet thang 1 2026 dong gop bao nhieu tong doanh thu phan tram
+q_f9912ee059c9 dev_006 2026-08-08 abstain | Th6/2026 các đơn nhân viên Võ Trung Hoa bán cộng lại được bnhiu tiền hàng? 
+    C: thang 6 2026 cac don nhan vien vo trung hoa ban cong lai duoc bao nhieu tien hang
+q_fc8cdf9ab156 dev_006 2026-08-08 number | Tháng 10 năm 2025 có mấy đơn tiền hàng từ 280.000đ trở lên vậy? 
+    C: thang 10 2025 co may don tien hang tu 280 000d tro len
+q_fcc5aeef7f8d dev_004 2026-06-10 abstain | Tháng 9/2025 có bao nhiêu đơn mua hàng nhóm điện? 
+    C: thang 9 2025 co bao nhieu don mua hang nhom dien
+dev_001 [('bia', 3), ('bánh kẹo', 5), ('chăm sóc cá nhân', 7), ('gia vị', 9), ('gạo', 3), ('hoá phẩm', 6), ('mì gói', 4), ('nước giải khát', 7), ('sữa', 5), ('thuốc lá', 2), ('thực phẩm', 3), ('đồ dùng', 2), ('đồ ăn vặt', 4)]
+dev_003 []
+dev_004 [('', 14)]
+dev_005 []
+dev_006 [('dùng ngoài', 7), ('dị ứng', 7), ('dụng cụ y tế', 4), ('giảm đau hạ sốt', 9), ('ho cảm cúm', 9), ('kháng sinh', 3), ('mắt mũi họng', 5), ('thực phẩm chức năng', 8), ('tim mạch tiểu đường', 3), ('tiêu hoá', 13), ('vitamin khoáng chất', 12)]
+dev_008 []
+dev_010 [('bình sữa', 6), ('bỉm tã', 7), ('chăm sóc da', 6), ('khăn ướt', 1), ('quần áo sơ sinh', 5), ('sức khoẻ', 3), ('sữa bột', 10), ('sữa pha sẵn', 1), ('tắm gội', 3), ('ăn dặm', 8), ('đồ chơi', 3), ('đồ dùng', 7)]
+dev_013 []
+dev_014 []

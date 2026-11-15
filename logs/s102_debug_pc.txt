@@ -1,0 +1,24 @@
+q_3b20bc6d6427 001 raw: (32.35, "pc key=dauphongrangmuoi200g n=30 d=2025-09-01 before=136 after=180 units={'gói': 1.0, 'thùng': 20.0}")
+q_3b20bc6d6427 001 canon: (32.35, "pc key=dauphongrangmuoi200g n=30 d=2025-09-01 before=136 after=180 units={'gói': 1.0, 'thùng': 20.0}")
+     Lạc rang muối 200g lên giá 21.000đ từ ngày 01/09/2025; so 30 ngày kể từ ngày tăng giá với 30 ngày ngay trước, số gói bán ra tăng hay giảm bao nhiêu phần trăm?
+q_51b767a7dd05 013 raw: (None, 'pc-unit-factor-unknown')
+q_51b767a7dd05 013 canon: (None, 'pc-unit-factor-unknown')
+     Từ ngày 07/06/2025, Pho mát Con Bò Cười hộp 8 miếng tăng giá lên 38.000đ. So 30 ngày kể từ ngày 07/06/2025 với 30 ngày ngay trước đó, số hộp bán ra thay đổi bao nhiêu phần trăm?
+q_56ffb6b638d7 008 raw: (9.21, "pc key=maheonuongnuocmam n=30 d=2026-04-15 before=76 after=83 units={'đĩa': 1.0}")
+q_56ffb6b638d7 008 canon: (9.21, "pc key=maheonuongnuocmam n=30 d=2026-04-15 before=76 after=83 units={'đĩa': 1.0}")
+     Má lợn nướng nước mắm đổi giá từ 99.000đ lên 104.000đ vào ngày 15/04/2026. 30 ngày kể từ ngày đó bán được nhiều hay ít hơn 30 ngày liền trước bao nhiêu %, tính theo đĩa?
+q_77085d36e011 007 raw: (None, 'pc-not-pattern')
+q_77085d36e011 007 canon: (None, 'pc-not-pattern')
+     Cuối ngày 19/09/2026, hàng còn dư trong kho tính theo giá vốn đáng bao nhiêu tiền?
+q_78b932b4a560 008 raw: (None, 'pc-not-pattern')
+q_78b932b4a560 008 canon: (None, 'pc-not-pattern')
+     Hết ngày 22/07/2026, hàng còn dư trong kho của quán tính theo giá vốn là bao nhiêu tiền?
+q_f1c0ff1d2330 006 raw: (None, 'pc-not-pattern')
+q_f1c0ff1d2330 006 canon: (None, 'pc-not-pattern')
+     Hết ngày 08/08/2026, hàng tồn trong kho tính giá vốn là bao nhiêu tiền?
+q_f963e5fc774c 004 raw: (88.57, "pc key=catxayto n=14 d=2025-06-22 before=140 after=264 units={'m3': 1.0, 'xe 4m3': 4.0}")
+q_f963e5fc774c 004 canon: (88.57, "pc key=catxayto n=14 d=2025-06-22 before=140 after=264 units={'m3': 1.0, 'xe 4m3': 4.0}")
+     Cát xây trát lên 315.000đ từ ngày 22/06/2025, số m3 bán trong 14 ngày kể từ hôm đó tăng hay giảm mấy % so với 14 ngày trước đó?
+q_f971c5fb2353 008 raw: (6.43, "pc key=mucchiennuocmam n=14 d=2025-05-29 before=140 after=149 units={'đĩa': 1.0}")
+q_f971c5fb2353 008 canon: (6.43, "pc key=mucchiennuocmam n=14 d=2025-05-29 before=140 after=149 units={'đĩa': 1.0}")
+     Mực rán nước mắm lên giá 146.000đ ngày 29/05/2025, số đĩa bán trong 14 ngày kể từ 29/05/2025 cao hay thấp hơn 14 ngày liền trước bao nhiêu %?

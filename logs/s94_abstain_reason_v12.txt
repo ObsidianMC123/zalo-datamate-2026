@@ -1,0 +1,100 @@
+orders-count     001 order-count-with-condition                                                       | Th 9/25 ai là khách mua nhiêuf lần nhất, đếm theo số đơn?
+orders-count     001 order-count-with-condition                                                       | Trong tháng 9 năm 2025, bao nhiêu đơn có ít nhất một mặt hàng nhóm đồ ăn vặt?
+orders-count     001 strict:orders-qualified                                                          | Tháng 1/2026 có bao nhiêu đơn mua hàng nhóm bia?
+orders-count     001 strict:orders-qualified                                                          | Tháng 9/2025 số đơn có mua hàng nhóm bánh kẹo là bao nhiêu?
+orders-count     003 order-count-with-condition                                                       | Dem giup minh so don T9/2025 co tien hang tu 55.000d tro len nhe
+orders-count     003 order-count-with-condition                                                       | T9/2025 có mấy đơn khách trả lại vì gọi nhầm món?
+orders-count     003 strict:fragile-time-expr                                                         | 7 ngay qua tinh ca hom nay ban duoc may don?
+orders-count     003 strict:orders-qualified                                                          | Tháng 9/2025 số đơn có mua hàng nhóm trà là bao nhiêu?
+orders-count     004 deny-unsupported-domain                                                          | Tới hôm nay, có mấy đơn bán chịu ghi ngày phải trả muộn hơn hôm nay (hạn đúng hôm nay không tính)?
+orders-count     004 order-count-with-condition                                                       | Trong các đơn đặt tháng 11/2025, tính tới hôm nay có bao nhiêu đơn đã được giao từ 2 đợt trở lên?
+orders-count     004 order-count-with-condition                                                       | Tới hnay, đơn đặt th3/2026 có mấy đơn đã giao từ 2 đợt trở lên?
+orders-count     004 order-count-with-condition                                                       | Tới hôm nay, mấy đơn đặt tháng 6/2025 đã được chở thành 2 đợt trở lên?
+orders-count     004 strict:orders-qualified                                                          | Tháng 9/2025 có bao nhiêu đơn mua hàng nhóm điện?
+orders-count     004 strict:orders-qualified                                                          | Tính tới hnay, có mấy đơn bán chịu ghi ngày phải trả trong th2/2026?
+orders-count     004 strict:orders-qualified                                                          | Tính tới hôm nay, có bao nhiêu đơn bán chịu có ngày phải trả ghi trên sổ rơi vào tháng 11/2025?
+orders-count     004 strict:orders-qualified                                                          | Tính đến hôm nay, trong mọi đơn bán chịu, có bao nhiêu đơn có ngày phải trả ghi trên sổ muộn hơn hôm nay?
+orders-count     004 strict:orders-qualified                                                          | Tính đến hôm nay, trong mọi đơn bán chịu, có mấy đơn ghi ngày phải trả trong tháng 4/2026?
+orders-count     004 strict:orders-qualified                                                          | Tới hnay, mấy đơn bán chịu ghi ngày phải trả còn sau hôm nay vậy?
+orders-count     005 order-count-with-condition                                                       | Trong tháng 1 năm 2026, bao nhiêu đơn có ít nhất một mặt hàng nhóm dùng ngoài?
+orders-count     013 order-count-with-condition                                                       | Đếm giùm t5/2025 có mấy đơng tiền hàng từ 760.000đ trở lên nha
+product-quantity 003 strict:product-inventory                                                         | Tháng 9/2025 mặt hàng Topping Thạch cà phê bán được tổng cộng bao nhiêu phần?
+product-quantity 003 strict:product-inventory                                                         | nhờ xíu nha, trog th3/2026 shop mik banh croissant nhập zìa tru so ban ra thi dc bnhiu cai luôn đi e
+product-quantity 004 product-metric-qualified                                                         | Các đơn đặt tháng 3/2026, tới hôm nay đã chở đi bao nhiêu thùng Sơn Dulux Weathershield Powerflexx 5L?
+product-quantity 004 product-metric-qualified                                                         | Các đơn đặt tháng 5/2025, tới hôm nay đã chở đi bao nhiêu thùng Gạch ốp tường Viglacera 30x60 thùng 8 viên?
+product-quantity 004 product-metric-qualified                                                         | Tới hôm nay, xe đã giao tổng cộng mấy cuộn Dây điện Cadivi VCmd 2x2.5 cuộn 100m cho khách đặt tháng 4/2025?
+product-quantity 006 deny-unsupported-domain                                                          | Tinh tai ngay 08/08/2026, Berocca Performance vien sui tuyp 10 vien con lo gan het han nhat la het han ngay may?
+product-quantity 006 strict:product-inventory                                                         | Vitamin C 500mg Quapharco hop 10 vi x 10 vien thang 9 nam 2025: lay so vien nhap vo tru so vien ban ra thi duoc bao nhieu?
+product-quantity 006 strict:product-inventory                                                         | Zyrtec 10mg hộp 1 vỉ x 10 viên th7/2026 bán được tổng bn viên?
+product-quantity 011 uncorroborated-zero                                                              | Tháng 10 năm 2025 Thẻ nhớ microSD 64GB bán ra mấy cái?
+product-quantity 013 deny-unsupported-domain                                                          | Tháng 6/2026 tổng tiền phí ship là bao nhiêu?
+product-revenue  001 strict:staff-question                                                            | Tiền bán Sữa đặc Ông Thọ 380g tháng 5/2025 là bao nhiêu?
+product-revenue  005 strict:product-inventory                                                         | Tháng 3/2025 bán Prednisolon 5mg Boston chai 500 viên được bao nhiêu tiền?
+product-revenue  013 deny-unsupported-domain                                                          | 5/26 tiem thu phi ship duoc bao nhieu tien?
+product-revenue  013 deny-unsupported-domain                                                          | Thang nay voucher giam cho khach het bao nhieu tien vay?
+revenue          001 deny-complex                                                                     | Doanh thu tu 12/25 den 2/26 co thang sau luon cao hon thang truoc khong?
+revenue          001 deny-complex                                                                     | Dthu từng tháng từ 02/2025 tới 04/2025 lần lượt bnhiu giùm?
+revenue          001 strict:multi-period                                                              | cko xin dthu th7/2025, th8/2025, th9/2025 nhé 🙏
+revenue          001 strict:revenue-qualified                                                         | T11/2025 bao nhieu ngay doanh thu tu 9.500.000d tro lne?
+revenue          002 qualified-revenue                                                                | Tháng 10/2025 nhóm cà phê chiếm bao nhiêu % doanh thu?
+revenue          003 deny-unsupported-domain                                                          | Dthu ca chiều 3-2026 cao hay thấp hơn ca sáng bnhiu %?
+revenue          003 qualified-revenue                                                                | Dthu khách nhóm thân thiết 08/2025, nhiêu z?
+revenue          003 qualified-revenue                                                                | Khach nhom than thiet th 1/26 dong gop bao nhieu % tong doanh thu nhi?
+revenue          003 strict:fragile-time-expr                                                         | 30 ngày qua kể cả hôm nay dthu đc bnhiu?
+revenue          003 strict:multi-period                                                              | Từ th5/2025 đến th7/2025 dthu tháng sau có luôn hơn tháng trước hông?
+revenue          004 deny-complex                                                                     | Dthu tháng 3/26 cao hơn tháng 2/26 và tháng 4/26 cũng cao hơn tháng 3/26, phải ko?
+revenue          004 qualified-revenue                                                                | Mình đang xem lại mùa hè, giựa tháng 6/2025, 7/2025 và 8/2025 thì tháng nào doanh thu cao nhất?
+revenue          004 qualified-revenue                                                                | Mặt hàng có doanh thu cao nhất của nhóm sơn trong tháng 11/2025 là mặt hàng nào?
+revenue          004 qualified-revenue                                                                | Tỉ trọng của nhóm điện trong doanh thu tháng 11/2025 là bao nhiêu %?
+revenue          005 deny-complex                                                                     | Từ th 1/25 tới th 3/25, dthu tháng sau đều cao hơn tháng trước hả?
+revenue          005 strict:multi-period                                                              | Doanh thu T11/2025, T12/2025, T1/2026, ghi theo dung thu tu do giup minh
+revenue          006 deny-complex                                                                     | Doanh thu 3 thang lien nhau tinh toi 3-2026, tung thang bao nhieu, xep tu thang cu toi thang gan nhat?
+revenue          006 qualified-revenue                                                                | Khach nu 5-2025 dong gop may phan tram tong doanh thu?
+revenue          007 deny-unsupported-domain                                                          | 8/26 tiền bán ca chiều là bnhiu?
+revenue          007 qualified-revenue                                                                | Dthu từ khách nhóm thân thiết th này chiếm mấy % tổng dthu?
+revenue          007 qualified-revenue                                                                | Tien ban th8/2026 so th8/2025, cao hay thap hon bnhiu %?
+revenue          008 deny-complex                                                                     | Dthu T7/2025 cao hơn T6/2025, rồi T8/2025 lại cao hơn T7/2025, đúng vậy không?
+revenue          008 deny-unsupported-domain                                                          | 1/26 ca sang doanh thu duoc bao nhieu?
+revenue          008 qualified-revenue                                                                | Cho mình hỏi tháng này khách nhóm thân thiết đóng góp bao nhiêu phần trăm trên tổng doanh thu của quán?
+revenue          008 qualified-revenue                                                                | Nhóm chiên xào 11/25 bán được bao nhiêu tiền vậy?
+revenue          008 qualified-revenue                                                                | Thang nao dthu cao nhat trong 3 thang 2/2026, 3/2026, 4/2026 ha?
+revenue          008 qualified-revenue                                                                | bé ơi th10/2025 nhóm cơm mì cháo chiếm bnhiu % tổng dthu kả wán mik, thanks e
+revenue          008 qualified-revenue                                                                | dthu th9/2025 wa th10/2025 rui th11/2025 co tang lien tuc khoong??
+revenue          008 strict:revenue-of-item                                                           | Tiền bán Đậu phụ rán giòn tháng 10/2025 là bao nhiêu?
+revenue          008 unclear-revenue                                                                  | Tháng 10/2025 bán Canh chua cá tràu được bao nhiêu tiền?
+revenue          010 unclear-revenue                                                                  | Tháng 1/2026 bán Găng tay tất chân sơ sinh set 3 đôi được bao nhiêu tiền?
+revenue          010 unclear-revenue                                                                  | Tháng 1/2026 bán Hoa quả nghiền HiPPiS Organic 100g được bao nhiêu tiền?
+revenue          011 unclear-revenue                                                                  | Tháng 7/2026 bán Cốc sạc nhanh 20W Type-C được bao nhiêu tiền?
+revenue          013 deny-complex                                                                     | Doanh thu từng tháng của 3 tháng 1/2026, 2/2026, 3/2026 lần lượt là bao nhiêu?
+revenue          013 qualified-revenue                                                                | 11-2025 khách nam đóng góp bao nhiêu phần trăm doanh thu?
+revenue          013 qualified-revenue                                                                | Thang nay don ban tren san thuong mai dien tu dong gop may phan tram tong doanh thu?
+revenue          014 qualified-revenue                                                                | Bỏ phụ kiện ra thì dthu máy mới th này chiếm bnhiu % tổng dthu máy?
+revenue          014 qualified-revenue                                                                | Th4/2026 máy mới chiếm mấy % tiền bán máy?
+revenue          014 qualified-revenue                                                                | ad oi th3/2026 tien ban shop mik cao hay thap hon thang trc do bnhiu %
+time-period-not-understood 001                                                                                  | Lạc rang muối 200g lên giá 21.000đ từ ngày 01/09/2025; so 30 ngày kể từ ngày tăng giá với 30 ngày ngay trước, số gói bán ra tăng hay giảm bao nhiêu phần trăm?
+time-period-not-understood 001                                                                                  | Sua dac Ong Tho 380g len 26k tu 13/11/2025, so hop ban 30 ngay tu hom do so voi 30 ngay truoc tang hay giam bnhiu % nhi?
+time-period-not-understood 001                                                                                  | Thang ni doanh thu ban tai quay voi ban qua dien thoai lan luot la bao nhieu dong vay?
+time-period-not-understood 003                                                                                  | Dthu th4, th5, th6 mỗi tháng được nhiêu z?
+time-period-not-understood 003                                                                                  | Từ khi Bạc xỉu (M) lên 35.000 đồng/ly, 14 ngày đầu bán nhiều hay ít ly hơn 14 ngày liền trước mấy % z?
+time-period-not-understood 004                                                                                  | Cát xây trát lên 315.000đ từ ngày 22/06/2025, số m3 bán trong 14 ngày kể từ hôm đó tăng hay giảm mấy % so với 14 ngày trước đó?
+time-period-not-understood 004                                                                                  | Tu 15/02/2026 den het 21/02/2026 co bnhiu mat hang e han, khong ai mua cai nao?
+time-period-not-understood 005                                                                                  | Tiệm mình thường đông khách nhất dào mấy giờ z?
+time-period-not-understood 006                                                                                  | Bà bầu dùng Acemuc Kids 200mg hộp 30 gói được không?
+time-period-not-understood 006                                                                                  | Hàng sẽ hết hạn trong 180 ngày tới còn tồn bao nhiêu tiền vốn?
+time-period-not-understood 006                                                                                  | Khách nhóm thân thiết tháng ni bìn quân mỗi đơn mua bao nhiêu tiền rứa?
+time-period-not-understood 006                                                                                  | Kể giúp các sp còn lô tồn hết hạn trong 90 ngày tới.
+time-period-not-understood 006                                                                                  | Lô Oresol 245 DHG hộp 20 gói gần hết hạn nhất, hsd là ngày mấy z?
+time-period-not-understood 006                                                                                  | Mấy lô còn tồn có hạn dùng từ 08/08/2026 tới hết 06/12/2026 đang đọng bnhiu tiền vốn ha?
+time-period-not-understood 006                                                                                  | Nhung sp nao con hang trong kho co hsd tu 08/08/2026 toi het 05/01/2027 vay?
+time-period-not-understood 006                                                                                  | nè mik hỏi xíu, hiện kòn bn lô chua ban het mà hạn dùng rơi zô 120 ngay toi
+time-period-not-understood 008                                                                                  | Má lợn nướng nước mắm đổi giá từ 99.000đ lên 104.000đ vào ngày 15/04/2026. 30 ngày kể từ ngày đó bán được nhiều hay ít hơn 30 ngày liền trước bao nhiêu %, tính theo đĩa?
+time-period-not-understood 008                                                                                  | Mực rán nước mắm lên giá 146.000đ ngày 29/05/2025, số đĩa bán trong 14 ngày kể từ 29/05/2025 cao hay thấp hơn 14 ngày liền trước bao nhiêu %?
+time-period-not-understood 008                                                                                  | Thangs nay NV001 ban duoc bao nhieeu tien roi?
+time-period-not-understood 010                                                                                  | Tiền khách còn nợ đến hết 06/09/2026, nhiêu z?
+time-period-not-understood 013                                                                                  | Từ ngày 07/06/2025, Pho mát Con Bò Cười hộp 8 miếng tăng giá lên 38.000đ. So 30 ngày kể từ ngày 07/06/2025 với 30 ngày ngay trước đó, số hộp bán ra thay đổi bao nhiêu phần trăm?
+time-period-not-understood 014                                                                                  | Tiem co bao nhieu khach o duong Nguyen Van Linh?
+top-products     003 strict:list-length-mismatch                                                      | Top năm món bán chayj nhất tuần này là những món nào?
+top-products     007 strict:list-length-mismatch                                                      | 3 món bán chạy nhất tháng 8 năm 2026 là món nào?
+top-products     008 strict:list-length-mismatch                                                      | Tuần rồi 5 món bán chạy nhất là những món nàoo?
+top-products     009 zero-rows                                                                        | T1/2025 ngày bán nhiều tiền nhất là ngày mô?
+top-products     014 strict:rank-qualified                                                            | Top 3 dòng máy bán nhiều máy nhất th1/2026, xếp từ cao xuống thấp giúp mình?

@@ -1,0 +1,68 @@
+===== grp
+q_0beba71e5fd7 biz_108 abstain revenue gold={"type": "number", "answer": 53041200, "alias": []}
+   Cho tôi biết doanh thu các đơn của khách nhóm sỉ tháng 8/2025.
+q_3a42c85e7dac biz_128 abstain revenue gold={"type": "number", "answer": 138616000, "alias": []}
+   Tính doanh thu các đơn do khách nhóm thân thiết mua tháng 11/2025.
+q_406dd570776d biz_108 abstain revenue gold={"type": "number", "answer": 50864400, "alias": []}
+   Tính doanh thu các đơn do khách nhóm thân thiết mua tháng 3/2026.
+q_443c68401534 biz_108 abstain revenue gold={"type": "number", "answer": 44472100, "alias": []}
+   cho toi biet doanh thu cac don cua khach nhom si thang 6/2025
+q_7b54bc2ca239 biz_109 abstain customer-group-revenue gold={"type": "number", "answer": 146456, "alias": []}
+   tháng 5/2025, trung bình mỗi đơn của khách nhóm thân thiết là bao nhiêu tiền hàng
+q_873ed1cebdd9 biz_109 correct customer-group-revenue gold={"type": "number", "answer": 36701500, "alias": []}
+   cho toi biet dthu cac don cua khach nhom si thang 7/2026
+q_905b1eee2c69 biz_109 correct customer-group-revenue gold={"type": "number", "answer": 43058000, "alias": []}
+   tinh doanh thu cac don do khach nhom than thiet mua thang 5/2025
+q_cb717b3a7e7c biz_124 abstain empty-business-data gold={"type": "number", "answer": 101603, "alias": []}
+   Khách nhóm thân thiết tháng 6/2025 mua trung bình bao nhiêu tiền hàng mỗi đơn?
+q_d361c00c6829 biz_129 correct customer-group-revenue gold={"type": "number", "answer": 213704500, "alias": []}
+   Cho tôi biết doanh thu các đơn của khách nhóm thân thiết tháng 6/2025.
+q_d7f76b76a687 biz_128 abstain revenue gold={"type": "number", "answer": 137235000, "alias": []}
+   coi gium tinh dthu cac don do khach nhom than thiet mua thang 9/2025
+q_da99d9648ae3 biz_108 abstain revenue gold={"type": "number", "answer": 51347700, "alias": []}
+   Giúp mình tính doanh thu các đơn do khách nhóm thân thiết mua tháng 1/2025.
+q_e2a62a50df81 biz_124 abstain empty-business-data gold={"type": "number", "answer": 40407500, "alias": []}
+   Cho tôi biết dthu các đơn của khách nhóm sỉ tháng 4/2025.
+q_f415de68f9a3 biz_111 correct customer-group-revenue gold={"type": "number", "answer": 50620500, "alias": []}
+   Cho tôi biết doanh thu các đơn của khách nhóm thân thiết tháng 1/2026.
+===== minrev
+q_250cc0cd8ae0 biz_123 correct y-orders-min-rev gold={"type": "number", "answer": 979, "alias": []}
+   Trong tháng 6/2025, bao nhiêu đơn có tiền hàng đạt 41.000 đồng trở lên?
+q_2a0e86444947 biz_106 correct y-orders-min-rev gold={"type": "number", "answer": 507, "alias": []}
+   Trong tháng 7/2026, bao nhiêu đơn có tiền hàng đạt 130.000 đồng trở lên nhỉ?
+q_396a12d45bb0 biz_117 correct y-orders-min-rev gold={"type": "number", "answer": 88, "alias": []}
+   Trong tháng 12/2025, bao nhiêu đơn có tiền hàng đạt 3.100.000 đồng trở lên?
+q_41c306df830d biz_112 correct y-orders-min-rev gold={"type": "number", "answer": 1067, "alias": []}
+   trong thang 6/2025, bao nhiu don co tien hang dat 93.000 dong tro len vay
+q_5c87fb634a59 biz_105 correct orders-min-revenue gold={"type": "number", "answer": 1898, "alias": []}
+   đếm số đơn hàng tháng 2/2026 có tiền hàng từ 56.000 đồng trở lên
+q_ac502a99776e biz_121 correct y-orders-min-rev gold={"type": "number", "answer": 584, "alias": []}
+   Trong tháng 4/2026, bao nhiêu đơn có tiền hàng đạt 130.000 đồng trở lên?
+q_afbd14ac29de biz_121 correct orders-min-revenue gold={"type": "number", "answer": 230, "alias": []}
+   Đếm số đơn hàng tháng 11/2025 có tiền hàng từ 290.000 đồng trở lên.
+q_d4fed702bcdd biz_109 correct orders-min-revenue gold={"type": "number", "answer": 367, "alias": []}
+   Giúp mình đếm số đơn hàng tháng 9/2025 có tiền hàng từ 180.000 đồng trở lên.
+q_e95de19f41e5 biz_106 correct orders-min-revenue gold={"type": "number", "answer": 1905, "alias": []}
+   Đếm số đơn hàng tháng 4/2025 có tiền hàng từ 55.000 đồng trở lên.
+===== dot
+q_37c963b963ef biz_106 correct payment-revenue gold={"type": "number", "answer": 92383000, "alias": []}
+   dthu các đơn trả bằng chuyển khoản tháng 9/2025 là bao nhiêu?
+q_3a6fd46da72a biz_127 correct multiple-payment-revenues gold={"type": "list", "answer": [437360000, 459715500], "alias": []}
+   check gium thang 10/2025, dthu cac don tra bang chuyen khoan va cac don tra bang tm moi loai bnhiu
+q_72d7deb192d7 biz_106 correct payment-revenue gold={"type": "number", "answer": 107616500, "alias": []}
+   cho hoi thang 5/2026, dthu cac don tra bang chuyen khoan la bao nhieu
+q_88901492b028 biz_109 correct payment-revenue gold={"type": "number", "answer": 71065800, "alias": []}
+   tính doanh thu các đơn trả bawngf chuyển khoản tháng 5/2025
+q_a7563e07926b biz_127 correct multiple-payment-revenues gold={"type": "list", "answer": [106656000, 420904000], "alias": []}
+   thang 3/2025, dthu cac don tra bang vi dien tu va cac don tra bang chuyen khoan moi loai bnhiu
+q_cbaf5d921e3c biz_129 correct multiple-payment-revenues gold={"type": "list", "answer": [21961500, 190847000], "alias": []}
+   Tháng này, doanh thu các đơn trả bằng COD là bao nhiêu, doanh thu các đơn trả bằng chuyển khoản là bao nhiêu?
+q_f30ba7c5b587 biz_106 correct payment-revenue gold={"type": "number", "answer": 52889000, "alias": []}
+   cho hoi dthu cac don tra bang chuyen khoan thang nay la bao nhieu
+CREATE TABLE orders(id TEXT PRIMARY KEY, order_date TEXT NOT NULL, status TEXT NOT NULL,
+    customer TEXT, channel TEXT, payment TEXT, total REAL, revenue REAL)
+CREATE TABLE order_lines(order_id TEXT, product TEXT, sku TEXT, quantity REAL,
+    base_quantity REAL, amount REAL, unit_price REAL, unit TEXT)
+CREATE TABLE products(sku TEXT PRIMARY KEY, name TEXT, product_group TEXT, base_unit TEXT)
+CREATE TABLE customers(customer_code TEXT PRIMARY KEY, name TEXT, customer_group TEXT)
+CREATE TABLE payments(order_id TEXT, payment_date TEXT, amount REAL)

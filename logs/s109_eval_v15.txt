@@ -1,0 +1,30 @@
+=== TRAIN ===
+  k15-minrev correct (v12 correct) q_250cc0cd8ae0 biz_123 -> 979 gold=979 det=2025-06-01..2025-06-30 >= 41000 | Trong tháng 6/2025, bao nhiêu đơn có tiền hàng đạt 41.000 đồng trở lên?
+  k15-minrev correct (v12 correct) q_2a0e86444947 biz_106 -> 507 gold=507 det=2026-07-01..2026-07-31 >= 130000 | Trong tháng 7/2026, bao nhiêu đơn có tiền hàng đạt 130.000 đồng trở lên nhỉ?
+  k15-minrev correct (v12 correct) q_396a12d45bb0 biz_117 -> 88 gold=88 det=2025-12-01..2025-12-31 >= 3100000 | Trong tháng 12/2025, bao nhiêu đơn có tiền hàng đạt 3.100.000 đồng trở lên?
+  k15-minrev correct (v12 correct) q_41c306df830d biz_112 -> 1067 gold=1067 det=2025-06-01..2025-06-30 >= 93000 | trong thang 6/2025, bao nhiu don co tien hang dat 93.000 dong tro len vay
+  k15-minrev correct (v12 correct) q_5c87fb634a59 biz_105 -> 1898 gold=1898 det=2026-02-01..2026-02-28 >= 56000 | đếm số đơn hàng tháng 2/2026 có tiền hàng từ 56.000 đồng trở lên
+  k15-cgrp-avg correct (v12 abstain) q_7b54bc2ca239 biz_109 -> 146456 gold=146456 det=2025-05-01..2025-05-31 cgrp=thân thiết n=294 | tháng 5/2025, trung bình mỗi đơn của khách nhóm thân thiết là bao nhiêu tiền hàng
+  k15-minrev correct (v12 correct) q_ac502a99776e biz_121 -> 584 gold=584 det=2026-04-01..2026-04-30 >= 130000 | Trong tháng 4/2026, bao nhiêu đơn có tiền hàng đạt 130.000 đồng trở lên?
+  k15-minrev correct (v12 correct) q_afbd14ac29de biz_121 -> 230 gold=230 det=2025-11-01..2025-11-30 >= 290000 | Đếm số đơn hàng tháng 11/2025 có tiền hàng từ 290.000 đồng trở lên.
+  k15-minrev correct (v12 correct) q_d4fed702bcdd biz_109 -> 367 gold=367 det=2025-09-01..2025-09-30 >= 180000 | Giúp mình đếm số đơn hàng tháng 9/2025 có tiền hàng từ 180.000 đồng trở lên.
+  k15-minrev correct (v12 correct) q_e95de19f41e5 biz_106 -> 1905 gold=1905 det=2025-04-01..2025-04-30 >= 55000 | Đếm số đơn hàng tháng 4/2025 có tiền hàng từ 55.000 đồng trở lên.
+k15-minrev {'correct': 9}
+k15-cgrp-avg {'correct': 1}
+
+=== PUBLIC (v13c abstain) ===
+  k15-minrev NEW q_1af400957d96 013 -> number:203 det=2025-05-01..2025-05-31 >= 760000 | Đếm giùm t5/2025 có mấy đơng tiền hàng từ 760.000đ trở lên nha
+  k15-cgrp-avg NEW q_35c586d5d831 006 -> number:237009 det=2025-09-01..2025-09-30 cgrp=sỉ n=141 | Th9/2025 khách nhóm sỉ trung bình mỗi đơn bao nhiêu tiền hàng?
+  k15-minrev had 224 q_3751b6361499 014 -> number:224 det=2026-05-01..2026-05-31 >= 340000 | Trong tháng 5/2026, bao nhiêu đơn có tiền hàng đạt 340.000 đồng trở lên?
+  k15-cgrp-avg NEW q_583a942f4d85 006 -> number:102408 det=2026-08-01..2026-08-08 cgrp=thân thiết n=130 | Khách nhóm thân thiết tháng ni bìn quân mỗi đơn mua bao nhiêu tiền rứa?
+  k15-minrev had 204 q_6c89c24d2349 013 -> number:204 det=2025-07-01..2025-07-31 >= 780000 | Tháng 7/2025 có mấy đơn tiền hàng từ 780.000đ trở lên?
+  k15-grp-orders NEW q_8694ac4443ef 001 -> number:265 det=2026-01-01..2026-01-31 grp=bia names=3 skus=3 | Tháng 1/2026 có bao nhiêu đơn mua hàng nhóm bia?
+  k15-minrev NEW q_9ff971a2b435 003 -> number:325 det=2025-05-01..2025-05-31 >= 130000 | Th5/2025 có bnhiu đơn tiền hàng từ 130.000đ trở lên?
+  k15-minrev had 631 q_a1deeb0f213d 005 -> number:631 det=2025-12-01..2025-12-31 >= 130000 | Dem so don th12/2025 co tien hang dat 130.000 dong tro len
+  k15-grp-orders NEW q_a5c0d50944b4 001 -> number:229 det=2025-09-01..2025-09-30 grp=bánh kẹo names=5 skus=5 | Tháng 9/2025 số đơn có mua hàng nhóm bánh kẹo là bao nhiêu?
+  k15-grp-orders NEW q_b7ad6a55cf62 001 -> number:263 det=2025-09-01..2025-09-30 grp=đồ ăn vặt names=4 skus=4 | Trong tháng 9 năm 2025, bao nhiêu đơn có ít nhất một mặt hàng nhóm đồ ăn vặt?
+  k15-minrev had 1246 q_c8c553b90c18 005 -> number:1246 det=2026-03-01..2026-03-31 >= 42000 | T3/2026 có mấy đơn tiền hàng từ 42.000 đồng trở lên z?
+  k15-minrev had 383 q_d4d9ce010db3 013 -> number:383 det=2026-06-01..2026-06-30 >= 450000 | Tháng 6/2026 có mấy đơn có tiền hàng từ 450.000 đồng trở lên?
+  k15-minrev NEW q_effb17cba303 003 -> number:1740 det=2025-09-01..2025-09-30 >= 55000 | Dem giup minh so don T9/2025 co tien hang tu 55.000d tro len nhe
+  k15-minrev had 239 q_fc8cdf9ab156 006 -> number:239 det=2025-10-01..2025-10-31 >= 280000 | Tháng 10 năm 2025 có mấy đơn tiền hàng từ 280.000đ trở lên vậy?
+public moi: {'k15-minrev': 3, 'k15-cgrp-avg': 2, 'k15-grp-orders': 3} tong 8

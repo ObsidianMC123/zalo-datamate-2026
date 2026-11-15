@@ -10,9 +10,13 @@ cua sau = [D, D+N), cua truoc = [D-N, D); ket qua = round(100*(sau-truoc)/truoc,
 Khong chac -> tra None (abstain). Khong dung id cau hoi / id doanh nghiep.
 """
 from __future__ import annotations
-import datetime as dt, re, statistics
+import datetime as dt, os, re, statistics
 
 TRIGGER = re.compile(r'\b(len gia|tang gia|doi gia|giam gia|ha gia|xuong gia)\b')
+# v13 (12/11/2026): "X len 26k tu 13/11/2025", "len 35 000 dong/ly" (khong co chu "gia") -> cung mau doi gia.
+# Khong nhan "tro len <so>". Tat: DATAMATE_PC2=0 ; ban cu datamate\price_change.py.bak_v13
+if os.environ.get('DATAMATE_PC2', '1') != '0':
+    TRIGGER = re.compile(r'\b(len gia|tang gia|doi gia|giam gia|ha gia|xuong gia)\b|(?<!\btro )\blen \d')
 
 
 def _key(s, norm):
@@ -47,9 +51,29 @@ def _products(db, s, norm):
         k = _key(nm, norm)
         if len(k) >= 4 and k in sk and (best is None or len(k) > len(best)):
             best = k
+    if best is None and PC3:
+        # v14 (12/11/2026): ten mon theo tu dia phuong khac voi du lieu (lac/dau phong, pho mat/pho mai,
+        # lon/heo, ran/chien, trat/to...) -> thu thay tu dong nghia, chi nhan khi DUY NHAT 1 ten khop.
+        for a, b in SYN:
+            if not re.search(r'\b' + a + r'\b', s):
+                continue
+            sk2 = re.sub(r'\b' + a + r'\b', b, s).replace(' ', '')
+            hits = {_key(nm, norm) for nm in names if len(_key(nm, norm)) >= 6 and _key(nm, norm) in sk2}
+            hits = {h for h in hits if not any(h != o and h in o for o in hits)}
+            if len(hits) == 1:
+                best = hits.pop()
+                break
     if best is None:
         return None, []
     return best, [nm for nm in names if _key(nm, norm) == best]
+
+
+PC3 = os.environ.get('DATAMATE_PC3', '1') != '0'
+SYN = [('lac', 'dau phong'), ('dau phong', 'lac'), ('pho mat', 'pho mai'), ('pho mai', 'pho mat'),
+       ('lon', 'heo'), ('heo', 'lon'), ('ran', 'chien'), ('chien', 'ran'), ('trat', 'to'), ('to', 'trat'),
+       ('ngo', 'bap'), ('bap', 'ngo'), ('dua', 'thom'), ('thom', 'dua'), ('vung', 'me'), ('me', 'vung'),
+       ('mi chinh', 'bot ngot'), ('bot ngot', 'mi chinh'), ('roi', 'man'), ('man', 'roi'),
+       ('qua', 'trai'), ('trai', 'qua'), ('bat', 'chen'), ('chen', 'bat'), ('banh mi', 'banh my')]
 
 
 def _name_factors(prods):

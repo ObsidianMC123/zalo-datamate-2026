@@ -276,3 +276,129 @@ Việc #2: `tools\make_v8_minus_top.py` → `submissions\ablation_v8\public_v8_m
 - So v8: +181 = 107 câu mới (v9..v11) + 63 câu "Khách trả" đổi. 107 câu mới góp tối đa +107 → sửa "Khách trả" góp ≥ +74 (≥37 câu sai→đúng); 107 câu mới góp ≥ +55.
 - Mục tiêu 0.8: còn thiếu 321 (đúng−sai), trong 379 abstain + 71 sai.
 - Đề xuất: bỏ v11k (sửa "Khách trả" chắc chắn có lời); lượt sau nộp v11b (697) → (PA_v11b − 0.479)×1000 = đúng−sai của 76 câu sửa xe/điện thoại.
+
+
+## 18. 12/11/2026 tối — v13 / v13b / v13c (CHƯA nộp, CHƯA commit)
+
+| phiên bản | file | trả lời | thêm so v12 | train PA gated |
+|-----------|------|---------|-------------|----------------|
+| v12 | submissions\public_v12.jsonl | 621 | 0 (giống hệt v11) | +0.7760 |
+| v13 | submissions\public_v13.jsonl | 647 | +26: customer-repeat-rate 17, most-frequent-customer 7, payment-share 1, sales-channel-revenue 1 | **+0.7877** (2432/499/69, logs\s17_v13_gated.txt) |
+| v13b | submissions\public_v13b.jsonl | 654 | v13 + m6-growth 7 (KHÔNG có câu train) | +0.7877 |
+| v13c | submissions\public_v13c.jsonl | 657 | v13b + 3 câu đổi giá (PC2) | ~+0.7880 (thêm 1 đúng train) |
+
+- Gate: config\gate_v13.json, gate_v13b.json (tools\s93_make_v13.py). Mở các kind train v12 0 sai (tools\s92_kind_v12.py: customer-repeat-rate 14/0, most-frequent-customer 10/0, payment-share 5/0, sales-channel-revenue 4/0, base-unit-quantity 2/0). VẪN chặn products-min-orders (1/3), repeat-customer-count (0/1).
+- **config\gate.json ĐÃ thay bằng gate_v13b.json** (bản cũ config\gate.json.bak_v13) để Docker (predict.py không --gate) ra đúng v13b.
+- Kiểm: predict.py --gate gate_v13b.json trên checkpoint v12 ra file giống từng byte public_v13b.jsonl. Chạy lại FULL public với gate.json mới: tools\run_v13_full.bat (bắt đầu 18:15:01, xong khi logs\run_v13_full.out có [DONE-MARKER]; so sánh ở logs\s13_cmp_v13b_vs_full.txt, phải 0 câu đổi). Lần chạy này import code TRƯỚC khi sửa PC2 nên so với v13b, không phải v13c.
+- PC2: datamate\price_change.py nhận thêm "lên <số>" không có chữ "giá" (trừ "trở lên"); pipeline\strict_guard.py bỏ luật thợ/lý do cho price-change-qty-pct ("Ông Thọ", "tính theo ly đó" bị nhận nhầm). Tắt: DATAMATE_PC2=0. Bản cũ *.bak_v13. Đo: tools\s97_pc2_eval.py -> logs\s97_pc2_eval.txt: train 73 đúng giữ nguyên, +1 đúng, 0 sai mới; public 12 câu cũ giữ nguyên, +3 câu (tools\s100_make_v13c.py).
+- Public v12 còn 379 abstain (logs\s90_public_abstain_v12.txt, logs\s94_abstain_reason_v12.txt): unhandled 109, revenue 39, time-period 22, orders-count 20. Cụm làm tiếp: liệt kê/so sánh doanh thu nhiều tháng (deny-complex/multi-period), số đơn có mua nhóm hàng, % doanh thu theo nhóm khách/nhóm hàng, doanh thu theo tên món (unclear-revenue).
+
+
+## 19. 12/11/2026 ~18:35 — public v13c = +0.50100 (BÀI TỐT NHẤT), làm v14 (CHƯA nộp)
+
+| ngày | file | trả lời/abstain | PA public | suy ra |
+|------|------|-----------------|-----------|--------|
+| 2026-11-12 | submissions\public_v13c.jsonl | 657/343 | **+0.50100** (anh báo) | ~579 đúng / 78 sai. So v11 (+0.479, 621): 36 câu mới net +22 ⇒ ~29 đúng / 7 sai (~81%, thấp hơn train 100%). |
+
+- `tools\run_v13_full.bat` xong 18:29:03: public chạy lại toàn bộ = v13b, 0 câu đổi.
+- **v14** (bản cũ `*.bak_v13c`, `config\gate.json.bak_v13c`; gate mới `config\gate_v14.json` = gate_v13b + 4 kind k14, sinh bằng `tools\make_gate_v14.py`):
+  1. `pipeline\v14.py` — doanh thu nhiều tháng viết lạ ("th4, th5, th6", "từ 02/2025 tới 04/2025", "12/25 đến 2/26", "3 tháng liền nhau tính tới 3-2026", "A cao hơn B, C cao hơn D đúng không"). Hook cuối `predict_one`. Tắt `DATAMATE_V14=0`. Đo trên MỌI câu train (`tools\s101_eval_v14.py`): k14-list 11/0, k14-best 14/0, k14-increase 19/0; k14-chain không có câu train. Public +15 câu.
+  2. `datamate\price_change.py` — tên món theo từ địa phương (lạc/đậu phộng, lợn/heo, rán/chiên, trát/tô, phô mát/phô mai, ngô/bắp...), chỉ thử khi không tìm thấy sản phẩm và chỉ nhận khi khớp đúng 1 tên. Tắt `DATAMATE_PC3=0`. Public +4 câu đổi giá (`logs\s102_debug_pc.txt`).
+  3. `pipeline\common.py` `_canon_pnames` — gộp tên mặt hàng chỉ khác hoa/thường/dấu ("SINH TỐ XOÀI (L)" = "Sinh tố xoài (L)", "Mi Hao Hao tom chua cay" = "Mì Hảo Hảo tôm chua cay") khi build cache. Lý do: 14 câu product-revenue train sai đều thiếu đúng phần tên biến thể (`logs\s105_prodrev_key.txt`: cộng các biến thể ra ĐÚNG gold). Thử 3 biz (`tools\s106_test_pname.py`): 10 câu sai→đúng, 0 câu hỏng. Tắt `DATAMATE_PNAME=0` (cần cache mới).
+- Chạy đủ: `tools\run_v14.bat` (public, cache mới `cache\public_v14`) và `tools\run_v14_train.bat` (train, `cache\train_v14`) song song từ 18:57:10. Kết quả: `submissions\public_v14.jsonl`, `logs\s13_cmp_v13c_v14.txt`, `logs\v14_train.jsonl`, `logs\s8_cmp_v12_v14.txt`, `logs\s17_v14_gated.txt`.
+
+
+## 20. 13/11/2026 ~13:15–13:40 — chạy lại v14 (bị ngắt 12/11 ~19:05) + làm v15 (CHƯA nộp, CHƯA commit)
+
+- Lần chạy v14 tối 12/11 bị ngắt giữa chừng (public dừng ở dev_008, train ở biz_107). Chạy lại bằng `tools\run_v14_resume.bat` (public tiếp checkpoint, train chia 3 phần song song, khởi chạy qua Win32_Process.Create để không chết khi MCP rớt). Xong 13:27:33.
+- **v14 train (gated): 2470 đúng / 494 abstain / 36 sai, PA +0.8113** (v12: 2432/499/69, +0.7877). `logs\s8_cmp_v12_v14.txt`: 35 câu sai→đúng (gộp tên mặt hàng hoa/thường/dấu), 5 abstain→đúng, **0 câu mới sai, 0 câu đúng bị hỏng**.
+- **public_v14.jsonl: 676 trả lời** (v13c 657). +19 câu mới (k14 15, đổi giá 4). 12 câu cũ đổi đáp án đều là product-revenue / product-quantity / top-products do gộp tên (`logs\s113_changed_v14.txt`, vd Latte (M) 7→118 ly) — đúng nhóm mà train sửa 33 câu sai→đúng.
+- **v15** (`pipeline\v15.py`, hook cuối `predict_one` sau v14, tắt `DATAMATE_V15=0`; bản cũ `pipeline\common.py.bak_v15`; gate `config\gate_v15.json` = gate_v14 + 3 kind, `tools\make_gate_v15.py`, bản cũ `config\gate.json.bak_v15`):
+  - k15-minrev: "bao nhiêu/mấy đơn(g) tiền hàng (đạt) từ N trở lên" → COUNT đơn valid revenue>=N. Train 9/0 (trùng câu đã đúng), public trùng 6/6 câu đã có + 3 câu mới.
+  - k15-cgrp-avg: "khách nhóm X trung bình mỗi đơn bao nhiêu tiền" → AVG(revenue) làm tròn. Train 1/0 (câu v12 abstain). Public +2.
+  - k15-grp-orders: "số đơn có mua hàng nhóm X" → COUNT DISTINCT đơn valid có ≥1 dòng hàng thuộc nhóm; khớp tên hàng bỏ dấu vì dòng hàng dev_001 không có sku. KHÔNG có câu train. Public +3 (dev_001: bia 265, bánh kẹo 229, đồ ăn vặt 263).
+  - Đo: `tools\s109_eval_v15.py` -> `logs\s109_eval_v15.txt`. Train: 10 đúng / 0 sai.
+- **public_v15.jsonl = v14 + 8 câu v15 = 684 trả lời** (`tools\s112_make_v15.py`). Kiểm Docker: `tools\run_v15_verify.bat` chạy lại predict.py với code + gate.json hiện tại -> `submissions\public_v15_run.jsonl`, so sánh ở `logs\s13_cmp_v15_vs_run.txt` (phải 0 câu khác).
+
+
+## 21. v16 + v17 (13/11/2026 chieu, sau public v15 +0.54000) - CHUA nop, CHUA commit
+
+Soi 316 cau public v15 bo trong (`tools\s114_abstain_v15.py` -> `logs\s114_public_abstain_v15.txt`) va 428 cau train bo trong co gold
+(`tools\s117_train_abstain14.py`). Phat hien 2 loi khop CHUOI CON chan nham cau dung:
+- `pipeline\strict_guard.py` product-inventory: "ton" khop ca "tong", "Boston", "Pharmaton" -> ~30 cau train "ban duoc tong cong bao nhieu kg/ly/dia" bi bo. Sua: khop nguyen tu (tat `DATAMATE_PINV=0`). Do: `tools\s118_eval_pinv.py` train +28 dung / 0 sai moi, public +4.
+- `pipeline\common.py` DENY_ALL: "so lon" chua "so lo" -> deny. Sua: khop nguyen tu (tat `DATAMATE_DENYWB=0`). `tools\s119_eval_denywb.py` train +3 / 0 sai, public 0.
+- `pipeline\v16.py` (tat `DATAMATE_V16=0`): viet lai cau le ve cau mau train roi chay lai, chi nhan khi ra dung kind: R1 khach mua nhieu don nhat ("ai mua nhieu don nhat", "khach mo", "nhieudon", "nhieuf lan"), R2 tong so goi/chai/lon/ly moi mat hang, R3 ly size M/L moi mon. `tools\s120_eval_v16.py` train +2 / 0 sai, public +6.
+- `datamate\datamate_rule_planner.py` them don vi "goi" (tat `DATAMATE_GOI=0`): `tools\s121_eval_goi.py` train +2 / 0 sai, public +1.
+- Ban cu: `*.bak_v15` (strict_guard, common, datamate_rule_planner). Chay day du: `tools\run_v16.bat` (14:22 -> 14:30).
+
+| ban | file | public tra loi | train dung/sai/bo trong | train PA gated |
+|-----|------|----------------|-------------------------|----------------|
+| v15 | public_v15.jsonl | 684 (public **+0.54000**) | - | ~+0.8117 |
+| v16 | public_v16.jsonl | 695 (+11, 0 cau cu doi, 0 cau bo) | 2506 / 36 / 458 (36 bo trong->dung, 0 sai moi; logs\s8_cmp_v14_v16.txt) | **+0.8233** |
+| v17 | public_v17.jsonl | **701** (+6 products-min-orders, 0 cau cu doi; 1000 dong/1000 id; run_v17.bat xong 14:36:24) | products-min-orders 4/0 (truoc 3/1) | ~+0.8247 (uoc) |
+
+KHUYEN NOP: submissions\public_v17.jsonl.
+
+v17 = v16 + `datamate\extended_templates.py` bo dong "Phi phuc vu" khi dem products-min-orders (rulebook muc 3; tat `DATAMATE_NOFEE=0`,
+ban cu `extended_templates.py.bak_v16`) + mo gate products-min-orders (`config\gate.json` = `gate_v17.json`, ban cu `gate.json.bak_v17`).
+`tools\s124_eval_pmo.py`: cau train sai duy nhat (biz_130, 16 vs 15) thanh dung; public +6 cau.
+
+Chua lam duoc / ghi lai de lam tiep:
+- top-products train 51 dung / 15 sai: gold bo qua cat/da (m3) du so luong lon hon (vd biz_117 thang 9/2025) - chua hieu luat, chua sua.
+- ~30 cau train hoi TON KHO cuoi ngay (deny-stock) co gold; public co it (het hang/chay hang, lo het han dev_006). Can dung bang TonKho.xlsx.
+- 76 cau sua xe/dien thoai (gate chan, khong co train) van chua nop thu.
+
+## 22. v18 -> v20 (13/11/2026 14:42-15:10, anh "cay tiep di em co 1d")
+
+Soi lai 299 cau public v17 bo trong, chon cum co LUAT RO trong rulebook + co cau train de do:
+- `pipeline\v18.py` (tat `DATAMATE_V18=0`): MAT HANG E trong ky (rulebook: da tung ban truoc ky, don valid; trong ky khong don valid nao mua;
+  bo dong khong phai hang: Phi phuc vu/Phi ship/Voucher/Dung n diem, SL trong, TT am). Ky: "tu dd/mm/yyyy den (het) dd/mm/yyyy" hoac "N ngay gan nhat".
+  `tools\s128_dead_proto.py`, `tools\s129_eval_v18.py`: train **34/34 dung** (truoc deu bo trong), public +4.
+- `pipeline\v19.py` (tat `DATAMATE_V19=0`): LO / HAN DUNG tren pos.sqlite (lo_hang, chi_tiet_don_lo, tra_hang, phieu_nhap): lo gan het han nhat,
+  tien von lo con ton co han trong ky, liet ke hang theo han, so mat hang, so lo; + HET HANG cuoi ngay (the_kho.TonCuoi = 0).
+  Tu kiem: tong ton lo theo mat hang == the_kho (lech -> bo). `tools\s132_lot_proto.py`, `tools\s133_eval_v19.py`: train biz_123 **6/6**, public +11 (dev_006).
+  k19-oos (het hang) KHONG co train sqlite -> mo theo rulebook (3 cau, rui ro).
+- `pipeline\v16.py` R5 (tat `DATAMATE_R5=0`): thang viet tat "3/26", "T12/2025", "11/25" + "ngay mo" -> cau mau best-revenue-day / group-revenue.
+  `tools\s134_eval_r5.py`: train 45 dung giu nguyen, 0 sai moi; public +6.
+- `pipeline\v16.py` R6: "co may mon co mat trong it nhat N don", "mat hangf duoc mua o tu N don" -> products-min-orders. `tools\s137_eval_r6.py`: train 2/2 giu, public +2 (moi so v17).
+- `pipeline\v20.py` (tat `DATAMATE_V20=0`): mat hang dung dau trong NHOM (nhieu tien / nhieu kg-ly-may nhat). KHONG co train -> kind k20-grp-top, public +3 (dev_001), rui ro.
+- Ban cu: `pipeline\common.py.bak_v18` (truoc v18), `config\gate.json.bak_v18` (= gate v17). gate.json = `config\gate_v20.json`.
+- Chay day du: `tools\run_v18.bat` (14:55-15:00) -> public_v18.jsonl 722; `tools\run_v20.bat` (15:01-15:06) -> **public_v20.jsonl 727**,
+  1000 dong/1000 id, 56.572 B. `logs\s13_cmp_v17_v20.txt`: 0 cau cu doi, 0 cau bo, +26 cau moi.
+
+| ban | file | public tra loi | ghi chu |
+|-----|------|----------------|---------|
+| v17 | public_v17.jsonl | 701 | |
+| v18 | public_v18.jsonl | 722 (+21) | v18 e +4, v19 lo +8, het hang +3, R5 +6 |
+| v20 | public_v20.jsonl | **727** (+26 so v17) | + v20 3, R6 2 |
+
+KHUYEN NOP: submissions\public_v20.jsonl. So v15 (+0.54000 that): v20 them 17 (v16+v17) + 26 = 43 cau, 0 cau cu doi -> neu deu dung toi da +0.583; moi cau sai thap hon muc do 0.002.
+Chua lam: khach nhom than thiet "3/26" (R5 viet lai nhung luat van bo); nhom hang ban bao nhieu ly; top-products train 51/15; 76 cau sua xe/dien thoai.
+
+## 23. v22 (15/11/2026 ~15:00-15:40, sau public v21 = +0.58300) - AI + luat chay TU DONG, CHUA nop, CHUA commit
+
+Van de v21: 8 cau AI la LOC TAY (19 -> 8). Bai nop phai chay lai trong Docker (Rule 8: |PA nop - PA chay lai| <= 0.03)
+ma Docker khong co nguoi loc, va Dockerfile.llm lai dat prompt p2 (train 12 dung/7 sai) chu khong phai p1 (21/3).
+=> Docker that se cho ra bai KHAC v21. v22 sua ca 2 viec:
+
+1. `pipeline\llm_rewrite.py` `cross_guard()` (tat `DATAMATE_LLM_XGUARD=0`): kiem CAU GOC voi kind cua cau viet lai.
+   Model chi duoc sua chu; dieu kien cua cau goc ma kind moi khong tinh -> bo: deny-domain (ca sang/chieu, giao, nhap...),
+   strict_guard cau goc (revenue-of-item...), kind toan cua hang ma cau goc co khach/nhom/ca, "bao nhieu lon/chiec",
+   ten rieng viet hoa giua cau, ten mon trong DB; orders-count ma cau goc khong co chu "don" ("dot hang" xe cho).
+   Ket qua (`tools\s144_eval_xguard.py`, logs\s144_p1.txt): public giu DUNG 8 cau v21 da loc tay, bo dung 11 cau loi;
+   train giu 21 dung / 0 sai (truoc 21/3: 3 sai "xe cho dot hang" bi bo).
+2. `CachedRewriter` + `DATAMATE_LLM_CACHE=kaggle\rewrite_out.jsonl`: predict.py chay buoc AI tren Windows bang cau viet
+   lai da chay san tren Kaggle (cung model Qwen3-4B Q4_K_M, llama.cpp, greedy seed 0) -> khong chay model tren laptop.
+   Mac dinh prompt doi p2 -> **p1** o `llm_rewrite.py` VA `docker\Dockerfile.llm`.
+3. `pipeline\v22.py` (tat `DATAMATE_V22=0`): cau KHONG tra loi duoc tu du lieu -> type unanswerable (gold train co 70 cau
+   unanswerable). Dau hieu: gioi tinh khach (khach nu/nam) 4/4, dia chi (khach o duong X) 6/6, thang khong co don nao 3/3,
+   so voi thang lien truoc ma thang truoc khong co du lieu 1/1 => train 14/14, 0 cau tra loi duoc bi bat nham
+   (`tools\s143_unans_probe.py --wide`). Chay TRUOC luat. gate.json them kind `u22-unanswerable`.
+
+Chay: `tools\run_v22.bat` (15:16-15:24) -> **submissions\public_v22.jsonl**: 1000 dong/1000 id, 57.173 B,
+742 tra loi / 258 bo trong. So v21 (`logs\s13_cmp_v21_v22.txt`, `tools\s145_check_v22.py`): 0 cau doi, 0 cau bo,
++7 cau unanswerable (4 gioi tinh, 3 dia chi); 8 cau AI ra Y HET v21 nhung lan nay khong loc tay.
+Ban cu: `pipeline\common.py.bak_v21`, `pipeline\predict.py.bak_v21`, `config\gate.json.bak_v21`.
+
+Bai hoc: cau "Thang X ban <mon> duoc bao nhieu tien" ma mon KHONG co trong du lieu (Dau phu ran gion, Canh chua ca trau,
+Coc sac...) - train khong co mau nao -> khong biet gold la 0 hay unanswerable -> de bo trong.

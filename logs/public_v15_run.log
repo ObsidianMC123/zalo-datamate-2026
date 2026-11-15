@@ -1,0 +1,17 @@
+gate: allowed kinds = ['average-order', 'base-unit-quantity', 'best-revenue-day', 'cancel-count', 'cancel-rate', 'channel-share', 'customer-group-revenue', 'customer-group-share', 'customer-repeat-rate', 'days-min-revenue', 'debt-repayment', 'g-gp-top', 'g-gp-total', 'group-revenue', 'group-share', 'growth-pct', 'item-unit-price', 'k14-best', 'k14-chain', 'k14-increase', 'k14-list', 'k15-cgrp-avg', 'k15-grp-orders', 'k15-minrev', 'm6-best-month', 'm6-growth', 'm6-increasing', 'm6-list', 'most-frequent-customer', 'multiple-payment-revenues', 'multiple-sales-channels', 'orders-count', 'orders-min-revenue', 'payment-revenue', 'payment-share', 'price-change-qty-pct', 'product-quantity', 'product-revenue', 'revenue', 'sales-channel-revenue', 'size-volume', 'top-customer', 'top-customers', 'top-products', 'v-debt-aging', 'v-debt-count', 'v-debt-flow2', 'v-debt-older', 'v-debt-repay', 'v-debt-top', 'v-debt-total', 'v-import-avgprice', 'v-import-top-ncc', 'v-import-total', 'w-avg-order', 'w-drug-active', 'w-drug-otc', 'w-drug-rx', 'w-drug-rx-pct', 'w-emp-revenue', 'w-emp-top', 'w-mtd-growth', 'w-shift-ord', 'w-shift-pct-ord', 'w-shift-pct-rev', 'w-shift-rev', 'w-unanswerable', 'x-cust-min-orders', 'x-revenue', 'x-top-spender', 'x-top-spenders', 'x-unit-qty', 'y-days-min-rev', 'y-group-revenue', 'y-group-share', 'y-orders-min-rev', 'y-tet-orders', 'y-tet-revenue', 'y-tet-top-product', 'y-tet-vs-before-diff', 'y-tet-vs-before-pct', 'y-tet-yoy-pct']
+dev_002: 41 questions done (9s)
+dev_004: 96 questions done (29s)
+dev_013: 57 questions done (34s)
+dev_007: 60 questions done (36s)
+dev_003: 129 questions done (172s)
+dev_008: 99 questions done (260s)
+dev_005: 87 questions done (271s)
+dev_001: 87 questions done (284s)
+dev_012: 50 questions done (286s)
+dev_009: 21 questions done (286s)
+dev_006: 111 questions done (299s)
+dev_014: 63 questions done (303s)
+dev_010: 59 questions done (305s)
+dev_011: 40 questions done (307s)
+WROTE submissions\public_v15_run.jsonl rows 1000 types {'abstain': 316, 'number': 396, 'percent': 163, 'date': 34, 'string': 22, 'list': 46, 'boolean': 11, 'unanswerable': 8, 'table': 4}
+answered 684 / 1000 | gated/extra: {'gated:r-worker-comm': 1, 'gated:p-inst-rem': 2, 'gated:r-avg-paid': 3, 'gated:r-worker-money': 3, 'gated:products-min-orders': 6, 'gated:r-distinct-model': 3, 'gated:p-trade-sum': 6, 'gated:p-inst-cust-due-n': 2, 'gated:p-inst-overdue-cust': 3, 'gated:r-comm-table': 3, 'gated:p-warr-pct': 1, 'gated:r-tickets': 2, 'gated:r-top-model': 1, 'gated:p-used-count': 2, 'gated:r-worker-tickets': 3, 'gated:r-top-worker-tickets': 2, 'gated:p-trade-pct': 2, 'gated:r-top-worker-comm': 1, 'gated:p-phone-count': 2, 'gated:p-inst-cust-rem': 3, 'gated:p-pay-total': 6, 'gated:r-job-dien': 1, 'gated:r-weekday-avg': 2, 'gated:p-warr-count': 2, 'gated:repeat-customer-count': 4, 'gated:r-warranty-pct': 1, 'gated:p-inst-overdue-amt': 3, 'gated:p-warr-sold-month': 2, 'gated:r-job-lap': 1, 'gated:r-repeat-cars': 2, 'gated:p-warr-top-model': 1, 'gated:p-pay-avg': 3, 'gated:r-top-worker-days': 1, 'gated:r-top-worker-money': 2, 'gated:r-job-va': 1, 'gated:r-warranty-tickets': 2, 'gated:p-phone-avgprice': 1}

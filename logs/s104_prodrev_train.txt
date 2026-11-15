@@ -1,0 +1,15 @@
+product-revenue {'correct': 83, 'wrong': 14, 'abstain': 8}
+  biz_104 p=4848000 g=number:5073000 ratio=0.9556 | Doanh thu của Cold brew (M) trong tháng 9 năm 2025 là bao nhiêu?
+  biz_104 p=1534000 g=number:1822000 ratio=0.8419 | Doanh thu của Sinh tố xoài (L) trong tháng 3 năm 2026 là bao nhiêu?
+  biz_104 p=1872000 g=number:1968000 ratio=0.9512 | Cho mình hỏi doanh thu của Sinh tố xoài (L) trong tháng 12 năm 2025 là bao nhiêu?
+  biz_104 p=2352000 g=number:2640000 ratio=0.8909 | doanh thu cua Sinh to xoai (L) trong thang 11 nam 2025 la bao nhieu
+  biz_108 p=19976000 g=number:26531000 ratio=0.7529 | dthu cua dau an simply 2L trong thang 2 nam 2026 la bao nhieu do
+  biz_109 p=2521900 g=number:2896400 ratio=0.8707 | thang 5/2026 ban mi hao hao tom chua cay dc bn tien
+  biz_112 p=9424000 g=number:10553000 ratio=0.893 | Cho mình hỏi tháng 5/2026 mặt hàng Trà vải (M) thu về bao nhiêu tiền?
+  biz_116 p=21411000 g=number:24920000 ratio=0.8592 | xem giup doanh thu cua Thep Pomina D10 cay 11.7m trong thang 12 nam 2025 la bao nhieu
+  biz_116 p=11780000 g=number:12710000 ratio=0.9268 | tháng 2/2026 bán thép hộp 40x80 dày 1.4mm cây 6m dc bao nhiêu tiền
+  biz_116 p=1818000 g=number:2298000 ratio=0.7911 | Tiền bán Kẽm buộc 1mm tháng 6/2026 là bao nhiêu vậy?
+  biz_116 p=22420000 g=number:25665000 ratio=0.8736 | Cho hỏi tháng 9/2025 mặt hàng Thép Pomina D16 cây 11.7m thu về bao nhiêu tiền?
+  biz_119 p=1783800 g=number:1979600 ratio=0.9011 | thang 1/2025 mat hang telfast hd 180mg hop 3 vi x 10 vien thu ve bn tien
+  biz_119 p=989500 g=number:1192000 ratio=0.8301 | Cho mình hỏi tiền bán Berocca Performance viên sủi tuýp 10 viên tháng 2/2025 là bao nhiêu?
+  biz_122 p=2814000 g=number:3030000 ratio=0.9287 | Tháng 3/2026 mặt hàng Gaviscon hộp 24 gói x 10ml thu về bao nhiêu tiền?

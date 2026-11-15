@@ -1,0 +1,34 @@
+# 15/11/2026 — ban NOP CO MODEL: luat + SQLite + Qwen3-4B (Q4_K_M GGUF, 4,02B tham so <= 15B, Qwen phat hanh 04/2025)
+# chay bang llama.cpp b12398 (ban build san). Model CHI viet lai cau hoi dang bi luat bo trong; luat van tinh so.
+# Build (can Internet LUC BUILD; luc cham tat mang van chay vi model + binary nam san trong image):
+#   cd D:\workspacezalo   (hoac thu muc repo)
+#   docker build -f docker/Dockerfile.llm -t datamate:llm .
+# Chay (giong BTC):  docker run --rm --gpus all --network none -v <de>:/data:ro -v <ket_qua>:/result datamate:llm
+# Khong co GPU -> tu chuyen sang ban CPU cua llama.cpp; model loi -> tu bo qua, ra bai luat thuan (khong sap).
+FROM python:3.11-slim
+WORKDIR /app
+RUN pip install --no-cache-dir openpyxl==3.1.5 \
+ && apt-get update && apt-get install -y --no-install-recommends wget ca-certificates libgomp1 libcurl4 \
+ && rm -rf /var/lib/apt/lists/*
+ARG LLAMA_TAG=b12398
+RUN set -eux; mkdir -p /app/llama/cuda /app/llama/cpu /app/models; cd /tmp; \
+    base=https://github.com/ggml-org/llama.cpp/releases/download/${LLAMA_TAG}; \
+    wget -q -O cuda.tgz   $base/llama-${LLAMA_TAG}-bin-ubuntu-cuda-12.8-x64.tar.gz; \
+    wget -q -O cudart.tgz $base/cudart-llama-${LLAMA_TAG}-bin-ubuntu-cuda-12.8-x64.tar.gz; \
+    wget -q -O cpu.tgz    $base/llama-${LLAMA_TAG}-bin-ubuntu-x64.tar.gz; \
+    tar -xzf cuda.tgz -C /app/llama/cuda; tar -xzf cudart.tgz -C /app/llama/cuda; tar -xzf cpu.tgz -C /app/llama/cpu; \
+    rm -f *.tgz; \
+    ln -s "$(dirname "$(find /app/llama/cuda -name llama-server -type f | head -1)")" /app/llama/cuda/bin; \
+    ln -s "$(dirname "$(find /app/llama/cpu -name llama-server -type f | head -1)")" /app/llama/cpu/bin
+# Model: file chinh hang Qwen/Qwen3-4B-GGUF, sha256 7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5
+# (trung file D:\workspacezalo\models\Qwen3-4B-Q4_K_M.gguf). Tai luc build va kiem sha256.
+RUN wget -q -O /app/models/Qwen3-4B-Q4_K_M.gguf https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf \
+ && echo "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5  /app/models/Qwen3-4B-Q4_K_M.gguf" | sha256sum -c -
+COPY datamate/ datamate/
+COPY pipeline/ pipeline/
+COPY config/ config/
+COPY docker/predict.sh /app/predict.sh
+RUN sed -i "s/\r$//" /app/predict.sh && mkdir -p logs && chmod +x /app/predict.sh
+ENV DATAMATE_LLM=1 DATAMATE_LLM_BIN=/app/llama/cuda/bin/llama-server DATAMATE_LLM_BIN_CPU=/app/llama/cpu/bin/llama-server \
+    DATAMATE_LLM_MODEL=/app/models/Qwen3-4B-Q4_K_M.gguf DATAMATE_LLM_PROMPT=p1 DATAMATE_LLM_LOG=/tmp/llama_server.log
+CMD ["bash", "/app/predict.sh"]

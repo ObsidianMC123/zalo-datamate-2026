@@ -1,0 +1,11 @@
+3 NO-name | Tháng 4/2025 quán bán được bao nhiêu ly size M? | gold number 3030 | rule size-volume correct 3030 | []
+3 NO-name | Tháng 12/2025 quán bán được bao nhiêu ly size L? | gold number 1492 | rule size-volume correct 1492 | []
+3 NO-name | Quán bán được bao nhiêu ly size M trong tháng 7/2025, cộng mọi món? | gold number 3170 | rule size-volume correct 3170 | []
+3 NO-name | Quán bán được bao nhiêu ly size L trong tháng này, cộng mọi món nhỉ? | gold number 926 | rule size-volume correct 926 | []
+3 NO-name | Xem giúp quán bán được bao nhiêu ly size M trong tháng 9/2025, cộng mọi món? | gold number 2900 | rule size-volume correct 2900 | []
+3 NO-name | Quán bán được bao nhiêu ly size L trong tháng này, cộng mọi món? | gold number 1088 | rule size-volume correct 1088 | []
+3 NO-name | Cho mình hỏi tháng 2/2025 quán bán được bao nhiêu ly size L? | gold number 1402 | rule size-volume correct 1402 | []
+3 NO-name | Quán bán được bao nhiêu ly size M trong tháng 6/2025, cộng mọi món? | gold number 3662 | rule size-volume correct 3662 | []
+3 NO-name | Tháng này quán bán được bao nhiêu ly size L? | gold number 1225 | rule size-volume correct 1225 | []
+3 NO-name | Xem giúp quán bán được bao nhiêu ly size M trong tháng 6/2025, cộng mọi món? | gold number 4686 | rule size-volume correct 4686 | []
+10 (3, 'NO-name', 'number', '')

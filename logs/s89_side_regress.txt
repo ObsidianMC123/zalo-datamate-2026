@@ -1,0 +1,7 @@
+OK   biz_105 off ('3e9d24b915d7', 86142, 0, 0) on ('3e9d24b915d7', 86142, 0, 0)
+OK   biz_124 off ('9f45870445f4', 0, 0, 80) on ('9f45870445f4', 0, 0, 80)
+OK   biz_126 off ('500f62d06275', 0, 0, 0) on ('500f62d06275', 0, 0, 0)
+OK   dev_003 off ('b41267ebce35', 62839, 62839, 2) on ('b41267ebce35', 62839, 62839, 2)
+OK   dev_004 off ('4ce7de5f6ffd', 14681, 0, 0) on ('4ce7de5f6ffd', 14681, 0, 0)
+TONG khac 0
+[DONE-MARKER]

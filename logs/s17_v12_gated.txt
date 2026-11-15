@@ -1,0 +1,2 @@
+logs\v12_train.jsonl {'correct': 2397, 'abstain': 534, 'wrong': 69} PA(gated) +0.7760
+bi gate chan: {('most-frequent-customer', 'correct'): 10, ('customer-repeat-rate', 'correct'): 14, ('products-min-orders', 'wrong'): 3, ('payment-share', 'correct'): 5, ('sales-channel-revenue', 'correct'): 4, ('base-unit-quantity', 'correct'): 2, ('products-min-orders', 'correct'): 1, ('repeat-customer-count', 'wrong'): 1}

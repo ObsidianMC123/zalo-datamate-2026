@@ -1,0 +1,31 @@
+=== train: 17 cau bi anh huong ===
+  correct->correct products-min-orders q_076d6ba59076 biz_112 pred=23 gold=23 info=SELECT COUNT(*) FROM (SELECT l.product FROM order_lines l JO | Trong tháng 7 năm 2026, số sản phẩm xuất hiện ở từ 140 đơn hàng khác nhau trở lên là bao nhiêu?
+  abstain->abstain unhandled q_5fac35e0184d biz_112 pred=None gold=5 info= | e thang 1/2026 co may mat hang duoc mua o 246 don khac nhau tro len
+  wrong->wrong orders-count q_97102a98a977 biz_112 pred=4660 gold=13 info=SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' | e dem so mat hang co mat o ≥ 187 don hang khac nhau trong thang 7/2026
+  abstain->abstain unhandled q_cfc505734c65 biz_112 pred=None gold=23 info= | thang 10/2025 co may mat hang dc mua o 124 don khac nhau tro len ta
+  abstain->abstain unhandled q_2d6cd51e8c40 biz_130 pred=None gold=12 info= | tháng 7/2025 có bao nhiêu mặt hàng xuaats hiện trong its nhất 202 đơn
+  wrong->correct products-min-orders q_5d2832a3d41e biz_130 pred=15 gold=15 info=SELECT COUNT(*) FROM (SELECT l.product FROM order_lines l JO | Trong tháng 8 năm 2025, số sản phẩm xuất hiện ở từ 187 đơn khác nhau trở lên là bao nhiêu
+  abstain->abstain unhandled q_ba298d899d0e biz_130 pred=None gold=5 info= | Tháng 4/2025 có mấy mặt hàng được mua ở 231 đơn khác nhau trở lên?
+  abstain->abstain unhandled q_32f8d2aac7f9 biz_109 pred=None gold=14 info= | thang 3/2026 co may mat hang dc mua o 84 don khac nhau tro len do
+  abstain->abstain unhandled q_3a58e6f26cc8 biz_109 pred=None gold=5 info= | dem so mat hang co mat o ≥ 112 don khac nhau trong thang 10/2025
+  correct->correct products-min-orders q_4192ef63e140 biz_106 pred=23 gold=23 info=SELECT COUNT(*) FROM (SELECT l.product FROM order_lines l JO | check gium thang 3/2026 co bao nhieu mat hang xuat hien trong it nhat 123 don
+  wrong->wrong orders-count q_a965ab7a53ee biz_106 pred=3050 gold=24 info=SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' | Đếm số mặt hàng có mặt ở ≥ 92 đơn hàng khác nhau trong tháng 2/2025.
+  correct->correct products-min-orders q_f91bb056b0b6 biz_106 pred=13 gold=13 info=SELECT COUNT(*) FROM (SELECT l.product FROM order_lines l JO | thang 2/2026 co bao nhieu mat hang xuat hien trong it nhat 107 don hang
+  abstain->abstain unhandled q_446a146d3418 biz_118 pred=None gold=5 info= | thang 2/2025 co may mat hang dc mua o 61 don khac nhau tro len nhi
+  abstain->abstain unhandled q_5a2a8754491f biz_118 pred=None gold=6 info= | tháng 5/2025 có mấy mặt hàng đc mua ở 78 đơn khác nhau trở lên z
+  abstain->abstain unhandled q_8a84b3d3341a biz_118 pred=None gold=6 info= | Trong tháng 8 năm 2025, số sp xuất hiện ở từ 64 đơn khác nhau trở lên là bao nhiêu
+  wrong->wrong orders-count q_bbd22de66e7e biz_118 pred=1111 gold=27 info=SELECT (SELECT COUNT(*) FROM orders o WHERE o.status='valid' | Đếm số mặt hàng có mặt ở ≥ 42 đơn hàng khác nhau trong tháng 7/2025.
+  abstain->abstain unhandled q_c9df658464b7 biz_118 pred=None gold=28 info= | Tháng 2/2025 có mấy mặt hàng được mua ở 35 đơn khác nhau trở lên?
+{('correct', 'correct'): 3, ('abstain', 'abstain'): 10, ('wrong', 'wrong'): 3, ('wrong', 'correct'): 1}
+=== public_test: 9 cau bi anh huong ===
+  NEW products-min-orders q_06de4545fe25 008 old=ABSTAIN new=14 | T1/2026 có bao nhiêu mặt hàng có mặt trong ít nhất 187 đơn vậy?
+  NEW products-min-orders q_bfecad2e9a15 008 old=ABSTAIN new=13 | Tháng 5/2025 có mấy mặt hàng được gọi chong ít nhất 172 đơn?
+  same unhandled q_e18836a94216 008 old=ABSTAIN new=ABSTAIN | 4-2025 có mấy mặt hangf được mua ở từ 157 đơn khác nhau trở lên?
+  NEW products-min-orders q_1341cdede99a 003 old=ABSTAIN new=12 | T5/2025 co may mat hang nam trong it nhat 122 don khac nhau?
+  same unhandled q_94cca7f32768 003 old=ABSTAIN new=ABSTAIN | Th5/2026 có bnhiu món góp mặt trong ít nhất 152 đơn?
+  same unhandled q_b88ec465ade3 003 old=ABSTAIN new=ABSTAIN | Th7/2025 có mấy món có mặt trong ít nhất 128 đơn vậy?
+  NEW products-min-orders q_278b0742d740 001 old=ABSTAIN new=27 | Th4/2026 có bao nhiêu mặt hàng có mặt trong từ 84 đơn khác nhau trở lên?
+  NEW products-min-orders q_279180641d59 001 old=ABSTAIN new=29 | Tháng 7/2025 có bao nhiêu mặt hàng xuất hiện trong ít nhất 74 đơn hàng?
+  NEW products-min-orders q_fa3b2b76f9b3 001 old=ABSTAIN new=27 | 01/2026 co bao nhieu mat hang co mat trong tu 79 don khac nhau tro len?
+{'NEW': 6, 'same': 3}
+[DONE-MARKER]

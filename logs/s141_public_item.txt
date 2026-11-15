@@ -1,0 +1,32 @@
+dev_001 ('NOT-IN-DB', 'abstain') unhandled | Tat ca mat hang tinh theo goi, tuan truoc ban ra duoc may goi? | frag: ra | [] | None
+dev_001 ('IN-DB', 'answered') product-revenue | Tháng 8/2025 bán Bia Sài Gòn Special 330ml được bao nhiêu tiền? | frag: bia sai gon special 330ml | ['Bia Sài Gòn Special 330ml'] | 2516000
+dev_001 ('IN-DB', 'abstain') product-revenue | Tiền bán Sữa đặc Ông Thọ 380g tháng 5/2025 là bao nhiêu? | frag: sua dac ong tho 380g | ['Sữa đặc Ông Thọ 380g'] | None
+dev_003 ('IN-DB', 'answered') product-revenue | Tháng 5/2026 bán Cà phê muối (M) được bao nhiêu tiền? | frag: ca phe muoi m | ['Cà phê muối (M)'] | 6288000
+dev_003 ('NOT-IN-DB', 'answered') w-mtd-growth | Từ đầu tháng này tới hết hôm nay, tiền bán so cùng kỳ tháng trước lên hay xuống mấy % z? | frag: so cung ky | [] | -0.9
+dev_003 ('IN-DB', 'abstain') product-quantity | nhờ xíu nha, trog th3/2026 shop mik banh croissant nhập zìa tru so ban ra thi dc bnhiu cai luôn đi e | frag: ra thi | ['Bánh croissant'] | None
+dev_003 ('NOT-IN-DB', 'answered') x-unit-qty | Tính luôn hôm nay thì 7 ngày gần nhất quán bán ra được bao nhiêu ly z? | frag: ra | [] | 1285
+dev_003 ('IN-DB', 'answered') product-revenue | Tháng 7/2026 bán Topping Trân châu đen được bao nhiêu tiền? | frag: topping tran chau den | ['Topping Trân châu đen'] | 1295000
+dev_005 ('IN-DB', 'answered') product-revenue | Tiền bán Savi Losartan 50mg hộp 3 vỉ x 10 viên tháng 2/2025 là bao nhiêu? | frag: savi losartan 50mg hop 3 vi x 10 vien | ['Savi Losartan 50mg hộp 3 vỉ x 10 viên'] | 741400
+dev_005 ('NOT-IN-DB', 'answered') revenue | Tien ban hang 7 ngay gan nhat duoc bao nhieu? | frag: hang 7 ngay gan nhat | [] | 76743200
+dev_005 ('NOT-IN-DB', 'answered') w-drug-otc | Tháng 1/2026 tiền bán hàng không cần đơn bác sĩ được mấy đồng? | frag: hang khong can don bac si | [] | 291328400
+dev_005 ('IN-DB', 'answered') product-revenue | Tháng 3/2025 bán Prednisolon 5mg Boston chai 500 viên được bao nhiêu tiền? | frag: prednisolon 5mg boston chai 500 vien | ['Prednisolon 5mg Boston chai 500 viên'] | 55000
+dev_005 ('NOT-IN-DB', 'answered') orders-count | Tu 1/1 nam nay toi het hom nay ban ra duoc may don roi? | frag: ra | [] | 22448
+dev_006 ('IN-DB', 'abstain') product-quantity | Vitamin C 500mg Quapharco hop 10 vi x 10 vien thang 9 nam 2025: lay so vien nhap vo tru so vien ban ra thi duoc bao nhieu? | frag: ra thi | ['Vitamin C 500mg Quapharco hộp 10 vỉ x 10 viên'] | None
+dev_006 ('NOT-IN-DB', 'abstain') unhandled | Th6/2026 các đơn nhân viên Võ Trung Hoa bán cộng lại được bnhiu tiền hàng? | frag: cong lai | [] | None
+dev_008 ('NOT-IN-DB', 'abstain') comparison-other-metric | Tiền bán 6/2026 so tháng liền trước thay đổi mấy phần trawm? | frag: 6 2026 so | [] | None
+dev_008 ('NOT-IN-DB', 'abstain') revenue | Tiền bán Đậu phụ rán giòn tháng 10/2025 là bao nhiêu? | frag: dau phu ran gion | [] | None
+dev_008 ('NOT-IN-DB', 'answered') w-emp-revenue | Tiền bán hàng của nhân viên mã NV002 trong tháng 8 năm 2025 là bao nhiêu vậy? | frag: hang cua nhan vien ma nv002 trong | [] | 217711900
+dev_008 ('NOT-IN-DB', 'abstain') revenue | Tháng 10/2025 bán Canh chua cá tràu được bao nhiêu tiền? | frag: canh chua ca trau | [] | None
+dev_010 ('NOT-IN-DB', 'answered') x-unit-qty | Hom qua ban duoc bao nhieu goi, tinh tat ca mat hang ban theo goi? | frag: tinh tat ca mat hang ban theo goi | [] | 20
+dev_010 ('NOT-IN-DB', 'abstain') revenue | Tháng 1/2026 bán Găng tay tất chân sơ sinh set 3 đôi được bao nhiêu tiền? | frag: gang tay tat chan so sinh set 3 doi | [] | None
+dev_010 ('NOT-IN-DB', 'abstain') revenue | Tháng 1/2026 bán Hoa quả nghiền HiPPiS Organic 100g được bao nhiêu tiền? | frag: hoa qua nghien hippis organic 100g | [] | None
+dev_011 ('NOT-IN-DB', 'abstain') revenue | Tháng 7/2026 bán Cốc sạc nhanh 20W Type-C được bao nhiêu tiền? | frag: coc sac nhanh 20w type c | [] | None
+dev_011 ('NOT-IN-DB', 'abstain') sales-channel-revenue | Mình đang tính nhập thêm máy cũ, tháng này bán ra được bao nhiêu điện thoại cũ gồi? | frag: ra | [] | None
+dev_011 ('NOT-IN-DB', 'abstain') sales-channel-revenue | Tháng 1/2026 tiệm bán Kệ điện thoại để bàn được bao nhiêu tiền? | frag: ke dien thoai de ban | [] | None
+dev_011 ('NOT-IN-DB', 'abstain') unhandled | Tháng này bán được bao nhiêu chiếc iPhone 16 Pro Max? | frag: iphone 16 pro max | [] | None
+dev_014 ('NOT-IN-DB', 'abstain') revenue | ad oi th3/2026 tien ban shop mik cao hay thap hon thang trc do bnhiu % | frag: shop mik cao hay thap hon | [] | None
+dev_014 ('NOT-IN-DB', 'abstain') unhandled | 1-2026 bán được bao nhiêu chiếc Xiaomi Redmi Note 14? | frag: xiaomi redmi note 14 | [] | None
+3 ('IN-DB', 'abstain')
+5 ('IN-DB', 'answered')
+13 ('NOT-IN-DB', 'abstain')
+7 ('NOT-IN-DB', 'answered')

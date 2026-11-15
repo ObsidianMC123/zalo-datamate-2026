@@ -1,0 +1,43 @@
+=== train: 34 cau bi anh huong ===
+  abstain->correct k18-dead-items q_05aca83bd353 biz_115 pred=4 gold=4 info=k18|2025-10-20..2025-10-26 before=60 in=56 dead=['bep gas do | Trong giai đoạn từ 20/10/2025 đến hết 26/10/2025, bao nhiêu mặt hàng bị ế nhỉ?
+  abstain->correct k18-dead-items q_2149ebc2cb68 biz_115 pred=1 gold=1 info=k18|2025-07-05..2025-07-11 before=60 in=59 dead=['tam thach  | Giai đoạn từ 05/07/2025 đến hết 11/07/2025, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào ạ?
+  abstain->correct k18-dead-items q_451992e04c6f biz_115 pred=3 gold=3 info=k18|2025-05-06..2025-05-12 before=60 in=57 dead=['bon nuoc i | Đếm giúp tôi số mặt hàng bán chậm đến mức trong giai đoạn từ 06/05/2025 đến hết 12/05/2025 không bán được lần nào.
+  abstain->correct k18-dead-items q_5f4cb9a524ff biz_115 pred=5 gold=5 info=k18|2026-02-20..2026-02-26 before=60 in=55 dead=['bep gas do | giai đoạn từ 20/02/2026 đến hết 26/02/2026 có total mấy mawtj hàng ế, bán hông dc cái nào
+  abstain->correct k18-dead-items q_a521ddd46599 biz_115 pred=2 gold=2 info=k18|2025-07-29..2025-08-04 before=60 in=58 dead=['bon nuoc i | đếm giúp tôi số mawtj hàng ế đến mức trong giai đoạn từ 29/07/2025 đến hết 04/08/2025 không bán dc lần nào
+  abstain->correct k18-dead-items q_c6ed04cfa977 biz_115 pred=3 gold=3 info=k18|2025-10-22..2025-10-28 before=60 in=57 dead=['bep gas do | Có bao nhiêu mặt hàng vẫn đang bán mà trong giai đoạn từ 22/10/2025 đến hết 28/10/2025 không bán ra đc cái nào?
+  abstain->correct k18-dead-items q_ddd87e1d24ed biz_115 pred=5 gold=5 info=k18|2025-10-07..2025-10-13 before=60 in=55 dead=['bep gas do | Giai đoạn từ 07/10/2025 đến hết 13/10/2025, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào?
+  abstain->correct k18-dead-items q_e0859f9dae10 biz_115 pred=1 gold=1 info=k18|2025-07-01..2025-07-07 before=60 in=59 dead=['ngoi dong  | Trong giai đoạn từ 01/07/2025 đến hết 07/07/2025 có bao nhiêu mặt hàng ko bán đc cái nào
+  abstain->correct k18-dead-items q_e5536fb31bab biz_115 pred=6 gold=6 info=k18|2026-02-19..2026-02-25 before=60 in=54 dead=['bon nuoc i | giai đoạn từ 19/02/2026 đến hết 25/02/2026 có total mấy mặt hàng ế, bán ko đc cái nào
+  abstain->correct k18-dead-items q_f241b877efe2 biz_115 pred=2 gold=2 info=k18|2026-03-16..2026-03-22 before=60 in=58 dead=['bep gas do | Giai đoạn từ 16/03/2026 đến hết 22/03/2026, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào?
+  abstain->correct k18-dead-items q_238225519d3a biz_103 pred=1 gold=1 info=k18|2026-06-25..2026-07-01 before=60 in=59 dead=['nhang quan | giai đoạn từ 25/06/2026 đến heets 01/07/2026 có tổng cộng mấy mặt hàng ees, bán ko dc món nào hả
+  abstain->correct k18-dead-items q_848330889af7 biz_103 pred=3 gold=3 info=k18|2025-09-05..2025-09-11 before=60 in=57 dead=['dau goi cl | check gium trong 7 ngay gan nhat co bao nhieu mat hang ko ban duoc cai nao ta
+  abstain->correct k18-dead-items q_c00dc4e2a578 biz_103 pred=3 gold=3 info=k18|2025-07-21..2025-07-27 before=60 in=57 dead=['nuoc giat  | giai đoạn từ 21/07/2025 đến heets 27/07/2025 có mấy món ế, k bán dc cái nào
+  abstain->correct k18-dead-items q_d1d9ec949c92 biz_103 pred=2 gold=2 info=k18|2025-12-14..2025-12-20 before=60 in=58 dead=['hat huong  | Cho mình hỏi trong giai đoạn từ 14/12/2025 đến hết 20/12/2025 có bao nhiêu mặt hàng không bán được cái nào?
+  abstain->correct k18-dead-items q_dfea130734ad biz_103 pred=2 gold=2 info=k18|2025-07-23..2025-07-29 before=60 in=58 dead=['nuoc giat  | Trong giai đoạn từ 23/07/2025 đến hết 29/07/2025, bao nhiêu mặt hàng bị ế?
+  abstain->correct k18-dead-items q_e079351d24aa biz_103 pred=1 gold=1 info=k18|2025-06-13..2025-06-19 before=60 in=59 dead=['sua tam li | dem giup toi so mon ban cham den muc trong 7 ngay gan nhat khong ban dc lan nao
+  abstain->correct k18-dead-items q_287292f3f5e1 biz_116 pred=1 gold=1 info=k18|2026-06-20..2026-06-26 before=55 in=54 dead=['bep gas do | trong giai đoạn từ 20/06/2026 đến hết 26/06/2026, bnhiu mặt hàng bị ế
+  abstain->correct k18-dead-items q_33d62334679f biz_116 pred=2 gold=2 info=k18|2025-10-05..2025-10-11 before=55 in=53 dead=['bep gas do | xem giúp trong giai đoạn từ 05/10/2025 đến hết 11/10/2025, bnhiu mặt hàng bị ế
+  abstain->correct k18-dead-items q_42aae0334857 biz_116 pred=2 gold=2 info=k18|2025-11-11..2025-11-17 before=55 in=53 dead=['bep gas do | đếm giúp tôi số mặt hàng ế đến mức trong giai đoạn từ 11/11/2025 đến hết 17/11/2025 không bans dc lần nào
+  abstain->correct k18-dead-items q_60bb26040492 biz_116 pred=1 gold=1 info=k18|2025-11-29..2025-12-05 before=55 in=54 dead=['may bom nu | Giai đoạn từ 29/11/2025 đến hết 05/12/2025 có tổng cộng mấy mặt hàng ế, bán ko được cái nào?
+  abstain->correct k18-dead-items q_8aa3aaf65ac7 biz_116 pred=0 gold=0 info=k18|2025-08-12..2025-09-10 before=55 in=55 dead=[] | giai đoạn từ 12/08/2025 đến hết 10/09/2025 có tổng cộng mấy mặt hàng ế, bán ko được cái nào
+  abstain->correct k18-dead-items q_a7d7f67cdf23 biz_116 pred=4 gold=4 info=k18|2026-02-15..2026-02-21 before=55 in=51 dead=['bat xanh c | Giai đoạn từ 15/02/2026 đến hết 21/02/2026, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào nhỉ?
+  abstain->correct k18-dead-items q_ab6f568c8295 biz_116 pred=4 gold=4 info=k18|2026-02-12..2026-02-18 before=55 in=51 dead=['bep gas do | Có bao nhiêu mặt hàng vẫn đang bán mà trong giai đoạn từ 12/02/2026 đến hết 18/02/2026 không bán ra được cái nào?
+  abstain->correct k18-dead-items q_bfec45414252 biz_116 pred=3 gold=3 info=k18|2025-10-07..2025-10-13 before=55 in=52 dead=['bon nuoc i | trong giai đoạn từ 07/10/2025 đến hết 13/10/2025, bao nhiu mặt hàng bị ế
+  abstain->correct k18-dead-items q_2b49741de9fa biz_118 pred=2 gold=2 info=k18|2026-03-13..2026-03-19 before=55 in=53 dead=['chong tham | giai đoạn từ 13/03/2026 đến hết 19/03/2026 có tổng cộng mấy mặt hàng ế, bán không đc cái nào
+  abstain->correct k18-dead-items q_69c1fb01fb60 biz_118 pred=3 gold=3 info=k18|2026-08-24..2026-08-30 before=55 in=52 dead=['da 4x6', ' | 7 ngày gần nhất có tổng cộng mấy mặt hàng ế, bán không được cái nào?
+  abstain->correct k18-dead-items q_7f461f7410b6 biz_118 pred=2 gold=2 info=k18|2026-08-20..2026-08-26 before=55 in=53 dead=['bep gas do | xem giup co bao nhiu mat hang van dang ban ma trong 7 ngay gan nhat khong ban ra dc cai nao
+  abstain->correct k18-dead-items q_d0f64184b33b biz_118 pred=3 gold=3 info=k18|2026-02-17..2026-02-23 before=55 in=52 dead=['bep gas do | giai đoạn từ 17/02/2026 đến hết 23/02/2026, cửa hàng có mấy mặt hàng ees hẳn, ko ai mua cái nào
+  abstain->correct k18-dead-items q_dcfec6518c19 biz_118 pred=1 gold=1 info=k18|2025-09-06..2025-09-19 before=55 in=54 dead=['bep gas do | e co bao nhiu mat hang van dang ban ma trong giai doan tu 06/09/2025 den het 19/09/2025 khong ban ra duoc cai nao
+  abstain->correct k18-dead-items q_e15496dc385c biz_118 pred=1 gold=1 info=k18|2026-02-19..2026-03-04 before=55 in=54 dead=['may bom nu | Trong 14 ngày gần nhất có bao nhiêu mặt hàng không bán được cái nào?
+  abstain->correct k18-dead-items q_607f89f0a1de biz_117 pred=0 gold=0 info=k18|2025-11-02..2025-11-08 before=60 in=60 dead=[] | 7 ngày gần nhất, cửa hàng có mấy mặt hàng ế hẳn, ko ai mua cái nào?
+  abstain->correct k18-dead-items q_65fe3145f067 biz_117 pred=5 gold=5 info=k18|2025-01-31..2025-02-06 before=60 in=55 dead=['bon nuoc i | co bao nhieu mat hang van dang ban ma trong 7 ngay gan nhat ko ban ra duoc cai nao
+  abstain->correct k18-dead-items q_a50a68e0fcf0 biz_117 pred=4 gold=4 info=k18|2026-02-09..2026-02-15 before=60 in=56 dead=['bep gas do | Có bao nhiêu mặt hàng vẫn đang bán mà trong 7 ngày gần nhất không bán ra được cái nào?
+  abstain->correct k18-dead-items q_f7a67bc6eecd biz_117 pred=1 gold=1 info=k18|2025-03-31..2025-04-06 before=60 in=59 dead=['bon nuoc i | Có bao nhiêu mặt hàng vẫn đang bán mà trong 7 ngày gần nhất không bán ra được cái nào?
+{('abstain', 'correct'): 34}
+=== public_test: 4 cau bi anh huong ===
+  NEW k18-dead-items q_334da0ba920d 004 old=ABSTAIN new=6 | 7 ngày gần nhất có mấy mặt hàng ế, không bán được cái nào?
+  NEW k18-dead-items q_ab952d97e345 004 old=ABSTAIN new=5 | Trong 7 ngày gần nhất có bao nhiêu mặt hàng không bán được cái nào?
+  NEW k18-dead-items q_ce3bd6c20b25 004 old=ABSTAIN new=6 | Tu 15/02/2026 den het 21/02/2026 co bnhiu mat hang e han, khong ai mua cai nao?
+  NEW k18-dead-items q_5fcac0749f24 013 old=ABSTAIN new=4 | 7 ngày gần nhất shop mik kó bnhiu món hok bán ra đc cái nào zị, coi nha e
+{'NEW': 4}
+[DONE-MARKER]

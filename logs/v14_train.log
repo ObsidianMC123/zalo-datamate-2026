@@ -1,0 +1,14 @@
+DB biz_101 orders=22428 lines=56501 pname_merged=6 5.0s
+biz_101: n=40 correct=38 wrong=0 abstain=2 PA=+0.9500
+DB biz_102 orders=34165 lines=86029 pname_merged=0 27.9s
+biz_102: n=119 correct=111 wrong=6 abstain=2 PA=+0.8824
+DB biz_103 orders=18133 lines=45534 pname_merged=0 12.6s
+biz_103: n=119 correct=91 wrong=2 abstain=26 PA=+0.7479
+DB biz_104 orders=39006 lines=62451 pname_merged=6 19.3s
+biz_104: n=119 correct=118 wrong=1 abstain=0 PA=+0.9832
+DB biz_105 orders=86142 lines=137983 pname_merged=0 49.5s
+biz_105: n=119 correct=109 wrong=0 abstain=10 PA=+0.9160
+DB biz_106 orders=78847 lines=126186 pname_merged=10 62.9s
+biz_106: n=119 correct=100 wrong=2 abstain=17 PA=+0.8235
+DB biz_107 orders=43079 lines=43079 pname_merged=2 12.7s
+biz_107: n=40 correct=38 wrong=0 abstain=2 PA=+0.9500

@@ -1,0 +1,13 @@
+=== train: 7 cau bi anh huong ===
+  abstain->correct product-quantity q_09fe8610d418 biz_109 pred=273 gold=273 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Tổng số lon Bia Tiger 330ml bán trong tháng 4/2026 là bao nhiêu?
+  correct->correct price-change-qty-pct q_b06715eec0f5 biz_109 pred=-46.74 gold=-46.74 info=pc key=redbull250ml n=7 d=2026-01-05 before=92 after=49 unit | Xem giúp so số lon Red Bull 250ml bán ra trong 7 ngày kể từ ngày 05/01/2026, ngày tăng giá lên 13.000đ, với 7 ngày ngay trước ngày đó: tăng hay giảm bao nhiêu %?
+  correct->correct price-change-qty-pct q_ded44555f479 biz_109 pred=-0.85 gold=-0.85 info=pc key=biatiger330ml n=14 d=2025-06-20 before=117 after=116  | tu ngay 20/06/2025, bia tiger 330ml tang gia len 19.000đ. so 14 ngay ke tu ngay 20/06/2025 vs 14 ngay ngay truoc do, so lon ban ra thay doi bao nhieu % ha
+  abstain->correct base-unit-quantity q_8949c93343e6 biz_129 pred=53 gold=53 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Số lon bán được hôm qua là bao nhiêu, cộng mọi mặt hàng tính theo lon?
+  abstain->abstain unhandled q_a0aa88c9c8d7 biz_120 pred=None gold=1 info= | Đến cuối ngày 12/06/2026, shop có mấy mặt hàng đang hết hàng?
+  abstain->abstain unhandled q_da831cd15032 biz_118 pred=None gold=737 info= | tháng 2/2025 có total bao nhiu đợt giao hangf
+  abstain->correct base-unit-quantity q_edc6c6cd6326 biz_128 pred=95 gold=95 info=SELECT COALESCE(SUM(l.base_quantity),0) FROM order_lines l J | Số lon bán được hôm qua là bao nhiêu, cộng mọi mặt hàng tính theo lon?
+{('abstain', 'correct'): 3, ('correct', 'correct'): 2, ('abstain', 'abstain'): 2}
+=== public_test: 1 cau bi anh huong ===
+  same unsupported-accounting q_c1a3be0d7376 006 old=ABSTAIN new=ABSTAIN | Cuoi ngay 01/06/2025 tiem co may mat hang het hang?
+{'same': 1}
+[DONE-MARKER]

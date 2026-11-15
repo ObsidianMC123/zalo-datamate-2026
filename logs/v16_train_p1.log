@@ -1,0 +1,11 @@
+biz_101: n=40 correct=39 wrong=0 abstain=1 PA=+0.9750
+biz_102: n=119 correct=112 wrong=6 abstain=1 PA=+0.8908
+biz_103: n=119 correct=94 wrong=2 abstain=23 PA=+0.7731
+biz_104: n=119 correct=118 wrong=1 abstain=0 PA=+0.9832
+biz_105: n=119 correct=109 wrong=0 abstain=10 PA=+0.9160
+biz_106: n=119 correct=101 wrong=2 abstain=16 PA=+0.8319
+biz_107: n=40 correct=40 wrong=0 abstain=0 PA=+1.0000
+biz_108: n=119 correct=103 wrong=2 abstain=14 PA=+0.8487
+biz_109: n=118 correct=98 wrong=1 abstain=19 PA=+0.8220
+biz_110: n=40 correct=39 wrong=0 abstain=1 PA=+0.9750
+TOTAL n=952 correct=853 wrong=14 abstain=85 PA=+0.8813

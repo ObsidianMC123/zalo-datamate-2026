@@ -1,0 +1,9 @@
+chuyen trang thai: {('abstain', 'correct'): 36}
+  product-quantity                 {'correct': 29}
+  base-unit-quantity               {'correct': 5}
+  k15-cgrp-avg                     {'correct': 1}
+  most-frequent-customer           {'correct': 1}
+
+=== cau MOI tra loi SAI ===
+
+=== cau cu dung/sai bi doi ===

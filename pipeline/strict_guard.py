@@ -5,8 +5,11 @@ Nguyên tắc: chỉ dùng chữ trong câu hỏi + đáp án + thống kê dữ
 Sai bị trừ 1 điểm, abstain = 0  ->  nghi ngờ là bỏ.
 """
 from __future__ import annotations
-import re, unicodedata
+import os, re, unicodedata
 from datamate_rule_planner import norm
+
+_PC2 = os.environ.get("DATAMATE_PC2", "1") != "0"
+_PINV = os.environ.get("DATAMATE_PINV", "1") != "0"  # v16 13/11/2026
 
 PCT_KINDS = {"growth-pct", "cancel-rate", "group-share", "customer-group-share",
              "payment-share", "channel-share", "customer-repeat-rate",
@@ -74,14 +77,17 @@ def question_reason(question: str, kind: str):
     # 3) câu yes/no, câu hỏi lý do
     if re.search(r"\b(hong|khong|ko|k)\s*$", f) or has(f, "co luon", "luon hon", "luon tang", "luon giam"):
         return "boolean-question"
-    if has(f, "vi sao", "tai sao", "ly do", "chu yeu", "giao tre", "giao cham"):
+    # v13 (12/11/2026): cau doi gia co mau co dinh; ten hang "Ong Tho" / "tinh theo ly do" (ly do = ly đó)
+    # bi nham la cau hoi tho / ly do -> bo qua 2 luat nay cho price-change-qty-pct. Tat: DATAMATE_PC2=0
+    pc_free = kind == "price-change-qty-pct" and _PC2
+    if not pc_free and has(f, "vi sao", "tai sao", "ly do", "chu yeu", "giao tre", "giao cham"):
         return "reason-question"
     # 4) mốc thời gian luật hay parse sai
     if re.search(r"\b1\s*/\s*1\b", raw) or re.search(r"\bngay qua\b", f):
         return "fragile-time-expr"
     # 5) theo từng kind
     staff = has(f, " nv ", "nhan vien", " tho ", "thu ngan") or f.startswith("nv ")
-    if staff:
+    if staff and not pc_free:
         return "staff-question"
     if kind == "revenue":
         if has(f, "trung binh", "binh quan", " bq ", "ngay nao", "bao nhieu ngay", "may ngay", "bnhiu ngay",
@@ -105,8 +111,14 @@ def question_reason(question: str, kind: str):
     if kind in ("top-customers", "top-customer") and has(f, " no ", "dang no", "con no", "no nhieu", "huy", "trung thanh",
                                                          "sop", "so don", "nhieu don", "ngay"):
         return "customer-rank-qualified"
-    if kind in ("product-quantity", "product-revenue") and has(f, "nhap", "tru ", "con lai", "ton"):
-        return "product-inventory"
+    # v16 (13/11/2026): "ton" la chuoi con cua "tong"/"boston" -> chan nham ~35 cau train "ban duoc tong cong
+    # bao nhieu kg". Doi sang khop nguyen tu. Tat (ve luat cu): DATAMATE_PINV=0
+    if kind in ("product-quantity", "product-revenue"):
+        if _PINV:
+            if re.search(r"\b(?:nhap|tru|con lai|ton)\b", f):
+                return "product-inventory"
+        elif has(f, "nhap", "tru ", "con lai", "ton"):
+            return "product-inventory"
     if kind in ("customer-group-revenue", "group-revenue") and has(f, "trung binh", "binh quan", "moi don", "%"):
         return "group-avg"
     if kind in ("payment-revenue", "sales-channel-revenue"):

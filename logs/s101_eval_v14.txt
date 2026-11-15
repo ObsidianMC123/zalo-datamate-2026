@@ -1,0 +1,24 @@
+=== TRAIN ===
+k14-list {'correct': 11}
+k14-best {'correct': 14}
+k14-increase {'correct': 19}
+
+
+=== PUBLIC (v13c abstain) ===
+  k14-best q_0537f6e4f5ab 001 -> date:2025-05 det=2025-03,2025-04,2025-05 | So sánh 3/25, 4/25 và 5/25 xem tháng nào cửa hàng bán đc nhiều tiền nhất
+  k14-increase q_10a0c4fec3d2 003 -> boolean:False det=2025-05,2025-06,2025-07 | Từ th5/2025 đến th7/2025 dthu tháng sau có luôn hơn tháng trước hông?
+  k14-list q_3af7b33f08a6 005 -> list:[276978800, 280423600, 301403900] det=2025-11,2025-12,2026-01 | Doanh thu T11/2025, T12/2025, T1/2026, ghi theo dung thu tu do giup minh
+  k14-list q_62010007db00 003 -> list:[256904000, 276590900, 263459400] det=2026-04,2026-05,2026-06 | Dthu th4, th5, th6 mỗi tháng được nhiêu z?
+  k14-list q_682e548226be 006 -> list:[242091500, 234440500, 258096500] det=2026-01,2026-02,2026-03 | Doanh thu 3 thang lien nhau tinh toi 3-2026, tung thang bao nhieu, xep tu thang cu toi thang gan nhat?
+  k14-chain q_91a333e16eae 004 -> boolean:False det=(2026, 3)>(2026, 2);(2026, 4)>(2026, 3) | Dthu tháng 3/26 cao hơn tháng 2/26 và tháng 4/26 cũng cao hơn tháng 3/26, phải ko?
+  k14-list q_9d4a0d4b4bcd 001 -> list:[300865900, 277772000, 285872900] det=2025-07,2025-08,2025-09 | cko xin dthu th7/2025, th8/2025, th9/2025 nhé 🙏
+  k14-list q_9f57a164d2b7 013 -> list:[430290500, 509525500, 438746500] det=2026-01,2026-02,2026-03 | Doanh thu từng tháng của 3 tháng 1/2026, 2/2026, 3/2026 lần lượt là bao nhiêu?
+  k14-best q_bdbe8ca608ce 008 -> date:2026-03 det=2026-02,2026-03,2026-04 | Thang nao dthu cao nhat trong 3 thang 2/2026, 3/2026, 4/2026 ha?
+  k14-chain q_c6940f281136 008 -> boolean:True det=(2025, 7)>(2025, 6);(2025, 8)>(2025, 7) | Dthu T7/2025 cao hơn T6/2025, rồi T8/2025 lại cao hơn T7/2025, đúng vậy không?
+  k14-list q_caba1ee84f03 001 -> list:[319121500, 273997500, 253600200] det=2025-02,2025-03,2025-04 | Dthu từng tháng từ 02/2025 tới 04/2025 lần lượt bnhiu giùm?
+  k14-best q_d62edb3b5bc6 004 -> date:2025-07 det=2025-06,2025-07,2025-08 | Mình đang xem lại mùa hè, giựa tháng 6/2025, 7/2025 và 8/2025 thì tháng nào doanh thu cao nhất?
+  k14-increase q_f09bd63b0751 001 -> boolean:True det=2025-12,2026-01,2026-02 | Doanh thu tu 12/25 den 2/26 co thang sau luon cao hon thang truoc khong?
+  k14-increase q_f4a5eee7f524 005 -> boolean:False det=2025-01,2025-02,2025-03 | Từ th 1/25 tới th 3/25, dthu tháng sau đều cao hơn tháng trước hả?
+  k14-increase q_fb4bf09137a7 008 -> boolean:True det=2025-09,2025-10,2025-11 | dthu th9/2025 wa th10/2025 rui th11/2025 co tang lien tuc khoong??
+public moi: {'k14-best': 3, 'k14-increase': 4, 'k14-list': 6, 'k14-chain': 2} tong 15
+[DONE-MARKER]  

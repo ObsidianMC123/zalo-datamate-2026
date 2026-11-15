@@ -1,0 +1,125 @@
+##### A khach nhom than thiet mua tong
+q_0279f675859e biz_111 2026-08-19 | thang 7/2025, cac khach thuoc nhom than thiet mua tong cong bao nhiu tien hang
+    GOLD number 46871000 | v4 correct customer-group-revenue
+q_257bf10688b9 biz_123 2026-06-28 | e thang 12/2025, cac khach thuoc nhom si mua tong cong bao nhiu tien hang
+    GOLD number 15773200 | v4 correct customer-group-revenue
+q_895207cf1d60 biz_111 2026-08-19 | Tháng 5/2026, các khách thuộc nhóm thân thiết mua tổng cộng bao nhiêu tiền hàng?
+    GOLD number 53938000 | v4 correct customer-group-revenue
+TOTAL 3 {'correct': 3}
+##### B nhom X ban duoc bao nhieu ly/dia
+q_226862074fe9 biz_121 2026-09-20 | Trong tháng 3/2025, nhóm vitamin khoáng chất đóng góp bao nhiêu phần trăm doanh thu cả cửa hàng?
+    GOLD percent 22.38 | v4 correct y-group-share
+q_23cc3324f032 biz_118 2026-09-10 | ê dthu nhóm hàng gas & nước chiếm bao nhiêu phần trăm tổng doanh thu tháng 4 năm 2026
+    GOLD percent 12.26 | v4 abstain group-share
+q_23f99ee972ab biz_108 2026-05-29 | Cho hỏi doanh thu nhóm hàng mì gói chiếm bao nhiêu phần trăm tổng doanh thu tháng 1 năm 2025?
+    GOLD percent 3.53 | v4 correct group-share
+q_264a7294b457 biz_129 2026-08-14 | Trong tổng doanh thu tháng 10/2025, phần của khách nhóm thân thiết là mấy phần trăm?
+    GOLD percent 20.31 | v4 correct customer-group-share
+q_3692d7766dba biz_111 2026-08-19 | dthu nhóm hàng sinh tố chiếm bao nhiêu % tổng doanh thu tháng 6 năm 2025
+    GOLD percent 6.19 | v4 correct group-share
+q_3cc5b189bbd9 biz_118 2026-09-10 | Trong tháng 5/2026, nhóm xi măng đóng góp bao nhiêu phần trăm doanh thu cả cửa hàng?
+    GOLD percent 7.59 | v4 correct y-group-share
+q_4afebc6d1d4b biz_108 2026-05-29 | ti trong dthu cua khach nhom si trong tong doanh thu thang nay la bao nhieu phan tram
+    GOLD percent 16.99 | v4 abstain revenue
+q_4bc3846b6f5b biz_106 2026-09-14 | Tháng này, doanh thu từ khách nhóm thân thiết chiếm bao nhiêu phần trăm tổng doanh thu của cửa hàng vậy?
+    GOLD unanswerable null | v4 wrong group-share
+q_4d188c72f1f5 biz_124 2026-05-25 | Tháng 3/2026, doanh thu từ khách nhóm thân thiết chiếm bao nhiêu phần trăm tổng doanh thu của cửa hàng?
+    GOLD percent 15.49 | v4 abstain empty-business-data
+q_505b6e15b440 biz_122 2026-07-17 | Xem giúp doanh thu nhóm hàng dùng ngoài chiếm bao nhiêu phần trăm tổng doanh thu tháng 7 năm 2025?
+    GOLD percent 13.56 | v4 correct y-group-share
+q_583e4896e764 biz_109 2026-08-05 | dthu nhóm hangf sữa chiếm bao nhiêu phần trăm tổng revenue tháng 6 năm 2025
+    GOLD percent 5.79 | v4 correct y-group-share
+q_60cf9bf3b9b5 biz_123 2026-06-28 | Trong tổng dthu tháng 6/2025, phần của khách nhóm sỉ là mấy phần trăm
+    GOLD percent 11.09 | v4 correct customer-group-share
+TOTAL 41 {'correct': 33, 'abstain': 7, 'wrong': 1}
+##### C nhom X mat hang nao nhieu nhat
+TOTAL 0 {}
+##### D ngay nao ban nhieu tien nhat
+q_0c20dcf7fc9f biz_127 2026-07-28 | Tháng 12/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+    GOLD date "2025-12-07" | v4 correct best-revenue-day
+q_0c81523c1028 biz_111 2026-08-19 | thang 2/2025 ngay nao cua hang ban dc nhieu tien nhat
+    GOLD date "2025-02-23" | v4 correct best-revenue-day
+q_14d7decc3d79 biz_105 2026-06-24 | ngay nao trong thang 11/2025 doanh thu cao nhat
+    GOLD date "2025-11-30" | v4 correct best-revenue-day
+q_1dbb93afc51e biz_127 2026-07-28 | Cho mình hỏi tháng 4/2026 ngày nào cửa hàng bán được nhiều tiền nhất?
+    GOLD date "2026-04-25" | v4 correct best-revenue-day
+q_20aa992c0d3f biz_101 2026-08-24 | thang 5/2026 ngay nao cua hang ban dc nhieu tien nhat
+    GOLD date "2026-05-09" | v4 correct best-revenue-day
+q_213dda30eab4 biz_116 2026-09-03 | Tháng 4/2026 ngày nào cửa hàng bán được nhiều tiền nhất?
+    GOLD date "2026-04-29" | v4 correct best-revenue-day
+q_311687ae2c21 biz_126 2026-06-06 | xem giup ngay nao trong thang 11/2025 doanh thu cao nhat
+    GOLD date "2025-11-15" | v4 abstain empty-business-data
+q_36e497167542 biz_101 2026-08-24 | Tháng 10/2025 ngày nào cửa hàng bán được nhiều tiền nhất?
+    GOLD date "2025-10-04" | v4 correct best-revenue-day
+TOTAL 45 {'correct': 39, 'abstain': 6}
+The system cannot find the file specified.
+q_22a623d3df73 biz_121 2026-09-20 | thang 3/2026 ban hang khong can don bac si duoc bao nhieu tien z
+    GOLD number 252133800 | v4 correct w-drug-otc
+q_3c64cc8b4a5b biz_104 2026-06-02 | Tháng 9/2025 bán Topping Kem cheese được bao nhiêu tiền vậy?
+    GOLD number 817000 | v4 correct product-revenue
+q_405d1830714c biz_127 2026-07-28 | Tháng 4/2026 bán Bò lá lốt nướng được bao nhiêu tiền?
+    GOLD number 12204000 | v4 correct product-revenue
+q_4430336c14f1 biz_107 2026-07-22 | Tháng 5/2026 bán Xúc xích Vissan 5 cây được bao nhiêu tiền?
+    GOLD number 1040000 | v4 correct product-revenue
+q_4f237461d11c biz_128 2026-09-07 | Tháng 7/2026 bán Cánh gà chiên nước mắm được bao nhiêu tiền?
+    GOLD number 25809000 | v4 correct product-revenue
+q_7e4999ddabcf biz_116 2026-09-03 | Tháng 2/2026 bán Xi măng INSEE Power-S bao 50kg được bao nhiêu tiền?
+    GOLD number 23800000 | v4 correct product-revenue
+q_9600fe33a3d0 biz_118 2026-09-10 | Xem giúp tháng 3/2025 bán Dây điện Cadivi CV 1.5 cuộn 100m được bao nhiêu tiền?
+    GOLD number 55182000 | v4 correct product-revenue
+q_a8f229c42d60 biz_102 2026-06-16 | tháng 9/2025 bán dầu ăn tường an 1L được bao nhiêu tiền
+    GOLD number 14906000 | v4 correct product-revenue
+q_b7846d205f52 biz_124 2026-05-25 | Tháng 9/2025 bán hàng không cần đơn bác sĩ được bao nhiêu tiền?
+    GOLD number 292217500 | v4 abstain empty-business-data
+q_e19e472cfafe biz_117 2026-05-20 | Tháng 12/2025 bán Thép Pomina D12 cây 11.7m được bao nhiêu tiền?
+    GOLD number 12029000 | v4 correct product-revenue
+q_f0f722cc7d6a biz_115 2026-05-16 | Tháng 12/2025 bán Công tắc 1 chiều Panasonic Wide kèm mặt được bao nhiêu tiền?
+    GOLD number 1645000 | v4 correct product-revenue
+q_f15a518beadc biz_101 2026-08-24 | thang 12/2025 ban tuong ot chinsu 250g duoc bao nhieu tien
+    GOLD number 1546000 | v4 correct product-revenue
+TOTAL 13 {'correct': 12, 'abstain': 1}
+##### F khong ban duoc cai nao
+q_0eee76e8dac4 biz_119 2026-07-13 | Tiền bán Efferalgan 500mg viên sủi hộp 4 vỉ x 4 viên tháng 12/2025 là bao nhiêu?
+    GOLD number 844800 | v4 correct product-revenue
+q_2149ebc2cb68 biz_115 2026-05-16 | Giai đoạn từ 05/07/2025 đến hết 11/07/2025, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào ạ?
+    GOLD number 1 | v4 abstain time-period-not-understood
+q_32a726ff5b5f biz_125 2026-05-11 | Xem giúp ngày 15/04/2025 cửa hàng bán Ếch chiên nước mắm với đơn giá bao nhiêu một đĩa?
+    GOLD number 119000 | v4 correct item-unit-price
+q_451992e04c6f biz_115 2026-05-16 | Đếm giúp tôi số mặt hàng bán chậm đến mức trong giai đoạn từ 06/05/2025 đến hết 12/05/2025 không bán được lần nào.
+    GOLD number 3 | v4 abstain time-period-not-understood
+q_6c2af3b5e004 biz_112 2026-07-31 | Tháng 1/2026 bán Espresso (double) đc bao nhiêu tiền?
+    GOLD number 3522000 | v4 correct product-revenue
+q_9aa4f6984a29 biz_123 2026-06-28 | Ngày 18/02/2025 cửa hàng bán Enervon hộp 10 vỉ x 10 viên với đơn giá bao nhiêu một viên?
+    GOLD number 2300 | v4 correct item-unit-price
+q_a7d7f67cdf23 biz_116 2026-09-03 | Giai đoạn từ 15/02/2026 đến hết 21/02/2026, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào nhỉ?
+    GOLD number 4 | v4 abstain time-period-not-understood
+q_d1d9ec949c92 biz_103 2026-07-09 | Cho mình hỏi trong giai đoạn từ 14/12/2025 đến hết 20/12/2025 có bao nhiêu mặt hàng không bán được cái nào?
+    GOLD number 2 | v4 abstain time-period-not-understood
+TOTAL 12 {'correct': 5, 'abstain': 7}
+##### G het hang / chay hang
+q_a0aa88c9c8d7 biz_120 2026-06-12 | Đến cuối ngày 12/06/2026, shop có mấy mặt hàng đang hết hàng?
+    GOLD number 1 | v4 abstain unhandled
+TOTAL 1 {'abstain': 1}
+##### H han dung / lo
+q_09ac426d8fa6 biz_123 2026-06-28 | Lô Oresol 245 DHG hộp 20 gói gần hết hạn nhất có hạn dùng ngày nào?
+    GOLD date "2029-04-20" | v4 abstain time-period-not-understood
+q_0ed6031586cc biz_123 2026-06-28 | tiền vốn đang nằm ở các lô còn tồn có hạn dùng từ 28/06/2026 đến hết 26/09/2026 là bnhiu vậy
+    GOLD number 7899400 | v4 abstain time-period-not-understood
+q_0eef1e74b13e biz_124 2026-05-25 | Cho mình hỏi theo tồn kho ngày 25/05/2026, lô Siro ăn ngon Ích Nhi Plus chai 100ml gần hết hạn nhất có hạn dùng là ngày nào?
+    GOLD date "2028-08-06" | v4 abstain empty-business-data
+q_164202c9de46 biz_120 2026-06-12 | Số lọ Costar Omega 3 1000mg lọ 100 viên bán được trong tháng 3/2026 là bao nhiêu ạ?
+    GOLD number 114 | v4 abstain product-quantity
+q_250cf7d222c0 biz_123 2026-06-28 | lô acyclovir stella kem 5% tuýp 5g gần hết hạn nhất có hạn dùng ngày nào
+    GOLD date "2029-05-12" | v4 abstain time-period-not-understood
+q_2695b1aade24 biz_121 2026-09-20 | so chai siro ho bo phe nam ha chi khai lo chai 125ml ban duoc trong thang 2/2026 la bao nhiu
+    GOLD number 115 | v4 correct product-quantity
+q_2a79a2115ada biz_123 2026-06-28 | hàng nào hết hạn trong 120 ngày tới, từ 28/06/2026 đến hết 26/10/2026, mà hiện vẫn còn tồn kho
+    GOLD list ["Siro ho Bổ phế Nam Hà Chỉ Khái Lộ chai 125ml", "Siro ho cảm Ích Nhi chai 90ml", "Voltaren Emulgel 1% tuýp 20g", "Metformin Stella 500mg hộp 6 vỉ x 1 | v4 abstain time-period-not-understood
+q_360f8795ce6c biz_106 2026-09-14 | Hàng nào hết hạn trong 120 ngày tới, từ 14/09/2026 đến hết 12/01/2027, mà hiện vẫn còn tồn kho vậy?
+    GOLD unanswerable null | v4 abstain time-period-not-understood
+q_4ac933ecda53 biz_121 2026-09-20 | tính đến cuối ngày hôm nay, trong kho còn mấy lọ V.Rohto Vitamin nhỏ mắt lọ 13ml vậy
+    GOLD number 84 | v4 abstain product-quantity
+q_4d3555daf049 biz_120 2026-06-12 | het hom nay, Efticol 0,9% loc 10 lo x 10ml con lai may lo trong kho
+    GOLD number 36 | v4 abstain product-quantity
+TOTAL 22 {'abstain': 18, 'correct': 4}
+[DONE-MARKER]

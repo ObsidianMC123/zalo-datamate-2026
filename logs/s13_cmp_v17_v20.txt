@@ -1,0 +1,30 @@
+public_v17.jsonl -> public_v20.jsonl: answered 701 -> 727
+cau cu bi DOI dap an: 0 []
+cau cu bi BO: 0 []
+cau MOI tra loi: 26 {'k19-lot-items': 2, 'k19-lot-nearest': 3, 'k18-dead-items': 4, 'k19-lot-value': 2, 'y-group-revenue': 4, 'best-revenue-day': 2, 'k19-oos': 3, 'k20-grp-top': 3, 'products-min-orders': 2, 'k19-lot-nlots': 1}
+best-revenue-day   02 "2025-11-02"                                       | thang 11 25 ngay mo quan bna nhieu tien nhat
+best-revenue-day   09 "2025-01-29"                                       | t1 2025 ngay ban nhieu tien nhat la ngay mo
+k18-dead-items     04 6                                                  | 7 ngay gan nhat co may mat hang e khong ban duoc cai nao
+k18-dead-items     04 5                                                  | trong 7 ngay gan nhat co bao nhieu mat hang khong ban duoc cai nao
+k18-dead-items     04 6                                                  | tu 15 02 2026 den het 21 02 2026 co bnhiu mat hang e han khong ai mua cai nao
+k18-dead-items     13 4                                                  | 7 ngay gan nhat shop mik ko bnhiu mon hok ban ra dc cai nao zi coi nha e
+k19-lot-items      06 ["Nhiệt kế điện tử Microlife MT500", "Tiffy Dey hộ | ke giup cac sp con lo ton het han trong 90 ngay toi
+k19-lot-items      06 ["Nhiệt kế điện tử Microlife MT500", "Tiffy Dey hộ | nhung sp nao con hang trong kho co hsd tu 08 08 2026 toi het 05 01 2027 vay
+k19-lot-nearest    06 "2028-01-16"                                       | tinh tai ngay 08 08 2026 berocca performance vien sui tuyp 10 vien con lo gan het han nhat la het han ngay may
+k19-lot-nearest    06 "2026-12-02"                                       | lo oresol 245 dhg hop 20 goi gan het han nhat hsd la ngay may z
+k19-lot-nearest    06 "2027-01-17"                                       | tinh tai ngay 08 08 2026 lo augmentin 625mg hop 2 vi x 7 vien can date nhut het han ngay nao
+k19-lot-nlots      06 14                                                 | ne mik hoi xiu hien kon bn lo chua ban het ma han dung roi zo 120 ngay toi
+k19-lot-value      06 7891700                                            | may lo con ton co han dung tu 08 08 2026 toi het 06 12 2026 dang dong bnhiu tien von ha
+k19-lot-value      06 12913800                                           | hang se het han trong 180 ngay toi con ton bao nhieu tien von
+k19-oos            06 1                                                  | cuoi ngay hom nay co may mat hang dang chay hang
+k19-oos            06 1                                                  | het ngay hom nay tiem dang dut hang may mat hang
+k19-oos            06 2                                                  | cuoi ngay 01 06 2025 tiem co may mat hang het hang
+k20-grp-top        01 "Gạo ST25"                                         | thang 11 nam 2025 nhom gao co mat hang nao ban duoc nhieu kg nhat
+k20-grp-top        01 "Dầu ăn Simply 2L"                                 | trong nhom gia vi mat hang nao co doanh thu cao nhat thang 11 2025
+k20-grp-top        01 "Dầu gội Clear 630g"                               | thang 11 nam 2025 nhom cham soc ca nhan thi mat hang nao thu ve nhieu tien nhat
+products-min-orders 03 12                                                 | th7 2025 co may mon co mat trong it nhat 128 don vay
+products-min-orders 08 12                                                 | 4 2025 co may mat hangf duoc mua o tu 157 don khac nhau tro len
+y-group-revenue    05 19008100                                           | thang 10 25 nhom mat mui hong thu duoc bnhiu tien
+y-group-revenue    07 80336000                                           | nhom goi t12 2025 ban duoc tong cong bnhiu tien
+y-group-revenue    08 212292500                                          | nhom chien xao 11 25 ban duoc bao nhieu tien vay
+y-group-revenue    11 65110500                                           | nhom phu kien 9 2025 ban duoc nhieu tien rua

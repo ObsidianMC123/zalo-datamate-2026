@@ -1,0 +1,121 @@
+# 15/11/2026: build + chay docker/Dockerfile.llm (luat + Qwen3-4B qua llama.cpp) tren may GitHub,
+# KHONG chay AI tren laptop. Bam tay o tab Actions -> "docker-llm" -> Run workflow.
+# May GitHub (repo private) = 2 vCPU / 8 GB RAM / khong GPU -> llama.cpp tu chuyen sang ban CPU.
+# Chay that giong BTC: docker run --network none, de mount read-only o /data, ket qua o /result.
+# De public_test KHONG nam trong git: lay tu release "data-public-test" (file public_test.tgz) cua chinh repo nay.
+name: docker-llm
+
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: "Chia de thanh may phan chay song song (1-14, theo doanh nghiep)"
+        default: "7"
+      max_q:
+        description: "Chi lay N cau dau de chay thu (0 = ca 1000 cau)"
+        default: "0"
+      llm:
+        description: "1 = bat AI (Qwen3-4B), 0 = chi luat"
+        default: "1"
+
+permissions:
+  contents: read
+
+env:
+  DATA_TAG: data-public-test
+  DATA_FILE: public_test.tgz
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      idx: ${{ steps.p.outputs.idx }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tai de public_test tu release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$DATA_TAG" -p "$DATA_FILE" -D /tmp
+          tar -xzf "/tmp/$DATA_FILE" -C /tmp
+      - id: p
+        run: |
+          idx=$(python3 .github/ci/make_shard.py plan /tmp/public_test "${{ inputs.shards }}" "${{ inputs.max_q }}")
+          echo "shard co cau hoi: $idx"
+          echo "idx=$idx" >> "$GITHUB_OUTPUT"
+
+  run:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        idx: ${{ fromJSON(needs.plan.outputs.idx) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Don cho trong o dia (image ~4 GB)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h /
+          nproc; free -g
+      - name: Build image (tai llama.cpp + Qwen3-4B, kiem sha256)
+        run: |
+          start=$(date +%s)
+          docker build -f docker/Dockerfile.llm -t datamate:llm .
+          echo "build mat $(( $(date +%s) - start )) s"
+          docker image ls datamate:llm
+      - name: Tai de + cat phan cua shard ${{ matrix.idx }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$DATA_TAG" -p "$DATA_FILE" -D /tmp
+          tar -xzf "/tmp/$DATA_FILE" -C /tmp
+          python3 .github/ci/make_shard.py make /tmp/public_test "$RUNNER_TEMP/data" "${{ inputs.shards }}" "${{ matrix.idx }}" "${{ inputs.max_q }}"
+          mkdir -p "$RUNNER_TEMP/result"
+      - name: Chay container giong BTC (--network none, khong GPU)
+        run: |
+          start=$(date +%s)
+          docker run --rm --network none \
+            -e DATAMATE_LLM=${{ inputs.llm }} \
+            -e DATAMATE_LLM_LOG=/result/logs/llama_server.log \
+            -v "$RUNNER_TEMP/data":/data:ro \
+            -v "$RUNNER_TEMP/result":/result \
+            datamate:llm
+          echo "chay mat $(( $(date +%s) - start )) s" | tee -a "$RUNNER_TEMP/result/logs/ci_time.txt"
+          echo "--- dong [llm] trong log ---"
+          grep -E "^\[llm\]|^llm|answered|WROTE" "$RUNNER_TEMP/result/logs/run.log" || true
+          wc -l "$RUNNER_TEMP/result/submission.jsonl"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-${{ matrix.idx }}
+          path: ${{ runner.temp }}/result
+          retention-days: 7
+
+  merge:
+    needs: run
+    if: always() && needs.run.result != 'skipped'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tai de (chi de lay thu tu cau)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$DATA_TAG" -p "$DATA_FILE" -D /tmp
+          tar -xzf "/tmp/$DATA_FILE" -C /tmp
+      - uses: actions/download-artifact@v4
+        with:
+          path: shards
+      - name: Gop submission
+        run: |
+          mkdir -p out
+          python3 .github/ci/make_shard.py merge /tmp/public_test shards out/submission.jsonl "${{ inputs.max_q }}"
+          cat shards/*/logs/ci_time.txt 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: submission
+          path: out
+          retention-days: 7

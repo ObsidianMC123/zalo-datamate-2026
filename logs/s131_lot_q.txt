@@ -1,0 +1,59 @@
+T q_09ac426d8fa6 biz_123 2026-06-28 | Lô Oresol 245 DHG hộp 20 gói gần hết hạn nhất có hạn dùng ngày nào?
+     GOLD date "2029-04-20" | v14 abstain time-period-not-understood
+T q_0ed6031586cc biz_123 2026-06-28 | tiền vốn đang nằm ở các lô còn tồn có hạn dùng từ 28/06/2026 đến hết 26/09/2026 là bnhiu vậy
+     GOLD number 7899400 | v14 abstain time-period-not-understood
+T q_0eef1e74b13e biz_124 2026-05-25 | Cho mình hỏi theo tồn kho ngày 25/05/2026, lô Siro ăn ngon Ích Nhi Plus chai 100ml gần hết hạn nhất có hạn dùng là ngày nào?
+     GOLD date "2028-08-06" | v14 abstain empty-business-data
+T q_164202c9de46 biz_120 2026-06-12 | Số lọ Costar Omega 3 1000mg lọ 100 viên bán được trong tháng 3/2026 là bao nhiêu ạ?
+     GOLD number 114 | v14 abstain product-quantity
+T q_250cf7d222c0 biz_123 2026-06-28 | lô acyclovir stella kem 5% tuýp 5g gần hết hạn nhất có hạn dùng ngày nào
+     GOLD date "2029-05-12" | v14 abstain time-period-not-understood
+T q_2695b1aade24 biz_121 2026-09-20 | so chai siro ho bo phe nam ha chi khai lo chai 125ml ban duoc trong thang 2/2026 la bao nhiu
+     GOLD number 115 | v14 correct product-quantity
+T q_2a79a2115ada biz_123 2026-06-28 | hàng nào hết hạn trong 120 ngày tới, từ 28/06/2026 đến hết 26/10/2026, mà hiện vẫn còn tồn kho
+     GOLD list ["Siro ho Bổ phế Nam Hà Chỉ Khái Lộ chai 125ml", "Siro ho cảm Ích Nhi chai 90ml", "Voltaren Emulgel 1% tuýp 20g", "Metformin Stella 500mg hộp 6 vỉ x 10 viên", "Magne-B6 Corbière hộp 5 vỉ x 10 viên", "Otrivin 0,1% xịt mũi chai 10ml", "Amoxicillin 500mg Domesco hộp 10 vỉ x 10 viên", "Alaxan hộp 25 vỉ x 4 viên", "Savi Losartan 50mg hộp 3 vỉ x 10 viên", "Clorpheniramin 4mg DHG hộp 10 vỉ x 20 viên", "B | v14 abstain time-period-not-understood
+T q_360f8795ce6c biz_106 2026-09-14 | Hàng nào hết hạn trong 120 ngày tới, từ 14/09/2026 đến hết 12/01/2027, mà hiện vẫn còn tồn kho vậy?
+     GOLD unanswerable null | v14 abstain time-period-not-understood
+T q_4ac933ecda53 biz_121 2026-09-20 | tính đến cuối ngày hôm nay, trong kho còn mấy lọ V.Rohto Vitamin nhỏ mắt lọ 13ml vậy
+     GOLD number 84 | v14 abstain product-quantity
+T q_4d3555daf049 biz_120 2026-06-12 | het hom nay, Efticol 0,9% loc 10 lo x 10ml con lai may lo trong kho
+     GOLD number 36 | v14 abstain product-quantity
+T q_6a8feb0202d2 biz_122 2026-07-17 | trong tháng 7 năm 2025 cửa hàng bán đc mấy chai Siro ho Bổ phế Nam Hà Chỉ Khái Lộ chai 125ml
+     GOLD number 164 | v14 correct product-quantity
+T q_7dae0d81eb69 biz_124 2026-05-25 | Theo tồn kho ngày 25/05/2026, có mấy lô hàng còn tồn sẽ hết hạn từ nay đến hết ngày 22/09/2026?
+     GOLD number 5 | v14 abstain empty-business-data
+T q_88851952033c biz_119 2026-07-13 | Tháng 5/2025 bán ra bao nhiêu lọ V.Rohto Vitamin nhỏ mắt lọ 13ml?
+     GOLD number 94 | v14 correct product-quantity
+T q_910640a29988 biz_117 2026-05-20 | những sp nào đang còn hàng có hạn dùng từ 20/05/2026 đến heets 18/08/2026
+     GOLD unanswerable null | v14 abstain time-period-not-understood
+T q_a0aa88c9c8d7 biz_120 2026-06-12 | Đến cuối ngày 12/06/2026, shop có mấy mặt hàng đang hết hàng?
+     GOLD number 1 | v14 abstain unhandled
+T q_a666a74dcbea biz_123 2026-06-28 | tinh den het ngay 28/06/2026, co may mat hang con lo ton sap het han trong 90 ngay toi, tuc han dung tu 28/06/2026 den het 26/09/2026
+     GOLD number 5 | v14 abstain unhandled
+T q_a9513a9b89b6 biz_130 2026-08-29 | nhung sp nao dang con hang co han dung tu 29/08/2026 den het 27/12/2026
+     GOLD unanswerable null | v14 abstain time-period-not-understood
+T q_ab998f9ea093 biz_124 2026-05-25 | nhung san pham nao dang con hang co han dung tu 25/05/2026 den het 22/09/2026
+     GOLD list ["Otrivin 0,1% xịt mũi chai 10ml", "Nhiệt kế điện tử Microlife MT500", "Savi Losartan 50mg hộp 3 vỉ x 10 viên", "Enat 400 hộp 3 vỉ x 10 viên nang", "Kẹo ngậm Bổ phế Nam Hà Candy hộp 10 vỉ x 8 viên"] | v14 abstain empty-business-data
+T q_b1feb7411099 biz_123 2026-06-28 | Tính đến hết ngày 28/06/2026, lô Kẹo ngậm Bổ phế Nam Hà Candy hộp 10 vỉ x 8 viên gần hết hạn nhất có hạn dùng ngày nào?
+     GOLD date "2028-11-20" | v14 abstain best-revenue-day
+T q_bf22965b9ea7 biz_124 2026-05-25 | lo dau gio xanh con o chai 12ml gan het han nhat co han dung ngay nao
+     GOLD date "2028-07-06" | v14 abstain empty-business-data
+T q_d2b4f14d86e8 biz_122 2026-07-17 | tồn kho efticol 0,9% lốc 10 lọ x 10ml cuối ngày hôm nay được mấy lốc chẵn và mấy lọ lẻ
+     GOLD list [4, 9] | v14 abstain unsupported-accounting
+T q_e51ec308d964 biz_119 2026-07-13 | cho hỏi tháng 11/2025 giá nhập bình quân một lốc efticol 0,9% lốc 10 lọ x 10ml là bn
+     GOLD number 21522 | v14 correct v-import-avgprice
+TRAIN TOTAL 22
+P q_0ca19cd317cb dev_006 2026-08-08 | Kể giúp các sp còn lô tồn hết hạn trong 90 ngày tới. | v17 ABSTAIN
+P q_0ea6fdb19b86 dev_005 2026-05-10 | So số lọ Efticol 0,9% lốc 10 lọ x 10ml bán ra trong 30 ngày kể từ ngày 26/01/2026, ngày tăng giá lên 2.800đ, với 30 ngày ngay trước ngày đó: tăng hay giảm bao nhiêu %? | v17 -27.94
+P q_1adddf599009 dev_004 2025-03-02 | Tới hôm nay, có mấy đơn bán chịu ghi ngày phải trả muộn hơn hôm nay (hạn đúng hôm nay không tính)? | v17 ABSTAIN
+P q_210d0cfc81e5 dev_006 2026-08-08 | Tinh tai ngay 08/08/2026, Berocca Performance vien sui tuyp 10 vien con lo gan het han nhat la het han ngay may? | v17 ABSTAIN
+P q_393267cfdee1 dev_006 2026-08-08 | Mấy lô còn tồn có hạn dùng từ 08/08/2026 tới hết 06/12/2026 đang đọng bnhiu tiền vốn ha? | v17 ABSTAIN
+P q_411cb8ae0f94 dev_006 2026-08-08 | Lô Oresol 245 DHG hộp 20 gói gần hết hạn nhất, hsd là ngày mấy z? | v17 ABSTAIN
+P q_481401f5b908 dev_006 2026-08-08 | Tính tại ngày 08/08/2026, lô Augmentin 625mg hộp 2 vỉ x 7 viên cận date nhứt hết hạn ngày nào? | v17 ABSTAIN
+P q_6c4f54f5fb85 dev_006 2026-08-08 | Nhung sp nao con hang trong kho co hsd tu 08/08/2026 toi het 05/01/2027 vay? | v17 ABSTAIN
+P q_6cb40ee1f329 dev_006 2026-08-08 | Cho mình xem Costar Omega 3 1000mg lọ 100 viên trong T12/2025 bán được bao nhiêu lọ? | v17 33
+P q_8e44f654589f dev_014 2026-08-03 | Tới bữa ni khách Triệu Thu Trang tới hạn mấy kỳ góp rồi, tính cả kỳ hạn đúng bữa ni? | v17 ABSTAIN
+P q_c1a3be0d7376 dev_006 2025-06-01 | Cuoi ngay 01/06/2025 tiem co may mat hang het hang? | v17 ABSTAIN
+P q_c3439f11c9b0 dev_006 2026-08-08 | Hàng sẽ hết hạn trong 180 ngày tới còn tồn bao nhiêu tiền vốn? | v17 ABSTAIN
+P q_fb409424a396 dev_006 2026-08-08 | nè mik hỏi xíu, hiện kòn bn lô chua ban het mà hạn dùng rơi zô 120 ngay toi | v17 ABSTAIN
+PUBLIC TOTAL 13

@@ -1,0 +1,488 @@
+train abstain (gold co dap an) 428
+  42 ('doanhthu', 'empty-business-data')
+  39 ('ton', 'product-quantity')
+  27 ('ton', 'empty-business-data')
+  24 ('sanpham', 'unhandled')
+  23 ('khac', 'product-quantity')
+  19 ('sanpham', 'time-period-not-understood')
+  19 ('no', 'empty-business-data')
+  16 ('ton', 'unhandled')
+  15 ('doanhthu', 'revenue')
+  14 ('ton', 'unsupported-accounting')
+  14 ('khac', 'empty-business-data')
+  13 ('khac', 'unhandled')
+  11 ('sanpham', 'empty-business-data')
+  10 ('suaxe', 'unhandled')
+   9 ('nhap', 'product-quantity')
+   9 ('khach', 'revenue')
+   9 ('ton', 'revenue')
+   8 ('ton', 'time-period-not-understood')
+   8 ('khach', 'top-customers')
+   8 ('khach', 'empty-business-data')
+   8 ('maycu', 'empty-business-data')
+   6 ('khach', 'unhandled')
+   6 ('loi', 'empty-business-data')
+   5 ('ton', 'group-revenue')
+   5 ('nhanvien', 'empty-business-data')
+   4 ('khac', 'time-period-not-understood')
+   4 ('loi', 'unsupported-accounting')
+   4 ('giao', 'unhandled')
+   4 ('don', 'empty-business-data')
+   3 ('maycu', 'revenue')
+   3 ('suaxe', 'product-quantity')
+   3 ('huy', 'empty-business-data')
+   2 ('no', 'unhandled')
+   2 ('don', 'unhandled')
+   2 ('maycu', 'product-quantity')
+   2 ('nhap', 'unhandled')
+   2 ('nhap', 'product-revenue')
+   2 ('loi', 'debt-repayment')
+   2 ('doanhthu', 'group-revenue')
+   2 ('maycu', 'product-revenue')
+   2 ('sanpham', 'base-unit-quantity')
+   1 ('sanpham', 'top-products')
+   1 ('doanhthu', 'time-period-not-understood')
+   1 ('tragop', 'unhandled')
+   1 ('doanhthu', 'payment-revenue')
+   1 ('no', 'total-debt-snapshot')
+   1 ('khach', 'customer-group-revenue')
+   1 ('doanhthu', 'multiple-payment-revenues')
+   1 ('sanpham', 'group-revenue')
+   1 ('doanhthu', 'group-share')
+   1 ('suaxe', 'product-revenue')
+   1 ('ton', 'group-share')
+   1 ('khac', 'item-unit-price')
+   1 ('don', 'item-unit-price')
+   1 ('nhanvien', 'revenue')
+   1 ('ton', 'best-revenue-day')
+   1 ('tragop', 'empty-business-data')
+   1 ('nhap', 'empty-business-data')
+   1 ('tragop', 'revenue')
+doanhthu  empty-business-data      biz_124 q_0183529f9d61 | dthu 3 tháng liền nhau kết thúc ở tháng 6/2025 là bao nhiêu mỗi tháng, từ tháng cũ đến tháng mới || list [287435200, 346554700, 309693800] || 
+doanhthu  empty-business-data      biz_124 q_0fc33ac2add7 | Từ tháng 4/2025 qua tháng 5/2025 rồi tháng 6/2025, doanh thu có tăng liên tục không? || boolean false || 
+doanhthu  empty-business-data      biz_124 q_1360a4b30c2c | Tháng 6/2025 có bao nhiêu đơn hàng có dthu từ 270.000 đồng trở lên? || number 288 || 
+doanhthu  empty-business-data      biz_124 q_1b0a47e42b97 | Cho mình hỏi so với cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu %? || percent 7.35 || 
+doanhthu  empty-business-data      biz_124 q_20ef7fe8e588 | Trung bình mỗi đơn tháng 2/2025 mang về bao nhiêu doanh thu? || number 114391 || 
+doanhthu  empty-business-data      biz_124 q_2e9fdb1dcd17 | Tháng 11/2025 nhóm tiêu hoá chiếm bao nhiêu % doanh thu? || percent 9.85 || 
+doanhthu  empty-business-data      biz_124 q_38472348f446 | Tháng 3/2025 nhóm mắt mũi họng bán được bao nhiêu tiền? || number 23444700 || 
+doanhthu  empty-business-data      biz_124 q_5b1fc63aef42 | co may ngay trong thang 2/2026 cua hang ban duoc tu 15.000.000 dong tro len || number 8 || 
+doanhthu  empty-business-data      biz_124 q_763e48cae1bb | ti trong cua nhom giam dau ha sot trong dthu thang 10/2025 la bao nhieu % || percent 5.87 || 
+doanhthu  empty-business-data      biz_124 q_7afd67bcbf1a | Tháng 3/2026 các thuốc có hoạt chất Natri clorid bán được bao nhiêu tiền? || number 3053200 || 
+doanhthu  empty-business-data      biz_124 q_7f6fd6d714ed | Doanh thu tháng 2 năm 2026 tăng trưởng bao nhiêu % so với tháng 2 năm 2025? || percent 30.97 || 
+doanhthu  empty-business-data      biz_124 q_83ac91b0bc7a | ê ngày nào trong tháng 8/2025 doanh thu cao nhất || date "2025-08-22" || 
+doanhthu  empty-business-data      biz_124 q_843f0bd18b62 | dthu thang 7/2025 tang hay giam bao nhieu % so voi th truoc || percent 6.22 || 
+doanhthu  empty-business-data      biz_124 q_8cdd31591189 | Xu hướng doanh thu 3 tháng 6/2025 → 7/2025 → 8/2025: có phải tháng 7/2025 cao hơn tháng 6/2025 và tháng 8/2025 cao hơn tháng 7/2025 nhỉ? || boolean true || 
+doanhthu  empty-business-data      biz_124 q_8f763a64e887 | 30 ngày gần nhất cửa hàng bán được mấy đơn || number 2854 || 
+doanhthu  empty-business-data      biz_124 q_9960c0b5773f | doanh thu tu dau thang nay den het hnay tang hay giam bao nhieu phan tram so vs cung ky thang roi || percent -15.17 || 
+doanhthu  empty-business-data      biz_124 q_9ac81ef15afa | Tháng 4/2025 doanh thu bình quân mỗi đơn hàng là bao nhiêu? || number 110808 || 
+doanhthu  empty-business-data      biz_124 q_a7180cc8c8ca | Ai là người bán có doanh thu cao nhất tháng 2 năm 2025? || string "NV001" || 
+doanhthu  empty-business-data      biz_124 q_b7846d205f52 | Tháng 9/2025 bán hàng không cần đơn bác sĩ được bao nhiêu tiền? || number 292217500 || 
+doanhthu  empty-business-data      biz_124 q_c2d367ddde3f | Tháng 7/2025 cửa hàng lãi ròng được bao nhiêu tiền nhỉ? || number 15840225 || 
+doanhthu  empty-business-data      biz_124 q_c4f58d6b9d7d | thang 2/2025 dthu thay doi bao nhiu % so voi thang lien trc || percent -8.64 || 
+doanhthu  empty-business-data      biz_124 q_d79ae5268504 | doanh thu ngày nào cao nhất trong tháng 5 năm 2025 || date "2025-05-03" || 
+doanhthu  empty-business-data      biz_124 q_e2e41d53f803 | tu thang 12/2025 toi thang 2/2026, thang nao cua hang ban duoc nhiu tien nhat vay || date "2026-02" || 
+doanhthu  empty-business-data      biz_124 q_e2ea7a9d48c2 | tu thang 9/2025 den thang 11/2025, doanh thu thang sau co luon cao hon thang trc khong || boolean true || 
+doanhthu  empty-business-data      biz_124 q_e76fa95d61b6 | Doanh thu tháng 1/2026 tăng hay giảm bao nhiêu phần trăm so với tháng trước? || percent 3.0 || 
+doanhthu  empty-business-data      biz_124 q_eb86182b21dd | Kể từ khi Decolgen Forte hộp 30 vỉ x 4 viên lên giá 1.400 đồng/viên, 14 ngày đầu bán được nhiều hay ít hơn 14 ngày liền trước đó bao nhiêu phần trăm, tính theo số viên? || percent 40.23 || 
+doanhthu  empty-business-data      biz_126 q_0da07cfbc55f | doanh thu thang 9/2025 bnhiu || number 561179000 || 
+doanhthu  empty-business-data      biz_126 q_205821096a29 | trong thang 1/2026, xet theo dthu, ngay nao ban dat nhat || date "2026-01-03" || 
+doanhthu  empty-business-data      biz_126 q_311687ae2c21 | xem giup ngay nao trong thang 11/2025 doanh thu cao nhat || date "2025-11-15" || 
+doanhthu  empty-business-data      biz_126 q_316eb9123dfc | Doanh thu tháng 4/2026 bao nhiêu? || number 516649000 || 
+doanhthu  empty-business-data      biz_126 q_402e8b63355b | cho tooi biết dthu bữa qua || number 15698900 || 
+doanhthu  empty-business-data      biz_126 q_9eb6b6467578 | hqua cửa hàng bán đc bao nhiêu tiền? || number 11618000 || 
+doanhthu  empty-business-data      biz_126 q_a5dfdc133c13 | Hôm qua cửa hàng bán được bao nhiêu tiền ạ? || number 21102500 || 
+doanhthu  empty-business-data      biz_126 q_b2c4cf5e2a8f | Trong tháng 2 năm 2025 cửa hàng bán được mấy đĩa Bò lá lốt nướng? || number 115 || 
+doanhthu  empty-business-data      biz_126 q_b2cbd2b86b7d | bua qua doanh thu duoc bao nhieu || number 22392500 || 
+doanhthu  empty-business-data      biz_126 q_b47b19c7ecb4 | doanh thu tháng 5/2026 bao nhiêu || number 566800200 || 
+doanhthu  empty-business-data      biz_126 q_c6293f0e92c8 | tháng 5/2025 ngày nào cửa hàng bán được nhìu tiền nhất || date "2025-05-10" || 
+doanhthu  empty-business-data      biz_126 q_cae59e126590 | Trong tháng 3/2026, xét theo dthu, ngày nào bán đắt nhất? || date "2026-03-14" || 
+doanhthu  empty-business-data      biz_126 q_e2d8f7ac70bb | số đĩa gỏi bò bóp thấu bán đươc trong tháng 12/2025 là bn || number 77 || 
+doanhthu  empty-business-data      biz_126 q_eff13b7a16ef | Tháng 3/2025 ngày nào cửa hàng bán được nhiều tiền nhất? || date "2025-03-28" || 
+doanhthu  empty-business-data      biz_126 q_f3b96d3fa415 | coi gium cho toi biet dthu hom qua || number 17552400 || 
+doanhthu  empty-business-data      biz_126 q_f7e4151bca71 | hnay cửa hàng bán đc bao nhiêu tiền? || number 24728400 || 
+doanhthu  group-revenue            biz_112 q_87d9230ff9e9 | dthu nhóm hàng cà phê tháng 10 năm 2025 là nhiêu || number 109636000 || uncorroborated-zero
+doanhthu  group-revenue            biz_115 q_1c7f07d0f4bc | Tháng 9/2025 nhóm gas & nước bán được bao nhiêu tiền? || number 130638500 || uncorroborated-zero
+doanhthu  group-share              biz_115 q_b08e3eda8d97 | tỉ trọng của nhóm gas & nước trong doanh thu tháng 2/2026 là bnhiu % || percent 15.44 || uncorroborated-zero
+doanhthu  multiple-payment-revenues biz_109 q_8f4a89a3b3fe | Tháng 7/2026, doanh thu các đơn trả bằng tiền mặt là bao nhiêu, doanh thu các đơn trả bằng COD là bao nhiêu? || list [118148600, 13977600] || strict:zero-in-multi
+doanhthu  payment-revenue          biz_106 q_894f7a3e6389 | thangs 5/2025 dthu các đơn trả bawngf cod đươc bao nhiêu || number 11754500 || uncorroborated-zero
+doanhthu  revenue                  biz_103 q_a8e66a32c0cc | dem so ngay trong thang 5 nam 2026 ma doanh thu ca ngay tu 5.500.000 dong tro len || number 14 || qualified-revenue
+doanhthu  revenue                  biz_105 q_4cd6d580fd0b | Xem giúp trong tháng 5 năm 2025, số đơn có doanh thu ≥ 55.000 đồng là bao nhiêu? || number 2457 || qualified-revenue
+doanhthu  revenue                  biz_105 q_73f634377787 | đếm số ngày trong tháng 10 năm 2025 mà dthu cả ngày từ 13.000.000 đồng trở lên || number 7 || qualified-revenue
+doanhthu  revenue                  biz_116 q_8b1ebf37838d | nhom gas & nuoc thang 9/2025 ban duoc bao nhieu tien z || number 158609000 || qualified-revenue
+doanhthu  revenue                  biz_117 q_0f7a713a9a4e | Cho hỏi trong tháng 1 năm 2026, số đơn có doanh thu ≥ 580.000 đồng là bao nhiêu? || number 509 || qualified-revenue
+doanhthu  revenue                  biz_117 q_3020c306a884 | Trong tháng 3 năm 2025, số đơn có dthu ≥ 590.000 đồng là bao nhiêu? || number 445 || qualified-revenue
+doanhthu  revenue                  biz_117 q_d8aed0de270b | Trong tháng 5 năm 2025, số đơn có doanh thu ≥ 1.500.000 đồng là bao nhiêu vậy? || number 235 || qualified-revenue
+doanhthu  revenue                  biz_118 q_a32d5dc937a6 | đếm số ngày trong tháng 9 năm 2025 mà dthu cả ngày từ 59.000.000 đồng trở lên || number 12 || qualified-revenue
+doanhthu  revenue                  biz_121 q_83ddbda300ed | Xu hướng doanh thu 3 tháng 9/2025 → 10/2025 → 11/2025: có phải tháng 10/2025 cao hơn tháng 9/2025 và tháng 11/2025 cao hơn tháng 10/2025 ạ? || boolean false || deny-complex
+doanhthu  revenue                  biz_121 q_9ad226a1d120 | dem so ngay trong thang 9 nam 2025 ma dthu ca ngay tu 7.900.000 dong tro len || number 15 || qualified-revenue
+doanhthu  revenue                  biz_122 q_35835bfa23d1 | Đếm số ngày trong tháng 3 năm 2026 mà doanh thu cả ngày từ 7.900.000 đồng trở lên. || number 15 || qualified-revenue
+doanhthu  revenue                  biz_122 q_402ecd8d8980 | Đếm số ngày trong tháng 6 năm 2026 mà dthu cả ngày từ 8.600.000 đồng trở lên. || number 14 || qualified-revenue
+doanhthu  revenue                  biz_122 q_d4b5c60c1305 | Tháng 2/2026 nhóm giảm đau hạ sốt bán được bao nhiêu tiền? || number 19264600 || qualified-revenue
+doanhthu  revenue                  biz_123 q_cc1d4620a18e | ai la nguoi ban co doanh thu cao nhat thang 4 nam 2026 || string "NV001" || qualified-revenue
+doanhthu  revenue                  biz_130 q_5023d3652206 | trong tháng 7 năm 2026, số đơn có doanh thu ≥ 1.100.000 đồng là bnhiu || number 250 || qualified-revenue
+doanhthu  time-period-not-understood biz_103 q_d767d5ca414e | xem giup nuoc suoi lavie 1.5L doi gia tu 10.000đ len 10.500đ vao ngay 27/01/2026. 30 ngay ke tu ngay do ban duoc nhieu hay it hon 30 ngay lien truoc bnhiu %, tinh theo chai || percent 104.95 || 
+don       empty-business-data      biz_124 q_392694afa261 | cho hoir giá trị trung bình một đơn tháng 5/2025 laf bao nhiu || number 118399 || 
+don       empty-business-data      biz_124 q_4470cd3d68b2 | số đơn từ đầu nawm tới hết bữa nay là bao nhiêu || number 11527 || 
+don       empty-business-data      biz_124 q_44dcce0af67a | Kể từ khi Prospan siro ho chai 100ml lên giá 97.500 đồng/chai, 14 ngày đầu bán đc nhiều hay ít hơn 14 ngày liền trước đó bao nhiêu phần trăm, tính theo số chai? || percent 35.48 || 
+don       empty-business-data      biz_126 q_9bb2953b4c71 | Ngày 03/05/2026 cửa hàng bán Vú heo nướng sa tế với đơn giá bao nhiêu một đĩa? || number 99000 || 
+don       item-unit-price          biz_121 q_15fd61233685 | ngay 25/07/2025 cua hang ban otrivin 0,1% xit mui chai 10ml voi don gia bnhiu mot chai || number 58000 || strict:pct-cue-non-pct-kind
+don       unhandled                biz_106 q_eca9d1170a2b | revenue cac don tra bang cod thang 3/2026 la bn || number 12211000 || 
+don       unhandled                biz_118 q_8a84b3d3341a | Trong tháng 8 năm 2025, số sp xuất hiện ở từ 64 đơn khác nhau trở lên là bao nhiêu || number 6 || 
+giao      unhandled                biz_117 q_047586efd4bf | Giúp mình đếm số đợt giao hàng trong tháng 1/2026. || number 872 || 
+giao      unhandled                biz_117 q_4632f7122d38 | ddeems soos đợt giao hàng trong tháng 3/2025 || number 781 || 
+giao      unhandled                biz_118 q_82b3c2df8baa | Đếm số đợt giao hàng trong tháng 4/2025. || number 985 || 
+giao      unhandled                biz_118 q_da831cd15032 | tháng 2/2025 có total bao nhiu đợt giao hangf || number 737 || 
+huy       empty-business-data      biz_124 q_4f2f6570ecfc | thang 1/2026 ti le don bi huy la bao nhieu % || percent 0.93 || 
+huy       empty-business-data      biz_124 q_65c443203f31 | tháng này cửa hangf có bn % đơn bij huỷ || percent 0.99 || 
+huy       empty-business-data      biz_124 q_a6d148ff656e | tháng 9/2025 cửa hangf có bao nhiêu % đơn bij huỷ || percent 1.06 || 
+khac      empty-business-data      biz_124 q_02b5f208ee57 | Từ ngày 16/03/2025, Fugacar 500mg hộp 1 viên tăng giá lên 23.000đ. So 7 ngày kể từ ngày 16/03/2025 với 7 ngày ngay trước đó, số viên bán ra thay đổi bao nhiêu phần trăm nhỉ? || percent 69.57 || 
+khac      empty-business-data      biz_124 q_0d3c74a07021 | Acemuc Kids 200mg hộp 30 gói tăng giá lên 3.200đ: so 7 ngày kể từ ngày tăng với 7 ngày ngay trước thì số gói bán ra tăng hay giảm bao nhiêu % nhỉ? || percent 391.3 || 
+khac      empty-business-data      biz_124 q_0f6233b739e9 | thang 11/2025 cac thuoc co hoat chat natri clorid ban dc bnhiu tien z || number 3074400 || 
+khac      empty-business-data      biz_124 q_40de33fe6cdc | Xem giúp trừ hết chi phí rồi thì tháng 1/2025 còn lãi ròng bao nhiêu? || number -62275893 || 
+khac      empty-business-data      biz_124 q_435acb306c2e | coi giùm Cefuroxim 500mg Vidipha hộp 10 vỉ x 10 viên tăng giá lên 3.600đ: so 30 ngày kể từ ngày tăng vs 30 ngày ngay trc thì số viên bán ra tăng hay giảm bao nhiêu % || percent 129.11 || 
+khac      empty-business-data      biz_124 q_4587f4162dc9 | Từ hồi Prospan siro ho chai 100ml lên giá 97.500đ, so 30 ngày kể từ ngày đổi giá với 30 ngày trước đó, trung bình mỗi ngày số chai bán ra tăng hay giảm bao nhiêu %? || percent 28.48 || 
+khac      empty-business-data      biz_124 q_756afdf869ce | Cho hỏi cuối ngày hôm nay Plusssz Max Multivitamin viên sủi tuýp 20 viên còn bao nhiêu tuýp? || number 95 || 
+khac      empty-business-data      biz_124 q_ba9baa80d759 | tháng 11/2025 cửa hàng bán dc total bao nhiêu tieenf || number 363955500 || 
+khac      empty-business-data      biz_124 q_d670f1efb00c | tháng 6/2025 ngày nào cửa hàng bán dc nhìu tiền nhất || date "2025-06-21" || 
+khac      empty-business-data      biz_124 q_eaf0d3e319f0 | e gia ban mot chai Siro an ngon Ich Nhi Plus chai 100ml vao ngay 09/08/2025 la bao nhieu || number 65000 || 
+khac      empty-business-data      biz_126 q_483fd47f80e8 | Tháng 8/2025 bán ra bao nhiêu đĩa Lòng mề gà xào sa tế ạ? || number 79 || 
+khac      empty-business-data      biz_126 q_9b1420ec01b5 | Xem giúp tiền bán Nghêu hấp sả tháng 12/2025 là bao nhiêu? || number 10893000 || 
+khac      empty-business-data      biz_126 q_d4e4ca7f91ed | tiền bán gỏi xoài khô cá sặc tháng 5/2025 là bao nhiu || number 13563000 || 
+khac      empty-business-data      biz_126 q_ddf91a8fe7e2 | Tháng 12/2025 ngày nào cửa hàng bán đc nhiều tiền nhất? || date "2025-12-27" || 
+khac      item-unit-price          biz_119 q_fe005c16981b | Xem giúp ngày 01/05/2026 cửa hàng bán Povidine 10% chai 90ml giá bao nhiêu một chai? || number 20000 || strict:pct-cue-non-pct-kind
+khac      product-quantity         biz_105 q_835e49f85406 | Cuối ngày hôm nay Bánh tiramisu còn bao nhiêu cái vậy? || number 8 || deny-stock
+khac      product-quantity         biz_105 q_d6a191c19d40 | Giúp mình tính đến cuối ngày hôm nay, trong kho còn mấy cái Bánh croissant? || number 97 || deny-unsupported-domain
+khac      product-quantity         biz_106 q_0794a9a26cef | Cuối ngày hôm nay Bánh croissant còn mấy hộp chẵn, mấy cái lẻ? || list [13, 2] || deny-stock
+khac      product-quantity         biz_106 q_548fbb9fc9e1 | het hnay, banh croissant con lai may cai trong kho ha || number 80 || deny-unsupported-domain
+khac      product-quantity         biz_117 q_936fd5dcdc0c | Hết hôm nay, Gas Saigon Petro 12kg còn lại mấy bình trong kho? || number 75 || deny-unsupported-domain
+khac      product-quantity         biz_117 q_ed9ac953351f | tính đến cuối ngày hôm nay, trong kho còn mấy bao Bột trét Jotun nội thất 40kg || number 76 || deny-unsupported-domain
+khac      product-quantity         biz_119 q_950af123c1ff | Giúp mình tính đến cuối ngày hôm nay, trong kho còn mấy viên Strepsils Cool hộp 2 vỉ x 12 viên? || number 94 || deny-unsupported-domain
+khac      product-quantity         biz_119 q_e56ff73230f4 | trong thang 4 nam 2025 cua hang ban dc may tuyp voltaren emulgel 1% tuyp 20g || number 55 || strict:pct-cue-non-pct-kind
+khac      product-quantity         biz_120 q_15401db964f7 | Cuối ngày hôm nay Fugacar 500mg hộp 1 viên còn bao nhiêu viên? || number 94 || deny-stock
+khac      product-quantity         biz_120 q_3adfeb26ba6e | Xem giúp hết hôm nay, Băng cá nhân Urgo Transparent hộp 100 miếng còn lại mấy miếng trong kho? || number 34 || deny-unsupported-domain
+khac      product-quantity         biz_120 q_414a1f3eaf25 | tinh den cuoi ngay hom nay, trong kho con may chai prospan siro ho chai 100ml || number 76 || deny-unsupported-domain
+khac      product-quantity         biz_120 q_7df9d40cae12 | Hết hnay, Amlodipin 5mg Domesco hộp 3 vỉ x 10 viên còn lại mấy viên trong kho || number 134 || deny-unsupported-domain
+khac      product-quantity         biz_120 q_9c276b8f8ba6 | hết hnay, Enterogermina 2 tỷ/5ml hộp 20 ống còn lại mấy ống trong kho || number 23 || deny-unsupported-domain
+khac      product-quantity         biz_120 q_d224682865b3 | Tháng 2/2025 bán ra bao nhiêu tuýp Acyclovir Stella kem 5% tuýp 5g vậy? || number 109 || strict:pct-cue-non-pct-kind
+khac      product-quantity         biz_121 q_3fc34d6baada | Cho mình hỏi cuối ngày hôm nay Cetirizin 10mg Domesco hộp 10 vỉ x 10 viên trong kho còn bao nhiêu vỉ chẵn, lẻ bao nhiêu viên? || list [16, 9] || deny-unsupported-domain
+khac      product-quantity         biz_121 q_d93c57f6fc7a | cuoi ngay hom nay keo ngam bo phe nam ha candy hop 10 vi x 8 vien trong kho con bao nhieu vi chan, le bao nhieu vien || list [8, 6] || deny-unsupported-domain
+khac      product-quantity         biz_121 q_e3047e65e537 | Xem giúp hết hôm nay trong kho còn bao nhiêu hộp Clorpheniramin 4mg DHG hộp 10 vỉ x 20 viên nguyên và bao nhiêu vỉ lẻ? || list [16, 1] || deny-unsupported-domain
+khac      product-quantity         biz_122 q_3aae102f4eb2 | cuoi ngay hom nay salonpas cao dan hop 24 goi x 10 mieng trong kho con bao nhieu hop chan, le bao nhieu goi || list [4, 15] || deny-unsupported-domain
+khac      product-quantity         biz_122 q_4deb7fd6f277 | Cho hỏi cuối ngày hôm nay Savi Losartan 50mg hộp 3 vỉ x 10 viên còn mấy hộp chẵn, mấy viên lẻ? || list [2, 22] || deny-stock
+khac      product-quantity         biz_123 q_e07c3a1669e0 | cuoi ngay hom nay Yumangel hop 20 goi con bao nhieu goi || number 162 || deny-stock
+khac      product-quantity         biz_128 q_22f4655dbaf2 | e tinh den cuoi ngay hom nay, trong kho con may lon coca-cola lon || number 19 || deny-unsupported-domain
+khac      product-quantity         biz_128 q_6e2abaee2f8e | tinh den cuoi ngay hom nay, trong kho con may chai nuoc suoi || number 48 || deny-unsupported-domain
+khac      product-quantity         biz_128 q_a2d48f9495dc | Giúp mình tính đến cuối ngày hôm nay, trong kho còn mấy lon Bia Tiger Bạc lon? || number 167 || deny-unsupported-domain
+khac      time-period-not-understood biz_103 q_66380f9d73b9 | Từ ngày 25/12/2025, Xúc xích Vissan 5 cây tăng giá lên 26.000đ. So 7 ngày kể từ ngày 25/12/2025 với 7 ngày ngay trước đó, số gói bán ra thay đổi bao nhiêu phần trăm ạ? || percent -7.14 || 
+khac      time-period-not-understood biz_103 q_89bd9d9dfb79 | từ ngày 27/01/2026, Nước suối Lavie 1.5L tăng giá lên 10.500đ. So 14 ngày kể từ ngày 27/01/2026 vs 14 ngày ngay trước đó, số chai bán ra thay đổi bao nhiêu % || percent 52.94 || 
+khac      time-period-not-understood biz_115 q_5f4cb9a524ff | giai đoạn từ 20/02/2026 đến hết 26/02/2026 có total mấy mawtj hàng ế, bán hông dc cái nào || number 5 || 
+khac      time-period-not-understood biz_115 q_a521ddd46599 | đếm giúp tôi số mawtj hàng ế đến mức trong giai đoạn từ 29/07/2025 đến hết 04/08/2025 không bán dc lần nào || number 2 || 
+khac      unhandled                biz_101 q_a264d94a0492 | xem giúp tháng 9/2025 hàng nào chạy nhất || string "Snack Oishi tôm cay 40g" || 
+khac      unhandled                biz_106 q_bfa382e47ca0 | trong tháng 11/2025, bao nhiêu sp có mặt trong ít nhất 145 bill || number 11 || 
+khac      unhandled                biz_110 q_2673cb45d798 | hnay cửa hangf có nhiêu ddown || number 50 || 
+khac      unhandled                biz_112 q_16029963548e | tuần rồi cửa hàng bán đc bnhiu tieenf || number 64297000 || 
+khac      unhandled                biz_113 q_79f9c340442f | ê tháng 7/2025 hàng nào chạy nhất || string "Xi măng Hà Tiên PCB40 bao 50kg" || 
+khac      unhandled                biz_114 q_00d4d6380d03 | thang 6/2025 hang nao chay nhat || string "Gạch ống 8x8x18 Tuynel" || 
+khac      unhandled                biz_114 q_3e57e05816fb | check giùm sp bán dc nhieeuf nhất trong tháng 5 năm 2026 là chi || string "Xi măng Hà Tiên PCB40 bao 50kg" || 
+khac      unhandled                biz_115 q_7b87e9384485 | tháng 4/2025 bans ống pvc bình minh D50 cây 4m được nhiêu tieenf || number 6340000 || 
+khac      unhandled                biz_118 q_06de33fa21cc | sp bán dc nhiều nhất tuần rồi là gì || string "Xi măng Hà Tiên PCB40 bao 50kg" || 
+khac      unhandled                biz_121 q_0e46069808e0 | tuan roi hang nao chay nhat || string "Decolgen Forte hộp 30 vỉ x 4 viên" || 
+khac      unhandled                biz_121 q_a6db6ea82b1e | revenue tuần rồi của cuwar hàng laf bnhiu || number 72942600 || 
+khac      unhandled                biz_128 q_bbdd76a5546c | tính đến cuối ngày hôm nay, trong kho conf maays lon bia heineken lon || number 163 || 
+khac      unhandled                biz_130 q_941c352ae109 | top 5 sp ban nhiu nhat tuan roi la nhung gi ha || list ["Bia Tiger lon", "Bia Heineken lon", "Cánh gà chiên nước mắm", "Rau muống xào tỏi", "Bia  || 
+khach     customer-group-revenue   biz_109 q_7b54bc2ca239 | tháng 5/2025, trung bình mỗi đơn của khách nhóm thân thiết là bao nhiêu tiền hàng || number 146456 || strict:group-avg
+khach     empty-business-data      biz_124 q_2c3829aa0f16 | Bao nhiêu % khách trong tháng 2/2026 mua từ 6 đơn trở lên || percent 38.36 || 
+khach     empty-business-data      biz_124 q_445d186c04dc | Cho mình 5 khách mua nhiều tiền nhất tháng 6/2025. || list ["Lâm Đạt Linh", "Hoàng Hằng Hiếu", "Nghiêm Châu Trung", "Châu Khoa An", "Đàm Thanh Hùng"] || 
+khach     empty-business-data      biz_124 q_47f3584a37c9 | Khách mua nhiều tiền nhất tháng 7/2025 là ai? || string "Ông Trang Đạt" || 
+khach     empty-business-data      biz_124 q_70212b454018 | tháng 8/2025 dthu từ khách nhóm sỉ dc nhiêu || number 40358700 || 
+khach     empty-business-data      biz_124 q_c94db87bb51b | Tháng 6/2025 ai là khách mua nhiều lần nhất, tính theo số đơn? || string "Nghiêm Dương Khoa" || 
+khach     empty-business-data      biz_124 q_cb717b3a7e7c | Khách nhóm thân thiết tháng 6/2025 mua trung bình bao nhiêu tiền hàng mỗi đơn? || number 101603 || 
+khach     empty-business-data      biz_124 q_e2063c87da42 | thang 4/2025 dthu tu khach nhom than thiet dc bao nhieu vay || number 40893700 || 
+khach     empty-business-data      biz_124 q_e2a62a50df81 | Cho tôi biết dthu các đơn của khách nhóm sỉ tháng 4/2025. || number 40407500 || 
+khach     revenue                  biz_108 q_0beba71e5fd7 | Cho tôi biết doanh thu các đơn của khách nhóm sỉ tháng 8/2025. || number 53041200 || qualified-revenue
+khach     revenue                  biz_108 q_406dd570776d | Tính doanh thu các đơn do khách nhóm thân thiết mua tháng 3/2026. || number 50864400 || qualified-revenue
+khach     revenue                  biz_108 q_443c68401534 | cho toi biet doanh thu cac don cua khach nhom si thang 6/2025 || number 44472100 || qualified-revenue
+khach     revenue                  biz_108 q_9c0bf93dab16 | dthu từ khách nhóm sỉ tháng 1/2025 là bao nhiu || number 62799800 || qualified-revenue
+khach     revenue                  biz_108 q_da99d9648ae3 | Giúp mình tính doanh thu các đơn do khách nhóm thân thiết mua tháng 1/2025. || number 51347700 || qualified-revenue
+khach     revenue                  biz_108 q_e93f1acf5f58 | dthu từ khách nhóm thân thiết tháng 7/2025 là bao nhiêu? || number 42558200 || qualified-revenue
+khach     revenue                  biz_128 q_3a42c85e7dac | Tính doanh thu các đơn do khách nhóm thân thiết mua tháng 11/2025. || number 138616000 || qualified-revenue
+khach     revenue                  biz_128 q_8af586388813 | dthu từ khách nhóm thân thiết tháng 6/2026 là bao nhiêu? || number 153509000 || qualified-revenue
+khach     revenue                  biz_128 q_d7f76b76a687 | coi gium tinh dthu cac don do khach nhom than thiet mua thang 9/2025 || number 137235000 || qualified-revenue
+khach     top-customers            biz_106 q_5055becf7714 | xem giúp tháng 3 năm 2026, 3 khách nào chi tiêu nhìu nhất || list ["Vương Phương Loan", "Kiều Hà Tâm", "Đào Dương Giang"] || strict:customer-name-with-phone
+khach     top-customers            biz_108 q_6498fc77c501 | cho tôi 5 khách mua nhìu tiền nhất tháng 1/2025 || list ["Chung Mai Châu", "Đoàn Bích Khoa", "Hứa Bích An", "Trần Mai Dũng", "Nguyễn Hoa Trang"] || strict:customer-name-with-phone
+khach     top-customers            biz_111 q_1b211d642140 | Tháng 2 năm 2025, 5 khách nào chi tiêu nhiều nhất? || list ["Cao Long Minh", "Ông Quang Hoàng", "Hoàng Trung Hương", "Chung Long Châu", "Triệu Thảo H || strict:customer-name-with-phone
+khach     top-customers            biz_119 q_35f07818e5ae | Cho tôi 3 khách mua nhiều tiền nhất tháng 9/2025. || list ["Mai Hoa Nhung", "Tạ Thảo Tâm", "Ông Hằng Bảo"] || strict:customer-name-with-phone
+khach     top-customers            biz_119 q_8d6f15428234 | e liet ke 5 khach chi tieu nhiu nhat trong thang 4 nam 2025 || list ["Hồ Linh Khoa", "La Chi Hoa", "Lâm Khánh An", "Triệu Bình Khánh", "Chung Nam An"] || strict:customer-name-with-phone
+khach     top-customers            biz_119 q_afbe1c75c766 | Liệt kê 5 khách chi tiêu nhiều nhất trong tháng 3 năm 2025. || list ["Đoàn Mai Hồng", "Trương Hồng Lan", "Vũ Bảo Hạnh", "Tạ Chi Đức", "Hồ Linh Khoa"] || strict:customer-name-with-phone
+khach     top-customers            biz_120 q_5b695ab6bfde | thang 1 nam 2026, 3 khach nao chi tieu nhiu nhat || list ["Đàm Hà Duy", "La Sơn Lan", "Từ Giang Hiếu"] || strict:customer-name-with-phone
+khach     top-customers            biz_128 q_2e8a1220169c | Top 5 khách hàng mua nhiều tiền nhất tháng 5/2026 là ai? || list ["Triệu Cường Thanh", "Nghiêm Bình Hằng", "Triệu Mai Huy", "Châu Châu Anh", "Tạ Quang Khán || strict:customer-name-with-phone
+khach     unhandled                biz_105 q_e4fe38fbebb9 | ai la khach hang chi tieu nhiu nhat tuan roi || string "La Hương Quang" || 
+khach     unhandled                biz_106 q_59ababa26d62 | Đến hết ngày 11/04/2025, số tiền khách còn thiếu là bao nhiêu? || number 1426171 || 
+khach     unhandled                biz_117 q_106656934f8f | thang 4/2026 cua hang da cho giao bnhiu dot hang cho khach || number 812 || 
+khach     unhandled                biz_118 q_0174cb13db2a | tháng này cửa hàng đã chở giao bao nhiêu đợt hàng cho khách nhỉ || number 290 || 
+khach     unhandled                biz_118 q_79f2204dc4f9 | Khách nào chi nhiều tiền nhất cho cửa hàng tuần rồi? || string "La Nam Khánh" || 
+khach     unhandled                biz_118 q_bd457fe4921c | Cho mình hỏi tháng 4/2025 khách hàng nào mua nhiều đơn nhất? || string "Mai Bích Dũng" || 
+loi       debt-repayment           biz_109 q_d2c5d949e232 | Cho mình hỏi trong tháng 2/2026, khách Cao Hà Mai mua chịu thêm bao nhiêu và trả bớt nợ được bao nhiêu? Trả lời hai số: nợ thêm, trả được. || list [194600, 22400] || missing-payment-history
+loi       debt-repayment           biz_123 q_916407612bf4 | Cho hỏi trong tháng 4/2026, khách Hà Loan Sơn mua chịu thêm bao nhiêu và trả bớt nợ được bao nhiêu? Trả lời hai số: nợ thêm, trả được. || list [921000, 311500] || strict:debt-two-part
+loi       empty-business-data      biz_124 q_0b576981b592 | tháng 2/2025 mặt hàng naof lời nhất || string "Costar Omega 3 1000mg lọ 100 viên" || 
+loi       empty-business-data      biz_124 q_64d1626a754c | het ngay 25/05/2026, so hang con trong kho dang bao nhieu tien, tinh theo gia von do || number 134198773 || 
+loi       empty-business-data      biz_124 q_894293484b95 | Trong tháng 1/2025, khách Hà Lan Nhung mua chịu thêm bao nhiêu và trả bớt nợ được bao nhiêu? Trả lời hai số: nợ thêm, trả được. || list [59400, 59400] || 
+loi       empty-business-data      biz_124 q_a149a00151dd | Lợi nhuận ròng tháng 6 năm 2025 là bao nhiêu? || number 8125158 || 
+loi       empty-business-data      biz_124 q_cff4d074d1f3 | trong tháng 1/2025, khách nghiêm mai hiếu mua chiuj thêm bao nhiêu và trả bớt nợ được bao nhiêu? trả lời hai số: nợ thêm, trả dduwowcj || list [2800, 1866] || 
+loi       empty-business-data      biz_124 q_f9c1c1549f63 | trong tháng này, khách huỳnh nhung đức mua chịu thêm nhiêu và trả bớt nợ đc bao nhieeu? trả lời hai số: nợ thêm, trả được || list [530000, 530000] || 
+loi       unsupported-accounting   biz_106 q_0a6d039818f6 | tính theo giá vốn, tiền hàng nằm trong kho vào cuối ngày 14/09/2026 là bao nhieeu || number 24534359 || 
+loi       unsupported-accounting   biz_109 q_6dcc411a2f2c | Giúp mình tính theo giá vốn, tiền hàng nằm trong kho vào cuối ngày 05/08/2026 là bao nhiêu? || number 70371249 || 
+loi       unsupported-accounting   biz_120 q_2dda154fcb5a | tinh theo gia von, tien hang nam trong kho vao cuoi ngay 12/06/2026 la bao nhieu ha || number 140729655 || 
+loi       unsupported-accounting   biz_123 q_42f55486f412 | Hết ngày 28/06/2026, số hàng còn trong kho đáng bao nhiêu tiền, tính theo giá vốn? || number 103634067 || 
+maycu     empty-business-data      biz_124 q_4d188c72f1f5 | Tháng 3/2026, doanh thu từ khách nhóm thân thiết chiếm bao nhiêu phần trăm tổng doanh thu của cửa hàng? || percent 15.49 || 
+maycu     empty-business-data      biz_124 q_5f2a8e3cc813 | Tháng 1/2025 thuốc kê đơn chiếm bao nhiêu phần trăm doanh thu của nhà thuốc? || percent 3.87 || 
+maycu     empty-business-data      biz_124 q_c3a500850ebb | check giùm tính riêng ngày hôm nay, doanh thu của cửa hàng đươc bn tiền ta || number 10637600 || 
+maycu     empty-business-data      biz_124 q_ee0f5dce73bd | cho hoi thang 6/2025, dthu tu khach nhom than thiet chiem bao nhiu phan tram tong doanh thu cua cua hang || percent 14.37 || 
+maycu     empty-business-data      biz_124 q_eef55227353d | doanh thu tet nam nay so vs tet nam truoc thay doi may phan tram ha || percent 23.02 || 
+maycu     empty-business-data      biz_126 q_342c8720b994 | trong quy 1 nam 2026, dthu cua cua hang duoc bao nhieu tien || number 1466639100 || 
+maycu     empty-business-data      biz_126 q_464577a14b31 | xem giúp dthu của Lẩu nấm hải sản trong tháng 5 năm 2025 là bn || number 6368000 || 
+maycu     empty-business-data      biz_126 q_796cdbc9ba34 | Trong quý 3 năm 2025, doanh thu của cửa hàng được bao nhiêu tiền? || number 1704759500 || 
+maycu     product-quantity         biz_108 q_9e1e554986ef | het bua nay, Xa bong Lifebuoy 90g con lai may cuc trong kho || number 19 || deny-unsupported-domain
+maycu     product-quantity         biz_117 q_be25f30b561e | cuối ngày hoom nay lưới B40 mạ kẽm khổ 1.5m còn mấy cuộn 10m chẵn, maays m lẻ || list [5, 6] || deny-stock
+maycu     product-revenue          biz_116 q_0cad040011d1 | Doanh thu của Tôn lạnh Hoa Sen 0.4mm trong tháng 7 năm 2025 là bao nhiêu? || number 9435000 || strict:product-inventory
+maycu     product-revenue          biz_117 q_9157ed9bf706 | doanh thu của bộ đèn tuýp led T8 1.2m 18W rạng đông trong tháng 4 năm 2025 là bao nhiêu || number 6037000 || product-metric-qualified
+maycu     revenue                  biz_108 q_4afebc6d1d4b | ti trong dthu cua khach nhom si trong tong doanh thu thang nay la bao nhieu phan tram || percent 16.99 || qualified-revenue
+maycu     revenue                  biz_128 q_bd2d824bb0a9 | thang 7/2025, doanh thu tu khach nhom than thiet chiem bao nhieu phan tram tong doanh thu cua cua hang nhi || percent 19.13 || qualified-revenue
+maycu     revenue                  biz_128 q_beb4b5d17be0 | Tỉ trọng doanh thu của khách nhóm thân thiết trong tổng doanh thu tháng 12/2025 là bao nhiêu phần trăm ạ? || percent 20.34 || qualified-revenue
+nhanvien  empty-business-data      biz_124 q_141b4202edf8 | Tháng 2/2026 nhân viên mã NV001 bán được bao nhiêu tiền? || number 109008900 || 
+nhanvien  empty-business-data      biz_124 q_2e5fe0132341 | Trong tháng 2/2026, nhân viên nào có doanh thu cao nhất? || string "NV003" || 
+nhanvien  empty-business-data      biz_124 q_7292dd37232d | xem giup tong tien ban hang cua ca sang thang 1/2025 la bao nhiu || number 131825900 || 
+nhanvien  empty-business-data      biz_124 q_be2094121817 | Xem giúp tháng 2/2026 tiền hàng các đơn do nhân viên mã NV002 bán cộng lại là bao nhiêu? || number 123635700 || 
+nhanvien  empty-business-data      biz_124 q_ff00298626b6 | Tuần trước ca chiều có bao nhiêu đơn hàng? || number 363 || 
+nhanvien  revenue                  biz_123 q_12bcf28ac9f0 | nhan vien Bui Dung Lan thang 1/2026 ban duoc tong cong bao nhieu tien ha || number 66148900 || deny-unsupported-domain
+nhap      empty-business-data      biz_124 q_d99a85034d64 | Chênh lệch nhập trừ bán của Smecta hộp 30 gói trong tháng 4 năm 2026 là bao nhiêu gói? || number 41 || 
+nhap      product-quantity         biz_106 q_97654148d172 | Cho mình hỏi lấy số nhập trừ số bán của Bánh croissant trong tháng 10/2025 thì được bao nhiêu cái? || number 5 || strict:product-inventory
+nhap      product-quantity         biz_108 q_ded88393f7d8 | trong tháng 2/2025, Nước rửa chén Sunlight 750g nhập vào giá bình quân một thùng là bao nhiu || number 293647 || product-metric-qualified
+nhap      product-quantity         biz_109 q_00a6e23cbacf | Trong tháng 1/2025, Mì Omachi sườn hầm nhập vào giá bình quân một thùng là bao nhiêu ạ? || number 200556 || product-metric-qualified
+nhap      product-quantity         biz_109 q_4614c4e2ce14 | Tháng 4/2026 giá nhập bình quân một thùng Mì Hảo Hảo tôm chua cay là bao nhiêu? || number 113069 || deny-unsupported-domain
+nhap      product-quantity         biz_109 q_834b2d633fc5 | Trong tháng 11/2025, Giấy vệ sinh Pulppy 10 cuộn nhập vào giá bình quân một thùng là bao nhiêu? || number 326609 || product-metric-qualified
+nhap      product-quantity         biz_109 q_994960428219 | Giá nhập bình quân một thùng Bia Heineken 330ml trong tháng 9 năm 2025 là bao nhiêu? || number 445333 || deny-unsupported-domain
+nhap      product-quantity         biz_109 q_9fdf729a60b4 | Tháng 3/2025 giá nhập bình quân một thùng Nước suối Lavie 1.5L là bao nhiêu? || number 97765 || deny-unsupported-domain
+nhap      product-quantity         biz_117 q_a96587cbb62d | Tháng 4/2026 giá nhập bình quân một Bộ van dây gas Namilux là bao nhiêu? || number 203470 || deny-unsupported-domain
+nhap      product-quantity         biz_123 q_a72c4fccfdbd | Tháng 3/2025, số nhập trừ số bán của Telfast HD 180mg hộp 3 vỉ x 10 viên là bao nhiêu viên? || number -28 || strict:product-inventory
+nhap      product-revenue          biz_109 q_5e180397d4d2 | Tháng 3/2025 cửa hàng nhập Trà xanh 0 độ 455ml bình quân bao nhiêu tiền một thùng? || number 195733 || product-metric-qualified
+nhap      product-revenue          biz_109 q_e1805ac91273 | thang 2/2025 cua hang nhap nuoc lau san sunlight 1L binh quan bnhiu tien mot thung z || number 368727 || product-metric-qualified
+nhap      unhandled                biz_109 q_07ff3e6ee3c7 | tháng 2/2025 cửa hàng nhập Hạt nêm Knorr 400g bình quân bn tiền một thùng || number 569091 || 
+nhap      unhandled                biz_123 q_229f2e23c3c6 | lay so nhap tru so ban cua salonpas cao dan hop 24 goi x 10 mieng trong thang 1/2026 thi dc bnhiu goi || number 10 || 
+no        empty-business-data      biz_124 q_026fa17395ed | Tính đến hết ngày 25/05/2026, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền? || number 948973 || 
+no        empty-business-data      biz_124 q_14693fd38657 | Đến hết ngày 12/11/2025, số khách còn công nợ với cửa hàng là bao nhiêu nhỉ? || number 24 || 
+no        empty-business-data      biz_124 q_1a11488ed8c6 | tính đến hết ngày 10/08/2025, 3 khách nào đang nợ nhìu nhất, mỗi người còn nợ bao nhiêu || table {"columns": ["khach_hang", "so_tien_no"], "rows": [["Phạm Phong Hoàng", 243000], ["Đàm Ngọ || 
+no        empty-business-data      biz_124 q_235a381439c8 | tinh den het ngay 01/02/2026, cac don dat da hon 7 ngay ma khach chua tra het con no bn tien || number 2744100 || 
+no        empty-business-data      biz_124 q_25c012ee0fce | trong thang 8/2025, tien khach tra bot no cac don mua chiu duoc bao nhiu || number 2996996 || 
+no        empty-business-data      biz_124 q_30d82008e621 | tính đến hết ngày 17/01/2026, phân tuổi nợ còn lại theo 3 nhóm 0–7 ngày, 8–15 ngày, trên 15 ngày: mỗi nhóm bn tiền || list [623734, 415234, 339868] || 
+no        empty-business-data      biz_124 q_39fd6a84690d | Trong tháng 5/2025, tiền khách trả bớt nợ các đơn mua chịu được bao nhiêu? || number 2837562 || 
+no        empty-business-data      biz_124 q_6e13d0978b21 | tháng này khách bạch hằng long ghi nợ thêm bao nhiêu và trả nợ đươc bao nhiêu? ghi hai số theo thứ tự: nợ thêm, trả được || list [23000, 15332] || 
+no        empty-business-data      biz_124 q_7c22e1b7a383 | Cho hỏi đến hết ngày 21/06/2025, số khách còn công nợ với cửa hàng là bao nhiêu? || number 30 || 
+no        empty-business-data      biz_124 q_7c5414be23f4 | khach Phung Dat Trang thang 2/2025 no them bao nhieu, tra duoc bao nhieu || list [10000, 10000] || 
+no        empty-business-data      biz_124 q_8ae4326131f8 | Cho bảng 3 khách còn nợ nhiều nhất tính đến hết ngày 05/10/2025, kèm số tiền còn nợ. || table {"columns": ["khach_hang", "so_tien_no"], "rows": [["Nghiêm Châu Anh", 152134], ["Lê An Đứ || 
+no        empty-business-data      biz_124 q_8c8dbb617ba0 | Tính đến hết ngày 26/10/2025, các đơn đặt đã hơn 15 ngày mà khách chưa trả hết còn nợ bao nhiêu tiền? || number 346167 || 
+no        empty-business-data      biz_124 q_8f503c0b707e | liệt kê 3 khách nợ nhìu nhất tính đến hết ngày 07/07/2025, kèm số tiền còn nợ || table {"columns": ["khach_hang", "so_tien_no"], "rows": [["Quách Trang Nhung", 368000], ["Nghiêm || 
+no        empty-business-data      biz_124 q_9a9a883e3a2f | den het ngay 04/03/2026, so khach con cong no voi cua hang la bao nhieu || number 26 || 
+no        empty-business-data      biz_124 q_ae52d717e859 | coi giùm tháng 6/2025 cửa hàng thu đc bnhiu tiền khách trả nợ || number 2829684 || 
+no        empty-business-data      biz_124 q_b36894458481 | Tính đến hết ngày 11/12/2025, có bao nhiêu khách còn nợ cửa hàng? || number 25 || 
+no        empty-business-data      biz_124 q_c06729907fcc | trong tháng này, tiền khách trả bowts nợ các đơn mua chịu được bao nhiêu || number 4598548 || 
+no        empty-business-data      biz_124 q_cc43ea1f6dcc | Xem giúp đến hết ngày 28/06/2025, số khách còn công nợ với cửa hàng là bao nhiêu? || number 31 || 
+no        empty-business-data      biz_124 q_f6451c2549ca | đến hết ngày 21/10/2025, số khách còn công nợ với cửa hàng là bao nhiêu || number 27 || 
+no        total-debt-snapshot      biz_109 q_3b5c9002b013 | Giúp mình tính đến hết ngày 14/06/2025, có bao nhiêu khách còn nợ cửa hàng? || number 121 || deny-stock
+no        unhandled                biz_106 q_97378cee7c0e | Khách Vũ Cường Quân tháng 9/2025 nợ thêm bao nhiêu, trả được bao nhiêu nhỉ? || list [30000, 10000] || 
+no        unhandled                biz_109 q_e6c4184d2b83 | cho hoi khach Ha Anh Tam thang 8/2025 no them bao nhiu, tra dc bao nhieu do || list [345000, 102000] || 
+sanpham   base-unit-quantity       biz_128 q_edc6c6cd6326 | Số lon bán được hôm qua là bao nhiêu, cộng mọi mặt hàng tính theo lon? || number 95 || deny-unsupported-domain
+sanpham   base-unit-quantity       biz_129 q_8949c93343e6 | Số lon bán được hôm qua là bao nhiêu, cộng mọi mặt hàng tính theo lon? || number 53 || deny-unsupported-domain
+sanpham   empty-business-data      biz_124 q_2ece01aa7075 | Tháng 11/2025 mặt hàng nào bán chạy nhất? || string "Panadol Extra hộp 15 vỉ x 12 viên" || 
+sanpham   empty-business-data      biz_124 q_770835759e9e | Tuần rồi top 5 hàng bán chạy nhất là gì? || list ["Panadol 500mg hộp 10 vỉ x 12 viên", "Berberin 100mg Mekophar chai 100 viên", "Hapacol 25 || 
+sanpham   empty-business-data      biz_124 q_ab998f9ea093 | nhung san pham nao dang con hang co han dung tu 25/05/2026 den het 22/09/2026 || list ["Otrivin 0,1% xịt mũi chai 10ml", "Nhiệt kế điện tử Microlife MT500", "Savi Losartan 50mg || 
+sanpham   empty-business-data      biz_124 q_d0aeb0f11e7d | Giúp mình liệt kê 3 mặt hàng bán chạy nhất tháng 4/2026. || list ["Panadol 500mg hộp 10 vỉ x 12 viên", "Berberin 100mg Mekophar chai 100 viên", "Amoxicilli || 
+sanpham   empty-business-data      biz_124 q_fe8f9e79f8b5 | Trừ thuốc kê đơn ra, tháng 4/2026 các mặt hàng còn lại bán đc bao nhiêu tiền || number 356487300 || 
+sanpham   empty-business-data      biz_124 q_ff23c49dedda | san pham ban dc nhiu nhat tuan roi la chi || string "Berberin 100mg Mekophar chai 100 viên" || 
+sanpham   empty-business-data      biz_126 q_233670084b6f | thang 4/2025 hang nao ban chay nhat nhi || string "Bia Tiger Bạc lon" || 
+sanpham   empty-business-data      biz_126 q_5268e64fb415 | Hàng nào bán chạy nhất tháng 1/2025? || string "Bia Heineken lon" || 
+sanpham   empty-business-data      biz_126 q_54c30a98b2f5 | tháng 1/2026 bán ra bao nhiu đĩa Gỏi khoai môn hải sản đó || number 66 || 
+sanpham   empty-business-data      biz_126 q_8c6b3bb85449 | Cho hỏi sản phẩm bán được nhiều nhất trong tháng 8 năm 2025 là gì? || string "Bia Tiger lon" || 
+sanpham   empty-business-data      biz_126 q_e25776b49e09 | Mặt hàng bán chạy nhất tháng 1 năm 2026 là mặt hàng nào vậy? || string "Rau muống xào tỏi" || 
+sanpham   group-revenue            biz_112 q_04f73179d0fe | thang 10/2025 cac mat hang nhom tra sua thu duoc total bn tien || number 63445000 || uncorroborated-zero
+sanpham   time-period-not-understood biz_103 q_c00dc4e2a578 | giai đoạn từ 21/07/2025 đến heets 27/07/2025 có mấy món ế, k bán dc cái nào || number 3 || 
+sanpham   time-period-not-understood biz_103 q_d1d9ec949c92 | Cho mình hỏi trong giai đoạn từ 14/12/2025 đến hết 20/12/2025 có bao nhiêu mặt hàng không bán được cái nào? || number 2 || 
+sanpham   time-period-not-understood biz_103 q_dfea130734ad | Trong giai đoạn từ 23/07/2025 đến hết 29/07/2025, bao nhiêu mặt hàng bị ế? || number 2 || 
+sanpham   time-period-not-understood biz_115 q_05aca83bd353 | Trong giai đoạn từ 20/10/2025 đến hết 26/10/2025, bao nhiêu mặt hàng bị ế nhỉ? || number 4 || 
+sanpham   time-period-not-understood biz_115 q_2149ebc2cb68 | Giai đoạn từ 05/07/2025 đến hết 11/07/2025, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào ạ? || number 1 || 
+sanpham   time-period-not-understood biz_115 q_451992e04c6f | Đếm giúp tôi số mặt hàng bán chậm đến mức trong giai đoạn từ 06/05/2025 đến hết 12/05/2025 không bán được lần nào. || number 3 || 
+sanpham   time-period-not-understood biz_115 q_c6ed04cfa977 | Có bao nhiêu mặt hàng vẫn đang bán mà trong giai đoạn từ 22/10/2025 đến hết 28/10/2025 không bán ra đc cái nào? || number 3 || 
+sanpham   time-period-not-understood biz_115 q_ddd87e1d24ed | Giai đoạn từ 07/10/2025 đến hết 13/10/2025, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào? || number 5 || 
+sanpham   time-period-not-understood biz_115 q_e0859f9dae10 | Trong giai đoạn từ 01/07/2025 đến hết 07/07/2025 có bao nhiêu mặt hàng ko bán đc cái nào || number 1 || 
+sanpham   time-period-not-understood biz_115 q_e5536fb31bab | giai đoạn từ 19/02/2026 đến hết 25/02/2026 có total mấy mặt hàng ế, bán ko đc cái nào || number 6 || 
+sanpham   time-period-not-understood biz_115 q_f241b877efe2 | Giai đoạn từ 16/03/2026 đến hết 22/03/2026, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào? || number 2 || 
+sanpham   time-period-not-understood biz_116 q_287292f3f5e1 | trong giai đoạn từ 20/06/2026 đến hết 26/06/2026, bnhiu mặt hàng bị ế || number 1 || 
+sanpham   time-period-not-understood biz_116 q_33d62334679f | xem giúp trong giai đoạn từ 05/10/2025 đến hết 11/10/2025, bnhiu mặt hàng bị ế || number 2 || 
+sanpham   time-period-not-understood biz_116 q_42aae0334857 | đếm giúp tôi số mặt hàng ế đến mức trong giai đoạn từ 11/11/2025 đến hết 17/11/2025 không bans dc lần nào || number 2 || 
+sanpham   time-period-not-understood biz_116 q_a7d7f67cdf23 | Giai đoạn từ 15/02/2026 đến hết 21/02/2026, cửa hàng có mấy mặt hàng ế hẳn, không ai mua cái nào nhỉ? || number 4 || 
+sanpham   time-period-not-understood biz_116 q_ab6f568c8295 | Có bao nhiêu mặt hàng vẫn đang bán mà trong giai đoạn từ 12/02/2026 đến hết 18/02/2026 không bán ra được cái nào? || number 4 || 
+sanpham   time-period-not-understood biz_116 q_bfec45414252 | trong giai đoạn từ 07/10/2025 đến hết 13/10/2025, bao nhiu mặt hàng bị ế || number 3 || 
+sanpham   time-period-not-understood biz_118 q_d0f64184b33b | giai đoạn từ 17/02/2026 đến hết 23/02/2026, cửa hàng có mấy mặt hàng ees hẳn, ko ai mua cái nào || number 3 || 
+sanpham   time-period-not-understood biz_118 q_dcfec6518c19 | e co bao nhiu mat hang van dang ban ma trong giai doan tu 06/09/2025 den het 19/09/2025 khong ban ra duoc cai nao || number 1 || 
+sanpham   top-products             biz_102 q_b352dfdba446 | check gium cho toi 5 mon ban chay nhat trong thang 4/2025 || list ["Mì Hảo Hảo tôm chua cay", "Snack Oishi tôm cay 40g", "Sữa tươi Vinamilk 180ml", "Trứng g || strict:list-length-mismatch
+sanpham   unhandled                biz_103 q_848330889af7 | check gium trong 7 ngay gan nhat co bao nhieu mat hang ko ban duoc cai nao ta || number 3 || 
+sanpham   unhandled                biz_103 q_e079351d24aa | dem giup toi so mon ban cham den muc trong 7 ngay gan nhat khong ban dc lan nao || number 1 || 
+sanpham   unhandled                biz_109 q_32f8d2aac7f9 | thang 3/2026 co may mat hang dc mua o 84 don khac nhau tro len do || number 14 || 
+sanpham   unhandled                biz_109 q_3a58e6f26cc8 | dem so mat hang co mat o ≥ 112 don khac nhau trong thang 10/2025 || number 5 || 
+sanpham   unhandled                biz_112 q_5fac35e0184d | e thang 1/2026 co may mat hang duoc mua o 246 don khac nhau tro len || number 5 || 
+sanpham   unhandled                biz_112 q_cfc505734c65 | thang 10/2025 co may mat hang dc mua o 124 don khac nhau tro len ta || number 23 || 
+sanpham   unhandled                biz_116 q_9da820e20d62 | Cộng mọi mặt hàng tính theo cây, hôm qua bán ra được mấy cây ạ? || number 55 || 
+sanpham   unhandled                biz_117 q_607f89f0a1de | 7 ngày gần nhất, cửa hàng có mấy mặt hàng ế hẳn, ko ai mua cái nào? || number 0 || 
+sanpham   unhandled                biz_117 q_65fe3145f067 | co bao nhieu mat hang van dang ban ma trong 7 ngay gan nhat ko ban ra duoc cai nao || number 5 || 
+sanpham   unhandled                biz_117 q_a50a68e0fcf0 | Có bao nhiêu mặt hàng vẫn đang bán mà trong 7 ngày gần nhất không bán ra được cái nào? || number 4 || 
+sanpham   unhandled                biz_117 q_f7a67bc6eecd | Có bao nhiêu mặt hàng vẫn đang bán mà trong 7 ngày gần nhất không bán ra được cái nào? || number 1 || 
+sanpham   unhandled                biz_118 q_446a146d3418 | thang 2/2025 co may mat hang dc mua o 61 don khac nhau tro len nhi || number 5 || 
+sanpham   unhandled                biz_118 q_5a2a8754491f | tháng 5/2025 có mấy mặt hàng đc mua ở 78 đơn khác nhau trở lên z || number 6 || 
+sanpham   unhandled                biz_118 q_7f461f7410b6 | xem giup co bao nhiu mat hang van dang ban ma trong 7 ngay gan nhat khong ban ra dc cai nao || number 2 || 
+sanpham   unhandled                biz_118 q_c9df658464b7 | Tháng 2/2025 có mấy mặt hàng được mua ở 35 đơn khác nhau trở lên? || number 28 || 
+sanpham   unhandled                biz_118 q_e15496dc385c | Trong 14 ngày gần nhất có bao nhiêu mặt hàng không bán được cái nào? || number 1 || 
+sanpham   unhandled                biz_119 q_239ed3fe4a45 | Sản phẩm bán đc nhiều nhất trong tháng 6 năm 2026 là gì || string "Panadol Extra hộp 15 vỉ x 12 viên" || 
+sanpham   unhandled                biz_120 q_5412252566a0 | Số gói bán được hqua là bao nhiêu, cộng mọi mặt hàng tính theo gói? || number 327 || 
+sanpham   unhandled                biz_120 q_866bfa9392b7 | cho hỏi 5 mawtj hangf chạy nhất tháng 12/2025 là những mặt hàng nào || list ["Panadol 500mg hộp 10 vỉ x 12 viên", "Panadol Extra hộp 15 vỉ x 12 viên", "Khẩu trang y t || 
+sanpham   unhandled                biz_127 q_65a476bc63df | cho toi 3 mon hot nhat trong thang 3/2026 || list ["Bia Tiger lon", "Bia Sài Gòn Special lon", "Nước suối"] || 
+sanpham   unhandled                biz_127 q_6cb66fd47ab6 | cộng mọi mặt hàng tính theo lon, bữa qua bán ra được mấy lon || number 140 || 
+sanpham   unhandled                biz_128 q_2b300a0c0e75 | 5 best seller thang 2/2026 la nhung mat hang nao || list ["Bia Tiger lon", "Bia Sài Gòn Special lon", "Rau muống xào tỏi", "Bia Tiger Bạc lon", "Cá || 
+sanpham   unhandled                biz_130 q_2d6cd51e8c40 | tháng 7/2025 có bao nhiêu mặt hàng xuaats hiện trong its nhất 202 đơn || number 12 || 
+sanpham   unhandled                biz_130 q_ba298d899d0e | Tháng 4/2025 có mấy mặt hàng được mua ở 231 đơn khác nhau trở lên? || number 5 || 
+suaxe     product-quantity         biz_117 q_3e69edbe4dc2 | cuoi ngay hom nay da 4x6 con may xe 4m3 chan, may m3 le || list [9, 3] || deny-stock
+suaxe     product-quantity         biz_117 q_b405c244f41b | cuoi ngay hom nay Cat xay to trong kho con bao nhiu xe 4m3 chan, le bao nhieu m3 || list [19, 2] || deny-unsupported-domain
+suaxe     product-quantity         biz_117 q_d282b4433107 | cuoi ngay hom nay Da mi bui con may xe 4m3 chan, may m3 le || list [6, 3] || deny-stock
+suaxe     product-revenue          biz_117 q_3aa23fb8732c | ê tháng 4/2026 bán bay thợ hồ total 160mm được nhiêu tiền || number 3188000 || strict:staff-question
+suaxe     unhandled                biz_117 q_5d5a5ffd5606 | tháng này xe đã giao tổng cộng mấy đợt hàng || number 602 || 
+suaxe     unhandled                biz_117 q_65c8757b42cc | xem giup trong thang 9/2025, xe cho dc bao nhiu dot hang || number 699 || 
+suaxe     unhandled                biz_117 q_72df5c2143bd | thang 2/2025 xe da giao tong cong may dot hang || number 549 || 
+suaxe     unhandled                biz_117 q_8ee0c4a6c013 | trong tháng 3/2026, xe chở đươc bn đợt hàng || number 814 || 
+suaxe     unhandled                biz_117 q_b317bf80d30f | check gium thang 8/2025 xe da giao tong cong may dot hang || number 729 || 
+suaxe     unhandled                biz_117 q_b60ca2c9f083 | trong thang 7/2025, xe cho duoc bn dot hang || number 735 || 
+suaxe     unhandled                biz_117 q_bb84028b2a96 | gia nhap binh quan mot xe 4m3 cat xay to trong thang 1 nam 2026 la bn || number 988475 || 
+suaxe     unhandled                biz_118 q_087a4081a1a9 | Tháng 4/2026 xe đã giao tổng cộng mấy đợt hàng? || number 946 || 
+suaxe     unhandled                biz_118 q_931d3dd05e61 | tháng 8/2025 xe ddax giao total mấy đợt hàng || number 986 || 
+suaxe     unhandled                biz_118 q_bb5c733e0607 | trong thang 3/2025, xe cho duoc bao nhiu dot hang || number 1015 || 
+ton       best-revenue-day         biz_123 q_b1feb7411099 | Tính đến hết ngày 28/06/2026, lô Kẹo ngậm Bổ phế Nam Hà Candy hộp 10 vỉ x 8 viên gần hết hạn nhất có hạn dùng ngày nào? || date "2028-11-20" || deny-unsupported-domain
+ton       empty-business-data      biz_124 q_00195e1e4049 | Thuốc có hoạt chất Natri clorid tháng này bán được tổng cộng bao nhiêu tiền? || number 2954200 || 
+ton       empty-business-data      biz_124 q_07430abba07b | Tháng 10/2025 cửa hàng bán được tổng cộng bao nhiêu viên Zyrtec 10mg hộp 1 vỉ x 10 viên? || number 389 || 
+ton       empty-business-data      biz_124 q_0eef1e74b13e | Cho mình hỏi theo tồn kho ngày 25/05/2026, lô Siro ăn ngon Ích Nhi Plus chai 100ml gần hết hạn nhất có hạn dùng là ngày nào? || date "2028-08-06" || 
+ton       empty-business-data      biz_124 q_113b2548595f | coi gium ton kho bio-acimin gold men vi sinh hop 30 goi cuoi ngay hom nay la bn goi || number 108 || 
+ton       empty-business-data      biz_124 q_13abc6cf460f | Thuốc có hoạt chất Paracetamol tháng 7/2025 bán được tổng cộng bao nhiêu tiền? || number 7510800 || 
+ton       empty-business-data      biz_124 q_33a2f625cc8c | tổng doanh thu tháng 5 năm 2025 là bao nhiêu || number 346554700 || 
+ton       empty-business-data      biz_124 q_403e5bbd7568 | hnay kho còn tồn bao nhiêu chai Siro ăn ngon Ích Nhi Plus chai 100ml lúc cuối ngày? || number 71 || 
+ton       empty-business-data      biz_124 q_42b56ae572e0 | Tháng 1/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền? || number 314535600 || 
+ton       empty-business-data      biz_124 q_68baa146bf59 | Tỉ lệ doanh thu thuốc kê đơn trên tổng doanh thu tháng 5/2025 là bao nhiêu %? || percent 2.85 || 
+ton       empty-business-data      biz_124 q_7bc2fd7c15a3 | coi gium dthu nhom hang di ung chiem bao nhiu phan tram tong doanh thu thang 5 nam 2025 || percent 3.61 || 
+ton       empty-business-data      biz_124 q_7dae0d81eb69 | Theo tồn kho ngày 25/05/2026, có mấy lô hàng còn tồn sẽ hết hạn từ nay đến hết ngày 22/09/2026? || number 5 || 
+ton       empty-business-data      biz_124 q_9e90e058913b | Doanh thu thuốc kê đơn tháng này bằng bao nhiêu phần trăm tổng doanh thu? || percent 2.71 || 
+ton       empty-business-data      biz_124 q_9f9f075f0959 | Tháng 4/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền? || number 287435200 || 
+ton       empty-business-data      biz_124 q_a527a825bbcb | thuốc có hoạt chất loratadin thangs 6/2025 bán được tổng cộng bnhiu tiền || number 3175400 || 
+ton       empty-business-data      biz_124 q_bdd9937828c1 | coi gium tong dthu thang 7 nam 2025 la bn || number 328957800 || 
+ton       empty-business-data      biz_124 q_bf22965b9ea7 | lo dau gio xanh con o chai 12ml gan het han nhat co han dung ngay nao || date "2028-07-06" || 
+ton       empty-business-data      biz_126 q_222e5130802b | Tổng doanh thu tháng 2 năm 2025 là bao nhiêu vậy? || number 435686000 || 
+ton       empty-business-data      biz_126 q_2e1db198f5e4 | Tổng dthu hôm qua là bao nhiêu? || number 10889000 || 
+ton       empty-business-data      biz_126 q_3f4652018f1e | Xem giúp tổng doanh thu hôm qua là bao nhiêu? || number 11615500 || 
+ton       empty-business-data      biz_126 q_5950425c2059 | Tháng 11/2025 cửa hàng bán đc tổng cộng bao nhiêu tiền? || number 528715000 || 
+ton       empty-business-data      biz_126 q_678e3a10c525 | tong dthu bua qua la bao nhiu nhi || number 9784000 || 
+ton       empty-business-data      biz_126 q_82a889ab0af6 | thang 6/2025 cua hang ban duoc tong cong bao nhieu tien || number 545592500 || 
+ton       empty-business-data      biz_126 q_af1ea83ef086 | Cho hỏi tháng 1/2026 cửa hàng bán được tổng cộng bao nhiêu tiền? || number 571124700 || 
+ton       empty-business-data      biz_126 q_b4e634ae09b1 | quý 2 năm 2025 cửa hàng bán đc tổng cộng bao nhiêu tiền || number 1678470000 || 
+ton       empty-business-data      biz_126 q_b57ac2eb26e0 | Tổng doanh thu quý 4/2025 là bao nhiêu? || number 1616422300 || 
+ton       empty-business-data      biz_126 q_eff8c82894a7 | Tổng doanh thu tháng 7 năm 2025 là bao nhiêu? || number 566827500 || 
+ton       empty-business-data      biz_126 q_faf8a2678559 | Tổng doanh thu tháng 3 năm 2025 là bao nhiêu vậy? || number 562140000 || 
+ton       group-revenue            biz_112 q_9d3c67eadb66 | thang 7/2025 cac mat hang nhom tra sua thu duoc tong cong bao nhieu tien || number 65734000 || uncorroborated-zero
+ton       group-revenue            biz_118 q_a9090ef32085 | Tháng 7/2025 các mặt hàng nhóm xi măng thu được tổng cộng bao nhiêu tiền? || number 98784000 || uncorroborated-zero
+ton       group-revenue            biz_118 q_d489092b6730 | Tháng 5/2026 các mặt hàng nhóm xi măng thu được tổng cộng bao nhiêu tiền? || number 106735000 || uncorroborated-zero
+ton       group-revenue            biz_130 q_96a0e6654b16 | Tháng 6/2026 các mặt hàng nhóm cơm mì cháo thu được tổng cộng bao nhiêu tiền? || number 144889000 || uncorroborated-zero
+ton       group-revenue            biz_130 q_badeb517259d | tháng 9/2025 các mặt hàng nhóm lẩu thu đc tổng cộng bao nhiêu tiền || number 272663000 || uncorroborated-zero
+ton       group-share              biz_118 q_23cc3324f032 | ê dthu nhóm hàng gas & nước chiếm bao nhiêu phần trăm tổng doanh thu tháng 4 năm 2026 || percent 12.26 || uncorroborated-zero
+ton       product-quantity         biz_101 q_7c8afb8a81e9 | Tháng 7/2025 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg? || number 45 || strict:product-inventory
+ton       product-quantity         biz_102 q_74a52160b888 | tháng 9/2025 món nếp cái hoa vàng bán đươc tổng cộng bnhiu kg || number 40 || strict:product-inventory
+ton       product-quantity         biz_103 q_226d3b203118 | Tháng 5/2025 mặt hàng Nếp cái hoa vàng bán đc tổng cộng bao nhiêu kg? || number 22 || strict:product-inventory
+ton       product-quantity         biz_103 q_3e3c35cd87c6 | thang 10/2025 mat hang Nep cai hoa vang ban dc tong cong bnhiu kg || number 30 || strict:product-inventory
+ton       product-quantity         biz_103 q_ada0c8273f7d | Tháng 8/2025 mặt hàng Nếp cái hoa vàng bán đc tổng cộng bao nhiêu kg || number 40 || strict:product-inventory
+ton       product-quantity         biz_105 q_79281eb9a5e5 | Tồn cuối hôm nay của Bánh croissant là mấy hộp chẵn, mấy cái lẻ? || list [16, 1] || strict:product-inventory
+ton       product-quantity         biz_106 q_f76e9f531b6c | Tháng 3/2026 cửa hàng bán đc tổng cộng bao nhiêu cái Bánh tiramisu? || number 124 || strict:product-inventory
+ton       product-quantity         biz_107 q_2d2b39ab0b27 | Tháng 1/2026 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg? || number 31 || strict:product-inventory
+ton       product-quantity         biz_107 q_f2822f734cac | Tháng 5/2025 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg? || number 27 || strict:product-inventory
+ton       product-quantity         biz_108 q_0c3c29045c1e | Tháng 4/2026 mặt hàng Nếp cái hoa vàng bán được tổng cộng bao nhiêu kg? || number 37 || strict:product-inventory
+ton       product-quantity         biz_108 q_6b559052cde1 | cho hỏi hnay kho còn tồn bao nhiu gói đậu phộng rang muối 200g lúc cuối ngày || number 34 || deny-unsupported-domain
+ton       product-quantity         biz_108 q_c4eee7e4ca8d | Tháng 5/2025 mặt hàng Nếp cái hoa vàng bán đc tổng cộng bao nhiêu kg? || number 32 || strict:product-inventory
+ton       product-quantity         biz_109 q_09fe8610d418 | Tổng số lon Bia Tiger 330ml bán trong tháng 4/2026 là bao nhiêu? || number 273 || deny-unsupported-domain
+ton       product-quantity         biz_109 q_9265fdb4154b | thang 4/2026 hang nep cai hoa vang ban duoc tong cong bn kg || number 41 || strict:product-inventory
+ton       product-quantity         biz_109 q_cea1b708d80a | hôm nay kho còn tồn bao nhiu hộp Kem đánh răng P/S 180g lúc cuối ngày || number 3 || deny-unsupported-domain
+ton       product-quantity         biz_111 q_9f32cd979c54 | Tháng 2/2025 mặt hàng Cà phê muối (L) bán được tổng cộng bao nhiêu ly? || number 63 || strict:product-inventory
+ton       product-quantity         biz_111 q_b6bb52ac15af | thang 6/2025 mat hang Espresso (double) ban duoc tong cong bao nhieu ly || number 60 || strict:product-inventory
+ton       product-quantity         biz_113 q_a72313208f3d | Tháng 3/2026 mặt hàng Thép Pomina D10 cây 11.7m bán đc tổng cộng bao nhiêu cây || number 145 || strict:product-inventory
+ton       product-quantity         biz_114 q_2e6c7ad83383 | Tháng 2/2025 mặt hàng Keo dán ống PVC Bình Minh 200g bán được tổng cộng bao nhiêu lon? || number 61 || strict:product-inventory
+ton       product-quantity         biz_115 q_302994e7fe0a | Cho hỏi tháng 4/2026 mặt hàng Dây điện Cadivi CV 2.5 cuộn 100m bán được tổng cộng bao nhiêu cuộn? || number 58 || strict:product-inventory
+ton       product-quantity         biz_115 q_9b9f190953d7 | Xem giúp tháng 1/2026 mặt hàng Chống thấm Kova CT-11A tường 20kg bán được tổng cộng bao nhiêu thùng? || number 20 || strict:product-inventory
+ton       product-quantity         biz_115 q_aa09c3f0f44d | tháng 5/2025 hàng nước khoáng lavie 19L bán được tổng cộng nhiêu bình || number 115 || strict:product-inventory
+ton       product-quantity         biz_117 q_4665bcdcd758 | Tháng 8/2025 bán ra bao nhiêu m Tôn lạnh Hoa Sen 0.4mm? || number 116 || strict:product-inventory
+ton       product-quantity         biz_117 q_c4dadd843270 | Tháng 4/2026 mặt hàng Máy bơm nước Panasonic GP-129JXK 125W bán được tổng cộng bao nhiêu cái? || number 17 || strict:product-inventory
+ton       product-quantity         biz_119 q_0088f7a0afc5 | Tháng 7/2025 mặt hàng Otrivin 0,1% xịt mũi chai 10ml bán được tổng cộng bao nhiêu chai? || number 77 || strict:pct-cue-non-pct-kind
+ton       product-quantity         biz_120 q_164202c9de46 | Số lọ Costar Omega 3 1000mg lọ 100 viên bán được trong tháng 3/2026 là bao nhiêu ạ? || number 114 || deny-unsupported-domain
+ton       product-quantity         biz_120 q_4d3555daf049 | het hom nay, Efticol 0,9% loc 10 lo x 10ml con lai may lo trong kho || number 36 || deny-unsupported-domain
+ton       product-quantity         biz_120 q_52f2fe6eb997 | Số hộp Pharmaton Essential hộp 30 viên bán được trong tháng 7/2025 là bao nhiêu? || number 73 || strict:product-inventory
+ton       product-quantity         biz_120 q_bc9a13656c18 | Hôm nay kho còn tồn bao nhiêu viên Metformin Stella 500mg hộp 6 vỉ x 10 viên lúc cuối ngày nhỉ? || number 63 || deny-unsupported-domain
+ton       product-quantity         biz_121 q_39b8453cb109 | Xem giúp tháng 8/2025 mặt hàng Blackmores Bio C 1000mg hộp 31 viên bán được tổng cộng bao nhiêu hộp? || number 25 || strict:product-inventory
+ton       product-quantity         biz_121 q_4ac933ecda53 | tính đến cuối ngày hôm nay, trong kho còn mấy lọ V.Rohto Vitamin nhỏ mắt lọ 13ml vậy || number 84 || deny-unsupported-domain
+ton       product-quantity         biz_121 q_b0826e78f894 | thang 3/2026 hang Siro ho cam Ich Nhi chai 90ml ban dc tong cong bao nhieu chai do || number 96 || strict:product-inventory
+ton       product-quantity         biz_121 q_b1ded3f92782 | xem giúp tồn cuối bữa nay của amoxicillin 500mg domesco hộp 10 vỉ x 10 viên là mấy vỉ chẵn, mấy viên lẻ z || list [9, 2] || strict:product-inventory
+ton       product-quantity         biz_122 q_7c955f4e323d | tháng 1/2025 mặt hàng Nurofen for Children hỗn dịch chai 60ml bán đươc tổng cộng bao nhiêu chai nhỉ || number 158 || strict:product-inventory
+ton       product-quantity         biz_123 q_0bfcbccec99e | Tháng 1/2025 cửa hàng bán được tổng cộng bao nhiêu viên Gofen 400 hộp 5 vỉ x 10 viên nang? || number 588 || strict:product-inventory
+ton       product-quantity         biz_128 q_181cc188c78a | thang 5/2025 mat hang ma heo nuong nuoc mam ban duoc tong cong bao nhieu dia || number 58 || strict:product-inventory
+ton       product-quantity         biz_128 q_b0687f344c46 | thang 11/2025 mat hang goi khoai mon hai san ban duoc tong cong bao nhieu dia || number 77 || strict:product-inventory
+ton       product-quantity         biz_129 q_4bbd72655e8e | thang 9/2025 mat hang Chan ga ngam sa tac ban duoc tong cong bao nhiu dia || number 182 || strict:product-inventory
+ton       product-quantity         biz_130 q_73c8a2181513 | Xem giúp tháng 9/2025 mặt hàng Đậu que xào tỏi bán được tổng cộng bao nhiêu đĩa? || number 215 || strict:product-inventory
+ton       revenue                  biz_108 q_7b171247d1cc | trong tổng doanh thu tháng này, phaanf của khachs nhóm thân thiết là mấy % || percent 13.77 || qualified-revenue
+ton       revenue                  biz_108 q_8537fb573ddc | trong tổng dthu tháng 4/2026, phần của khachs nhoms thân thiết là mấy % || percent 14.48 || qualified-revenue
+ton       revenue                  biz_108 q_aea078d285c2 | Trong tổng dthu tháng 3/2025, phần của khách nhóm thân thiết là mấy phần trăm || percent 18.41 || qualified-revenue
+ton       revenue                  biz_109 q_00e9f0bed567 | dthu các đơn bán qua ddieenj thoại tháng 1/2025 bằng bnhiu % tổng doanh thu tháng 1/2025 || percent 5.27 || strict:pct-cue-non-pct-kind
+ton       revenue                  biz_120 q_755195b2eb71 | ti le doanh thu thuoc ke don tren tong doanh thu thang 1/2026 la bao nhieu % || percent 2.75 || deny-unsupported-domain
+ton       revenue                  biz_120 q_d4cbe9dbe3d0 | Xem giúp tỉ lệ doanh thu thuốc kê đơn trên tổng doanh thu tháng 12/2025 là bao nhiêu %? || percent 2.8 || deny-unsupported-domain
+ton       revenue                  biz_121 q_9c81a130f93c | ti le doanh thu thuoc ke don tren tong doanh thu thang 8/2026 la bao nhieu % vay || percent 2.4 || deny-unsupported-domain
+ton       revenue                  biz_123 q_2f3f5b43bb5d | Tỉ lệ dthu thuốc kê đơn trên tổng doanh thu tháng này là bao nhiêu %? || percent 3.05 || deny-unsupported-domain
+ton       revenue                  biz_128 q_049799837470 | trong tong doanh thu thang nay, phan cua khach nhom than thiet la may % || percent 16.76 || qualified-revenue
+ton       time-period-not-understood biz_103 q_238225519d3a | giai đoạn từ 25/06/2026 đến heets 01/07/2026 có tổng cộng mấy mặt hàng ees, bán ko dc món nào hả || number 1 || 
+ton       time-period-not-understood biz_116 q_60bb26040492 | Giai đoạn từ 29/11/2025 đến hết 05/12/2025 có tổng cộng mấy mặt hàng ế, bán ko được cái nào? || number 1 || 
+ton       time-period-not-understood biz_116 q_8aa3aaf65ac7 | giai đoạn từ 12/08/2025 đến hết 10/09/2025 có tổng cộng mấy mặt hàng ế, bán ko được cái nào || number 0 || 
+ton       time-period-not-understood biz_118 q_2b49741de9fa | giai đoạn từ 13/03/2026 đến hết 19/03/2026 có tổng cộng mấy mặt hàng ế, bán không đc cái nào || number 2 || 
+ton       time-period-not-understood biz_123 q_09ac426d8fa6 | Lô Oresol 245 DHG hộp 20 gói gần hết hạn nhất có hạn dùng ngày nào? || date "2029-04-20" || 
+ton       time-period-not-understood biz_123 q_0ed6031586cc | tiền vốn đang nằm ở các lô còn tồn có hạn dùng từ 28/06/2026 đến hết 26/09/2026 là bnhiu vậy || number 7899400 || 
+ton       time-period-not-understood biz_123 q_250cf7d222c0 | lô acyclovir stella kem 5% tuýp 5g gần hết hạn nhất có hạn dùng ngày nào || date "2029-05-12" || 
+ton       time-period-not-understood biz_123 q_2a79a2115ada | hàng nào hết hạn trong 120 ngày tới, từ 28/06/2026 đến hết 26/10/2026, mà hiện vẫn còn tồn kho || list ["Siro ho Bổ phế Nam Hà Chỉ Khái Lộ chai 125ml", "Siro ho cảm Ích Nhi chai 90ml", "Voltare || 
+ton       unhandled                biz_103 q_4f742bfda263 | 5 khach co tong tien mua cao nhat tuan roi la ai || list ["Thái Sơn Sơn", "Đỗ Bảo Long", "Đỗ Duy Khánh", "Tống Hùng Minh", "Phan Hải Phúc"] || 
+ton       unhandled                biz_114 q_4f3e9153b2b0 | hqua cos tổng cộng nhiêu ddown || number 26 || 
+ton       unhandled                biz_116 q_1fafcda3bc1d | thang 7/2025 cac mat hang nhom xi mang thu duoc tong cong bao nhieu tien || number 112575000 || 
+ton       unhandled                biz_117 q_2225d390b8bb | 3 khách hàng có tổng tiền mua cao nhất tuần rồi là ai nhỉ? || list ["Kiều Bảo Khoa", "Huỳnh Phúc Huy", "Phan Hạnh Khoa"] || 
+ton       unhandled                biz_118 q_2646a315a83f | Cho mình hỏi 7 ngày gần nhất cửa hàng bán ra tổng cộng mấy m3? || number 121 || 
+ton       unhandled                biz_118 q_440545f5b178 | cho hỏi tháng 7/2025 có tổng cộng bao nhiu đợt giao hàng z || number 983 || 
+ton       unhandled                biz_118 q_69c1fb01fb60 | 7 ngày gần nhất có tổng cộng mấy mặt hàng ế, bán không được cái nào? || number 3 || 
+ton       unhandled                biz_118 q_e51a6496ab23 | 7 ngay gan nhat cua hang ban ra tong cong may cay || number 248 || 
+ton       unhandled                biz_119 q_07cc8f9562b0 | hnay kho còn tồn bnhiu miếng băng cá nhân urgo transparent hộp 100 miếng lúc cuối ngày || number 203 || 
+ton       unhandled                biz_119 q_7b6e09c5839b | coi giùm hôm nay kho còn tồn bn tuýp kudos vitamin c 1000mg viên sủi tuýp 20 viên lúc cuối ngayf || number 82 || 
+ton       unhandled                biz_119 q_ff2b80a25b4e | hqua cửa hàng bán ra tổng cộng mấy gói? || number 220 || 
+ton       unhandled                biz_120 q_a0aa88c9c8d7 | Đến cuối ngày 12/06/2026, shop có mấy mặt hàng đang hết hàng? || number 1 || 
+ton       unhandled                biz_121 q_63fc164a2376 | coi giùm tháng 6/2025 các mặt hàng nhóm dụng cụ y tế thu được tổng cộng bn tiền || number 11971200 || 
+ton       unhandled                biz_122 q_9386eb272802 | Tháng 1/2025 các mặt hàng nhóm dùng ngoài thu được tổng cộng bao nhiêu tiền? || number 29033500 || 
+ton       unhandled                biz_123 q_2ea34572153a | Xem giúp 3 khách hàng có tổng tiền mua cao nhất tuần rồi là ai? || list ["Vương Khoa Quang", "Tô Đức Mai", "Diệp Hiếu Khánh"] || 
+ton       unhandled                biz_123 q_a666a74dcbea | tinh den het ngay 28/06/2026, co may mat hang con lo ton sap het han trong 90 ngay toi, tuc han dung tu 28/06/2026 den het 26/09/2026 || number 5 || 
+ton       unsupported-accounting   biz_109 q_6765e6abcc6b | ton kho banh oreo 133g cuoi ngay hom nay la bao nhieu goi || number 50 || 
+ton       unsupported-accounting   biz_119 q_51d12dd67b24 | Xem giúp tồn kho Efferalgan 500mg viên sủi hộp 4 vỉ x 4 viên cuối ngày hôm nay là bao nhiêu viên? || number 85 || 
+ton       unsupported-accounting   biz_120 q_0946f3145fb4 | Tồn kho Bisolvon 8mg hộp 3 vỉ x 10 viên cuối ngày hôm nay là bao nhiêu viên ạ? || number 23 || 
+ton       unsupported-accounting   biz_120 q_2033f8c99c05 | ton kho nuoc muoi sinh ly natri clorid 0,9% vinh phuc chai 500ml cuoi ngay hom nay la bnhiu chai || number 34 || 
+ton       unsupported-accounting   biz_120 q_48c2958faab6 | Tồn kho Plusssz Max Multivitamin viên sủi tuýp 20 viên cuối ngày hôm nay là bao nhiêu tuýp vậy? || number 22 || 
+ton       unsupported-accounting   biz_120 q_a7a02781f520 | check gium ton kho povidine 10% chai 90ml cuoi ngay hom nay la bao nhiu chai ha || number 38 || 
+ton       unsupported-accounting   biz_120 q_f963fc3db789 | ton kho Otrivin 0,1% xit mui chai 10ml cuoi ngay hom nay la bao nhieu chai vay || number 150 || 
+ton       unsupported-accounting   biz_120 q_fdc6c8321774 | ton kho gofen 400 hop 5 vi x 10 vien nang cuoi ngay hom nay la bao nhieu vien || number 75 || 
+ton       unsupported-accounting   biz_121 q_14e3b0722461 | ton kho gaviscon hop 24 goi x 10ml cuoi ngay hom nay dc may hop chan va may goi le || list [3, 17] || 
+ton       unsupported-accounting   biz_121 q_302e0a7d6e89 | Tồn kho Air-X 80mg viên nhai hộp 10 vỉ x 10 viên cuối ngày hôm nay được mấy vỉ chẵn và mấy viên lẻ? || list [8, 8] || 
+ton       unsupported-accounting   biz_122 q_20e776dd4755 | tồn kho Telfast HD 180mg hộp 3 vỉ x 10 viên cuoois ngày hôm nay dc mấy hộp chẵn và mấy viên lẻ vậy || list [5, 13] || 
+ton       unsupported-accounting   biz_122 q_d2b4f14d86e8 | tồn kho efticol 0,9% lốc 10 lọ x 10ml cuối ngày hôm nay được mấy lốc chẵn và mấy lọ lẻ || list [4, 9] || 
+ton       unsupported-accounting   biz_122 q_fe14e521d3e0 | ton kho strepsils cool hop 2 vi x 12 vien cuoi ngay hom nay dc may hop chan va may vien le || list [8, 9] || 
+ton       unsupported-accounting   biz_128 q_2b6777422039 | tồn kho bia tiger lon cuối ngày hôm nay là bnhiu lon || number 43 || 
+tragop    empty-business-data      biz_124 q_3c3a0109c0b5 | Hàng nào có tổng lãi gộp cao nhất tháng 4/2025 vậy? || string "Costar Omega 3 1000mg lọ 100 viên" || 
+tragop    revenue                  biz_128 q_d4f8f031e663 | khach nhom than thiet dong gop bn % tong dthu thang 8/2025 || percent 17.19 || qualified-revenue
+tragop    unhandled                biz_106 q_81cc91f86744 | xem giúp cho tôi biết lời gộp tháng 9 nawm 2025 || number 190133805 || 

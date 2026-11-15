@@ -1,0 +1,36 @@
+q_0ef28ee17f12 product-quantity -> product-quantity | Số ly Nước ép cam (M) bán được trong tháng 3/2025 là bao nhiêu?
+    v13c: 142
+    v14 : 151
+q_54bbf080f0cd top-products -> top-products | Liệt kê 3 mặt hàng bán chạy nhất tháng 6/2025.
+    v13c: ["Cà phê đen (M)", "Trà đào cam sả (M)", "Cà phê sữa (M)"]
+    v14 : ["Cà phê sữa (M)", "Cà phê đen (M)", "Trà đào cam sả (M)"]
+q_596f5cfa121c product-revenue -> product-revenue | Tháng 5/2026 bán Cà phê muối (M) được bao nhiêu tiền?
+    v13c: 4401000
+    v14 : 6288000
+q_5b50ea8b0bae product-revenue -> product-revenue | Tiền bán Savi Losartan 50mg hộp 3 vỉ x 10 viên tháng 2/2025 là bao nhiêu?
+    v13c: 664400
+    v14 : 741400
+q_6a52cddced60 product-revenue -> product-revenue | Doanh thu của Sụn gà rang muối trong tháng 8 năm 2026 là bao nhiêu?
+    v13c: 17889000
+    v14 : 21805000
+q_6b6025944b9d product-revenue -> product-revenue | Doanh thu của Trứng chiên thịt bằm trong tháng 7 năm 2025 là bao nhiêu?
+    v13c: 6390000
+    v14 : 9180000
+q_8ef70e6d70f8 top-products -> top-products | Th5/2025 tóp 3 món chạy nhất là gì?
+    v13c: ["Bia Sài Gòn Special lon", "Bia Tiger Bạc lon", "Bia Tiger lon"]
+    v14 : ["Bia Tiger lon", "Bia Sài Gòn Special lon", "Bia Tiger Bạc lon"]
+q_b2bbe9c1e9fc product-quantity -> product-quantity | Tháng 2/2025 bán ra bao nhiêu ly Cà phê sữa (M)?
+    v13c: 227
+    v14 : 269
+q_b53e7cf12ac2 top-products -> top-products | Tháng 7/2025 top 5 hàng bán chạy nhất là gì?
+    v13c: ["Cà phê sữa (M)", "Trà đào cam sả (M)", "Trà sữa trân châu (M)", "Bạc xỉu (M)", "Cà phê đen (M)"]
+    v14 : ["Cà phê sữa (M)", "Trà đào cam sả (M)", "Cà phê đen (M)", "Trà sữa trân châu (M)", "Bạc xỉu (M)"]
+q_cd3203f2d813 product-quantity -> product-quantity | Tháng 9 năm 2025 Nurofen for Children hỗn dịch chai 60ml bán được mấy chai vậy?
+    v13c: 96
+    v14 : 120
+q_cf5c5dac1b20 product-revenue -> product-revenue | Tháng 7/2026 bán Topping Trân châu đen được bao nhiêu tiền?
+    v13c: 1099000
+    v14 : 1295000
+q_dec759a2f085 product-quantity -> product-quantity | Tháng 4/2026 bán ra bao nhiêu ly Latte (M)?
+    v13c: 7
+    v14 : 118
