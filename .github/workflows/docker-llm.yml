@@ -1,29 +1,44 @@
 # 15/11/2026: build + chay docker/Dockerfile.llm (luat + Qwen3-4B qua llama.cpp) tren may GitHub,
-# KHONG chay AI tren laptop. Bam tay o tab Actions -> "docker-llm" -> Run workflow.
+# KHONG chay AI tren laptop. Bam tay o tab Actions -> "docker-llm" -> Run workflow (hoac gh workflow run).
 # May GitHub (repo private) = 2 vCPU / 8 GB RAM / khong GPU -> llama.cpp tu chuyen sang ban CPU.
-# Chay that giong BTC: docker run --network none, de mount read-only o /data, ket qua o /result.
-# De public_test KHONG nam trong git: lay tu release "data-public-test" (file public_test.tgz) cua chinh repo nay.
+# Chay that giong BTC: docker run --network none --entrypoint bash <image> /code/predict.sh, de mount read-only o /data.
+# De KHONG nam trong git: lay tu release cua chinh repo nay
+#   split=public -> release "data-public-test" (public_test.tgz)
+#   split=train  -> release "data-train" (train.tgz, 3000 cau, DA BO answers.jsonl; dap an cham tren may anh)
+# export=1 -> them job xuat image dung kieu BTC (docs\btc\docker_guideline.txt muc 11):
+#   docker save zaic2026_datamate_<team>:final | gzip, md5, kich thuoc .tar chua nen, cat phan 1900 MiB
+#   -> dua len release "docker-image-<run_id>" (release asset toi da 2 GiB/file). Tai ve, ghep, up Google Drive.
 name: docker-llm
 
 on:
   workflow_dispatch:
     inputs:
+      split:
+        description: "public = de public_test 1000 cau, train = de train 3000 cau (thu cua hang la)"
+        default: "public"
       shards:
-        description: "Chia de thanh may phan chay song song (1-14, theo doanh nghiep)"
+        description: "Chia de thanh may phan chay song song (theo doanh nghiep)"
         default: "7"
       max_q:
-        description: "Chi lay N cau dau de chay thu (0 = ca 1000 cau)"
+        description: "Chi lay N cau dau de chay thu (0 = ca de)"
         default: "0"
       llm:
         description: "1 = bat AI (Qwen3-4B), 0 = chi luat"
         default: "1"
+      export:
+        description: "1 = xuat image .tar.gz + md5 len release (kieu nop BTC), 0 = khong"
+        default: "0"
+      team:
+        description: "Ten doi viet thuong (ten image zaic2026_datamate_<team>:final)"
+        default: "teamname"
 
 permissions:
   contents: read
 
 env:
-  DATA_TAG: data-public-test
-  DATA_FILE: public_test.tgz
+  DATA_TAG: ${{ inputs.split == 'train' && 'data-train' || 'data-public-test' }}
+  DATA_FILE: ${{ inputs.split == 'train' && 'train.tgz' || 'public_test.tgz' }}
+  SPLIT_DIR: ${{ inputs.split == 'train' && '/tmp/train' || '/tmp/public_test' }}
 
 jobs:
   plan:
@@ -32,15 +47,16 @@ jobs:
       idx: ${{ steps.p.outputs.idx }}
     steps:
       - uses: actions/checkout@v4
-      - name: Tai de public_test tu release
+      - name: Tai de tu release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release download "$DATA_TAG" -p "$DATA_FILE" -D /tmp
           tar -xzf "/tmp/$DATA_FILE" -C /tmp
+          ls "$SPLIT_DIR"
       - id: p
         run: |
-          idx=$(python3 .github/ci/make_shard.py plan /tmp/public_test "${{ inputs.shards }}" "${{ inputs.max_q }}")
+          idx=$(python3 .github/ci/make_shard.py plan "$SPLIT_DIR" "${{ inputs.shards }}" "${{ inputs.max_q }}")
           echo "shard co cau hoi: $idx"
           echo "idx=$idx" >> "$GITHUB_OUTPUT"
 
@@ -62,7 +78,7 @@ jobs:
       - name: Build image (tai llama.cpp + Qwen3-4B, kiem sha256)
         run: |
           start=$(date +%s)
-          docker build -f docker/Dockerfile.llm -t datamate:llm .
+          docker build --platform linux/amd64 -f docker/Dockerfile.llm -t datamate:llm .
           echo "build mat $(( $(date +%s) - start )) s"
           docker image ls datamate:llm
       - name: Tai de + cat phan cua shard ${{ matrix.idx }}
@@ -71,17 +87,18 @@ jobs:
         run: |
           gh release download "$DATA_TAG" -p "$DATA_FILE" -D /tmp
           tar -xzf "/tmp/$DATA_FILE" -C /tmp
-          python3 .github/ci/make_shard.py make /tmp/public_test "$RUNNER_TEMP/data" "${{ inputs.shards }}" "${{ matrix.idx }}" "${{ inputs.max_q }}"
+          python3 .github/ci/make_shard.py make "$SPLIT_DIR" "$RUNNER_TEMP/data" "${{ inputs.shards }}" "${{ matrix.idx }}" "${{ inputs.max_q }}"
           mkdir -p "$RUNNER_TEMP/result"
-      - name: Chay container giong BTC (--network none, khong GPU)
+      - name: Chay container dung lenh BTC (--network none, --entrypoint bash ... /code/predict.sh, khong GPU)
         run: |
           start=$(date +%s)
-          docker run --rm --network none \
+          docker run --rm --network none --shm-size=16g \
             -e DATAMATE_LLM=${{ inputs.llm }} \
             -e DATAMATE_LLM_LOG=/result/logs/llama_server.log \
+            --entrypoint bash \
             -v "$RUNNER_TEMP/data":/data:ro \
             -v "$RUNNER_TEMP/result":/result \
-            datamate:llm
+            datamate:llm /code/predict.sh
           # container chay bang root -> tra quyen thu muc ket qua cho user runner (lan 1 bi "tee: Permission denied")
           sudo chown -R "$(id -u):$(id -g)" "$RUNNER_TEMP/result"
           echo "chay mat $(( $(date +%s) - start )) s" | tee -a "$RUNNER_TEMP/result/logs/ci_time.txt"
@@ -110,10 +127,11 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           path: shards
+          pattern: shard-*
       - name: Gop submission
         run: |
           mkdir -p out
-          python3 .github/ci/make_shard.py merge /tmp/public_test shards out/submission.jsonl "${{ inputs.max_q }}"
+          python3 .github/ci/make_shard.py merge "$SPLIT_DIR" shards out/submission.jsonl "${{ inputs.max_q }}"
           cat shards/*/logs/ci_time.txt 2>/dev/null || true
       - uses: actions/upload-artifact@v4
         if: always()
@@ -121,3 +139,54 @@ jobs:
           name: submission
           path: out
           retention-days: 7
+
+  export:
+    if: inputs.export == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    env:
+      IMG: zaic2026_datamate_${{ inputs.team }}:final
+      OUT: zaic2026_datamate_${{ inputs.team }}
+      REL: docker-image-${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Don cho trong o dia
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h /
+      - name: Build image ten BTC (linux/amd64)
+        run: |
+          docker build --platform linux/amd64 -f docker/Dockerfile.llm -t "$IMG" .
+          docker image inspect -f '{{.Os}}/{{.Architecture}} {{.Size}}' "$IMG"
+          docker run --rm --network none --entrypoint "" "$IMG" find /code/ -maxdepth 1
+          docker run --rm --network none --entrypoint "" "$IMG" test -f /code/predict.sh
+      - name: docker save | gzip + md5 + kich thuoc .tar chua nen (muc 11 huong dan BTC)
+        run: |
+          set -o pipefail
+          sudo apt-get install -y pigz >/dev/null 2>&1 || true
+          mkdir -p /tmp/exp && cd /tmp/exp
+          if command -v pigz >/dev/null; then Z="pigz -p 4"; else Z=gzip; fi
+          docker save "$IMG" | $Z > "$OUT.tar.gz"
+          md5sum "$OUT.tar.gz" > "$OUT.tar.gz.md5"
+          if command -v pigz >/dev/null; then pigz -dc "$OUT.tar.gz" | wc -c > "$OUT.tar_size_bytes.txt"; else gzip -dc "$OUT.tar.gz" | wc -c > "$OUT.tar_size_bytes.txt"; fi
+          ls -l; cat "$OUT.tar.gz.md5" "$OUT.tar_size_bytes.txt"
+          split -b 1900m -d -a 2 "$OUT.tar.gz" "$OUT.tar.gz.part"
+          rm -f "$OUT.tar.gz"
+          ls -l
+      - name: Dua len release (tai ve -> ghep -> md5sum -c -> up Google Drive)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp/exp
+          {
+            echo "Image $IMG (linux/amd64), commit ${{ github.sha }}, run ${{ github.run_id }}"
+            echo "md5 (.tar.gz): $(cat "$OUT.tar.gz.md5")"
+            echo "kich thuoc .tar chua nen (byte): $(cat "$OUT.tar_size_bytes.txt")"
+            echo "Ghep tren Windows: copy /b $OUT.tar.gz.part00+$OUT.tar.gz.part01 $OUT.tar.gz  (them part02... neu co)"
+            echo "Ghep tren Linux:   cat $OUT.tar.gz.part* > $OUT.tar.gz && md5sum -c $OUT.tar.gz.md5"
+          } > notes.txt
+          gh release create "$REL" --prerelease --title "Docker image $IMG (run ${{ github.run_id }})" --notes-file notes.txt
+          gh release upload "$REL" "$OUT".tar.gz.part* "$OUT.tar.gz.md5" "$OUT.tar_size_bytes.txt"
+          gh release view "$REL"

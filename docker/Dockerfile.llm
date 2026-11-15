@@ -29,6 +29,9 @@ COPY pipeline/ pipeline/
 COPY config/ config/
 COPY docker/predict.sh /app/predict.sh
 RUN sed -i "s/\r$//" /app/predict.sh && mkdir -p logs && chmod +x /app/predict.sh
+# 15/11/2026: BTC cham bang `docker run ... --entrypoint bash <image> /code/predict.sh` (docs\btc\docker_guideline.txt muc 10)
+# -> /code phai co predict.sh. Tro /code ve /app de giu nguyen moi duong dan cu.
+RUN ln -s /app /code && test -f /code/predict.sh
 ENV DATAMATE_LLM=1 DATAMATE_LLM_BIN=/app/llama/cuda/bin/llama-server DATAMATE_LLM_BIN_CPU=/app/llama/cpu/bin/llama-server \
     DATAMATE_LLM_MODEL=/app/models/Qwen3-4B-Q4_K_M.gguf DATAMATE_LLM_PROMPT=p1 DATAMATE_LLM_LOG=/tmp/llama_server.log
 CMD ["bash", "/app/predict.sh"]
