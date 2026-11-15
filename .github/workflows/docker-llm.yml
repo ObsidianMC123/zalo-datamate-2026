@@ -82,6 +82,8 @@ jobs:
             -v "$RUNNER_TEMP/data":/data:ro \
             -v "$RUNNER_TEMP/result":/result \
             datamate:llm
+          # container chay bang root -> tra quyen thu muc ket qua cho user runner (lan 1 bi "tee: Permission denied")
+          sudo chown -R "$(id -u):$(id -g)" "$RUNNER_TEMP/result"
           echo "chay mat $(( $(date +%s) - start )) s" | tee -a "$RUNNER_TEMP/result/logs/ci_time.txt"
           echo "--- dong [llm] trong log ---"
           grep -E "^\[llm\]|^llm|answered|WROTE" "$RUNNER_TEMP/result/logs/run.log" || true
