@@ -187,6 +187,7 @@ jobs:
             echo "Ghep tren Windows: copy /b $OUT.tar.gz.part00+$OUT.tar.gz.part01 $OUT.tar.gz  (them part02... neu co)"
             echo "Ghep tren Linux:   cat $OUT.tar.gz.part* > $OUT.tar.gz && md5sum -c $OUT.tar.gz.md5"
           } > notes.txt
-          gh release create "$REL" --prerelease --title "Docker image $IMG (run ${{ github.run_id }})" --notes-file notes.txt
-          gh release upload "$REL" "$OUT".tar.gz.part* "$OUT.tar.gz.md5" "$OUT.tar_size_bytes.txt"
-          gh release view "$REL"
+          # /tmp/exp khong phai thu muc git -> phai chi ro repo (-R) va commit (--target); lan 1 (run 43709738149) loi "not a git repository"
+          gh release create "$REL" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Docker image $IMG (run ${{ github.run_id }})" --notes-file notes.txt
+          gh release upload "$REL" -R "$GITHUB_REPOSITORY" "$OUT".tar.gz.part* "$OUT.tar.gz.md5" "$OUT.tar_size_bytes.txt"
+          gh release view "$REL" -R "$GITHUB_REPOSITORY"
