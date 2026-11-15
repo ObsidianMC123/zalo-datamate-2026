@@ -1,0 +1,72 @@
+biz_101: n=40 correct=34 wrong=1 abstain=5 PA=+0.8250
+biz_102: n=119 correct=93 wrong=15 abstain=11 PA=+0.6555
+biz_103: n=119 correct=58 wrong=4 abstain=57 PA=+0.4538
+biz_104: n=119 correct=104 wrong=6 abstain=9 PA=+0.8235
+biz_105: n=119 correct=39 wrong=23 abstain=57 PA=+0.1345
+biz_106: n=119 correct=41 wrong=7 abstain=71 PA=+0.2857
+biz_107: n=40 correct=0 wrong=4 abstain=36 PA=-0.1000
+biz_108: n=119 correct=61 wrong=11 abstain=47 PA=+0.4202
+biz_109: n=118 correct=34 wrong=6 abstain=78 PA=+0.2373
+biz_110: n=40 correct=35 wrong=0 abstain=5 PA=+0.8750
+biz_111: n=118 correct=105 wrong=1 abstain=12 PA=+0.8814
+biz_112: n=118 correct=42 wrong=12 abstain=64 PA=+0.2542
+biz_113: n=40 correct=0 wrong=1 abstain=39 PA=-0.0250
+biz_114: n=40 correct=34 wrong=1 abstain=5 PA=+0.8250
+biz_115: n=118 correct=87 wrong=0 abstain=31 PA=+0.7373
+biz_116: n=118 correct=63 wrong=22 abstain=33 PA=+0.3475
+biz_117: n=118 correct=9 wrong=51 abstain=58 PA=-0.3559
+biz_118: n=118 correct=22 wrong=34 abstain=62 PA=-0.1017
+biz_119: n=118 correct=57 wrong=13 abstain=48 PA=+0.3729
+biz_120: n=118 correct=51 wrong=13 abstain=54 PA=+0.3220
+biz_121: n=118 correct=46 wrong=15 abstain=57 PA=+0.2627
+biz_122: n=118 correct=44 wrong=10 abstain=64 PA=+0.2881
+biz_123: n=118 correct=18 wrong=44 abstain=56 PA=-0.2203
+biz_124: n=118 correct=0 wrong=0 abstain=118 PA=+0.0000
+biz_125: n=40 correct=30 wrong=1 abstain=9 PA=+0.7250
+biz_126: n=40 correct=0 wrong=0 abstain=40 PA=+0.0000
+biz_127: n=118 correct=106 wrong=1 abstain=11 PA=+0.8898
+biz_128: n=118 correct=67 wrong=7 abstain=44 PA=+0.5085
+biz_129: n=118 correct=113 wrong=0 abstain=5 PA=+0.9576
+biz_130: n=118 correct=32 wrong=40 abstain=46 PA=-0.0678
+
+KIND STATS (excluding biz_129 )
+  NO  revenue                          correct= 272 wrong=  71 precision=0.793
+  NO  product-quantity                 correct=  87 wrong=  63 precision=0.580
+  NO  average-order                    correct= 115 wrong=  33 precision=0.777
+  OK  orders-count                     correct= 119 wrong=  12 precision=0.908
+  OK  cancel-rate                      correct= 118 wrong=  12 precision=0.908
+  OK  growth-pct                       correct=  91 wrong=  10 precision=0.901
+  OK  best-revenue-day                 correct=  90 wrong=   8 precision=0.918
+  OK  cancel-count                     correct=  82 wrong=   5 precision=0.943
+  NO  product-revenue                  correct=  57 wrong=  23 precision=0.713
+  NO  top-products                     correct=  33 wrong=  30 precision=0.524
+  OK  item-unit-price                  correct=  52 wrong=   2 precision=0.963
+  NO  top-customers                    correct=  22 wrong=  12 precision=0.647
+  OK  size-volume                      correct=  31 wrong=   2 precision=0.939
+  OK  group-share                      correct=  28 wrong=   3 precision=0.903
+  OK  debt-repayment                   correct=  14 wrong=   3 precision=0.824
+  NO  customer-repeat-rate             correct=   6 wrong=   7 precision=0.462
+  NO  group-revenue                    correct=   9 wrong=   4 precision=0.692
+  NO  multiple-sales-channels          correct=  10 wrong=   3 precision=0.769
+  NO  orders-min-revenue               correct=   7 wrong=   5 precision=0.583
+  NO  total-debt-snapshot              correct=   5 wrong=   7 precision=0.417
+  NO  customer-group-revenue           correct=   7 wrong=   4 precision=0.636
+  NO  repeat-customer-count            correct=   5 wrong=   6 precision=0.455
+  OK  top-customer                     correct=   8 wrong=   2 precision=0.800
+  NO  multiple-payment-revenues        correct=   6 wrong=   3 precision=0.667
+  OK  channel-share                    correct=   7 wrong=   1 precision=0.875
+  NO  customer-group-share             correct=   4 wrong=   3 precision=0.571
+  OK  days-min-revenue                 correct=   5 wrong=   1 precision=0.833
+  NO  most-frequent-customer           correct=   2 wrong=   4 precision=0.333
+  OK  payment-revenue                  correct=   5 wrong=   0 precision=1.000
+  NO  base-unit-quantity               correct=   4 wrong=   0 precision=1.000
+  NO  payment-share                    correct=   4 wrong=   0 precision=1.000
+  NO  products-min-orders              correct=   1 wrong=   3 precision=0.250
+  NO  sales-channel-revenue            correct=   4 wrong=   0 precision=1.000
+  NO  top-customer-debt-snapshot       correct=   2 wrong=   0 precision=1.000
+  NO  revenue-difference               correct=   0 wrong=   1 precision=0.000
+
+N=3000  RAW   {'correct': 1425, 'wrong': 343, 'abstain': 1232}  PA=+0.3607
+N=3000  GATED {'correct': 712, 'abstain': 2227, 'wrong': 61}  PA=+0.2170   (gate fitted on same train -> optimistic)
+saved D:\workspacezalo\config\gate.json
+done in 51s; details -> D:\workspacezalo\logs\train_eval_details.jsonl

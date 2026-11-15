@@ -1,0 +1,44 @@
+PUBLIC KEEP [v21] x-cust-min-orders | Khách mua ít nhất 4 đơng trong tháng 11/2025 có mấy người? -> Có bao nhiêu khách mua ít nhất 4 đơn hàng trong tháng 11/2025? | 153
+PUBLIC KEEP [v21] days-min-revenue | T11/2025 bao nhieu ngay doanh thu tu 9.500.000d tro lne? -> T11/2025 có bao nhiêu ngày doanh thu từ 9.500.000đ trở lên? | 13
+PUBLIC KEEP [v21] y-group-revenue | Nhóm bánh kẹo tháng 10 năm 2025 dthu nhiêu? -> Doanh thu nhóm bánh kẹo tháng 10 năm 2025 là bao nhiêu? | 18794000
+PUBLIC DROP orig-deny-domain [---] growth-pct | Dthu ca chiều 3-2026 cao hay thấp hơn ca sáng bnhiu %? -> Doanh thu chiều 3-2026 cao hay thấp hơn so với sáng cùng ngày bao nhiêu phần trăm? | 53.93
+PUBLIC KEEP [v21] revenue | Tuần trước bán được bao nhiêu tền ha? -> Tuần trước bán được bao nhiêu tiền? | 57891900
+PUBLIC KEEP [v21] customer-repeat-rate | Khách mua từ 6 đh trở lên chiếm bnhiu % số khách đã mua 08/2025 z? -> Khách mua từ 6 đơn trở lên chiếm bao nhiêu % số khách đã mua 08/2025? | 25.08
+PUBLIC DROP orig-strict:multi-answer [v21] v-debt-top | Tại ngày 11/05/2026 ai đang nợ tiệm nhiều nhất, cho top 3 kèm số nợ từng người nha. -> Top 3 khách đang nợ tiệm nhiều nhất ngày 11/05/2026 là ai và số nợ từng người là bao nhiêu? | {'columns': ['khach_hang', 'so_tien_no'], 'rows': 
+PUBLIC KEEP [v21] top-products | 3 món bán chạy nhất tháng 8 năm 2026 là món nào? -> Top 3 món bán chạy nhất tháng 8 năm 2026 là những món nào? | ['Bia Tiger lon', 'Bia Sài Gòn Special lon', 'Bia 
+PUBLIC DROP orig-qualifier [---] average-order | Tháng này dá trị trung bình 1 đơn của khách nhóm thân thiết là bnhiu? -> Tháng này giá trị trung bình của 1 đơn hàng của khách nhóm thân thiết là bao nhiêu? | 554601
+PUBLIC DROP orig-unit-count [---] orders-count | 30 ngày gần nhất quán bán đc tổng bnhiu lon vậy? -> Tổng số lượng đơn hàng bán được trong 30 ngày gần nhất là bao nhiêu? | 1907
+PUBLIC DROP orig-strict:revenue-of-item [---] revenue | Tiền bán Đậu phụ rán giòn tháng 10/2025 là bao nhiêu? -> Doanh thu bán Đậu phụ rán giòn tháng 10/2025 là bao nhiêu? | 1151679400
+PUBLIC KEEP [v21] v-import-total | Thang nay nhap hagn het bnhiu tien roi? -> Tháng này nhập hàng hết bao nhiêu tiền rồi? | 392811100
+PUBLIC DROP orig-deny-domain [---] revenue | 1/26 ca sang doanh thu duoc bao nhieu? -> 1/26 sáng doanh thu được bao nhiêu? | 1188573200
+PUBLIC DROP orig-strict:revenue-of-item [---] revenue | Tháng 10/2025 bán Canh chua cá tràu được bao nhiêu tiền? -> Tháng 10/2025 doanh thu từ món Canh chua cá tràu là bao nhiêu? | 1151679400
+PUBLIC DROP orig-proper-name [---] revenue | Nước giặt xả D-nee 3000ml tháng 9/2025, tiềng báng nhiêu z? -> Nước giặt xả D-nee 3000ml tháng 9/2025, tiền báng nhiêu z? | 669893000
+PUBLIC DROP orig-strict:revenue-of-item [---] revenue | Tháng 7/2026 bán Cốc sạc nhanh 20W Type-C được bao nhiêu tiền? -> Tháng 7/2026 bán được bao nhiêu tiền cho Cốc sạc nhanh 20W Type-C? | 987052500
+PUBLIC DROP orig-unit-count [---] revenue | Tháng này bán được bao nhiêu chiếc iPhone 16 Pro Max? -> Doanh thu tháng này của chiếc iPhone 16 Pro Max là bao nhiêu? | 987052500
+PUBLIC DROP orig-unit-count [---] orders-count | Thang nay tiem ban duoc may lon sua bot so 2, tat ca cac hang? -> Tháng này tiệm bán được bao nhiêu đơn hàng số 2, tất cả các hàng? | 781
+TRAIN KEEP CORRECT top-customers | 5 khach co tong tien mua cao nhat tuan roi la ai -> Top 5 khách có tổng tiền mua cao nhất tuần rồi là ai?
+TRAIN KEEP CORRECT top-customer | ai la khach hang chi tieu nhiu nhat tuan roi -> Ai là khách hàng chi tiêu nhiều nhất tuần rồi?
+TRAIN KEEP CORRECT g-gp-total | xem giúp cho tôi biết lời gộp tháng 9 nawm 2025 -> Xem giúp tôi biết lời gộp tháng 9/2025 là bao nhiêu?
+TRAIN KEEP CORRECT products-min-orders | trong tháng 11/2025, bao nhiêu sp có mặt trong ít nhất 145 bill -> Trong tháng 11/2025, bao nhiêu sản phẩm có mặt trong ít nhất 145 hóa đơn?
+TRAIN DROP orders-without-don CORRECT orders-count | hnay cửa hangf có nhiêu ddown -> Hôm nay cửa hàng có bao nhiêu đơn hàng hợp lệ?
+TRAIN KEEP CORRECT revenue | tuần rồi cửa hàng bán đc bnhiu tieenf -> Tuần rồi cửa hàng bán được bao nhiêu tiền?
+TRAIN KEEP CORRECT y-group-revenue | dthu nhóm hàng cà phê tháng 10 năm 2025 là nhiêu -> Doanh thu nhóm hàng cà phê tháng 10 năm 2025 là bao nhiêu?
+TRAIN KEEP CORRECT top-products | thang 6/2025 hang nao chay nhat -> Tháng 6/2025 món nào bán chạy nhất?
+TRAIN DROP orders-without-don CORRECT orders-count | hqua cos tổng cộng nhiêu ddown -> Hôm qua có tổng cộng bao nhiêu đơn hàng?
+TRAIN KEEP CORRECT product-revenue | tháng 4/2025 bans ống pvc bình minh D50 cây 4m được nhiêu tieenf -> Tháng 4/2025 bán được bao nhiêu tiền cho sản phẩm ống PVC bình minh D50 cây 4m?
+TRAIN KEEP CORRECT top-customers | 3 khách hàng có tổng tiền mua cao nhất tuần rồi là ai nhỉ? -> Top 3 khách hàng có tổng tiền mua cao nhất tuần rồi là ai nhỉ?
+TRAIN DROP orders-without-don WRONG orders-count | xem giup trong thang 9/2025, xe cho dc bao nhiu dot hang -> Trong tháng 9/2025, xe có được chia sẻ bao nhiêu đơn hàng?
+TRAIN DROP orders-without-don WRONG orders-count | trong thang 7/2025, xe cho duoc bn dot hang -> Trong tháng 7/2025, xe có được bao nhiêu đơn hàng?
+TRAIN KEEP CORRECT products-min-orders | Trong tháng 8 năm 2025, số sp xuất hiện ở từ 64 đơn khác nhau trở lên là bao nhiêu -> Trong tháng 8 năm 2025, số sản phẩm xuất hiện ở từ 64 đơn khác nhau trở lên là bao nhiêu?
+TRAIN DROP orders-without-don WRONG orders-count | trong thang 3/2025, xe cho duoc bao nhiu dot hang -> Trong tháng 3/2025, xe có được bao nhiêu đơn hàng?
+TRAIN KEEP CORRECT products-min-orders | Tháng 2/2025 có mấy mặt hàng được mua ở 35 đơn khác nhau trở lên? -> Tháng 2/2025 có bao nhiêu mặt hàng được mua ở ít nhất 35 đơn khác nhau trở lên?
+TRAIN KEEP CORRECT top-products | cho hỏi 5 mawtj hangf chạy nhất tháng 12/2025 là những mặt hàng nào -> Top 5 mặt hàng bán chạy nhất tháng 12/2025 là những mặt hàng nào?
+TRAIN DROP orig-strict:multi-period CORRECT k14-chain | Xu hướng doanh thu 3 tháng 9/2025 → 10/2025 → 11/2025: có phải tháng 10/2025 cao hơn tháng 9/2025 và tháng 11/2025 cao hơn tháng 10/2025 ạ? -> Xu hướng doanh thu 3 tháng 9/2025 → 10/2025 → 11/2025: Có phải tháng 10/2025 cao hơn tháng 9/2025 và tháng 11/2025 cao hơn tháng 10/2025 không?
+TRAIN KEEP CORRECT revenue | revenue tuần rồi của cuwar hàng laf bnhiu -> Doanh thu tuần rồi của cửa hàng là bao nhiêu?
+TRAIN KEEP CORRECT top-customers | Xem giúp 3 khách hàng có tổng tiền mua cao nhất tuần rồi là ai? -> Top 3 khách hàng có tổng tiền mua cao nhất tuần rồi là ai?
+TRAIN KEEP CORRECT top-products | cho toi 3 mon hot nhat trong thang 3/2026 -> Top 3 món hot nhất trong tháng 3/2026 là gì?
+TRAIN KEEP CORRECT top-products | 5 best seller thang 2/2026 la nhung mat hang nao -> Top 5 sản phẩm bán chạy nhất tháng 2/2026 là những mặt hàng nào?
+TRAIN KEEP CORRECT top-products | top 5 sp ban nhiu nhat tuan roi la nhung gi ha -> Top 5 sản phẩm bán nhiều nhất tuần rồi là những gì?
+TRAIN KEEP CORRECT products-min-orders | Tháng 4/2025 có mấy mặt hàng được mua ở 231 đơn khác nhau trở lên? -> Tháng 4/2025 có bao nhiêu mặt hàng được mua ở ít nhất 231 đơn khác nhau trở lên?
+===== p1 {'public:DROP': 11, 'public:DROP:---': 10, 'public:DROP:v21': 1, 'public:KEEP': 7, 'public:KEEP:v21': 7, 'public:answered-by-rules': 7, 'public:guard-added-number': 45, 'public:guard-changed-percent': 1, 'public:guard-changed-relative-time': 7, 'public:guard-dropped-number': 3, 'public:guard-lost-yesterday': 1, 'public:still-abstain': 191, 'train:DROP:correct': 3, 'train:DROP:wrong': 3, 'train:KEEP:correct': 18, 'train:answered-by-rules': 52, 'train:guard-added-number': 4, 'train:guard-changed-percent': 1, 'train:guard-changed-relative-time': 2, 'train:guard-dropped-number': 2, 'train:still-abstain': 219}
+wrote D:\workspacezalo\logs\s144_p1_public_extra.jsonl 7

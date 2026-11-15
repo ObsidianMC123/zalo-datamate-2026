@@ -105,6 +105,7 @@ jobs:
           echo "--- dong [llm] trong log ---"
           grep -E "^\[llm\]|^llm|answered|WROTE" "$RUNNER_TEMP/result/logs/run.log" || true
           wc -l "$RUNNER_TEMP/result/submission.jsonl"
+          python3 .github/ci/check_logs.py "$RUNNER_TEMP/data/questions.jsonl" "$RUNNER_TEMP/result"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -156,12 +157,36 @@ jobs:
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
           df -h /
+      - name: Dua de train vao training_code/data/train (BTC muc 8; answers.jsonl da nam trong git)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download data-train -p train.tgz -D /tmp
+          tar -xzf /tmp/train.tgz -C training_code/data/
+          ls training_code/data/train
+          test -f training_code/data/train/questions.jsonl && test -f training_code/data/train/answers.jsonl
+          echo "train: $(wc -l < training_code/data/train/questions.jsonl) cau, $(ls training_code/data/train/data | wc -l) doanh nghiep"
       - name: Build image ten BTC (linux/amd64)
         run: |
           docker build --platform linux/amd64 -f docker/Dockerfile.llm -t "$IMG" .
           docker image inspect -f '{{.Os}}/{{.Architecture}} {{.Size}}' "$IMG"
-          docker run --rm --network none --entrypoint "" "$IMG" find /code/ -maxdepth 1
-          docker run --rm --network none --entrypoint "" "$IMG" test -f /code/predict.sh
+          docker run --rm --network none --entrypoint "" "$IMG" find /code/ -maxdepth 2 -not -path "*/datamate/*" -not -path "*/pipeline/*"
+          docker run --rm --network none --entrypoint "" "$IMG" sh -c 'test -f /code/predict.sh && test -f /code/README.md && test -f /code/requirements.txt && test -f /code/training_code/data_manifest.json && test -f /code/training_code/data/train/answers.jsonl'
+          docker run --rm --network none --entrypoint "" "$IMG" python3 -c "import json;m=json.load(open('/code/training_code/data_manifest.json'));print('manifest files',m['file_count'],'bytes',m['total_bytes'],'datasets',{k:(v['questions'],v['answers'],v['businesses']) for k,v in m['datasets'].items()})"
+      - name: Smoke test dung lenh BTC tren chinh image se nop (40 cau public dau, kiem log tung cau)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download data-public-test -p public_test.tgz -D /tmp
+          tar -xzf /tmp/public_test.tgz -C /tmp
+          python3 .github/ci/make_shard.py make /tmp/public_test "$RUNNER_TEMP/sdata" 1 0 40
+          mkdir -p "$RUNNER_TEMP/sres"
+          docker run --rm --network none --shm-size=16g --entrypoint bash \
+            -v "$RUNNER_TEMP/sdata":/data:ro -v "$RUNNER_TEMP/sres":/result "$IMG" /code/predict.sh
+          sudo chown -R "$(id -u):$(id -g)" "$RUNNER_TEMP/sres"
+          ls -l "$RUNNER_TEMP/sres" "$RUNNER_TEMP/sres/logs"
+          cat "$RUNNER_TEMP/sres/logs/run_meta.json"
+          python3 .github/ci/check_logs.py "$RUNNER_TEMP/sdata/questions.jsonl" "$RUNNER_TEMP/sres"
       - name: docker save | gzip + md5 + kich thuoc .tar chua nen (muc 11 huong dan BTC)
         run: |
           set -o pipefail

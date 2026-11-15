@@ -22,7 +22,8 @@ RUN set -eux; mkdir -p /app/llama/cuda /app/llama/cpu /app/models; cd /tmp; \
     ln -s "$(dirname "$(find /app/llama/cpu -name llama-server -type f | head -1)")" /app/llama/cpu/bin
 # Model: file chinh hang Qwen/Qwen3-4B-GGUF, sha256 7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5
 # (trung file D:\workspacezalo\models\Qwen3-4B-Q4_K_M.gguf). Tai luc build va kiem sha256.
-RUN wget -q -O /app/models/Qwen3-4B-Q4_K_M.gguf https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf \
+# 15/11/2026: ghim revision bc640142c66e1fdd12af0bd68f40445458f3869b (HF API: cung sha256, 2.497.280.256 byte)
+RUN wget -q -O /app/models/Qwen3-4B-Q4_K_M.gguf https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf \
  && echo "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5  /app/models/Qwen3-4B-Q4_K_M.gguf" | sha256sum -c -
 COPY datamate/ datamate/
 COPY pipeline/ pipeline/
@@ -32,6 +33,14 @@ RUN sed -i "s/\r$//" /app/predict.sh && mkdir -p logs && chmod +x /app/predict.s
 # 15/11/2026: BTC cham bang `docker run ... --entrypoint bash <image> /code/predict.sh` (docs\btc\docker_guideline.txt muc 10)
 # -> /code phai co predict.sh. Tro /code ve /app de giu nguyen moi duong dan cu.
 RUN ln -s /app /code && test -f /code/predict.sh
+# 15/11/2026: README + requirements + training_code (BTC muc 4, 8). De train (training_code/data/train) do job export
+# tai tu release data-train truoc khi build; data_manifest.json sinh luc build (sha256 that cua file trong image).
+COPY docker/README_code.md /app/README.md
+COPY docker/requirements.txt /app/requirements.txt
+COPY training_code/ /app/training_code/
+RUN sed -i "s/\r$//" /app/training_code/train.sh && chmod +x /app/training_code/train.sh \
+ && python3 /app/training_code/make_manifest.py /app/training_code/data_manifest.json /code/training_code /code/models /code/config \
+ && test -f /code/README.md && test -f /code/training_code/data_manifest.json
 ENV DATAMATE_LLM=1 DATAMATE_LLM_BIN=/app/llama/cuda/bin/llama-server DATAMATE_LLM_BIN_CPU=/app/llama/cpu/bin/llama-server \
-    DATAMATE_LLM_MODEL=/app/models/Qwen3-4B-Q4_K_M.gguf DATAMATE_LLM_PROMPT=p1 DATAMATE_LLM_LOG=/tmp/llama_server.log
-CMD ["bash", "/app/predict.sh"]
+    DATAMATE_LLM_MODEL=/app/models/Qwen3-4B-Q4_K_M.gguf DATAMATE_LLM_PROMPT=p1 DATAMATE_LLM_LOG=/result/logs/llama_server.log
+CMD ["bash", "/code/predict.sh"]

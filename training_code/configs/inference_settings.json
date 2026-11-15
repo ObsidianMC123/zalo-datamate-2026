@@ -1,0 +1,17 @@
+{
+ "entry_point": "/code/predict.sh -> python3 pipeline/predict.py --split /data --cache /tmp/dm_cache --out /result/submission.jsonl --log /result/logs/questions.jsonl",
+ "rule_engine": {"gate": "config/gate.json", "llm_gate": "config/llm_gate.json (absent = all gate-allowed kinds)"},
+ "llm": {
+  "model": "/code/models/Qwen3-4B-Q4_K_M.gguf",
+  "runtime": "llama.cpp release b12398 (prebuilt ubuntu CUDA 12.8 binary, CPU binary as fallback)",
+  "server_args": ["-ngl", "99", "-c", "4096", "-np", "1", "--jinja", "--seed", "0"],
+  "request": {"temperature": 0, "top_k": 1, "top_p": 1, "seed": 0, "max_tokens": 160,
+              "chat_template_kwargs": {"enable_thinking": false}},
+  "prompt": "p1 (pipeline/llm_rewrite.py, env DATAMATE_LLM_PROMPT=p1)",
+  "role": "rewrite a question that the rule engine abstained on into canonical wording; the rule engine then recomputes the answer with SQL; llm_guard + cross_guard reject unsafe rewrites"
+ },
+ "selection_evidence": {
+  "prompt_p1_vs_p2_on_train": "p1 21 correct / 3 wrong, p2 12 correct / 7 wrong (logs/s131_eval.txt)",
+  "p1_with_cross_guard_on_train": "21 correct / 0 wrong (logs/s144_p1b.txt)"
+ }
+}

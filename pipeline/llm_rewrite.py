@@ -162,6 +162,8 @@ class CachedRewriter:
         print(f"[llm] cache {path} prompt={prompt} cau={len(self.map)}", flush=True)
 
     def rewrite_id(self, qid):
+        self.last_raw = self.map.get(qid)
+        self.last_reasoning = None
         return parse_output(self.map.get(qid))
 
     def close(self):
@@ -229,9 +231,15 @@ class LlamaRewriter:
                 "chat_template_kwargs": {"enable_thinking": False}}
         req = urllib.request.Request(f"http://127.0.0.1:{self.port}/v1/chat/completions", json.dumps(body).encode(),
                                      {"Content-Type": "application/json"})
-        return json.loads(urllib.request.urlopen(req, timeout=120).read())["choices"][0]["message"]["content"]
+        msg = json.loads(urllib.request.urlopen(req, timeout=120).read())["choices"][0]["message"]
+        # 15/11/2026: giu nguyen van output cua model cho log BTC (thinking tat -> reasoning_content thuong rong)
+        self.last_raw = msg.get("content")
+        self.last_reasoning = msg.get("reasoning_content") or None
+        return msg["content"]
 
     def rewrite(self, question):
+        self.last_raw = None
+        self.last_reasoning = None
         if not self.ok:
             return None
         try:
