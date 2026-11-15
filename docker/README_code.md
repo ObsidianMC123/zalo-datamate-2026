@@ -42,6 +42,9 @@ No answers, question IDs or business IDs are hard-coded.
    rule-only answers are written (no crash).
 
 Reproducibility: rules are deterministic; the model uses temperature 0, top_k 1, seed 0, one request at a time.
+llama.cpp output can still differ slightly between machines (CPU instruction sets / GPU kernels). Observed:
+two CPU-only runs of this pipeline on the 1,000 public questions on different GitHub runners gave 742 and 743
+answered questions – 1 of 1,000 answers differed (a different model rewrite of one question).
 
 ## Models
 

@@ -48,5 +48,6 @@ Reference result of the same image code on train (GitHub Actions, CPU only, run 
 This is an in-sample number (the rules were developed on train), not an estimate for unseen businesses.
 
 Hardware used: Windows laptop (CPU) for the rules; Kaggle GPU for the offline model measurement; GitHub Actions
-ubuntu-24.04 runners (2 vCPU, no GPU) for the Docker runs. Non-deterministic steps: none known (greedy decoding,
-seed 0, one request at a time).
+ubuntu-24.04 runners (2 vCPU, no GPU) for the Docker runs. Decoding is greedy (temperature 0, top_k 1, seed 0,
+one request at a time), but llama.cpp results can differ between hardware: two CPU-only Docker runs on the public
+questions (GitHub runs 43703717661 and 43712548810) differed in 1 of 1,000 answers.
