@@ -170,7 +170,18 @@ jobs:
         run: |
           docker build --platform linux/amd64 -f docker/Dockerfile.llm -t "$IMG" .
           docker image inspect -f '{{.Os}}/{{.Architecture}} {{.Size}}' "$IMG"
-          docker run --rm --network none --entrypoint "" "$IMG" find /code/ -maxdepth 2 -not -path "*/datamate/*" -not -path "*/pipeline/*"
+          # v24: dung DUNG lenh BTC `find /code -maxdepth 2` (KHONG co dau / cuoi -> khong theo symlink).
+          # Image v23 co /code la symlink -> /app nen BTC bao "/code/predict.sh not found in the image".
+          docker run --rm --network none --entrypoint "" "$IMG" find /code -maxdepth 2 -not -path "*/datamate/*" -not -path "*/pipeline/*"
+          docker run --rm --network none --entrypoint "" "$IMG" sh -c 'test -d /code && test ! -L /code && test -f /code/predict.sh && test ! -L /code/predict.sh && find /code -maxdepth 2 | grep -qx /code/predict.sh' \
+            || { echo "LOI: /code phai la thu muc that chua predict.sh (khong symlink)"; exit 1; }
+          # kiem tinh (khong chay container): file code/predict.sh phai nam that trong filesystem cua image
+          cid=$(docker create "$IMG")
+          docker export "$cid" | tar -tvf - > /tmp/fs_list.txt
+          docker rm "$cid" >/dev/null
+          grep -E ' code/(predict\.sh|README\.md)$' /tmp/fs_list.txt
+          grep -E ' code/predict\.sh$' /tmp/fs_list.txt | grep -q '^-' || { echo "LOI: code/predict.sh khong phai file that trong image"; exit 1; }
+          docker image inspect -f 'Cmd={{json .Config.Cmd}} WorkingDir={{.Config.WorkingDir}} Entrypoint={{json .Config.Entrypoint}}' "$IMG"
           docker run --rm --network none --entrypoint "" "$IMG" sh -c 'test -f /code/predict.sh && test -f /code/README.md && test -f /code/requirements.txt && test -f /code/training_code/data_manifest.json && test -f /code/training_code/data/train/answers.jsonl'
           docker run --rm --network none --entrypoint "" "$IMG" python3 -c "import json;m=json.load(open('/code/training_code/data_manifest.json'));print('manifest files',m['file_count'],'bytes',m['total_bytes'],'datasets',{k:(v['questions'],v['answers'],v['businesses']) for k,v in m['datasets'].items()})"
       - name: Smoke test dung lenh BTC tren chinh image se nop (40 cau public dau, kiem log tung cau)
