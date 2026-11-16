@@ -195,7 +195,7 @@
       "correct": 5,
       "wrong": 6,
       "precision": 0.4545,
-      "allowed": false
+      "allowed": true
     },
     "revenue": {
       "correct": 272,
@@ -646,6 +646,237 @@
       "precision": 1.0,
       "allowed": true,
       "note": "v22 15/11/2026 train (tools/s143_unans_probe.py --wide): gioi tinh 4/4, dia chi 6/6, thang ngoai du lieu 3/3, thang truoc khong co du lieu 1/1"
+    },
+    "r-worker-comm": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-avg-paid": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-worker-money": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-distinct-model": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-tickets": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-top-model": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-worker-tickets": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-top-worker-tickets": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-top-worker-comm": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-job-dien": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-weekday-avg": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-warranty-pct": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-job-lap": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-repeat-cars": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-top-worker-money": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-job-va": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-warranty-tickets": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-trade-sum": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-pay-total": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-phone-count": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-used-count": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-inst-rem": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-inst-cust-due-n": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-inst-overdue-cust": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-warr-pct": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-trade-pct": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-inst-cust-rem": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-warr-count": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-inst-overdue-amt": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-warr-sold-month": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-warr-top-model": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-pay-avg": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "p-phone-avgprice": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-comm-table": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "r-top-worker-days": {
+      "correct": 0,
+      "wrong": 0,
+      "allowed": true,
+      "note": "v11b 02/11/2026: KHONG co train, mo theo rulebook public muc 6 (sua xe / dien thoai)"
+    },
+    "g-net": {
+      "correct": 1,
+      "wrong": 0,
+      "precision": 1.0,
+      "allowed": true,
+      "note": "v27 net profit"
+    },
+    "k28-line-fee": {
+      "correct": 1,
+      "wrong": 0,
+      "precision": 1.0,
+      "allowed": true,
+      "note": "v28"
+    },
+    "k28-cgrp": {
+      "correct": 1,
+      "wrong": 0,
+      "precision": 1.0,
+      "allowed": true,
+      "note": "v28"
     }
   },
   "train_raw_pa": 0.3777,

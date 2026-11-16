@@ -94,16 +94,23 @@ def build_v15(question, as_of, db, canon):
         per = _month(s, asof)
         if not per or re.search(r"\bthang (?:nay|ni)\b", s):
             return None
-        g = _match(s, _names(db, "SELECT DISTINCT product_group FROM products"))
+        from extra2 import catalog, _src
+        src_info = _src(db)
+        by_name, by_code, cat_grps, _ = catalog(src_info[0] / "data" / src_info[1]) if src_info else ({}, {}, set(), {})
+        all_grps = list(dict.fromkeys(_names(db, "SELECT DISTINCT product_group FROM products") + sorted(cat_grps)))
+        g = _match(s, all_grps)
         if not g:
             return None
         a, b = per
-        # dong hang co the chi ghi ten (sku rong) va ten viet hoa/khong dau khac products.name -> khop theo ten bo dau
         prod = {}
         for sku, name, pg in db.execute("SELECT sku, name, product_group FROM products"):
             if name:
                 prod.setdefault(_A(name), set()).add(pg)
-        skus = [r[0] for r in db.execute("SELECT sku FROM products WHERE product_group=? AND sku IS NOT NULL AND sku!=''", (g,))]
+        for nm, pg in by_name.items():
+            if pg:
+                prod.setdefault(_A(nm), set()).add(pg)
+        skus = list({r[0] for r in db.execute("SELECT sku FROM products WHERE product_group=? AND sku IS NOT NULL AND sku!=''", (g,))}
+                    | {cd for cd, pg in by_code.items() if pg == g})
         names = []
         for (pn,) in db.execute("SELECT DISTINCT product FROM order_lines WHERE product IS NOT NULL"):
             gs = prod.get(_A(pn))

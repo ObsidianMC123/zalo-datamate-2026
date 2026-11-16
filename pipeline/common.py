@@ -283,6 +283,13 @@ def predict_one(q, db):
     if r20:
         t, ans, k, det = r20
         return {"id": q["id"], "type": t, "answer": ans}, k, "k20|" + str(det)
+    try:
+        r28 = build_v28(q["question"], q["as_of_date"], db)
+    except Exception:
+        r28 = None
+    if r28:
+        t, ans, k, det = r28
+        return {"id": q["id"], "type": t, "answer": ans}, k, "k28|" + str(det)
     return pred, kind, info
 
 
@@ -531,6 +538,7 @@ from v16 import rewrites as v16_rewrites  # noqa: E402  (v16, 13/11/2026)
 from v18 import build_v18  # noqa: E402  (v18, 13/11/2026)
 from v19 import build_v19  # noqa: E402  (v19, 13/11/2026)
 from v20 import build_v20  # noqa: E402  (v20, 13/11/2026)
+from v28 import build_v28  # noqa: E402  (v28, 16/11/2026)
 from v22 import check_unanswerable  # noqa: E402  (v22, 15/11/2026)
 try:
     _GATE_BASE = json.loads((pathlib.Path(__file__).resolve().parents[1] / "config" / "gate.json").read_text(encoding="utf-8"))["kinds"]

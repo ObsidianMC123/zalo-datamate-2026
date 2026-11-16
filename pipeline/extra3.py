@@ -263,14 +263,14 @@ def _emp_rev(db, src, a, b):
 
 
 def f_emp(s, asof, db):
-    if not re.search(r"\b(?:nhan vien|nv)\b", s):
+    if not re.search(r"\b(?:nhan vien|nhan dien|nv)\b", s):
         return None
     from extra2 import _src
     src = _src(db)
     if not src:
         return None
     m = re.search(r"\b(?:nhan vien )?(?:ma )?(nv ?\d{2,4})\b", s)
-    t = re.sub(r"\b(?:nhan vien|nv)\b", " ", s)
+    t = re.sub(r"\b(?:nhan vien|nhan dien|nv)\b", " ", s)
     t = re.sub(r"\bma\b|\bnv ?\d{2,4}\b", " ", t)
     if EMP_COND.search(t):
         return None
@@ -288,7 +288,7 @@ def f_emp(s, asof, db):
         if code not in keys:
             return None
         return "number", _num(agg[keys[code]]), "w-emp-revenue", f"{code} {p[0]}..{p[1]}"
-    if re.search(r"\b(?:nao|ai)\b", s) and re.search(r"\b(?:cao nhat|nhieu nhat|ban gioi nhat|gioi nhat|lon nhat)\b", s):
+    if re.search(r"\b(?:nao|ai)\b", s) and re.search(r"\b(?:cao nhat|nhieu nhat|nhieu tien nhat|ban gioi nhat|gioi nhat|lon nhat)\b", s):
         best = sorted(agg.items(), key=lambda kv: -kv[1])
         if len(best) > 1 and best[0][1] == best[1][1]:
             return None
@@ -299,7 +299,7 @@ def f_emp(s, asof, db):
 # ------------------------------------------------------------------ cau chu quan -> unanswerable (rulebook muc 7)
 # (KHONG dua: "ua chuong nhat", "trung thanh nhat", "nha cung cap chinh", "tot nhat" -> co the la cau tinh duoc)
 UNANS_RX = re.compile(r"\b(?:chat luong|ngon nhat|kho tinh nhat|trung thuc nhat|lanh nghe|tan tam|uy tin|tay nghe"
-                      r"|hay khen|hay doi y|dep nhat|de thuong|than thien|le phep|chu dao|quy men)\b")
+                      r"|hay khen|hay doi y|dep nhat|de thuong|than thien|le phep|chu dao|quy men|nhiet tinh)\b")
 
 
 def f_unans(s, asof, db):

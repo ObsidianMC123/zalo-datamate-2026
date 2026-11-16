@@ -107,13 +107,54 @@ def rewrites(question: str):
                 kinds = {"group-revenue", "y-group-revenue"}
             if body:
                 out.append((body, kinds, "r5"))
-            # R6: "co may mon/mat hang (co mat|duoc mua|xuat hien) (trong|o) (it nhat|tu) N don (khac nhau) (tro len)"
+            # R6: "co may mon/mat hang (co mat|duoc mua|xuat hien|gop mat) (trong|o) (it nhat|tu) N don (khac nhau) (tro len)"
             g6 = g.replace("hangf", "hang").replace("mawtj", "mat")
-            m = re.search(r"\b(?:may|bao nhieu|bnhiu|bn) (?:mon|mat hang|san pham)\b.*?\b(?:co mat|duoc mua|xuat hien|nam)\b.*?"
+            m = re.search(r"\b(?:may|bao nhieu|bnhiu|bn) (?:mon|mat hang|san pham)\b.*?\b(?:co mat|duoc mua|xuat hien|gop mat|nam)\b.*?"
                           r"\b(?:it nhat|tu|toi thieu)\s+(\d{1,4})\s+(?:don|dong|hoa don)\b", g6)
             if m and not re.search(r"\b(?:khach|nhom|tien|doanh thu|%|phan tram|nhan vien|kenh|huy|tra)\b", g6):
                 out.append((f"{t[0].upper() + t[1:]} có bao nhiêu mặt hàng xuất hiện trong ít nhất {int(m[1])} đơn hàng?",
                             {"products-min-orders"}, "r6"))
+    # R7..R10 (v25): chuan hoa them cac mau cau bi le tu khoa / teencode
+    t_any = _time(f)
+    if not t_any:
+        T5_any = _TIME + [(r"(?:^|\s)(?:(?:thang|th|t)\s*)?(1[0-2]|0?[1-9])/(2[4-9])(?=\s|$|[?,.])", lambda m: f"tháng {int(m[1])}/20{m[2]}")]
+        _hits = []
+        for pat, fn in T5_any:
+            for mm in re.finditer(pat, f):
+                _hits.append(fn(mm))
+        _hits = list(dict.fromkeys(_hits))
+        if len(_hits) == 1:
+            t_any = _hits[0]
+    if t_any:
+        T_cap = t_any[0].upper() + t_any[1:]
+        g_norm = f.replace("nhut", "nhat").replace("nhứt", "nhat").replace("dthu", "doanh thu").replace("bnhiu", "bao nhieu").replace("phan tram", "%")
+        # R7: top-customer
+        if (re.search(r"\bkhach(?:\s+hang)?\s+(?:nao|mo)\b.*\b(?:tong tien|chi|mua).*\bcao nhat\b", g_norm)
+                or re.search(r"\bkhach\s+sop\s+nhat\b", g_norm)) and not re.search(r"\b(?:nhom|mat hang|mon|don|no)\b", g_norm):
+            out.append((f"{T_cap} khách hàng nào chi nhiều tiền nhất?", {"top-customer", "x-top-spender"}, "r7"))
+        # R8: customer-group-share
+        m8 = re.search(r"\b(?:khach\s+nhom|nhom\s+khach(?:\s+hang)?)\s+([a-z0-9 ]+?)\s+(?:chiem|dong gop)\b.*?(?:%|phan tram).*?\bdoanh thu\b", g_norm)
+        if m8 and not re.search(r"\b(?:don|so don|trung binh|binh quan)\b", g_norm):
+            out.append((f"{T_cap} doanh thu từ nhóm khách {m8[1].strip()} chiếm bao nhiêu % tổng doanh thu?", {"customer-group-share"}, "r8"))
+        # R9: group-share
+        m9 = re.search(r"\bnhom\s+([a-z0-9 ]+?)\s+(?:chiem|dong gop)\s+(?:bao nhieu|may|bn)?\s*%\s*(?:tong\s+)?doanh thu\b", g_norm)
+        if not m9:
+            m9 = re.search(r"\b(?:ti|ty)\s+trong\s+(?:cua\s+)?nhom\s+([a-z0-9 ]+?)\s+(?:trong|o)\s+(?:tong\s+)?doanh thu\b", g_norm)
+        if m9 and not re.search(r"\b(?:khach|don|mat hang|mon)\b", g_norm):
+            out.append((f"{T_cap} nhóm {m9[1].strip()} chiếm bao nhiêu % doanh thu?", {"group-share", "y-group-share"}, "r9"))
+        # R10: growth-pct vs last month
+        if re.search(r"\b(?:tien ban|doanh thu)\b", g_norm) and re.search(r"\b(?:cao|thap|tang|giam)\s+(?:hay\s+(?:thap|cao|giam|tang)\s+)?hon\b", g_norm) \
+                and re.search(r"\bthang\s+(?:truoc|lien\s+truoc|roi|trc)\b", g_norm) and "%" in g_norm \
+                and not re.search(r"\b(?:khach|nhom|mat hang|mon|cung ky|nam)\b", g_norm):
+            out.append((f"{T_cap} doanh thu thay đổi bao nhiêu % so với tháng trước?", {"growth-pct", "m6-growth"}, "r10"))
+        # R11: imports (nhap hagn, cat hang, nha cung cap chinh)
+        if re.search(r"\bnha cung cap\s+(?:chinh|lon nhat|nhieu nhat)\b", g_norm) and not re.search(r"\b(?:so luong|mat hang|mon)\b", g_norm):
+            out.append((f"{T_cap} nhà cung cấp nào có tổng tiền nhập hàng lớn nhất?", {"v-import-top-ncc"}, "r11a"))
+        if re.search(r"\b(?:nhap hagn|cat hang)\b", g_norm) and re.search(r"\btien\b", g_norm) and not re.search(r"\b(?:khach|nhom|mat hang|mon|ncc|nha cung cap)\b", g_norm):
+            out.append((f"{T_cap} tổng tiền nhập hàng là bao nhiêu?", {"v-import-total"}, "r11b"))
+        # R12: top-products ("ua chuong nhat")
+        if re.search(r"\b(?:hang|mat hang|san pham|mon)\s+nao\b.*\bua chuong nhat\b", g_norm) and not re.search(r"\b(?:khach|nhom|nhan vien|nv)\b", g_norm):
+            out.append((f"{T_cap} mặt hàng nào bán chạy nhất?", {"top-products"}, "r12"))
     return out
 
 

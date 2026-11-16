@@ -69,13 +69,13 @@ def read_excel_books(store,from_excel,field,number,norm):
         'status':['Trạng thái đơn hàng','Trạng thái đơn','Trạng thái','Status','Ghi chú TT','Trạng thái xử lý','TT đơn','Ghi chú','Trạng thái giao'],
         'cust':['Mã KH','Mã KH mua','Tên KH','Tên khách hàng','Khách hàng','Khách','TenKH','Tên khách','Mã người mua','Khách hàng (tên)'],
         'channel':['Kênh bán','Bán qua','Loại bán','Kênh','Nguồn','Nguồn đơn'],'method':['Phương thức thanh toán','Phương thức TT','Thanh toán bằng','Hình thức thanh toán'],
-        'total':['Tổng sau giảm giá','Tong tien','Tiền hàng trước giảm','Tổng bill','Tổng tiền hàng','Tổng phiếu','Tổng thanh toán']}
+        'total':['Tổng sau giảm giá','Tổng bill','Tổng tiền hàng','Tổng phiếu','Tổng thanh toán','Tong tien','Tiền hàng trước giảm']}
     detail_cols={'product':['Tên hàng','Tên hàng hóa','Tên sản phẩm','Tên SP','Chi tiết hàng','Mặt hàng','Nội dung','Hàng','Product','Tên món','Hàng bán','Hàng hóa'],
         'sku':['Mã hàng','Mã hàng hóa','Mã SKU','Mã sản phẩm bán','Ma hang'],
         'qty':['Số lượng sản phẩm','Số lượng bán','Số lượng','so_luong','Số lượng hàng','SL bán','SLg','SL','S.L'],
         'base':['Số lượng quy đổi','Số lượng lẻ','Quy ra ĐV lẻ','SL quy đổi','SL lẻ','SL (ĐV cơ bản)','SL cơ bản'],
         'amount':['Thành tiền','Tổng tiền','Tổng','Trị giá','Tiền','thanh_tien','TT dòng','TT','Amount','Thành tiền (đ)'],
-        'price':['Đơn giá','Giá niêm yết','Giá sản phẩm','Giá','Đơn giá bán','Giá bán','Giá lẻ','Đơn giá (đ)','ĐG','Giá 1 đv'],
+        'price':['Đơn giá','Giá sản phẩm','Giá','Đơn giá bán','Giá bán','Giá lẻ','Đơn giá (đ)','ĐG','Giá 1 đv','Giá niêm yết'],
         'unit':['Đơn vị tính','ĐVT','Đơn vị','Đ.vị','Unit','DonVi','Đơn vị (tính)','ĐV']}
     flat=[]
     invoices=[]

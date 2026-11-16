@@ -14,7 +14,7 @@ from solver import norm, number, date as pdate  # noqa: E402
 from v11util import A, period, money_round  # noqa: E402
 
 C_OID = ["ma hoa don", "mahoadon", "don so", "ma don", "so hd", "ma don hang"]
-C_QTY = ["so luong", "sl"]
+C_QTY = ["so luong", "sl", "s l"]
 C_COST = ["gia von", "giavonlucban", "gia von luc ban", "gia von khi ban"]
 C_AMT = ["thanh tien", "trigia", "tri gia", "thanh tien d", "thanh tien (d)"]
 C_CODE = ["ma hang", "mahanghoa", "ma hang hoa", "ma h hoa", "barcode", "ma sku"]
@@ -85,7 +85,7 @@ def _expenses(src_dir, a, b):
 def build_gp11(question, as_of, db, canon, fix):
     a = A(question)
     gp = re.search(r"\b(?:lai gop|loi gop|loi nhuan gop|laix gop)\b", a)
-    top_loi = re.search(r"\b(?:loi|lai) (?:nhieu nhat|nhat|cao nhat)\b|\bcho loi nhieu nhat\b", a)
+    top_loi = re.search(r"\b(?:loi|lai) (?:nhieu nhat|nhat|cao nhat)\b|\bcho loi nhieu nhat\b|\blai gop cao nhut\b", a)
     net = re.search(r"\b(?:lai rong|loi nhuan rong|loi that|lai that)\b|tru chi phi", a)
     if not (gp or top_loi or net):
         return None
@@ -117,7 +117,7 @@ def build_gp11(question, as_of, db, canon, fix):
     if abs(sum(x[5] for x in sel) - rev) > 1.0 or len({x[0] for x in sel}) != len(valid):
         return None
     det = f"{s0}..{e0} rev={rev}"
-    if (gp or top_loi) and re.search(r"\b(?:nao|gi|mo|sp nao|hang nao)\b", a) and re.search(r"\bnhat\b", a):
+    if (gp or top_loi) and re.search(r"\b(?:nao|gi|mo|sp nao|hang nao|mon nao)\b", a) and re.search(r"\b(?:nhat|nhut)\b", a):
         agg = {}
         for oid, k, nm, q, c, am in sel:
             if re.search(r"phi phuc vu", A(nm or k)):

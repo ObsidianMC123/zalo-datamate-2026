@@ -17,8 +17,52 @@ def build_v20(question, as_of, db, canon):
         return None
     import datetime as dt
     s = canon(question)
-    if not re.search(r"\bnhom\b", s) or not re.search(r"\b(?:mat hang|mon|san pham|sp|hang) nao\b", s) or not re.search(r"\bnhat\b", s):
+    if not re.search(r"\bnhom\b", s):
         return None
+    if not (re.search(r"\b(?:mat hang|mon|san pham|sp|hang) nao\b", s) and re.search(r"\bnhat\b", s)):
+        m_u = re.search(r"\b(?:bao nhieu|bnhiu|bn|may|nhieu|tong so)\s+(" + _UNITQ + r")\b", s)
+        if not m_u or re.search(r"\b(?:khach|nhan vien|nv|kenh|ca sang|ca chieu|tien|doanh thu|dthu|%|phan tram|chiem|don|hoa don|bill|trung binh|binh quan|nhap|ton|kho|loi|lai|huy|tra)\b", s):
+            return None
+        per = _month(s, dt.date.fromisoformat(as_of[:10]))
+        if not per:
+            return None
+        from extra2 import catalog, _src
+        src_info = _src(db)
+        by_name, by_code, cat_grps, _ = catalog(src_info[0] / "data" / src_info[1]) if src_info else ({}, {}, set(), {})
+        all_grps = list(dict.fromkeys(_names(db, "SELECT DISTINCT product_group FROM products") + sorted(cat_grps)))
+        g = _match(s, all_grps)
+        if not g:
+            return None
+        a, b = per
+        prod = {}
+        for sku, name, pg in db.execute("SELECT sku, name, product_group FROM products"):
+            if name:
+                prod.setdefault(_A(name), set()).add(pg)
+        for nm, pg in by_name.items():
+            if pg:
+                prod.setdefault(_A(nm), set()).add(pg)
+        gskus = {r[0] for r in db.execute("SELECT sku FROM products WHERE product_group=? AND sku IS NOT NULL AND sku!=''", (g,))}
+        for cd, pg in by_code.items():
+            if pg == g:
+                gskus.add(cd)
+        tot_q = 0.0
+        for pn, sku, bq in db.execute(
+                "SELECT l.product, l.sku, l.base_quantity FROM order_lines l JOIN orders o ON o.id=l.order_id "
+                "WHERE o.status='valid' AND o.order_date>=? AND o.order_date<=?", (a.isoformat(), b.isoformat() + "T99")):
+            if not pn or _A(pn) in ("phi phuc vu",):
+                continue
+            ingrp = (sku in gskus) if (sku and gskus) else None
+            if not ingrp:
+                gs = prod.get(_A(pn))
+                if not gs or (len(gs) > 1 and g in gs):
+                    continue
+                ingrp = g in gs
+            if ingrp:
+                tot_q += (bq or 0)
+        if tot_q <= 0:
+            return None
+        val = int(round(tot_q)) if abs(tot_q - round(tot_q)) < 1e-6 else round(tot_q, 2)
+        return "number", val, "k20-grp-top", f"{a}..{b} grp={g} unit_qty={val}"
     if re.search(r"\b(?:khach|nhan vien|nv|kenh|ca sang|ca chieu|it nhat|thap nhat|cham nhat|kem nhat|top|\d+ (?:mat hang|mon|san pham)|loi|lai|nhap|tra hang|huy)\b", s):
         return None
     if re.search(r"\b(?:nhieu tien nhat|doanh thu cao nhat|doanh thu lon nhat|thu ve nhieu tien nhat|thu nhieu tien nhat|dthu cao nhat)\b", s):
@@ -31,7 +75,11 @@ def build_v20(question, as_of, db, canon):
     per = _month(s, asof)
     if not per:
         return None
-    g = _match(s, _names(db, "SELECT DISTINCT product_group FROM products"))
+    from extra2 import catalog, _src
+    src_info = _src(db)
+    by_name, by_code, cat_grps, _ = catalog(src_info[0] / "data" / src_info[1]) if src_info else ({}, {}, set(), {})
+    all_grps = list(dict.fromkeys(_names(db, "SELECT DISTINCT product_group FROM products") + sorted(cat_grps)))
+    g = _match(s, all_grps)
     if not g:
         return None
     a, b = per
@@ -39,15 +87,21 @@ def build_v20(question, as_of, db, canon):
     for sku, name, pg in db.execute("SELECT sku, name, product_group FROM products"):
         if name:
             prod.setdefault(_A(name), set()).add(pg)
+    for nm, pg in by_name.items():
+        if pg:
+            prod.setdefault(_A(nm), set()).add(pg)
     gskus = {r[0] for r in db.execute("SELECT sku FROM products WHERE product_group=? AND sku IS NOT NULL AND sku!=''", (g,))}
+    for cd, pg in by_code.items():
+        if pg == g:
+            gskus.add(cd)
     agg = {}
     for pn, sku, amt, bq in db.execute(
             "SELECT l.product, l.sku, l.amount, l.base_quantity FROM order_lines l JOIN orders o ON o.id=l.order_id "
             "WHERE o.status='valid' AND o.order_date>=? AND o.order_date<=?", (a.isoformat(), b.isoformat() + "T99")):
         if not pn or _A(pn) in ("phi phuc vu",):
             continue
-        ingrp = (sku in gskus) if sku else None
-        if ingrp is None:
+        ingrp = (sku in gskus) if (sku and gskus) else None
+        if not ingrp:
             gs = prod.get(_A(pn))
             if gs is None:
                 continue
